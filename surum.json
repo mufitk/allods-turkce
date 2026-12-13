@@ -1,9 +1,9 @@
 {
-    "surum":  6,
+    "surum":  7,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "3F589F44220E612F0EFCB681EF11D882B899084D1AD272C364147795CA677D20"
+                         "sha256":  "EA0404325AF4BE58E64D5D0B780561C6660EAEEE3780C3F6C5CA8C0127F74188"
                      },
                      {
                          "yol":  "README.txt",
@@ -67,7 +67,7 @@
                      },
                      {
                          "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "486EBF010839992F33E7D8823A71C675C415B182532701CB5613213E6283095A"
+                         "sha256":  "16429A4A71F340747A92B1FB31641F26FDC557644C70D2DD25D6A504658DBECB"
                      },
                      {
                          "yol":  "veri/korunan_adlar.txt",
