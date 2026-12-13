@@ -1,4 +1,5 @@
-﻿# Kurulu addonlarin arayuz metinlerini Turkceye cevirir (veri\addon_cevirileri.txt). Addonlarin kendisi bu pakette yoktur.
+﻿# Kurulu addonlarin arayuz metinlerini Turkceye cevirir (veri\addon_cevirileri.txt).
+# Lisansi izin veren addonlar (addonlar\*.zip) oyunda yoksa kurulur; kurulu olanin ustune yazilmaz.
 #   Addon-Kur.ps1        cevirir; degisen her dosyayi once yedekler
 #   Addon-Kur.ps1 geri   yedekleri geri koyar (sonradan degismis dosyaya dokunmaz)
 param([string]$Is = 'kur', [string]$Klasor)
@@ -7,7 +8,7 @@ if (-not $Klasor) {
     if (Test-OyunAcik) { throw 'Oyun acik. Once oyunu kapat.' }
     $Klasor = Join-Path (Get-OyunKlasoru) 'data\Mods\Addons'
 }
-$yedekler = Join-Path $Yedek 'addonlar'; $isaret = Join-Path $Cikti 'addonlar_turkce.txt'
+$yedekler = Join-Path $Yedek 'addonlar'; $secim = Join-Path $Cikti 'addon_secimi.txt'
 
 if ($Is -eq 'geri') {
     $geri = 0; $atla = 0
@@ -18,7 +19,7 @@ if ($Is -eq 'geri') {
         }
         Rename-Item -LiteralPath $y.FullName -NewName ($y.Name + '_geri')
     }
-    if (Test-Path -LiteralPath $isaret) { Remove-Item -LiteralPath $isaret }
+    Write-Metin $secim 'hayir'
     Soyle "Geri alinan dosya: $geri, sonradan degistigi icin atlanan: $atla" Green
     return
 }
@@ -70,6 +71,28 @@ function Set-Bolum($tur, $yol, $ciftler) {
     }
 }
 
+# Paketteki addonlar: yalnizca hic yoksa ve daha once kurmadiysak (kullanici sildiyse geri getirme)
+$kayit = Join-Path $Cikti 'kurulan_addonlar.txt'
+$onceki = @(if (Test-Path -LiteralPath $kayit) { [IO.File]::ReadAllLines($kayit) })
+foreach ($a in @(([IO.File]::ReadAllText((Join-Path $Kok 'surum.json')) | ConvertFrom-Json).addonlar)) {
+    if (-not $a -or $a.ad -notmatch '^\w+$' -or $onceki -contains $a.ad -or (Test-Path -LiteralPath (Join-Path $Klasor $a.ad))) { continue }
+    try {
+        $zip = Join-Path $Kok "addonlar\$($a.ad).zip"
+        if (-not (Test-Path -LiteralPath $zip) -or (Get-Ozet $zip) -ne $a.sha256) {
+            $depo = Read-Metin (Join-Path $Kok 'veri\depo.txt'); New-Item -ItemType Directory -Force (Split-Path -Parent $zip) | Out-Null
+            Get-Dosya "https://raw.githubusercontent.com/$depo/main/addonlar/$($a.ad).zip" $a.sha256 $zip
+        }
+        $ac = Join-Path $Cikti 'addon_ac'; if (Test-Path -LiteralPath $ac) { Remove-Item -LiteralPath $ac -Recurse -Force }
+        Add-Type -AssemblyName System.IO.Compression.FileSystem
+        [IO.Compression.ZipFile]::ExtractToDirectory($zip, $ac)
+        New-Item -ItemType Directory -Force $Klasor | Out-Null
+        Copy-Item -LiteralPath (Join-Path $ac $a.ad) -Destination $Klasor -Recurse
+        Remove-Item -LiteralPath $ac -Recurse -Force
+        [IO.File]::AppendAllText($kayit, "$($a.ad)`r`n")
+        Soyle "Addon kuruldu: $($a.ad)" Green
+    } catch { Soyle "Addon kurulamadi: $($a.ad) - $($_.Exception.Message)" DarkYellow }
+}
+
 $tur = $null; $yol = $null; $ciftler = @()
 foreach ($s in [IO.File]::ReadAllLines((Join-Path $Kok 'veri\addon_cevirileri.txt')) + '[son]') {
     if ($s -match '^#' -or -not $s.Trim()) { continue }
@@ -80,5 +103,5 @@ foreach ($s in [IO.File]::ReadAllLines((Join-Path $Kok 'veri\addon_cevirileri.tx
     } else { $i = $s.IndexOf('|'); if ($i -gt 0) { $ciftler += , @($s.Substring(0, $i), $s.Substring($i + 1)) } }
 }
 if (-not $script:bulunan) { Soyle "Desteklenen addon bulunamadi: $Klasor" Yellow; return }
-Write-Metin $isaret 'Turkce Oyna.bat her acilista addon cevirilerini tazeler.'
+Write-Metin $secim 'evet'   # Turkce Oyna.bat her acilista cevirileri tazeler
 Soyle "Addonlar Turkce. Yeni cevrilen dosya: $($script:degisen)" Green

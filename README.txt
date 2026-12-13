@@ -52,11 +52,16 @@ ASTRUM PLAY VE VK PLAY
    astrum  veya  vk  yaz.
 
 
-ADDONLARI TÜRKÇE YAPMAK (isteğe bağlı)
---------------------------------------
- - Oyunu kapat, "Turkce Addonlari Kur.bat" dosyasını çalıştır.
- - Yalnızca sende kurulu addonların yazıları değişir.
-   Addonların kendisi bu pakette yoktur.
+ADDONLAR (isteğe bağlı)
+-----------------------
+ - İlk açılışta "Addonlar da Turkce olsun mu?" diye sorulur.
+   Evet dersen kurulu addonlarının yazıları Türkçe olur.
+ - Universe (OLDodin) ve ShowCustomDD (lightSoulDev) pakettedir.
+   Sende yoksa kurulur, varsa üstüne yazılmaz.
+ - Diğer addonların yalnızca çevirisi vardır. Kendilerini
+   yazarlarının sayfasından kur (çoğu alloder.pro sitesinde).
+ - Sonradan istersen oyunu kapatıp "Turkce Addonlari Kur.bat"
+   dosyasını çalıştır.
  - Değişen dosyalar önce yedeklenir. Eski haline döndürmek için
    "Turkce Addonlari Geri Al.bat" dosyasını çalıştır.
 

@@ -32,13 +32,19 @@ Rusça oynamak için oyunu doğrudan Astrum Play'den (veya VK Play'den) aç.
 İkisi de desteklenir. Hangisi kuruluysa o kullanılır; ikisi de kuruluysa oyunu kurmuş olan seçilir. Seçilen program
 açılış penceresinde yazar. Değiştirmek için `cikti\baslatici.txt` dosyasına `astrum` veya `vk` yaz.
 
-### Addonları Türkçe yapmak (isteğe bağlı)
+### Addonlar (isteğe bağlı)
 
-Oyun kapalıyken **`Turkce Addonlari Kur.bat`** dosyasını çalıştır. Yalnızca sende kurulu olan addonların yazıları değişir,
-değişen her dosya önce yedeklenir. Eski haline döndürmek için **`Turkce Addonlari Geri Al.bat`** dosyasını kullan.
+`Turkce Oyna.bat` ilk açılışta addonların da Türkçe olmasını isteyip istemediğini sorar. Evet dersen kurulu addonlarının
+yazıları Türkçe olur ve her açılışta güncel tutulur. Değişen her dosya önce yedeklenir. Sonradan karar değiştirirsen oyun
+kapalıyken **`Turkce Addonlari Kur.bat`** dosyasını çalıştır. Eski haline döndürmek için **`Turkce Addonlari Geri Al.bat`** dosyasını kullan.
 
 Desteklenenler: Universe, BuffAnnounce, CoolBuffs, Cartographer, BardDrive, DemoShowCustomDD, AddonsTools, SaveRaid,
-LabMap, FavoriteTeleports, PetsSearch2, Chests, RuSearch. Addonların kendisi bu pakette yoktur.
+LabMap, FavoriteTeleports, PetsSearch2, Chests, RuSearch.
+
+[Universe](https://github.com/OLDodin/Universe) (OLDodin) ve [ShowCustomDD](https://github.com/lightSoulDev/ShowCustomDD)
+(lightSoulDev) MIT lisansıyla paylaşıldığı için pakettedir; sende yoksa kurulur, varsa üstüne yazılmaz. Diğer addonların
+dağıtım izni belli olmadığı için yalnızca çevirileri buradadır, kendilerini yazarlarının sayfalarından kurman gerekir
+(çoğu [alloder.pro](https://alloder.pro/files/) üzerindedir).
 
 ## Güncellemeler
 
@@ -82,4 +88,4 @@ Yayımlayan için: `veri/depo.txt` dosyasına `kullanici/depo` yaz. Her değişi
   Kaynak metin çalışma sırasında oradan indirilir; burada kopyası yoktur.
 - Addonların yazarlarına.
 
-Araç ve çeviriler [MIT lisansı](LICENSE) ile paylaşılır. Oyun, metinleri ve adları sahiplerine aittir.
+Araç ve çeviriler [MIT lisansı](LICENSE) ile paylaşılır. `addonlar` klasöründeki addonların lisansı kendi zip dosyalarının içindedir. Oyun, metinleri ve adları sahiplerine aittir.

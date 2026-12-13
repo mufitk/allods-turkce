@@ -22,6 +22,19 @@ try {
     $metin = Join-Path $oyun 'data\Packs\Texts.pak'; $resmi = Join-Path $Yedek 'Texts.pak'
     $baslatici = Get-Baslatici
     Soyle "Oyunu acacak program: $($baslatici.Ad)"
+
+    # Addonlar: bir kez sorulur, uzun hazirliktan once
+    $secim = Join-Path $Cikti 'addon_secimi.txt'
+    $eskiIsaret = Join-Path $Cikti 'addonlar_turkce.txt'   # surum 4 ve oncesi
+    if (Test-Path -LiteralPath $eskiIsaret) { Write-Metin $secim 'evet'; Remove-Item -LiteralPath $eskiIsaret }
+    if (-not (Test-Path -LiteralPath $secim)) {
+        Write-Host ''
+        Write-Host 'Addonlar da Turkce olsun mu?' -ForegroundColor Yellow
+        Write-Host '  Evet dersen kurulu addonlarinin yazilari Turkce olur; Universe ve ShowCustomDD yoksa kurulur.'
+        Write-Host '  Degisen dosyalar yedeklenir. Geri almak icin: Turkce Addonlari Geri Al.bat'
+        $yanit = ([string](Read-Host 'E = evet, H = hayir')).Trim().ToLowerInvariant()
+        Write-Metin $secim $(if ($yanit.StartsWith('e')) { 'evet' } else { 'hayir' })
+    }
     Import-Cekirdek
 
     # Masaustu kisayolu
@@ -44,7 +57,7 @@ try {
 
     Update-Ingilizce
     & (Join-Path $PSScriptRoot 'Paket-Uret.ps1') -Resmi $resmi
-    if (Test-Path -LiteralPath (Join-Path $Cikti 'addonlar_turkce.txt')) {
+    if ((Read-Metin $secim) -eq 'evet') {
         try { & (Join-Path $PSScriptRoot 'Addon-Kur.ps1') } catch { Soyle "Addonlar guncellenemedi: $($_.Exception.Message)" DarkYellow }
     }
     if ($args -contains 'hazirla') { Soyle 'Hazir. Oyun baslatilmadi.' Green; exit }

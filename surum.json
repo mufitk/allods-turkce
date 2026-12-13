@@ -1,13 +1,13 @@
 {
-    "surum":  4,
+    "surum":  5,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "F48D0CA2FF0EBDB2255594748F160F76971115E3972120933DFBF9D7BC4ADDA4"
+                         "sha256":  "92EB99F8D2441D8AC38B9B296B5175A286BCCEBCDBB9BE9CAD9A306958B0E295"
                      },
                      {
                          "yol":  "README.txt",
-                         "sha256":  "1F5908B8B8C3C7DF695F06A323D53F281D72656EB7E522559B959C238F4C2971"
+                         "sha256":  "C80B112B3E77D703A4B0555703951454546DA2A206CE9D3A6DCA3BC2E5794A81"
                      },
                      {
                          "yol":  "Turkce Addonlari Geri Al.bat",
@@ -23,7 +23,7 @@
                      },
                      {
                          "yol":  "src/Addon-Kur.ps1",
-                         "sha256":  "1D50875051727B482749FE6E874E34671FE652881AD1E7F1FBF569985CED6B23"
+                         "sha256":  "71E5AC5FF634B3E6E1EEE72F9E0A969B6606BBA97FF8CE272E3F1AAC6D4EEF5F"
                      },
                      {
                          "yol":  "src/AllodsAlign.cs",
@@ -39,7 +39,7 @@
                      },
                      {
                          "yol":  "src/Baslat.ps1",
-                         "sha256":  "A64BB95D1EC67585BE1F2191DD11C35E3385941777347AE769D59D005B01A0FC"
+                         "sha256":  "F5E739308CDC7E8C7A92AE31E8BC960D7513047E6235CE95C9BB49BA4DE725E7"
                      },
                      {
                          "yol":  "src/Guncelle.ps1",
@@ -55,7 +55,7 @@
                      },
                      {
                          "yol":  "src/Surum-Hazirla.ps1",
-                         "sha256":  "432DF2EE740CBDEC4B16823D146743A3582A430224C693F6B3BE756DAE4C4D96"
+                         "sha256":  "6B3D0D93B7007F6EC3BE207F08FA612D56EA505A5CA6801C05B8C5D44DFF1CCB"
                      },
                      {
                          "yol":  "veri/addon_cevirileri.txt",
@@ -68,6 +68,18 @@
                      {
                          "yol":  "veri/korunan_adlar.txt",
                          "sha256":  "76EC0D18358EFFDC399D444B9122CC951B58B25730A7EE5932CD85C9D49F1F99"
+                     }
+                 ],
+    "addonlar":  [
+                     {
+                         "ad":  "DemoShowCustomDD",
+                         "yol":  "addonlar/DemoShowCustomDD.zip",
+                         "sha256":  "E693AD30F54B68D12AC3C6F642DA4572EFE37E81E9E320F554BAEE26AF7A3A20"
+                     },
+                     {
+                         "ad":  "Universe",
+                         "yol":  "addonlar/Universe.zip",
+                         "sha256":  "DBC024C8B1AF510E9EBFEDC59BFA6D38930BACBF05911D907B9EAC717DF07D59"
                      }
                  ]
 }
