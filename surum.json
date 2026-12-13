@@ -1,9 +1,9 @@
 {
-    "surum":  10,
+    "surum":  11,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "CDEA060D6CDAA9A9A4DBFE40EE53B86B314A82044BBCF7759194DFCBA5CF7A47"
+                         "sha256":  "239CA1EBEA42C9294B495F3D433978FD06A4F662ECE946671C0C3B4A4C86BB7F"
                      },
                      {
                          "yol":  "README.txt",
@@ -51,7 +51,7 @@
                      },
                      {
                          "yol":  "src/Paket-Uret.ps1",
-                         "sha256":  "EBD4E48A299DF64156E6F461A332ABE2E47BB43B919115F3AE590A1792C3F75D"
+                         "sha256":  "5F67B4364BEAA67B1050222BF8AA0CF5B08532CA9EB3C0DF81182CE8F4E5740A"
                      },
                      {
                          "yol":  "src/Surum-Hazirla.ps1",

@@ -54,6 +54,7 @@ Her açılışta şunlar denetlenir:
 | Ne değişti | Ne olur |
 |---|---|
 | Bu araç veya addon çevirileri | Yeni dosyalar buradan indirilir |
+| Resmî Türkçe metin | Araç yeni metne göre hazırlanınca MY.GAMES sunucusundan yeniden indirilir |
 | Kaynak metin | HerasX'in sayfasından indirilir, Türkçe paket yeniden üretilir |
 | Oyunun kendisi | Yeni resmi dosya yedeklenir, Türkçe paket yeni sürüme göre yeniden üretilir. Yeni eklenen satırlar, çevirisi yayımlanana kadar Rusça kalabilir |
 

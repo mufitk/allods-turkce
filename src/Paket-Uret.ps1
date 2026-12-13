@@ -7,8 +7,10 @@ $sonuc = Join-Path $Cikti 'turkce.pak'; $damga = Join-Path $Cikti 'turkce_damga.
 
 # Resmi Turkce metin. Oyunun Turk surumu kurulu olmasa da olur: MY.GAMES'in herkese acik dagitim sunucusundan yalnizca metin
 # dosyasi (7 MB) indirilir. Sunucu https desteklemiyor; inen dosyadan yalnizca parmak izi esleme.txt'de olan satirlar kullanilir.
+# esleme.txt degisince (yeni Turkce metne gore hazirlanmis surum) dosya yeniden indirilir; inemezse eldeki kullanilir.
 function Get-TurkceMetin {
-    if (Test-Path -LiteralPath $trPak) { return }
+    $trDamga = Join-Path $Cikti 'tr_resmi.txt'; $istenen = Get-Ozet $esleme; $var = Test-Path -LiteralPath $trPak
+    if ($var -and (Test-Path -LiteralPath $trDamga) -and (Read-Metin $trDamga) -eq $istenen) { return }
     $hata = ''; $gecici = "$trPak.indirilen"
     try {
         Soyle 'Resmi Turkce metin MY.GAMES sunucusundan indiriliyor (yaklasik 7 MB)...' Cyan
@@ -19,12 +21,13 @@ function Get-TurkceMetin {
             try {
                 Invoke-WebRequest -Uri "http://$sunucu.pkg.gc.my.games/packages/allodstrdistrib$s/data/Packs/Texts_x86.pak" -OutFile $gecici -UseBasicParsing -TimeoutSec 600
                 [void][AllodsPack]::ReadLines($gecici, [AllodsPack]::Single, $false)   # bozuk inmisse hata verir
-                Move-Item -LiteralPath $gecici -Destination $trPak -Force
+                Move-Item -LiteralPath $gecici -Destination $trPak -Force; Write-Metin $trDamga $istenen
                 Yaz-Gunluk "resmi Turkce metin: surum $s, $sunucu"; return
             } catch { $hata = $_.Exception.Message; Yaz-Gunluk "Turkce metin $s/${sunucu}: $hata" }
         } }
     } catch { $hata = $_.Exception.Message; Yaz-Gunluk "Turkce metin: $hata" }
     finally { if (Test-Path -LiteralPath $gecici) { Remove-Item -LiteralPath $gecici -Force } }
+    if ($var) { Soyle 'Turkce metin yenilenemedi, eldeki kullaniliyor.' DarkYellow; return }
     # Yedek yol: onceki surumun kopyasi ya da kurulu Turk istemcisi
     $eski = Join-Path $Cikti 'tr_x86.pak'
     if (-not (Test-Path -LiteralPath $eski)) {
