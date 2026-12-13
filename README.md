@@ -88,4 +88,7 @@ Yayımlayan için: `veri/depo.txt` dosyasına `kullanici/depo` yaz. Her değişi
   Kaynak metin çalışma sırasında oradan indirilir; burada kopyası yoktur.
 - Addonların yazarlarına.
 
+Türk istemcisinde hiç olmayan bazı yeni yazılar (şimdilik Ozan yetenekleri ve yetenek penceresi) `veri\ek_ceviriler.txt` ile
+Türkçeye çevrilir. Yetenek ve etki adlarının bir kısmı bilerek İngilizcedir: addonlar onları adından tanır.
+
 Araç ve çeviriler [MIT lisansı](LICENSE) ile paylaşılır. `addonlar` klasöründeki addonların lisansı kendi zip dosyalarının içindedir. Oyun, metinleri ve adları sahiplerine aittir.

@@ -171,6 +171,42 @@ public static class AllodsPack
     static readonly Regex TagRe = new Regex("<[^>]*>", RegexOptions.Compiled);
     public static bool HasWords(string s) { return TagRe.Replace(s, "").Any(char.IsLetter); }
 
+    // ---------------------------------------------------------------- ek ceviriler (veri\ek_ceviriler.txt)
+    // Satir: ingilizce metnin parmak izi | Turkce metin. {1} {2}.. Ingilizce satirdaki etiketlerin sirasi, \n satir sonudur.
+    public static string Fingerprint(string s)
+    {
+        using (var sha = System.Security.Cryptography.SHA256.Create())
+            return BitConverter.ToString(sha.ComputeHash(Encoding.UTF8.GetBytes(s.Replace("\r", ""))), 0, 8).Replace("-", "");
+    }
+
+    // Etiketlerin her biri tam bir kez kullanilmadiysa null
+    public static string Fill(string template, string english)
+    {
+        var tags = TagRe.Matches(english); var seen = new HashSet<int>(); bool bad = false;
+        string text = template.Replace("\\n", english.Contains("\r\n") ? "\r\n" : "\n");
+        text = Regex.Replace(text, @"\{(\d+)\}", m =>
+        {
+            int n = int.Parse(m.Groups[1].Value);
+            if (n < 1 || n > tags.Count || !seen.Add(n)) { bad = true; return ""; }
+            return tags[n - 1].Value;
+        });
+        return bad || seen.Count != tags.Count ? null : GameLetters(text);
+    }
+
+    // Resmi Turkcesi olmayan satirlara ek ceviriyi koyar. Etiketler Ingilizce satirdan geldigi icin sonuc dogrudan english'e yazilir.
+    public static int AddOwn(string[] english, string[] turkish, string[] own)
+    {
+        var map = new Dictionary<string, string>(StringComparer.Ordinal); int used = 0;
+        foreach (string line in own) { int at = line.IndexOf('|'); if (at == 16) map[line.Substring(0, 16)] = line.Substring(17); }
+        for (int i = 0; i < english.Length; i++)
+        {
+            string template; if (english[i].Length == 0 || (i < turkish.Length && !string.IsNullOrEmpty(turkish[i]))) continue;
+            if (!map.TryGetValue(Fingerprint(english[i]), out template)) continue;
+            string text = Fill(template, english[i]); if (text != null) { english[i] = text; used++; }
+        }
+        return used;
+    }
+
     // Oyunun okuyacagi paketi yazar: oyun Rusca bolumu okudugu icin Turkce oraya, Rusca ise Ingilizce bolume konur.
     // turkish[i] bos ise Ingilizce satir kalir. Eski surumdeki ic baglantilar (href/id) guncel satirdan alinir.
     public static string Build(string official, string[] english, string[] turkish, string outPak)

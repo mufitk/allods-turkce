@@ -1,0 +1,74 @@
+0079319E35C7B720|{1}{2}{3}{4} bu etkiyi emer ve ek hasar verir.{5}
+01A3D5F372B8E26D|{1}Sınıf Değişimi: {2}/{3}{4}
+038780A743578465|Meleke, Metanet ve Vahşet artar.
+03C0DC94AEA73213|Yeteneğin Açılması Gerekiyor
+0C655BB1AF5F9FC9|Gecedeki Dehşet
+0C7866E1FA5A31FC|{1}Gelişim penceresi kapatılsın mı?{2}
+0EC831F26226ED93|Yeterli gelişim aşaman yok
+108FFB62ED8CED2D|{1}{5}{6}{7} ile kazanılan {2}{3}{4} etkisi kademelerinin sayısı artar.{8}\nTempo maliyeti {9}{10}{11} azalır.{12}
+15BAF9B2FE6DA75A|Gelişim aşamasına puan ver
+17CE83366A9D64C8|{1}Sınıf değişimi tamamlansın mı?{2}
+2151224EF153EB59|Gelişim aşamasının tüm kademelerini öğrenme listesine ekle
+22B5316D8D10EAC8|{1}Dağıtılacak yeterli yetenek veya gelişim aşaması puanı yok{2}\nBoşaltman gerekenler:{3}
+233F7CCD2613B1E4|Yeterli Gelişim Aşaması Yok
+25B53B88C866D0E9|Alınan hasarın bir kısmını geri yansıtır. Alınan hasarı %5 azaltır
+32892C99C5661C0C|{1}Sınıf Değişimi Para Birimi: {2} - {3}{4}/{5}{6}{7}
+354F64DFCB22B736|{1}{2}{3}\n{4}{5}\nOzan lavtasını tutkuyla yere vurur. Büyülü ses {8}20 m{9} içindeki tüm düşmanların {10}2 sn{11} boyunca {6}yönünü şaşırtır{7} ve {15}{16} sn{17} boyunca her saniye {12}{13}{14} hasar verir.{18}\n{19}4{20} Ejder Gözyaşı harcar. Verilen hasar Gözyaşlarının kalitesine bağlıdır.{21}\n{22}{23}
+3893DAC2A9175E05|{1}{2}{3}\n{4}{5}{6} ve {7}{8}{9}, düşmandan kaldırılan her olumlu destek etkisini {10}%{11}{12} olasılıkla {14}{15} sn{16} süren {13} etkisine dönüştürür.{17}
+3A084470F7860F50|{1}Seçili yetenek yüzü değiştirilsin mi?{2}
+3F919ACF4001ABFD|{1}{2}Yetenek Puanları: {3}/{4}{5}{6}
+4CEF8FBBA1037F9A|{1}{2}{3}{4} etkisi tekrar tetiklenemez.{5}
+4D3E1563E1F01D5F|{1}Savunma Faktörü{2}
+4EA8519C7931A4F8|{1}{2}Yetenekleri {3}. seviyeye ulaşınca öğrenebileceksin{4}{5}
+4EAA5581DE30DC48|Geri alınamaz: öğrenme sırasında değil
+502E93436782E900|{1}Seçtiğin yetenekleri ve gelişim aşamalarını öğrenmeden Yetenek penceresini kapatmak üzeresin. Seçimlerin oyundan çıkana kadar saklanır, onları daha sonra öğrenebilirsin. Devam edilsin mi?{2}
+57A904C0FB496397|{1}Ozan anında seçilen alana ışınlanır. {2}{3} sn{4} boyunca Ozanın {5}15 m{6} çevresindeki tüm düşmanlar her saniye {7}1 sn{8} sersemler. Bu sersemletme Mukavemeti yok sayar.{9}\n{10}5{11} Ejder Gözyaşı harcar. Kabiliyetin süresi ve yenilenme süresi Gözyaşlarının kalitesine bağlıdır.{12}\n{13}{14}
+5EBAF3D3695E33BA|{1}{2}Seçili yetenek yüzünü etkinleştir{3}{4}
+665BD4E20F669CAB|Gelişim aşamasının tüm kademelerini öğrenme listesinden kaldır
+6B8997387C556DAA|Gelişim aşaması zaten öğrenilmiş, geri alınamaz
+880EE027CF9021A8|{1}- Gelişim aşaması: {2}{3}
+905DB927E98EF74C|Coşku
+9756909267BCD260|Perde Arası
+97B2D78E22DB51A4|Gelişim Aşaması Zaten Öğrenilmiş
+98BE164C1B15D0BC|Bu gelişim aşaması öğrenilemez (bitişiğindekilerden en az 1 tanesini almalısın)
+98D5E8F23544DD71| Gelişim Aşamaları
+99D0FBC203D959F2|{1}{2}{3}\n{4}{5}{6} gelişim aşamasının geri yansıttığı hasar miktarı {7}%100{8} artar.{9}
+9DDBDFD69A605582|{1}Yetenek penceresinde yeni yetenekler ve/veya gelişim aşamaları var.{2}
+9FD501E1831F54AE|{1}Gelişim aşamalarını öğrenme imkânı {2}. seviyeye ulaşınca açılır{3}
+A0EA3ECA79741336|Sınıf Değişimi Kullanılamıyor
+A2245C6E691CA4C3|{1}{2}Gelişim Aşamaları: {3}/{4}{5}{6}
+AB343A66FD47FEED|{1}{2}Mevcut Kademe: {3}{4}{5}
+AE0D54AD72BF766D|{1}Hedefi {2}{3} sn{4} boyunca uyutarak herhangi bir eylemde bulunmasını engeller.{5}\nHedefin sağlığı {6}%{7}{8} değerinin altındaysa aldığı herhangi bir hasar etkiyi sona erdirir.{9}\nOzan aynı anda en fazla bir düşmanı uyutabilir.{10}
+B018ECFFC7F75680|{1}Destek Faktörü{2}
+B8A213040D33A760|{1}Seçtiğin yetenekleri ve gelişim aşamalarını öğrenmeden yetenek yüzünü değiştirmek istiyorsun. Seçimlerin oyundan çıkana kadar saklanır, onları daha sonra öğrenebilirsin. Devam edilsin mi?{2}
+BA3F0A5E4648285A|{1}{2}{3}\n{4}{5}\nOzan bir melodi çalarak {9}4 sn{10} süreyle {6}{7}{8} olumlu etkisini uygular. Bu etki bir grup üyesini veya Ozanın kendisini {13}4{14} kez, her seferinde {15}{16} sn{17} boyunca {11}korur{12}.{18}\n{19}{20}{21} olumlu etkisi sona erdiğinde Ozan, {25}6 sn{26} süren ve azami sağlığının {27}%{28}{29} kadarına eşit olan {22}{23}{24} etkisini alır.{30}
+BAF9004D44ED56BB|Seçili yetenekleri ve gelişim aşamalarını öğren
+BE7861705C0E977C|{1}{2}Destek Faktörü{3}{4}\n{5}Gece Şarkısı{6} kullanmak, sonraki {7}Crescendo{8} kabiliyetini anında yapmanı sağlar ve {9}Gece Şarkısı{10} yenilenme süresini {11}%{12}{13}, {18}Üstünlük{19} karakteristiğinin her {16}100{17} puanı için de ek olarak {14}%1,5{15} azaltır.{20}
+BF9C3A6FE7C775F5|{1}Yetenek öğrenme imkânı {2}. seviyeye ulaşınca açılır{3}
+C11E0B7AC3CAB74D|{1}{2}Gelişim Aşamaları{3}
+C2E252B51407750E|{1}Önceki sıralara {2} yetenek puanı daha harcaman gerekir{3}
+C4F031C7D499B4FB|{1}{2}{3}\nRuhu parçalayan müzik, hedefe ve çevresindeki etki alanında bulunan düşmanlara {4}{5}{6} hasar verir. {7}\nSonraki Etüt, hasarının {8}%{9}{10} kadarını ana hedefin {11}{12} m{13} çevresindeki tüm düşmanlara verir.{14}\nBu etki {15}{16}{17} etkisiyle aynı anda çalışamaz.{18}
+C63666CC457E57C4|{1}- yetenek puanı: {2}{3}
+C9C0B46F2D71BD25|{1}{2}{3}{4} ve {5}{6}{7} ek olarak {8}1{9} Tempo biriktirir.{10}\nBu etki en fazla {11}{12} sn{13} aralıklarla bir kez tetiklenebilir.{14}
+CB5A4D92641A93C9|Kadans
+CD5169E9DF86C9E1|{1}Yetenek Ağacı{2}
+D0B629A7C5845CA4|{1}İşgal Faktörü{2}
+D18288CE8CB33D0D|{1}"{2}" yeteneği gerekir (kademe {3}){4}
+D5160CE7AE429798|{1}Verilen hasar {2}%{3}{4} artar.{5}\nOzan, Etüt çalarken temel hızının {6}%{7}{8} kadarıyla hareket edebilir. {9}\n{10}{11}\nKontrol etkisi almak Ozana {14}6 sn{15} süreyle {12}ilham verir{13} (en fazla {16}30 sn{17} aralıklarla bir kez).{18}\nEtüt çalarken hareket hızı, temel hızın {19}%{20}{21} kadarına yükselir.{22}\nOzan ayrıca {23}{24}{25} kabiliyetini hareket halindeyken kullanabilir.{26}
+D6CD511A7DD98267|{1}{2}{3}\n{4}{5}{6} yenilenme süresi {7}4,5{8} kat artar, ancak etkinin süresi de {9}{10} sn{11} uzar.{12}\n{13}{14}\n{15}{16}{17} yapılma süresi {18}%{19}{20} azalır.{21}
+DB5C3B7A3C805D95|Gelişim aşamalarını öğren
+DD9F1C5E8ADD6FFD|{1}{2}{3}\n{4}{5}\nSağır edici büyülü ses hedefe {6}{7}{8}, hedefin {12}8 m{13} çevresindeki düşmanlara ise {9}{10}{11} hasar verir.{14}
+DFFB216E24445BBE|{1}{2}{3}\nGrup üyelerinin {4}Meleke{5}, {6}Metanet{7} ve {8}Vahşet{9} değerlerini {12}10 sn{13} boyunca {10}70{11} artıran görkemli bir zafer şarkısı.{14}
+E152DBDE63540737|{1}{2}Gelişim aşamalarını öğrenme imkânı {3}. seviyeye ulaşınca açılır{4}{5}
+E226D167B8DFFBC7|{1}{2}Sonraki Kademe: {3}{4}{5}
+E9EE3077967DA75E|{1}{2}{3}\nOzanın grup üyelerinin {4}Canlılık{5} ve {6}Kana Susama{7} değerlerini {10}10 sn{11} boyunca {8}150{9} artıran coşkulu bir şarkı.{12}
+EB4F2A1E4FAD82F3|Yeteneğin tüm kademelerini öğrenme listesinden kaldır
+EE532619322158DD|Yetenek zaten öğrenilmiş, verilen yetenek puanları geri alınamaz
+EE9DED32CB5ACCBC|Kayıtlı Dizilimler
+EF6D642F1CD38034|{1}{2}{3}\n{4}{5}{6} etkisi altındaki Ozan ve müttefikleri, aldıkları hasarın {7}%15{8} kadarını düşmanlara geri yansıtır.{9}\n{10}Gelişim aşamasının etkisi canavarlara karşı çalışmaz{11}{12}
+EFA2ADE0A4EC194F|{1}Ozan ilham veren bir melodi çalar ve {10}{11} sn{12} süreyle {2}10{3} kademe {4}{5}{6} kazanır. Her kademe verilen tüm hasarı {7}%{8}{9} artırır.{13}
+F217194D195D84A4|{1}{2}"{3}"{4} ve {5}"{6}"{7} kabiliyetlerinin hasarı {8}%{9}{10} artar.{11}\n{12}"{13}"{14} veya {15}"{16}"{17} etkisi altındayken Etüt kullanan Ozan, {23}{24} sn{25} süreyle {18}1{19} kademe {20}"{21}"{22} etkisi kazanır ({26}3{27} defaya kadar birikir).{28}\n{29}"{30}"{31} kabiliyeti kullanıldığında tüm {32}"{33}"{34} kademelerini tüketir ve her kademe için {35}{36}{37} ek hasar verir (en fazla {38}45 sn{39} aralıklarla bir kez).{40}\nAncak {41}"{42}"{43} etkisi altındayken {44}"{45}"{46} kabiliyetinin hazırlanma süresi her etki kademesi için {47}%{48}{49} artar.{50}
+F230C39122CEC4FA|{1}{2}{3}\n{4}{5}{6} kabiliyetinin verdiği tüm hasar {7}%{8}{9} artar.{10}\nKabiliyet ayrıca hasar verdiği tüm hedefleri {13}4 sn{14} boyunca {11}yaralar{12}.{15}\nKabiliyetin hazırlanma süresi {16}%{17}{18} azalır.{19}\n{20}{21}{22} yenilenme süresi artık {23}40 sn{24}.{25}\nAncak {26}{27}{28}, {29}{30}{31} ve {32}{33}{34} sona erdiğinde, {35}{36}{37} kabiliyetinin kalan yenilenme süresini {38}{39} sn{40} azaltır.{41}\nAlınan tüm hasar {42}%{43}{44} azalır.{45}
+FB057D19F8A4A526|Sınıf değişimi kullanılamıyor
+FD0841CCC8F0E197|Yeteneğin tüm kademelerini öğrenme listesine ekle
+FE7F71BC1CD4D06D|{1}{2}{3}{4} etkisinin emdiği hasar miktarı {5}%{6}{7} artar.{8}

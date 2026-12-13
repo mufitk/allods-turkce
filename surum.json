@@ -1,9 +1,9 @@
 {
-    "surum":  5,
+    "surum":  6,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "92EB99F8D2441D8AC38B9B296B5175A286BCCEBCDBB9BE9CAD9A306958B0E295"
+                         "sha256":  "3F589F44220E612F0EFCB681EF11D882B899084D1AD272C364147795CA677D20"
                      },
                      {
                          "yol":  "README.txt",
@@ -35,7 +35,7 @@
                      },
                      {
                          "yol":  "src/AllodsPack.cs",
-                         "sha256":  "A3CA70457DEC528613075A5491C2A37E7AB40AE1AF02821FD1686D4210E389B6"
+                         "sha256":  "0D09F41A1A6145FC6EC0CF61E1557D51980CCD1F22939FCB8B4D02687F2B1649"
                      },
                      {
                          "yol":  "src/Baslat.ps1",
@@ -51,7 +51,7 @@
                      },
                      {
                          "yol":  "src/Paket-Uret.ps1",
-                         "sha256":  "041B7403E8D67E10331AD0D50E804736EDCF6367018835969A09ED6495C30079"
+                         "sha256":  "C480553B6EDFA4677C471884761DB39BA9945C0E51B0665435238117BCF5643D"
                      },
                      {
                          "yol":  "src/Surum-Hazirla.ps1",
@@ -64,6 +64,10 @@
                      {
                          "yol":  "veri/depo.txt",
                          "sha256":  "37FD0092A8A585CA8823CDB202508D1A240C6271298D5CF04651F80E0ECEC034"
+                     },
+                     {
+                         "yol":  "veri/ek_ceviriler.txt",
+                         "sha256":  "486EBF010839992F33E7D8823A71C675C415B182532701CB5613213E6283095A"
                      },
                      {
                          "yol":  "veri/korunan_adlar.txt",

@@ -1,9 +1,9 @@
 ﻿# Turkce metin paketini uretir: cikti\turkce.pak. Oyuna dokunmaz. Girdiler degismediyse hicbir sey yapmaz.
 param([Parameter(Mandatory)][string]$Resmi)   # oyunun resmi (degistirilmemis) Texts.pak'i
 . (Join-Path $PSScriptRoot 'Ortak.ps1')
-$kaynak = Join-Path $Cikti 'ingilizce_kaynak.pak'; $korunan = Join-Path $Kok 'veri\korunan_adlar.txt'
+$kaynak = Join-Path $Cikti 'ingilizce_kaynak.pak'; $korunan = Join-Path $Kok 'veri\korunan_adlar.txt'; $ek = Join-Path $Kok 'veri\ek_ceviriler.txt'
 $sonuc = Join-Path $Cikti 'turkce.pak'; $damga = Join-Path $Cikti 'turkce_damga.txt'
-$imza = (@($Resmi, $kaynak, $korunan) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) -join "`r`n"
+$imza = (@($Resmi, $kaynak, $korunan, $ek) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) -join "`r`n"
 if ((Test-Path -LiteralPath $sonuc) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $imza) { return }
 Import-Cekirdek
 
@@ -47,5 +47,7 @@ for ($i = 0; $i -lt $cikan.Count; $i++) {
     if ($ad.Contains($sade) -or $sade.StartsWith('rhythm:') -or $sade -match $soru) { $cikan[$i] = $null; $kalan++ }
 }
 Yaz-Gunluk "zayif eslesme: $zayif, addonlar icin Ingilizce birakilan: $kalan"
+# Turk istemcisinde hic olmayan satirlar icin kendi cevirilerimiz
+Yaz-Gunluk "ek ceviri: $([AllodsPack]::AddOwn($en, $cikan, [IO.File]::ReadAllLines($ek))) satir"
 Soyle ([AllodsPack]::Build($Resmi, $en, $cikan, $sonuc)) Green
 Write-Metin $damga $imza
