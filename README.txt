@@ -52,25 +52,6 @@ ASTRUM PLAY VE VK PLAY
    astrum  veya  vk  yaz.
 
 
-ADDONLAR (isteğe bağlı)
------------------------
- - İlk açılışta "Addonlar da Turkce olsun mu?" diye sorulur.
-   Evet dersen kurulu addonlarının yazıları Türkçe olur.
- - Universe (OLDodin) ve ShowCustomDD (lightSoulDev) pakettedir.
-   Sende yoksa kurulur, varsa üstüne yazılmaz.
- - Diğer addonların yalnızca çevirisi vardır. Kendilerini
-   yazarlarının sayfasından kur (çoğu alloder.pro sitesinde).
- - Sonradan istersen oyunu kapatıp "Turkce Addonlari Kur.bat"
-   dosyasını çalıştır.
- - Değişen dosyalar önce yedeklenir. Eski haline döndürmek için
-   "Turkce Addonlari Geri Al.bat" dosyasını çalıştır.
-
- Desteklenenler: Universe, BuffAnnounce, CoolBuffs,
- Cartographer, BardDrive, DemoShowCustomDD, AddonsTools,
- SaveRaid, LabMap, FavoriteTeleports, PetsSearch2, Chests,
- RuSearch
-
-
 GÜNCELLEMELER
 -------------
 Yeniden indirmen gerekmez. Oyunu kısayoldan her açtığında yeni
@@ -121,4 +102,3 @@ TEŞEKKÜR
 --------
 Tam İngilizce metin ve uygulama yöntemi: HerasX
 https://github.com/HerasX/Allods-English
-Ve addonların yazarlarına.

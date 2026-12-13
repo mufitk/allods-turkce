@@ -23,18 +23,12 @@ try {
     $baslatici = Get-Baslatici
     Soyle "Oyunu acacak program: $($baslatici.Ad)"
 
-    # Addonlar: bir kez sorulur, uzun hazirliktan once
-    $secim = Join-Path $Cikti 'addon_secimi.txt'
-    $eskiIsaret = Join-Path $Cikti 'addonlar_turkce.txt'   # surum 4 ve oncesi
-    if (Test-Path -LiteralPath $eskiIsaret) { Write-Metin $secim 'evet'; Remove-Item -LiteralPath $eskiIsaret }
-    if (-not (Test-Path -LiteralPath $secim)) {
-        Write-Host ''
-        Write-Host 'Addonlar da Turkce olsun mu?' -ForegroundColor Yellow
-        Write-Host '  Evet dersen kurulu addonlarinin yazilari Turkce olur; Universe ve ShowCustomDD yoksa kurulur.'
-        Write-Host '  Degisen dosyalar yedeklenir. Geri almak icin: Turkce Addonlari Geri Al.bat'
-        $yanit = ([string](Read-Host 'E = evet, H = hayir')).Trim().ToLowerInvariant()
-        Write-Metin $secim $(if ($yanit.StartsWith('e')) { 'evet' } else { 'hayir' })
-    }
+    # Surum 11 ve oncesinden kalan addon dosyalari. Addon cevrilmisse yalnizca geri alma araci durur.
+    $geriAl = @(Get-ChildItem -LiteralPath (Join-Path $Yedek 'addonlar') -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -notlike '*_geri' }).Count -gt 0
+    $kalan = @('Turkce Addonlari Kur.bat', 'veri\addon_cevirileri.txt', 'addonlar\Universe.zip', 'addonlar\DemoShowCustomDD.zip', 'cikti\addon_secimi.txt', 'cikti\addonlar_turkce.txt', 'cikti\kurulan_addonlar.txt')
+    if (-not $geriAl) { $kalan += 'Turkce Addonlari Geri Al.bat', 'src\Addon-Kur.ps1' }
+    foreach ($d in $kalan) { $p = Join-Path $Kok $d; if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force } }
+    $p = Join-Path $Kok 'addonlar'; if ((Test-Path -LiteralPath $p) -and -not (Get-ChildItem -LiteralPath $p -Force)) { Remove-Item -LiteralPath $p }
     Import-Cekirdek
 
     # Masaustu kisayolu
@@ -57,9 +51,6 @@ try {
 
     Update-Ingilizce
     & (Join-Path $PSScriptRoot 'Paket-Uret.ps1') -Resmi $resmi
-    if ((Read-Metin $secim) -eq 'evet') {
-        try { & (Join-Path $PSScriptRoot 'Addon-Kur.ps1') } catch { Soyle "Addonlar guncellenemedi: $($_.Exception.Message)" DarkYellow }
-    }
     if ($args -contains 'hazirla') { Soyle 'Hazir. Oyun baslatilmadi.' Green; exit }
     $icerik = [IO.File]::ReadAllBytes((Join-Path $Cikti 'turkce.pak'))
     if ((Get-Ozet $metin) -ne (Get-Ozet $resmi)) { Copy-Item -LiteralPath $resmi -Destination $metin -Force; Soyle 'Resmi metin dosyasi geri konuldu.' }
