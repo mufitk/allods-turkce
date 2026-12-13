@@ -47,6 +47,8 @@ for ($i = 0; $i -lt $cikan.Count; $i++) {
     if ($ad.Contains($sade) -or $sade.StartsWith('rhythm:') -or $sade -match $soru) { $cikan[$i] = $null; $kalan++ }
 }
 Yaz-Gunluk "zayif eslesme: $zayif, addonlar icin Ingilizce birakilan: $kalan"
+# Yanlis satira kaymis ceviriler
+Yaz-Gunluk "duzeltilen: $([AllodsPack]::FixWrong($en, $ru, $cikan, [IO.File]::ReadAllLines($ek))) satir"
 # Turk istemcisinde hic olmayan satirlar icin kendi cevirilerimiz
 Yaz-Gunluk "ek ceviri: $([AllodsPack]::AddOwn($en, $cikan, [IO.File]::ReadAllLines($ek))) satir"
 Soyle ([AllodsPack]::Build($Resmi, $en, $cikan, $sonuc)) Green

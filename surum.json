@@ -1,5 +1,5 @@
 {
-    "surum":  7,
+    "surum":  8,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
@@ -35,7 +35,7 @@
                      },
                      {
                          "yol":  "src/AllodsPack.cs",
-                         "sha256":  "0D09F41A1A6145FC6EC0CF61E1557D51980CCD1F22939FCB8B4D02687F2B1649"
+                         "sha256":  "FF1670AE088A2554F726845C95F27C527C4865440F2B2A73B5C839399E7CF202"
                      },
                      {
                          "yol":  "src/Baslat.ps1",
@@ -51,7 +51,7 @@
                      },
                      {
                          "yol":  "src/Paket-Uret.ps1",
-                         "sha256":  "C480553B6EDFA4677C471884761DB39BA9945C0E51B0665435238117BCF5643D"
+                         "sha256":  "5B03A47172B66056893C6D9AB0703B71EAB78A4CFEA916F32D2F4E4D20D223DC"
                      },
                      {
                          "yol":  "src/Surum-Hazirla.ps1",
@@ -67,7 +67,7 @@
                      },
                      {
                          "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "16429A4A71F340747A92B1FB31641F26FDC557644C70D2DD25D6A504658DBECB"
+                         "sha256":  "5CCD0392389947DEF6113ADD6C2D4B96BEE862F8235ECEDC7E218E9703014BA9"
                      },
                      {
                          "yol":  "veri/korunan_adlar.txt",
