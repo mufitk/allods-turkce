@@ -207,7 +207,7 @@ public static class AllodsPack
         return used;
     }
 
-    // Resmi cevirinin yanlis satira kaydigi yerler. Anahtar: "!" + parmak izi(Ingilizce, Rusca, yanlis Turkce)
+    // Resmi cevirinin yanlis satira kaydigi yerler. Anahtar: "!" + parmak izi(Ingilizce, Rusca, yanlis Turkce; hic cevrilmemisse bos)
     public static string WrongKey(string english, string russian, string turkish)
     {
         return "!" + Fingerprint(english + "\n" + russian + "\n" + GameLetters(turkish));
@@ -219,8 +219,8 @@ public static class AllodsPack
         foreach (string line in own) if (line.Length > 18 && line[0] == '!' && line[17] == '|') map[line.Substring(0, 17)] = line.Substring(18);
         for (int i = 0; i < english.Length && i < turkish.Length && i < russian.Length; i++)
         {
-            string template; if (string.IsNullOrEmpty(turkish[i]) || english[i].Length > 400) continue;
-            if (!map.TryGetValue(WrongKey(english[i], russian[i], turkish[i]), out template)) continue;
+            string template; if (english[i].Length == 0 || english[i].Length > 400) continue;
+            if (!map.TryGetValue(WrongKey(english[i], russian[i], turkish[i] ?? ""), out template)) continue;
             string text = Fill(template, english[i]); if (text != null) { turkish[i] = text; used++; }
         }
         return used;
