@@ -1,6 +1,6 @@
 # Allods Türkçe
 
-Allods Online'ın Rus istemcisini (VK Play) Türkçe oynamak için başlatıcı ve addon çevirileri.
+Allods Online'ın Rus istemcisini (Astrum Play veya VK Play) Türkçe oynamak için başlatıcı ve addon çevirileri.
 
 - Oyun metninin yaklaşık **%80'i Türkçe**, kalanı İngilizce olur.
 - Kurulu addonların ayar pencereleri de Türkçeye çevrilebilir (isteğe bağlı).
@@ -13,7 +13,7 @@ Allods Online'ın Rus istemcisini (VK Play) Türkçe oynamak için başlatıcı 
 ## Gerekenler
 
 1. Windows 10 veya 11
-2. VK Play ile kurulmuş Rus Allods istemcisi (Аллоды Онлайн)
+2. **Astrum Play** veya **VK Play** ile kurulmuş Rus Allods istemcisi (Аллоды Онлайн)
 3. MY.GAMES'in Türk Allods istemcisi (Allods Online TR). Türkçe metinler senin bilgisayarındaki bu istemciden alınır;
    burada oyuna ait metin dosyası paylaşılmaz. İlk kurulumdan sonra Türk istemcisini silebilirsin.
 4. İnternet bağlantısı (ilk kurulum ve güncellemeler için)
@@ -21,11 +21,16 @@ Allods Online'ın Rus istemcisini (VK Play) Türkçe oynamak için başlatıcı 
 ## Kurulum
 
 1. [ZIP dosyasını indir](https://github.com/mufitk/allods-turkce/archive/refs/heads/main.zip) ve bir klasöre çıkar.
-2. Oyunu VK Play'den bir kez normal şekilde aç ve kapat.
+2. Oyunu Astrum Play'den (veya VK Play'den) bir kez normal şekilde aç ve kapat.
 3. **`Turkce Oyna.bat`** dosyasını çalıştır. İlk açılış yaklaşık 5 dakika sürer; sonrakiler hızlıdır.
 4. Masaüstüne **Allods Turkce** kısayolu konur. Bundan sonra oyunu oradan aç ve pencere kendiliğinden kapanana kadar bekle.
 
-Rusça oynamak için oyunu doğrudan VK Play'den aç.
+Rusça oynamak için oyunu doğrudan Astrum Play'den (veya VK Play'den) aç.
+
+### Astrum Play ve VK Play
+
+İkisi de desteklenir. Hangisi kuruluysa o kullanılır; ikisi de kuruluysa oyunu kurmuş olan seçilir. Seçilen program
+açılış penceresinde yazar. Değiştirmek için `cikti\baslatici.txt` dosyasına `astrum` veya `vk` yaz.
 
 ### Addonları Türkçe yapmak (isteğe bağlı)
 
@@ -56,8 +61,9 @@ Her açılışta şunlar denetlenir:
 
 ## Sorun giderme
 
-- **"Metin dosyası başka bir yamayla değiştirilmiş":** VK Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
+- **"Metin dosyası başka bir yamayla değiştirilmiş":** Astrum Play veya VK Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
 - **"Türkçe metin uygulanamadı":** Oyunu kapatıp kısayoldan yeniden aç.
+- **"Astrum Play veya VK Play bulunamadı":** Birini kur, oyunu oradan bir kez aç ve kapat, sonra yeniden dene.
 - **Oyun ya da Türk istemcisi bulunamadı:** Sorulduğunda klasörünü yapıştır. Değiştirmek için `cikti\oyun_klasoru.txt` veya
   `cikti\turk_istemcisi.txt` dosyasını sil.
 - Ayrıntılar `cikti\gunluk.txt` dosyasındadır. Paylaşmadan önce içinde kişisel klasör adı olup olmadığına bak.

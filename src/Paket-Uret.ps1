@@ -11,7 +11,7 @@ Import-Cekirdek
 $tr32 = Join-Path $Cikti 'tr_x86.pak'; $tr64 = Join-Path $Cikti 'tr_x64.pak'
 if (-not (Test-Path -LiteralPath $tr32) -or -not (Test-Path -LiteralPath $tr64)) {
     $tr = Get-Klasor 'turk_istemcisi' ('Games\MyGames\Allods Online TR (TR)', 'MyGames\Allods Online TR (TR)', 'Games\Allods Online TR (TR)', 'Allods Online TR (TR)', 'Program Files (x86)\MyGames\Allods Online TR (TR)') `
-        'data\Packs\Texts_x86.pak' 'Turk Allods istemcisi (MY.GAMES) bulunamadi. Turkce metinler oradan alinir. Klasorunu yapistir:'
+        'data\Packs\Texts_x86.pak' 'Turk Allods istemcisi (MY.GAMES) bulunamadi. Turkce metinler oradan alinir. Klasorunu yapistir:' 'Allods Online TR'
     Copy-Item -LiteralPath (Join-Path $tr 'data\Packs\Texts_x86.pak') -Destination $tr32 -Force
     Copy-Item -LiteralPath (Join-Path $tr 'data\Packs\Texts_x64.pak') -Destination $tr64 -Force
 }

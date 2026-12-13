@@ -1,5 +1,6 @@
 ﻿===============================================================
-  ALLODS ONLINE (VK Play, Rus istemcisi) - TÜRKÇE
+  ALLODS ONLINE (Rus istemcisi) - TÜRKÇE
+  Astrum Play ve VK Play ile çalışır
 ===============================================================
 Sayfa: https://github.com/mufitk/allods-turkce
 
@@ -12,7 +13,8 @@ yoktur. Kullanmanın sorumluluğu sana aittir.
 GEREKENLER
 ----------
  - Windows 10 veya 11
- - VK Play ile kurulmuş Rus Allods (Аллоды Онлайн)
+ - Astrum Play veya VK Play ile kurulmuş Rus Allods
+   (Аллоды Онлайн)
  - Türk Allods istemcisi (Allods Online TR, MY.GAMES).
    Türkçe yazılar senin bilgisayarındaki bu istemciden alınır.
    İlk kurulum bitince Türk istemcisini silebilirsin.
@@ -23,7 +25,8 @@ GEREKENLER
 -----------
  1. İndirdiğin ZIP dosyasını bir klasöre çıkar.
     (ZIP'in içinden çalıştırma.)
- 2. Oyunu VK Play'den bir kez normal aç, sonra kapat.
+ 2. Oyunu Astrum Play'den (veya VK Play'den) bir kez
+    normal aç, sonra kapat.
  3. "Turkce Oyna.bat" dosyasına çift tıkla.
     İlk hazırlık yaklaşık 5 dakika sürer.
  4. Pencere kendiliğinden kapanana kadar bekle.
@@ -34,9 +37,19 @@ HER ZAMANKİ KULLANIM
 --------------------
  - Oyunu masaüstündeki "Allods Turkce" kısayolundan aç.
  - Siyah pencereyi kapatma, işi bitince kendisi kapanır.
- - Rusça oynamak için oyunu doğrudan VK Play'den aç.
+ - Rusça oynamak için oyunu doğrudan Astrum Play'den
+   (veya VK Play'den) aç.
  - Klasörü taşırsan "Turkce Oyna.bat" dosyasını bir kez
    yeniden çalıştır, kısayol düzelir.
+
+
+ASTRUM PLAY VE VK PLAY
+----------------------
+ - İkisi de desteklenir. Hangisi kuruluysa o kullanılır.
+ - İkisi de kuruluysa oyunu kurmuş olan seçilir. Seçilen
+   program açılış penceresinde yazar.
+ - Değiştirmek için "cikti\baslatici.txt" dosyasına
+   astrum  veya  vk  yaz.
 
 
 ADDONLARI TÜRKÇE YAPMAK (isteğe bağlı)
@@ -74,7 +87,12 @@ BİLMEN GEREKENLER
 SORUN ÇIKARSA
 -------------
  * "Oyundaki metin dosyasi baska bir yamayla degistirilmis"
-   VK Play'de oyunun dosyalarını denetlet, sonra tekrar dene.
+   Astrum Play veya VK Play'de oyunun dosyalarını denetlet,
+   sonra tekrar dene.
+
+ * "Astrum Play veya VK Play bulunamadi"
+   Birini kur, oyunu oradan bir kez aç ve kapat, sonra tekrar
+   dene.
 
  * "Turkce metin uygulanamadi"
    Oyunu kapat, kısayoldan yeniden aç.

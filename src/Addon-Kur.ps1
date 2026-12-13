@@ -26,7 +26,7 @@ if ($Is -eq 'geri') {
 $bayt = [Text.Encoding]::GetEncoding(28591)   # .lua dosyalarinda cevirmedigimiz baytlar aynen kalsin
 function Get-Harf($s) { $s.Replace('ğ', 'g').Replace('Ğ', 'G').Replace('ş', 's').Replace('Ş', 'S').Replace('İ', 'I') }
 function Get-Ascii($s) { (Get-Harf $s).Replace('ç', 'c').Replace('Ç', 'C').Replace('ö', 'o').Replace('Ö', 'O').Replace('ü', 'u').Replace('Ü', 'U').Replace('ı', 'i') }
-$yeniYedek = Join-Path $yedekler (Get-Date -Format 'yyyy-MM-dd_HHmmss'); $script:degisen = 0
+$yeniYedek = Join-Path $yedekler (Get-Date -Format 'yyyy-MM-dd_HHmmss'); $script:degisen = 0; $script:bulunan = 0
 function Save-Dosya($yol, [byte[]]$icerik) {
     $hedef = Join-Path $Klasor $yol; $eski = [IO.File]::ReadAllBytes($hedef)
     if ([Convert]::ToBase64String($eski) -ceq [Convert]::ToBase64String($icerik)) { return }
@@ -41,6 +41,7 @@ function Get-Utf16($t) { [byte[]](@(255, 254) + [Text.Encoding]::Unicode.GetByte
 function Set-Bolum($tur, $yol, $ciftler) {
     $tam = Join-Path $Klasor $yol
     if (-not (Test-Path -LiteralPath $tam)) { Yaz-Gunluk "yok: $yol"; return }
+    $script:bulunan++
     if ($tur -eq 'txt') {
         foreach ($c in $ciftler) {
             $d = "$yol\$($c[0]).txt"; $p = Join-Path $Klasor $d; if (-not (Test-Path -LiteralPath $p)) { Yaz-Gunluk "yok: $d"; continue }
@@ -78,5 +79,6 @@ foreach ($s in [IO.File]::ReadAllLines((Join-Path $Kok 'veri\addon_cevirileri.tx
         if ($yol -match '\.\.|:') { throw "gecersiz yol: $yol" }
     } else { $i = $s.IndexOf('|'); if ($i -gt 0) { $ciftler += , @($s.Substring(0, $i), $s.Substring($i + 1)) } }
 }
+if (-not $script:bulunan) { Soyle "Desteklenen addon bulunamadi: $Klasor" Yellow; return }
 Write-Metin $isaret 'Turkce Oyna.bat her acilista addon cevirilerini tazeler.'
 Soyle "Addonlar Turkce. Yeni cevrilen dosya: $($script:degisen)" Green

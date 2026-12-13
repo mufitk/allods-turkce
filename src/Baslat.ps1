@@ -1,13 +1,27 @@
-﻿# Oyunu Turkce baslatir. Yontem HerasX'in Ingilizce yamasindaki gibidir: resmi dosya yerine konur, oyun VK Play ile
-# acilir, giris ekrani yuklenince (AstralIsle) metin dosyasi degistirilir.
+﻿# Oyunu Turkce baslatir. Yontem HerasX'in Ingilizce yamasindaki gibidir: resmi dosya yerine konur, oyun Astrum Play
+# veya VK Play ile acilir, giris ekrani yuklenince (AstralIsle) metin dosyasi degistirilir.
 . (Join-Path $PSScriptRoot 'Guncelle.ps1')
 try {
     Write-Metin $Gunluk "Baslangic $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')`r`n"
+    $surum = ([IO.File]::ReadAllText((Join-Path $Kok 'surum.json')) | ConvertFrom-Json).surum
+    Write-Host @"
+==============================================================
+  ALLODS TURKCE - surum $surum
+==============================================================
+  Desteklenen baslaticilar: Astrum Play ve VK Play
+  Ilk hazirlik yaklasik 5 dakika surer, sonraki acilislar hizlidir.
+  Bu pencereyi kapatma, isi bitince kendisi kapanir.
+  Kullanim ve sorun cozumleri: README.txt
+==============================================================
+
+"@ -ForegroundColor Cyan
     if (Test-OyunAcik) { throw 'Oyun zaten acik. Kapatip yeniden calistir.' }
     if ($args -notcontains 'guncellendi' -and (Update-Proje)) { & $PSCommandPath guncellendi; exit }
 
     $oyun = Get-OyunKlasoru
     $metin = Join-Path $oyun 'data\Packs\Texts.pak'; $resmi = Join-Path $Yedek 'Texts.pak'
+    $baslatici = Get-Baslatici
+    Soyle "Oyunu acacak program: $($baslatici.Ad)"
     Import-Cekirdek
 
     # Masaustu kisayolu
@@ -25,7 +39,7 @@ try {
     if ([AllodsPack]::IsOfficial($metin)) {
         if (-not (Test-Path -LiteralPath $resmi) -or (Get-Ozet $resmi) -ne (Get-Ozet $metin)) { Copy-Item -LiteralPath $metin -Destination $resmi -Force; Soyle 'Resmi metin dosyasi yedeklendi.' }
     } elseif (-not (Test-Path -LiteralPath $resmi)) {
-        throw 'Oyundaki metin dosyasi baska bir yamayla degistirilmis. VK Play''de "Dosyalari denetle"yi calistir, sonra tekrar dene.'
+        throw 'Oyundaki metin dosyasi baska bir yamayla degistirilmis. Astrum Play / VK Play''de oyunun dosyalarini denetlet, sonra tekrar dene.'
     }
 
     Update-Ingilizce
@@ -37,8 +51,8 @@ try {
     $icerik = [IO.File]::ReadAllBytes((Join-Path $Cikti 'turkce.pak'))
     if ((Get-Ozet $metin) -ne (Get-Ozet $resmi)) { Copy-Item -LiteralPath $resmi -Destination $metin -Force; Soyle 'Resmi metin dosyasi geri konuldu.' }
 
-    Soyle 'Oyun VK Play ile baslatiliyor...'
-    Start-Process 'mailrugames://play/0.359'
+    Soyle "Oyun $($baslatici.Ad) ile baslatiliyor..."
+    Start-Process $baslatici.Adres
     $son = (Get-Date).AddMinutes(15)
     while (-not (Test-OyunAcik)) { if ((Get-Date) -gt $son) { throw 'Oyun 15 dakikada baslamadi.' }; Start-Sleep -Milliseconds 100 }
     Soyle 'Giris ekrani bekleniyor, bu pencereyi kapatma...'

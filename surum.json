@@ -1,13 +1,13 @@
 {
-    "surum":  3,
+    "surum":  4,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "52952F9C8CE335CCEBC9C84DFD51682D2F2D0107E547DF9D70F86AF11391FB30"
+                         "sha256":  "F48D0CA2FF0EBDB2255594748F160F76971115E3972120933DFBF9D7BC4ADDA4"
                      },
                      {
                          "yol":  "README.txt",
-                         "sha256":  "3B8ED95BCE47A837EE1137835F38064AEE35D34027D2355DBD66DD5113F7A8AF"
+                         "sha256":  "1F5908B8B8C3C7DF695F06A323D53F281D72656EB7E522559B959C238F4C2971"
                      },
                      {
                          "yol":  "Turkce Addonlari Geri Al.bat",
@@ -23,7 +23,7 @@
                      },
                      {
                          "yol":  "src/Addon-Kur.ps1",
-                         "sha256":  "B61FFB5F9C7A4AD5245B4041161F768EB4FC030C5A3A6242DA1EC59901FC682C"
+                         "sha256":  "1D50875051727B482749FE6E874E34671FE652881AD1E7F1FBF569985CED6B23"
                      },
                      {
                          "yol":  "src/AllodsAlign.cs",
@@ -39,7 +39,7 @@
                      },
                      {
                          "yol":  "src/Baslat.ps1",
-                         "sha256":  "3992BC35F153A64AA2073F79225DC45E8125C20DD5BCAFC84C224EAF3444ADAE"
+                         "sha256":  "A64BB95D1EC67585BE1F2191DD11C35E3385941777347AE769D59D005B01A0FC"
                      },
                      {
                          "yol":  "src/Guncelle.ps1",
@@ -47,11 +47,11 @@
                      },
                      {
                          "yol":  "src/Ortak.ps1",
-                         "sha256":  "A0D55B32AEB65C42C06B709FB052E44C8F121925A52D2D14259F7FC96AB1A90E"
+                         "sha256":  "9AC89F164C354CF2CF6631E9BDB95691CF38F41C58F198E288D47BFE48777043"
                      },
                      {
                          "yol":  "src/Paket-Uret.ps1",
-                         "sha256":  "B58C577ABE23218BF1BC844D79E0FA89B2F3D2FF563851BAEAA9DB1BFE469CA9"
+                         "sha256":  "041B7403E8D67E10331AD0D50E804736EDCF6367018835969A09ED6495C30079"
                      },
                      {
                          "yol":  "src/Surum-Hazirla.ps1",

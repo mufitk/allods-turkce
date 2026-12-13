@@ -25,13 +25,45 @@ function Import-Cekirdek {
 }
 
 # Klasoru bir kez bulur, ayar dosyasina yazar; bulamazsa sorar
-function Get-Klasor($ad, [string[]]$olasi, $denetim, $soru) {
+# Windows'un kurulu programlar listesi
+function Get-Kurulu($ad) {
+    Get-ItemProperty 'HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue |
+        Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -eq $ad }
+}
+
+# Oyunu acacak program: Astrum Play veya VK Play. Donus: Ad, Adres
+function Get-Baslatici {
+    $var = @{}
+    foreach ($sema in 'mailrugames', 'vkplay', 'astrumplay') {
+        $komut = [string](Get-ItemProperty "Registry::HKEY_CLASSES_ROOT\$sema\shell\open\command" -ErrorAction SilentlyContinue).'(default)'
+        if ($komut -notmatch '^"?([^"]+?\.exe)"?' -or -not (Test-Path -LiteralPath $Matches[1])) { continue }
+        # eski mailrugames adresi ikisinden birine ait olabilir
+        $kim = if ((Split-Path -Leaf $Matches[1]) -like 'Astrum*') { 'astrum' } else { 'vk' }
+        $var[$kim] = [pscustomobject]@{ Ad = $(if ($kim -eq 'astrum') { 'Astrum Play' } else { 'VK Play' }); Adres = "${sema}://play/0.359" }
+    }
+    if ($var.Count -eq 0) { throw 'Astrum Play veya VK Play bulunamadi. Birini kurup oyunu oradan bir kez ac, sonra tekrar dene.' }
+    # ikisi de varsa: kullanicinin secimi, yoksa oyunu kurmus olan, o da belli degilse sor
+    $ayar = Join-Path $Cikti 'baslatici.txt'
+    $sec = if (Test-Path -LiteralPath $ayar) { (Read-Metin $ayar).ToLowerInvariant() }
+    if ($sec -and $var.ContainsKey($sec)) { return $var[$sec] }
+    if ($var.Count -eq 1) { return @($var.Values)[0] }
+    $kuran = @(Get-Kurulu 'Аллоды Онлайн' | ForEach-Object { [string]$_.UninstallString }) -join ' '
+    if ($kuran -match 'astrumplay://') { return $var['astrum'] }
+    if ($kuran -match '(vkplay|mailrugames)://') { return $var['vk'] }
+    Write-Host 'Oyunu hangisiyle aciyorsun?  1 = Astrum Play   2 = VK Play' -ForegroundColor Yellow
+    $sec = if ((Read-Host 'Secim') -eq '2') { 'vk' } else { 'astrum' }
+    Write-Metin $ayar $sec
+    $var[$sec]
+}
+
+function Get-Klasor($ad, [string[]]$olasi, $denetim, $soru, $kuruluAd) {
     $ayar = Join-Path $Cikti "$ad.txt"
     if (Test-Path -LiteralPath $ayar) { $k = Read-Metin $ayar; if ($k -and (Test-Path -LiteralPath (Join-Path $k $denetim))) { return $k } }
-    $bulunan = $null
+    $bulunan = Get-Kurulu $kuruluAd | ForEach-Object { [string]$_.InstallLocation } | Where-Object { $_ -and (Test-Path -LiteralPath (Join-Path $_ $denetim)) } | Select-Object -First 1
+    if ($bulunan) { $bulunan = $bulunan.TrimEnd('\') }
     foreach ($d in [IO.DriveInfo]::GetDrives() | Where-Object { $_.IsReady -and $_.DriveType -eq 'Fixed' }) {
-        foreach ($o in $olasi) { $k = Join-Path $d.Name $o; if (Test-Path -LiteralPath (Join-Path $k $denetim)) { $bulunan = $k; break } }
         if ($bulunan) { break }
+        foreach ($o in $olasi) { $k = Join-Path $d.Name $o; if (Test-Path -LiteralPath (Join-Path $k $denetim)) { $bulunan = $k; break } }
     }
     if (-not $bulunan) {
         Write-Host $soru -ForegroundColor Yellow
@@ -42,8 +74,8 @@ function Get-Klasor($ad, [string[]]$olasi, $denetim, $soru) {
     $bulunan
 }
 function Get-OyunKlasoru {
-    Get-Klasor 'oyun_klasoru' ('VK Play\Аллоды Онлайн', 'VKPlay\Аллоды Онлайн', 'Games\VK Play\Аллоды Онлайн', 'Games\Аллоды Онлайн', 'Program Files\VK Play\Аллоды Онлайн', 'Program Files (x86)\VK Play\Аллоды Онлайн') `
-        'data\Packs\Texts.pak' 'Rus Allods (VK Play) bulunamadi. Icinde "data" klasoru olan oyun klasorunu yapistir:'
+    Get-Klasor 'oyun_klasoru' ('VK Play\Аллоды Онлайн', 'Astrum Play\Аллоды Онлайн', 'AstrumPlay\Аллоды Онлайн', 'Games\Astrum Play\Аллоды Онлайн', 'VKPlay\Аллоды Онлайн', 'Games\VK Play\Аллоды Онлайн', 'Games\Аллоды Онлайн', 'Program Files\VK Play\Аллоды Онлайн', 'Program Files (x86)\VK Play\Аллоды Онлайн') `
+        'data\Packs\Texts.pak' 'Rus Allods (Astrum Play / VK Play) bulunamadi. Icinde "data" klasoru olan oyun klasorunu yapistir:' 'Аллоды Онлайн'
 }
 
 # Dosyayi indirir; ozeti tutmazsa hedefe dokunmaz
