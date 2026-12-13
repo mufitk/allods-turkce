@@ -1,6 +1,7 @@
 !013FFBD5E75F6053|Tek Ellik Kılıçlar
 !029BC01CFAF9173D|Satın alma
 !02A5412207548EC5|Bir terslik var
+!032249B3E472DD2F|Yıkık Kule
 !0377AE6D2C6A51D5|Dümen kırıldı!
 !03CD32D87A6B3E50|Görünmezsiniz
 !03FE0EC79E361672|Bu oyuncu başka bir gemide
@@ -13,6 +14,7 @@
 !08CCB4D8B3953F81|Hedefin hedefi üzerindeki olumlu etkileri göster
 !08D6A06FB2563976|Çift Ellik Topuzlar
 !09C55EA230C049FC|Bu bölme boş
+!09EA1E956F258E6C|Araf
 !0A0CB670676B34AA|Paralı asker hazır değil
 !0A44B5E7B49DE8BE|Gizleme
 !0B47C3F85C5EAFE2|Saydamlık
@@ -37,21 +39,27 @@
 !13A8088278029A50|Hedefin sağlığı çok düşük
 !13DF86DD306BA3CE|Kısayollar
 !14334A18D2707C32|Eserler Örsü kullanımda
+!151D48F5863052E6|Kayıp Arazi
 !1609C6B951CDD7E3|Özel
 !16B52041E95AF2D8|Bu görev etkin değil
+!16E20213A6EE604E|Vertuz Kıyısı
 !16EFC747DDD22561|Sağa Adım
 !184E8A99E814CD54|İç mekân
 !18D1EBCC3EEE00C6|Bu eylem kullanılamıyor
 !19191C133432FDDE|Bitir
 !192E2D06354D7795|Hedef Zihinsel Temas etkisi altında
+!19C48DC0C0D8669C|Son Saat Burcu
 !1A71AE3B4138A031|Omuzluklar
 !1AA4AA7486A8645F|Dil Ayarları
 !1ABDB0D24CF7865A|Sınıfınız uygun değil
+!1AED307BD12AF9B6|Bozulmuş Köy
+!1B1A2680DAF93EC3|Astral Blok
 !1BBB340E0B8D2912|{1}Boyutu değiştirilemez{2}
 !1BD7CAEEC3807F07|Tamir malzemeniz yetersiz
 !1C5A4D5A0FC7955A|Hizmetler
 !1CB654C5B3933984|Bir şey çok fazla
 !1D568DC44F3EF5D2|Hedefin sağlığı çok yüksek
+!1F9EC9EE1EB1DF64|Araf
 !2076DA906EE2BFDC|Birlikler
 !212681342967CCE0|Görev kitapçığı yeterince büyük değil
 !21E76250CF6A8537|Aygıt yakında
@@ -68,6 +76,7 @@
 !25FC3CA9DDE33535|Hazine odası boş değil
 !266F00A05FCE7983|Aygıtlar
 !2697134CD61CBE71|Düğme
+!26B23C0100A417FC|Tehlikeli Etekler
 !27688F5930AC59F5|Herhangi biri
 !280F3123BE325CFD|Eylem kesildi: hareket ettiniz
 !284A36E2A681294B|Çantaya taşı
@@ -82,12 +91,15 @@
 !2D3226D1CE6797D4|Hedef hayatta
 !2D5367BEC6F349AA|Yakınlaştır
 !2E46D18B699086A1|Olumsuz
+!2ECDEEF695466719|Nar Bülbülü Nehri
 !2F3EF8185BF7BB25|Satın Al
 !2FE784CFC06A1F2E|Gereken nesne yok:
 !304476D6150B8DED|Temmuz
 !304C9F2A13CA45DA|Nesne çantada bulunamadı
 !3086B6D8E25AB747|Bu nesne çıkarılamaz
+!30F135EB37400803|Şiddetli Acı
 !3139E6DBC1219FF4|Çantanız dolu
+!31652C075AA92A15|İgş. Film Stüdyosu
 !319156D8EE64DA87|Bu aygıt kapalı
 !32A40AAD1C8A31D8|Seç, beğen, al!
 !32A61384B331D64A|Önceki Gemi
@@ -101,28 +113,35 @@
 !3786B7DF639BA1E1|Tütsünüz yok
 !37EC2FD1AE2C83A0|Grupta bu etki mevcut
 !38972AE2CB04EAC1|Giyilemeyen
-!38B97FF9504200C8|Kasvetli Orman
+!38B97FF9504200C8|Zalim Koru
 !38EC91F9C08B8122|Deri
 !3914412FDBDA2F90|Uzak dövüş silahı kuşanmadınız
 !396170F717C63B15|Binekler
 !39AC08957BE58BC1|Ayakkabılar
 !3A5017C7E4CC9ECB|Çantanız dolu
 !3A8C7535EE909B50|Reaktör soğuyor!
+!3AE7F107D53883C8|Ornitolog Çalılığı
 !3CB803DF192C0B18|Nesneler
+!3D697D24FD9DDFE2|Kale
+!3D8493024B3580C6|Kayıp Acısı
 !3FCF2B857795BFFB|Reaktör bir şaşırtma atışıyla kapatıldı!
 !3FEBF0CA48B2BA2C|Bilinmeyen hata oluştu
 !3FF569217E677166|{1}Bu nesnenin satın alma penceresini açar{2}
+!40298472CBB79814|Vertuz Nehri
+!40FFFAD9D42105BA|Ağaçsakal Çalılığı
 !417E291E11C3C748|Kritik vuruşlar
 !41D1832DFC2EC15F|Konuşma balonlarını aç/kapat
 !421867F078BF7B1F|Bitir
 !429CF9EFB3985A75|Ahırda yer yok
 !448E9D8C57B5E0E7|Zaten başka bir Astral Çatışmaya katılıyorsunuz
+!448ECAF59FB1DD63|Zadagan. Uzay Üssü
 !44B858871B6BA914|Kazanan
 !44E28197CD952467|Ağustos
 !44E9C64CBB67790E|Etkinleştirme desteklenmiyor
 !4549D6EC4B7FD603|Bu nesneden sahip olabileceğiniz azami sayıyı aştınız
 !46102F11D66DA83A|Önemsiz
 !4716583EA491E947|Etkinlik
+!4856BF28EA7F8A54|Şehidin Uçurumu
 !485DA4B507A08DE6|Koruyucunuz yok
 !488169DD24462F34|Bu görev zaten tamamlandı
 !4884125E78612454|Özel
@@ -137,6 +156,7 @@
 !4D9F9BFD9A7E4301|Daha yüksek
 !4DAE626C2FFF6363|Genel duyurular
 !4F0FEB8361484B9E|Gerekli araca sahipsiniz
+!50574EE4EB2988FE|Gurlohsor'un Kulesi
 !5102BEA96BFAC924|Tüccarlar
 !51B45C4F8B772834|Ata
 !525D67BB5A851EFD|Bu alloda inemezsiniz
@@ -145,9 +165,11 @@
 !5557F87893572BBE|Savaş Bayrağınız inik
 !55D7EB0225627416|Çok fazla teklif
 !56633825A8DF5088|Oyuncu bulunamadı
+!566C3317FCAAB0D4|Slobodka
 !5693B8FFBFAC9300|Aygıtlar
 !572AAF66B3538BBB|Binekler
 !5732276C15EE63B5|Kuşanılmış nesne geliştirilemez
+!57567F38FC8CFD81|Zümrüt Vadi
 !597234C81DBDD30E|Tamam
 !5A48222E644C00B7|Sat
 !5B581151847C46A5|Binekler
@@ -155,16 +177,19 @@
 !5C16F653A17A016C|Etkinleştir
 !5CBEEBE030B66323|Pelerinsiz
 !5CDD55F8017C52A8|Dönüşüm
+!5D1E25A234996543|13. Laboratuvar
 !5E0755260E32DB61|Ocak
 !615AE99215B449D2| (KRİTİK VURUŞ)
+!61829D935F950A20|Galeri
 !62568BE459A0F320|Glif kalitesi çok yüksek.
 !62FF673D2F36FA28|Bu hedefe saldıramazsınız
 !63FBBC3E1EA4E845|Sınır Karakolu
-!6508AA352BB7F173|Kurt Dişi Ormanı
+!6508AA352BB7F173|Keskin Orman
 !656F5DF7B900D8E7|Bu gemi için kullanılamaz
 !6579880D6CFB4671|Bu nesne bir sandık değil
 !65B88F5BC379AE5B|Görev kitapçığı dolu
 !66B4720780F21659|Bozulmuş Tuz Gölü
+!66B7DA45322BB542|Kızgın Zırh
 !66F34DACC7387A62|Hedef şu ırktan olmalı:
 !67B7D59F0423B436|Ölümler
 !6882CE1147EAF5FD|İşlem yapılamaz: burada bulunamazsınız
@@ -173,6 +198,7 @@
 !68D51E925C5B9EA8|Liman
 !690232D1BC0C26C3|Bu nesneyi kuşanamazsınız
 !6921F09185AB0CEF|Reaktör kapandı!
+!6A5CF7F655469DEB|İşgal Edilmiş Kereste Fabrikası
 !6A78084FE64FC3DC|Kemerler
 !6AA7134C3DCECA3F|Yüksek
 !6B0DD7AD68CC321C|Yüzükler
@@ -181,6 +207,7 @@
 !6D5841CB1FC22643|Kazanan
 !6D6FD1A6CAD56F06|Faydalı
 !6D79F23780E70C68|gölgeden gelen zarar
+!6DA4AEDCEBC2BACC|Büyülü Orman
 !6DBF07277904FB2F|Deri
 !6E71C75E451D9456|Bir grupta değilsiniz.
 !6F84E48F61357E73|Bu aygıt henüz kullanılamaz
@@ -192,6 +219,7 @@
 !71F52E6187648134|Bölme kilitli.
 !722C8A130E3CE8BB|Savaştayken teçhizat değiştiremezsiniz
 !7239E3DEACE14023|Hiçbiri
+!724B12EDCE13884A|Kafadaki Ses
 !72930CF4E8548176|Aygıt açık
 !72D873C724BEC2F2|Haberler
 !72FB7091A39A2E33|Yardımcınız engel oluyor
@@ -208,13 +236,16 @@
 !79A88803868898DB|Omuz Süsü
 !7A04CD1374495D06|Yetersiz kaynak:
 !7B2574299FE9D131|Şarkı Söyleyen Pınarlar
+!7B4D0C54C2831E12|Maden
 !7BE651AE0987B32B|Küçük bir baskındasınız
+!7C17BD351A699CAE|Nöbetçilerin bir sonraki saldırısına hazırlanın!
 !7C2E3793CB76BC24|Kullan
 !7C9EE080BDFF3EB5|Yanlış mühimmat
 !7CA13B0A978A232F|Bu eylem artık kullanılabilir
 !7CBF33BB13A97E2A|Küçük bir baskında olmalısınız
 !7D86F51BE1EB7E6F|Yetenekler
 !7DF49A4E41246332|Çıplak Tepe
+!7F3F184F169A3A06|Valir Yolu
 !7F81C2DCC2A6BFF8|Çok az teklif
 !80A5421240FFDB86|Yeni bir görev aldınız
 !80CE1C9BAB1232E6|Arayüz
@@ -229,6 +260,7 @@
 !836DA0F8F4FBE8FE|Nesne
 !839D63C0DFB0B5B7|Ganimet
 !84C1F5538F3EE2D9|Binekler
+!851C327994320F0D|İç Rezerv
 !85AD571421640C0F|Bozulmuş Yamaç
 !86748ACB64BF1827|İpucu modu
 !8761A352D013F319|Özel
@@ -250,11 +282,12 @@
 !8DE3A9A2C079B612|Savaştasınız
 !8F775E02B835A82C|Nesne başarıyla söküldü
 !8FBAA7CE572C59AD|Nesne başarıyla kuşanıldı
+!908AFF9348051F10|Ayı Yuvası Çalılığı
 !9163CB7CDB7B4715|ustaca 
 !918BEA2B38A69671|Yakında toplanacak kaynak yok
 !91F954175F8E6A7F|Güneşli Tarlalar
 !91FB1CADB72D1647|Hedefin boyutu değiştirilemez
-!923FE3FD9D240BF5|Bin Kanat
+!923FE3FD9D240BF5|Bin Kanat Ormanı
 !925D66CC2C786F83|Tekrarlanabilir görevleriniz çok fazla
 !92D2BBD500F4790E|Yüzük
 !937AD683CC6391D9|Tütsünüz var
@@ -266,9 +299,11 @@
 !978BF8DAA7F8D83D|Bu nesne artık mevcut değil.
 !97CAB8D645252CB7|Bölme doğru
 !97EC4BBCFEF7FC42|Tek Ellik Mızraklar
+!981F1FA22C0CBD7F|Valir Toprakları
 !9844F6B5630459FD|Bu nesne zaten gardırobunuzda
 !9986E6018D0C862A|Satın Al
 !99ADF0E7AEC7076E|Binekler
+!9A2683B1C5625A6B|Gök Gürültüsü Kuşu Enkazları
 !9A88C4F36D442B20|Kapı
 !9BA3D0885710898E|Üye
 !9C31940E89D274DC|zehirden gelen zarar
@@ -276,6 +311,7 @@
 !9DB954C7C8BA6D2E|Hedef görüş alanınızda değil
 !9DCAC568C9473D70|Üye
 !9E559EFFB172AAFB|Açıklama
+!9F0F4651DCE75F77|Mabet
 !9FBF7B1F63AB4733|Gelişimi etkin bir birlik yok
 !A1454CD6BDCADFD8|Geçersiz bölme numarası
 !A16F42A9D99E1783|Bölmeler
@@ -285,20 +321,27 @@
 !A22EEFD15EE5BA45|Dümen artık sola döndürülemiyor!
 !A2EB9AF8406BA281|Gerekli araca sahip değilsiniz
 !A2F2BCC60DB8694A|Sohbet ayarları
+!A3331869E3F68FF4|Mantikor Vadisi
 !A381F2BD1EB3A593|Size oyun kısıtlamaları uygulanmış
 !A399BEA72A0463DB|Kaynaklardan biri eksik
+!A3CDC039C7755383|Hayvanat
+!A3F8DFCBFCBAD6C6|Kalkan alınıyor
 !A4164E84C73CD3E5|Teklif verirken bir hata oluştu
-!A41C6E666FC055ED|Mantarlı Vadi
+!A41C6E666FC055ED|Mantar Koyağı
 !A49E9B575CE78595|Düşman gemisinde değilsiniz
+!A5A19DFDA1701634|Vampir Kalkanı
+!A6285C508593B070|Şeytani Ölümsüzlük
 !A63A5645B0209086|Diğer oyuncuların görsel efektlerinin saydamlığı
 !A6C2DBD48B72AED8|Tek Ellik Silah
 !A6FE5563DFA07E9D|Özel
 !A6FF5FDAAD51C7A4|Son görülme
+!A70A43ECE61DFA7F|Pogrom yaklaşıyor. Savaşa hazırlanın!
 !A7AD6CFB6A67C5EC|Tam savuşturma
 !A7C2891341350899| (sıyıran vuruş)
 !A83D9548485E6BE0|Giyilemeyen
+!A8EB7E61584A8FF8|Issız Arazi
 !A8FA0A60B31CD125|Eylem kesildi: döndünüz
-!A93B3E06275EB817|Ahududu Nehri
+!A93B3E06275EB817|Nar Bülbülü Nehri
 !A93E5AD7F69B18F0|Ulu Ağaç
 !A9FE41888A1A35B8|Kaçınmalar
 !AAC8D9C8E0549A86|Çok Yüksek
@@ -308,15 +351,20 @@
 !AC3242A09EF661A9|Beceriler
 !AC32B5F20FC5DCDE|Hareket
 !AC446B45D1A51845|Grup
+!ACA952277AFC58F8|Film Seti
 !AD78D9F409398C80|{1}Bu nesnenin satış penceresini açar{2}
 !AD992448394E5EA3|Bu bineğe zaten sahipsiniz
 !AE1F0CB44CF04551|Nesne mevcut
+!AF1A1AB2C65E6447|Gözlemevi
 !AF1E572E2A026CA4|Kaldırılacak bir etki yok
+!AF284B1CC3C7C761|Yıkık Kuleye uç
+!AF2E05ECD13E352C|Meşe Korusu
 !AFC819ED7B66E572|Yavru Hayvan
 !AFEE4959F4643A95|Dikkat!
 !B05E7F51E6003CA2|Genel
 !B060C8FB7F66E286|Hedef çok uzakta
 !B0818A2A191896F5|Hizmetler
+!B0CF4A9495583E57|Statik Elektrik
 !B1CAF5B4DB6388AA|Savaş
 !B2B106EC1F6146FF|Yavru hayvanınız yok
 !B334971F26D877A3|Görev kitapçığı çok dolu
@@ -330,6 +378,7 @@
 !B9A7E8379353FE8D|Büyük bir allod bulunamadı
 !B9B3B62CF185E65F|Ejder Görünümü henüz kullanılamaz
 !BA837357EC5B0C6E|Hedefin seviyesi çok yüksek
+!BA94218315A5B470|Ümit Burnu
 !BAB18E3CE54F9407|Gerdanlıklar
 !BAF4C40329139F57|Bu nesne artık mevcut değil.
 !BB1773B72801ED53|Savunma Karakteristikleri
@@ -349,17 +398,21 @@
 !C0EB185F41340B54|Özel
 !C109FC8D0433CEFB|elektrikten gelen zarar
 !C114899A858FAF24|Bu aygıt kapalı
+!C205C69AE856B78D|Kalinov Köprüsü
 !C29FF9252DC41DB3|Bu aygıt devre dışı
 !C2FE0BD74175565D|Ekim
 !C3C39C5A45D3EB8C|Çantanız çok küçük
 !C3DB5331921AF0EF|Ekran Ayarları
 !C3EAB36C201F999D|Seviyeniz çok düşük
 !C46972C8F004AAF5|Yetenekler
+!C47A2FB7CD3485EF|Ölüm Fabrikası
 !C4BC021C2744B56A|Hedef görüş alanınızda
 !C4DA5AD62F951398|Geçersiz bölme numarası
+!C5A693B9DE044F83|Mükemmel Trol
 !C5E3507F26B6B240|Önemli
 !C62F6093E485EDA3|Bu gemi geliştirilemez
 !C6461BD606A88841|Ocak
+!C6B72BD8283E7CE8|Kara Sular
 !C6D0452AD07FAA47|Satıcı
 !C7278894529BD672|Kasım
 !C7B1BC53D7AC5642|Düşman gemisindesiniz
@@ -370,8 +423,11 @@
 !C9BC82A4247B6A2A|Diğer oyuncuların görsel efektlerinin çoğunu azaltır
 !CAF8C529338736AF|Seviyeniz çok düşük
 !CB7149780C062A38|Size oyun kısıtlaması uygulanmamış
+!CC42C737F474EC60|Teknik Destek Adaları
 !CCA65E8D46DAB94D|Bu tür nesneleri henüz giyemezsiniz
 !CCF0752928E882C0|Çok yüksek
+!CD14DA0D0F15442E|Durgun Su
+!CD5905DE4FB297EB|Göl Konağı
 !CD6C5F712ECDABF3|Aralık
 !CF0E631219506241|İnşa
 !CFC22E23E66D803A|Yanlış türde aygıt kullanıldı
@@ -379,6 +435,7 @@
 !D10761A27AA6D299|Eş
 !D16D353C57E6C204|Konuşma Balonu Ayarları
 !D1927BDB25D4BD28|Lider
+!D1CF0E77D7F531E9|Uçuş yapmayı sağlar
 !D23BE631B134AC3F|Yanlış konum
 !D2B1FE5332B42CDA|Hedef bir oyuncu
 !D37C0E848E3DF1A4|Özel Silah
@@ -386,12 +443,14 @@
 !D4B5EF473DC03E33|Yetenekler
 !D4D8646C906AAB64|Orta
 !D515BA51FB9C0807|Haziran
+!D55AE74E04201309|İblisler Şehri'nin kapılarına ışınlan
 !D59945D3408B15D8|Gereken hedef:
 !D689414446F39864|Doğrusal
 !D781EA27C66ADE5E|Geminin hazinesi dolu
 !D794C1C7C6A87013|Çift Ellik Mızraklar
 !D81EBB8416A8314D| (sıyıran vuruş)
 !D9184B31C3B45E3D|Dirençler
+!D9C2D3758F099C94|Gören Dağ
 !DA20626B651D1BE2|Bu beceriyi öğrenmediniz
 !DD5B858F1A5CAA3D|Çift Ellik Baltalar
 !DD7EDEE5E03DAD6C|{1}{2}{3} kalıcı olarak yok edilecek. Emin misiniz?{4}{5}{6}{7}{8}
@@ -401,6 +460,7 @@
 !DF4CA28998F50DF6|Hiçbir gemiye kayıtlı değilsiniz
 !E0F453378C668C39|İpuçlarını açar/kapatır.
 !E0FB2EA2355B091C|Gerekli birlik haklarına sahipsiniz
+!E346C8FC8515365E|Çamurlu Bataklık
 !E390C3A7594BE55C|Kendi geminizde değilsiniz
 !E3C02862FBFD26B4|Olumlu
 !E4765AFA365CBC5B|{1}Koruyucusu var{2}
@@ -416,11 +476,16 @@
 !E8DABEEF89038DAE|Başka bir Astral Çatışmaya katılmıyorsunuz
 !E8E2A2BC145C29E9|Açılış fiyatı
 !E963D8C4E6B32421|Dış kaynaklı
+!E96F2F4014D6D641|Güçlendirilmiş Direniş
 !E981A461920FACED|Önemli
 !E99FE58E38C3D7F0|Şu etki eksik:
+!EADD0F7ECC74BEE7|Vampirlerin Prensi ile savaşa hazırlanın!
 !EBA5FB0CC0FF19D4|Eser
+!EC16976EA99743F2|Yeraltı Şapeli
 !EC196109FE203608|Gemi aşırı yüklü değil
+!EC2C698BF0EAE4F4|Sonunda biraz eğlence... Dostlar, misafirlerimizle en sevdiğim dansı yapın.
 !ECAB312374C2A8A7|Düşman Varlıkların Bilgi Ayarları
+!ECD4435011910C8D|Kara Kıyı
 !ED0AFDD001BE0BD3|Bariyer
 !ED3CD612CE5E6FCC|Lider
 !ED5381FD94847CA3|Davet edilen oyuncu bulunamadı
@@ -432,6 +497,7 @@
 !F16AC63B10B0DFAC|Hedefin ganimeti zaten toplanıyor
 !F1A1DF134CD7CC3D|Bu kabiliyeti şu anda kullanamazsınız
 !F226A2917B4A6481|Arama sürüyor. Lütfen bekleyin...
+!F28FB93FDD549987|Haydut Kampı
 !F3781C7F51399EB8|Bir birliğin üyesi değilsiniz
 !F380F1F331EFE7EE|Eylem başarısız
 !F3F8285E2F067726|Kırmızı Takım kazandı!
@@ -446,11 +512,15 @@
 !F94E954955E1D52C|Tüm müzayedeleri göster
 !F969EC19CA8309EF|{1}Yapılan şifa: {2}{3}Bariyerlerle: {4}{5}
 !FB332AFEA42F8ED0|Uzaklaştır
+!FC98A1F1C9CA1911|Kaçınılmaz Ölüm
 !FCF72850E419F139|Kaynaklardan biri fazla
+!FD1EF99449F6F1F2|Kale
 !FDDDD83806D44E6E|Arayüz
+!FE0DD361FE2529D6|Vertuz Nehri
 !FE29CF30D58C0D2E|Hedef bağışık
 !FE92F8EDC191C1A1|Tek Ellik Topuzlar
 !FEF22AA509339914| (KRİTİK VURUŞ)
+!FF3A182B81F7E2DE|Kapılar
 !FF5A0027A7656B02|Davet eden oyuncu ölü
 001326B66701C45C|{1}{2}{3}\n{4}{5}{6} ve {7}{8}{9} kullanmak {10}{11} m{12} içindeki grup üyelerine {13}{14}{15} etkisini verir. {16}{17}{18} etkisinin süresi {19}%{20}{21} artar.{22}\n{23}{24}{25} kabiliyetinin öğrenilmiş olması gerekir. Etkinin gücü ilgili kabiliyetin öğrenilen kademesine bağlıdır.{26}
 00379F63D28B040A|Bu etki etkinken Derin Kesikten gelen yaralar yeniden uygulanamaz.

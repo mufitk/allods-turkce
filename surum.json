@@ -1,5 +1,5 @@
 {
-    "surum":  8,
+    "surum":  9,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
@@ -67,7 +67,7 @@
                      },
                      {
                          "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "5CCD0392389947DEF6113ADD6C2D4B96BEE862F8235ECEDC7E218E9703014BA9"
+                         "sha256":  "62DFF75A4C923690B03C3138ED513D327DCC11C16928594092FCA488296C1C9E"
                      },
                      {
                          "yol":  "veri/korunan_adlar.txt",
