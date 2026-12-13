@@ -219,7 +219,7 @@ public static class AllodsPack
         foreach (string line in own) if (line.Length > 18 && line[0] == '!' && line[17] == '|') map[line.Substring(0, 17)] = line.Substring(18);
         for (int i = 0; i < english.Length && i < turkish.Length && i < russian.Length; i++)
         {
-            string template; if (english[i].Length == 0 || english[i].Length > 400) continue;
+            string template; if (english[i].Length == 0 || english[i].Length > 1500) continue;
             if (!map.TryGetValue(WrongKey(english[i], russian[i], turkish[i] ?? ""), out template)) continue;
             string text = Fill(template, english[i]); if (text != null) { turkish[i] = text; used++; }
         }

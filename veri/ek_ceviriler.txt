@@ -6,15 +6,19 @@
 !003C8AE8C352A11D|Reanimatör'ün Kostümü
 !003EA97B128C0806|Hünerli Arkeolog
 !004EED9BD3D2658D|Çürüme Hazırlığı
+!0053A9371949443B|{1}{2}Aha, goblinlerin yazışmaları. Ver bakayım... Neymiş bu? "Bütün goblinlere acil emir: Kutsal Topraklar'ı terk edin.{3}{4}Nesnelerin Alıcı'ya satışı tamamlandı... Yetişemeyen kendi kaybeder..." Vay canına!{5}{6}
 !005ECA8CADEE9EF7|İstiridye Mantarı
 !006CAC07BBA09468|Kilitli
 !00801D9E48D6B77E|İblislerle savaş
 !0081E7F49B7BC247|Tep aşkına! Daha hızlı!
+!009EEC26C9A26531|{1}Yaşlıların Korvus'u nesnemi sana geri verdi mi?{2}
 !00D3A323AA3B274F|Yabani Adalar, Hunhar Adası
 !00D97616BB25EEB3|Mahir Büyücü Seti
+!00DDB45DD80F7004|{1}{2}Oldukça zekice, degil mi? Adanın ucuna isaretler yerlestirdik. Artık bize inanmayan herkes gidip kendisi görebilir!{3}{4}
 !00F75B1E7C5EDB83|Iki Ellik Ölü Baltası
 !0101E4974269B3D1|Sunucuya bağlanılamıyor.
 !0108F50F4C39DCBB|Sivri Dişli Balık
+!010B174ACE10101A|{1}Iste böyle anlarda, özel birlige degil de, analitik düsünceye basvurdugun için pisman oluyorsun!{2}
 !011E2CF07AE8EA2B|Dövüşçü'nün Başlığı
 !01256AED879082E8|Kapıda
 !012B2867A161B6A1|Öldür
@@ -26,14 +30,19 @@
 !015CCD923B11534E|Dik Kulaklı Serga
 !0165D6036E5FD6EC|Vahset Küpesi
 !01678C492CB740FE|Çılgınlık Taşlı Yüzüğü
+!016A3B166FE02D8F|Doğru rotadasın!
 !018803E71AD58E6B|Arsız Kurbağa
 !019524D3165479F8|Yigitlik Sapkası
 !0198AC47AD325FFE|Yabanilik Gömlegi
 !019F474993681610|Geçit Bekçisi
 !019F9A8247D92310|Olağanüstü ulu
+!01AD9875E05E126D|{1}{2}Vorotilov'un raporu mu? Nihayet! Buraya ver!{3}{4}
+!01D2EEACBE6A7276|Ne?
+!01F08176429D9A9B|Bodurlar şaşırtıcı bir halk. Hiçbir şey onların ruhunu kıramaz! Artık yeni vatanları İttifak toprakları olacak ve yeni bir yuva bulmak için her engeli aşmaya hazırlar. Ne yazık ki önlerinde daha çok zorluk var...
 !01FA86EBA44B543A|Çam Ağzı
 !021BA918A16760DB|Agro yönetimi
 !021D8D5583BDE04D|Balo Pelerini
+!02254D1E8264B1D9|{1}{2}Artık hersey olması gerektigi gibi. Sonsuz Isık'a sükürler olsun! Sona yaklasıyoruz.{3}{4}
 !024FFAF1C0A93B5B|Asıka
 !0250E286AFE45CEE|Gece Tuvaleti "Topluma Meydan Okuma"
 !0251B3EF2A8F9B90|Büyülü Şey bulundu
@@ -45,6 +54,7 @@
 !029446F29E81D37A|Tuzlu ve hafif ekşi süt tadındadır.
 !029BC01CFAF9173D|Satın alma
 !02A5412207548EC5|Bir terslik var
+!02A758137483A525|Ne zaman ki Astral Fırtına, gemiyi yumurta kabugu gibi fırlatır, o zaman kaptanların kafasında sadece bir düsünce vardır, sigortanın bunu karsılayacagı umudu!
 !02AA04FC1154942D|Labirent Sıralaması
 !02BDEAD5305DF5D4|Zarif Masa Örtüsü
 !02F6A02B7DC35777|Hacı
@@ -66,12 +76,14 @@
 !03987121AB77EE85|Beşinci Adım
 !03B41F7AB7F7FE40|Alacakaranlık Değneği
 !03B6314BD07F111F|İblislerin Komutanı
+!03C413061B2E7820|Ne?
 !03CD32D87A6B3E50|Görünmezsiniz
 !03CF56EB7FD021B1|Taç
 !03E1A18F0D9D7DDB|Çılgınlık Testi
 !03F401781F9DA983|Bronz Siren
 !03FE0EC79E361672|Bu oyuncu başka bir gemide
 !040ABE46DEFB6A58|Karışık Tokalı Kemer
+!0418FCB0763BC9E7|{1}Aferin! Kusursuz bir iş! Artık İttifak'ın altını yetmeyecek, silahlar da bizim sayılır!{2}
 !041AA91A65F67E81|Derviş
 !0424C82D0BF614C0|Okunuyor
 !04390FF3D4ED4166|Zindan
@@ -90,6 +102,7 @@
 !04FDA28B2BBAC6AD|Devlet Sırrı Çift Elli Çekici
 !0501E8AD87AB4D3F|Vahsilik Postalları
 !050703F104C56AC7|Gözlerini balgam kaplıyor.
+!052DA51EB866531D|{1}{2}Her şey tamam mı?{3}{4}Vay canına! O hâlde ben de sözümü tutuyorum. Beğendiğini seç!{5}{6}
 !05494F184B16E21F|Doğa Bilimci'nin Cübbesi
 !054E291355B39B99|Savunmada Gedik
 !055C26621802C794|Yırtıcı Paçavrası
@@ -99,9 +112,11 @@
 !05A1FB13B637B25C|Yiyor
 !05A6BF8F3958C09E|Ulu Fatih
 !05BAB0904191FB19|Mahir
+!05C0F0B1E52D88BE|Al
 !05C9EA7C70B4A2B3|Gayet otoriter
 !05D13D626554433A|Stoacılık Cübbesi
 !05DA2ACBC731FC3D|Demirci Şemaları
+!05E21A72C5ACA8E0|{1}Kendileriyle nesne getiren gönüllü sayısının az olduguna inanmak isterdim!{2}
 !05F7950DB1334BC1|Arkeolog
 !05FFCD5A2B9BBCCE|İttifak kahinleri
 !060A4BAB19142AA1|İyi Kalite Kemer
@@ -110,16 +125,21 @@
 !062BDB7E62F9D115|Doğacı Küpesi
 !0632E2D6AB424D76|Verilen zarar büyük oranda azalır.
 !063E6809CDAC39CB|Uzaktaki Kasırga
+!063EEF1599543F4D|{1}Kara Suların kıyılarında yasayan Derin Korku'nun öldürülmesine katıl ve zaferini Slobodka'da bulunan Ihtiyar Foma Krutov'a bildir.{2}
 !063F7424893D0C22|Astral Kabalacı'nın Mantosu
+!064255DC2EF85A42|{1}{2}Vay canına! Bu odun mu, yoksa tuz kristali parçası mı? Ayırt edilmiyor. Ah, Ölü Deniz'in havası doğaya neler yapıyor!{3}{4}
 !06596A2680D0968E|Beceriklilik Çift Elli Baltası
 !067453B7EA4B1E37|Et
+!0676ED713CCC6CD5|{1}Yazes Kesimi'nin sınır taşları seni bekliyor!{2}
 !067D5293827E03DD|Kavgacı'nın Başlığı
 !0699EA050AAD055D|İyileştirici Tükürük
+!06A2024DD39CA9C0|{1}{2}Umarım ders yüzlerce yıllık gelenegi bozan Orkların ve Goblinlerin islerine yarar!{3}{4}
 !06A86CD5E0CD892A|Mayıs
 !06A914BE5D702992|Vahset Dizlikleri
 !06AEF5EAB3BDAE81|Mahir Turneci Seti
 !06B517DC7CBEEE3E|Kıyı Muhafızı'nın Zırh Eldivenleri
 !06C826583112221E|Astral Dahi'nin Omuzlukları
+!06CA3B1FCF34A08E|{1}Kendimi zor kurtardım, çantayı düsünecek durumda degildim! Zar zor kaçtım diyorum sana! Bitti artık, kurtulamam diye düsünüyordum...{2}
 !06DF30603B73426C|Denge Çemberi
 !06E19659CDA2156C|Komplocu Fanilası
 !06E6E7D9FCFDFD66|Renk Düzeni: Mutlak
@@ -140,6 +160,7 @@
 !07FA12DE5CCA7CDB|İndirim: Karnifeks Doktrini
 !07FEF4B480375664|Yenilenme Zırhlı Askı Kayısı
 !07FFCE0C2372506C|Eski Koruyucu Ağır Silahlı Rampa
+!0807C5607EA73FB7|Dergi
 !080B8F7AE727135B|Garip Karısım
 !08188101C0AC57D0|Derin Köklü Nar
 !082C099CAFA55275|Göz kapaklarımı kaldırın!
@@ -159,12 +180,15 @@
 !08DEEA3F65DDFBF1|Kaos Kayısı
 !08E3CCE8828EFD1F|Şanslılar
 !08E8EE406F213FF7|Öfke Kıskacı
+!0925BCB7A945B8BB|{1}{2}Sessiz Liman'daki Efran Napusat ile konus.{3}{4}
 !092B29BC8F69936D|Dinliyorum.
 !092FCE95CB673F61|Öfke
 !093056F9D4B0EC1B|Gaddarlık Taşlı Yüzüğü
 !0934BA2DB777B281|Çılgınlık Çifte Kılıçları
 !093A1D4862DAFD98|Misafir İndirici
+!093CC1E4A850D7B7|{1}Kolovrat'ın mektubu ha! Beni büyük bir amacın beklediğini hep hissetmiştim. Ve bir gün gerçeği gördüm. Gerçek çok basit: Sarnaut yok edilmeli! Artık bunu yapacak güce sahibim! Öğretmenim yalnızca gözümü açmakla kalmadı, bana Yüce Büyü sanatını da öğretti!{2}
 !0942A711B92833B3|Son derece tesirli
+!0949F48E2BB3C104|{1}{2}Ulu Işık, merhametini benden esirgeme, bana kefaret ve adil bir karşılık bağışla... Aa, sen misin...{3}{4}Leşko nerede?{5}{6}
 !09516245190512F6|Makul Asker Seti
 !095CDFCF6EACBC8D|Yaban Maymunu
 !096B4E8749E83297|Çifte Kül Kılıçları
@@ -172,6 +196,7 @@
 !0979C7E7A9EA0E0F|Kül Hesesli Çizmeleri
 !097F4B3BD2797B55|Gaddarlık Yüzügü
 !09877124150EBDA2|Orman Yaprağı
+!09890D01D8B7E73C|{1}Casus iblisler yok edilmedigi sürece senin kefaretini kaldırmıyorum. Denemeye devam et çocugum, görevini tamamla!{2}
 !09928AD828311733|Tüccar
 !09C34CC3FDB2BE0F|Sağ ve Sol Topuzlar
 !09C55EA230C049FC|Bu bölme boş
@@ -188,6 +213,7 @@
 !0A54C12B1F1D1567|Oyuncaklar
 !0A571AAE18D47FFA|Kanatlıyı çağırmaya yarar.
 !0A5D3682F0443656|Şövalye'nin Başlığı
+!0A65C88085D16745|{1}Her gün ben gaddar yamyamlarla mücadele etmek için en cesur adamlarımı Asee-Teph ormanlarına gönderiyorum. Hepsi geri dönemiyor...{2}
 !0A66F1C7E43525A7|Korkunun Kokusu
 !0A8EA5380CAFAAF0|Astral Büyücü'nün Mantosu
 !0A9BCD349124CA2B|Kaos Asası
@@ -204,10 +230,12 @@
 !0B38ADF4A2BD3A20|Deli Fişek
 !0B47C3F85C5EAFE2|Saydamlık
 !0B6D21B486B3B7CF|Canilik Mızrağı
+!0B75BD0FA94D0C59|Avilon Vampirleri
 !0B94CE8F179C40C2|Yanıma gelin, değersiz cesetler!
 !0BA06387FFD2875E|Her zaman yardıma hazırım!
 !0BB2EA6A5BBE8996|Konuşma
 !0BC1FAFC77E4F113|Ayaz Kalkanı
+!0BC538B7DC1BFC4E|{1}{2}Genellikle Tarihçilerin Paralı Askerlerinden yardım alıyorduk... Yedi harika Ork! Ama hepsi de cesurca kusursuz bir ölüme kavustu! Artık senden baska güvenecek kimsemiz yok!{3}{4}Sana yalvarıyorum, Dogu Boynuzu'na gitmelisin! Oradaki Kanatlılara köylerini Vampirlere karsı savunmalarında yardım et. En az on tanesini öldür. Onları durdurmak zorundayız!{5}{6}
 !0BDD1E7F3BF3A117|Avcı
 !0BE8CB8DFAE4C0B4|Kanlı Hasat
 !0BF2F15B53E37A13|Lider'in Savaş Çekici
@@ -242,11 +270,14 @@
 !0D7692CD39F52357|Uzaktaki Patlama
 !0D8BCE039AD6C2DA|Sıçrama iptal edildi!
 !0D909D2D0A242D95|Mahir Okçu Seti
+!0D981F453FC8B45B|{1}Imparatorluk Ulu Büyücüsü Yasker'e üyelerin imzası olan isim listesini götür.{2}
+!0D98C0C95C3B4035|{1}Artık gelecek zafere inanıyorum! Ama baska bir geçide erisimi simdilik sana açamam! Zamana ihtiyacım var. Iblisler Sehri'ndeki yolculugumuza devam etme imkanı olunca, sana haber veririm.{2}
 !0D9A6AB387BE3CC4|Binekler
 !0DB0AD4FCD9BB2F4|{1}Savaş Bayrağı çekili{2}
 !0DBD23E8C7C1B2FA|Elf Sehir Lambası
 !0DCE8E290A25FC8A|T Tılsımı
 !0DED69AA2AD87164|Hamleler
+!0DF5909E77AB7BA5|Ulu Ağaç
 !0E09D3AD4A2F3706|Orman Sahibi Zırhı
 !0E0FF1AB5FF6E359|Hainlik Eldivenleri
 !0E1284314B4881FA|Psisik'in Günlügü
@@ -265,6 +296,7 @@
 !0E7EC5D97BE51F4B|Ölüm Kupası
 !0E9EF9D6F39A9903|Gerekli Enerji: 
 !0EB43546B5C66A02|Zifiri Karanlık
+!0ECD1F19FDABAADA|{1}{2}Korsanların haritası! Ama bir sey anlasılmıyor… Bütün isimler silinmis. Yazık! Bu çarpı isareti de neyin nesi? Bir hazine mi acaba? Bunu arastırmak lazım... Barkın sana yardımcı olabilir mi?{3}{4}
 !0EEA13A31127A186|Tarifsiz Çöküs
 !0EFEED74F52BAD1F|Vahşi Ork Kalkanı
 !0F02EB9348CE78D5|Çöl Çıyanı
@@ -274,12 +306,14 @@
 !0F380D34844E64C7|Silah Görünümü "Boşluğun Sesi"
 !0F3ACF454847F556|Yoruluyor!
 !0F3E4E9F3CE2C5C8|Reaktör devre dışı bırakıldı
+!0F4013CB6EF0D02B|{1}{2}Şimdi konumuz o gizemli ada. Bildiğimiz kadarıyla orada adını gizlemek isteyen bir Elf'le karşılaştın. Bu "İsimsiz"in kim olduğunu çok merak ediyoruz. Bu konuda birkaç varsayımımız var, birini sınamak için buraya geldim. Ama... başaramadım. Bu arada, söz verilen ödülün burada.{3}{4}
 !0F4F0BBC9C08D6DF|Hırka
 !0F575AEFD9632C25|Bilge Kuar
 !0F72736332E177F8|Bombarda
 !0F7311C94F620D99|Barbar Savunma Amblemi
 !0F8161767E020D63|Yol gösteren yumak savaşta kullanılamaz
 !0F859A9434A80DD5|Araç Gereç Kutuları
+!0F8709F80E77EFB5|{1}Şişme Baloncuk{2}
 !0F9A2F2B8D05D9C4|Astral Cehennem Degnegi
 !0FC82AD995F9B26A|Empatik Bağlantılar
 !0FD71E3AF1B748AB|Mühürlü Yalanların Atasının Kuyruğu
@@ -287,11 +321,13 @@
 !0FE3EE568F5DDD54|Altın Ejder
 !100B269E87E57B77|Iki Ellik Tehlike Baltası
 !101692C7B5F9859E|Acemi Şaman Seti
+!102BED0E90F76C90|{1}Vahsi'yi bulabildin mi? Orkların tüm umutları ona baglı!{2}
 !102E7DFB70F2FE7D|Iki Ellik Flas Baltaları
 !104338251D4842F9|Atılım Gürzü
 !1058A23F7DC25EF6|Goblin Teknisyen 
 !106053F69CC1BC2F|Toplama Ustası
 !1061CE6C4358E0F9|Bana çanta lazım
+!1068C14A79626F69|{1}Kara Kıyı'daki Iblislerin lideri Hürat-Ukran'ı ve Astral Çukur'daki Kültistlerin lideri Ada Gorabina'yı öldür. Görevin tamamlandıgını Edam Vurahan'a bildir.{2}
 !106BDF0CF1643F67|Muhafız
 !106DC0F3240CDE66|Yanlış konumdasınız
 !1081F3C3F777B71A|Ne oldu?
@@ -313,6 +349,7 @@
 !113292D6950BCED9|Cezalandırıcı'nın Başlığı
 !113310F5706CBE0C|Hırçın Bataklık Skolopendrası
 !1137EC24EF92BD12|Sürgün Arv
+!114B0C9CBFAF417D|{1}{2}İşlerini bitirdin mi? Tamam, sana güvenilebilir. Kum solucanı için kusura bakma... ama sen de daha az yalan söyle!{3}{4}
 !1150CB2D43A23DA6|Stoacılık Baslıgı
 !11579F5E0C6EDE9F|Kurnaz Ailesi
 !11670E0FDCE77309|Enerji Dalgası
@@ -322,34 +359,45 @@
 !11B4D701EC7A45F0|Gömlek ve pelerin
 !11B73BF31075B0E1|Çöküs Dizlikleri
 !11C1CA3575FC1B30| (KRİTİK)
+!11C676416C0B8C37|{1}{2}Nasıl bir mutluluk! Zosma haber yollamıs! Görüyor musun, Tekboynuzun boynunda mektup var! Bekle simdi onu okurum!{3}{4}
 !11D69458DD7CF765|Sıra dışı inatçı
 !11ECF6C65321C1EC|Savaş dışındaki gemiye zarar verir.
 !11EDFB724C62D385|Koruyucular
+!11F18BA8008A5E8B|{1}{2}Uyardıgım gibi Zombi Gergedan'ı öldürmek çok zor olacak!{3}{4}
+!120967DB16085ED2|{1}{2}Hayal edebiliyor musunuz kardeslerim, Kutsal Topraklar'a hayalet zırhlarımız içerisinde dönecegiz!{3}{4}Ve su Hassas Ailesi artık yüzümüze kapıları kapatamayacak! Su hayalet zırhı istiyoruz, hayır, ona IHTIYACIMIZ VAR!{5}{6}
+!1213B72C962F173A|{1}Iyi bir ganimet elde etmek umuduyla Cun kalıntılarının enkazını incele.{2}
 !121931EF76168D45|İşareti dikiyoruz
 !121B73A26D2375B6|Hedefin hedefi üzerindeki olumlu etkiler
+!1233185EB6F3CDB7|{1}{2}Köknarlarda kozalak, kozalaklarda tohumlar, tohumlarda ise gelecegin ormanı var.{3}{4}
+!1238FDF82AFE4B84|Umarım rüzgar güçlü olur!
 !123F6B41F86A1FED|Silah Görünümü: Fısıldayan Cehennem
 !124216B838C18771|Zem İnceleme Materyalleri
 !12437ABC1FFAE286|Gergedan sütü!
 !124A435F1E2CC031|Dinlenme Parmaksız Eldivenleri
 !1253F4A9F6799AE5|İki Kez Doğan
 !125C988A0088FEB6|Boyalı Tebrik Kartı
+!126991A8071EC18C|{1}{2}Simdilik arastırmamız bir çıkmaza girdi fakat eminiz ki bu geçici bir durum...{3}{4}
 !126CC81CBA059D57|Coskulu Çöküs
 !127177039B560F32|Stoacılık Kalkanı
 !12718625BF4F2052|Çift Silah
 !127A119D065654C5|Apolet
 !1282660B98C29D6E|Hacının Mührü sürelerinin birleştirilmesi
+!12C0DFA2F06CA9BD|{1}Kıyafetini degistirmeyi unutma; bu sekilde saldırıp buraya Imparatorluk'u karıstırırsan, o zaman ben seni tanımam, sen de beni tanımazsın. Bu çok önemli.{2}
 !12D3C1BB9D648DC4|Mahir Şeytani Büyücü Seti
+!12D5805337A0FDB5|{1}Dikilitaştan artık eskisi gibi soğuk dalgalar yayılmıyor...{2}
 !12DE1C5896E32DD2|Lanetli Şeytani Büyücü Seti
 !12EB2C1EF7C2C649|Bir tavşansın.
 !12EF0F9FDC2D3D99|Sanslı Asker
 !12F0CB2703678C63|Silah Görünümü: Saf Korku
 !12FEDDF37D0C0734|Engelle
+!13046ACB8273C1FA|Minnetini zaten gösterdin
 !130754F5018281B5|Bal Petekleri
 !130C1545DF9758B4|Elementalist
 !130F4DC71B711FD1|Astral Bilgin'in Pelerini
 !1311A0C1E5BA86FF|Canavar Kafası
 !131DF1C783D0273C|Allod'a Işınlanma
 !13243D5C32B74F65|İndirim: Goblin Paraları
+!133D07CF932EE8EF|Çok teşekkürler! Biz de diğer bütün Bodurlar da sana minnettarız!
 !133F4A4EA6245E99|Cadı Havanı
 !13514411E9D7D257|Küçük Sandık
 !1354D40374CF92F3|Medanka Yılanı
@@ -365,6 +413,7 @@
 !13D29FB3EC5626ED|Öğretmenler ve çıraklar
 !13DF86DD306BA3CE|Kısayollar
 !13F7EF0A4B740BCD|Göz Yaralanması
+!13FEBBAA62415F2A|Merhaba macera meraklıları! Astral denizlerde geçen bir yolculuktan henüz döndüm, yanımda da özgün ganimetler getirdim! Her nesnenin kendi hikâyesi var. Burada beni ziyaret edip kendinize özel bir sey alın!
 !140461C0F6AC8774|Tuhaf Ceset
 !1404C49BEAA4CCB3|Kaos Kollukları
 !14259A5553293927|Mahir Kurnaz Seti
@@ -390,6 +439,7 @@
 !1519131EC5572975|Çöküs Çifte Silahları
 !151D48F5863052E6|Kayıp Arazi
 !152877A44E714F95|İyi Kalite Kemer
+!1536E3AB82BA1382|{1}{2}Gel buraya seni balıkçık... Yok, iyi bir yem olmadan olmayacak.{3}{4}
 !154596D218093180|Çifte Açlık Mustaları
 !157ADBCEF8F0C4DA|Minotorların lideri
 !157BDC1B776CCCED|Olaganüstü Yorgan
@@ -398,6 +448,8 @@
 !159752B44A8AC983|Üçlü Güçlendirme
 !15C3800B295275A0|Makul Şair Seti
 !15EB67FE4B0E145A|Çalıntı Mal Satıcısı
+!15EDE3C058C53B97|Planlanan savaşı iptal et
+!15F8C6DD877AACA1|{1}{2}Vil seni bana anlatmak. Yardımın kabul etmek karar almak!{3}{4}
 !1609C6B951CDD7E3|Özel
 !16198F3DEA6501E0|Öfke
 !161AD45D6D9C25E8|Hus Fidanı
@@ -408,6 +460,7 @@
 !166001F55307281F|Unvan
 !166C0F9CACE2811C|Gevezeler Ailesi
 !166F56A22DBA3BA0|Zeki Üstat Seti
+!16A4007612F2F545|{1}Kendi Astral Gemini alma imkânına sahip olmak için İttifak Lisansı'nı, Novograd Limanı'nda bulunan Usta Muras de Arder'e götür.{2}
 !16B2123F923E7439|Başka bir Kanlı Hasat Amblemi iste
 !16B52041E95AF2D8|Bu görev etkin değil
 !16D98E35692DFF4A|Kemikli Nuka
@@ -418,6 +471,7 @@
 !172D595815A03034|Azgın Zadagan Kısrağı
 !17366CFDD166772A|Gaddarlık Eldivenleri
 !173FE441FBADB81A|Canavarlık Çekici
+!174A83A69F0D1075|{1}{2}"Demir alıyoruz çocuklar, demir alıyoruz. Çocukluk oyunlarına veda ediyoruz..." Hmm... Evet?{3}{4}
 !17783E8A3EA2F630|Devriyeci Bodurlar
 !177BA20579687394|Bulunduuu!!! Oley!
 !178822A47D3636C3|Alakargayı besle
@@ -446,6 +500,7 @@
 !1865C533249BED31|Silah Görünümü: Sadık Tümen
 !1890878D2DB9837B|Nezebgrad Ünlüleri
 !1890E1A33CA7918B|Kıyı Güvenliği'nin Kumaş Eldivenleri
+!18CF75685024150E|{1}{2}Dur! Ne istiyorsun? Bilgi mi? Tamam... Burada her şeyi Viktor Kornilin yönetiyor, onun için yüzlerce tuz toplayıcı çalışıyor. Bunu biliyor muydun? Peki.{3}{4}O, mafya babası! Bunu da mı biliyorsun? Hayır, yapma! Her şeyi anlatacağım!{5}{6}Ülkede iktidarı ele geçirmek istiyor! Üstelik başaracak, çünkü bu yeni tuz kullanan herkesi ona boyun eğdiriyor; en güçlüleri, en özgür ruhluları bile.{7}{8}O ne derse yapıyorlar. Adadan Astral'a atla dese atlarlar!{9}{10}Büyük bir arıtılmış tuz sevkiyatı başkente gönderilmeye hazır. Onu şehrin su deposuna katacaklar! Ölü Deniz nasıl ona boyun eğdiyse bütün İmparatorluk da öyle eğecek. İşte bu kadar. Artık kaçabilir miyim?{11}{12}
 !18D1EBCC3EEE00C6|Bu eylem kullanılamıyor
 !18E7EEF97E6E3322|Asi Habercileri
 !18F26784AA344424|Resim
@@ -466,12 +521,17 @@
 !198F7AB310E5B58A|Potis'in Yüzügü
 !19A537A52CF5A23C|Güçlü Taş Mahluk
 !19B88A32933304FE|İyi Kalite Göğüslük
+!19BD7265B138F780|{1}{2}Birkaç yıl önce biz Magara G-g-gölgeolaylarının yasadıgı adaya çıkmıstık. Iste gerçek gülle, onların tas yürekleri!{3}{4}
+!19BD747344B5EE8B|{1}{2}Eee? Konus, merakta bırakma!{3}{4}
 !19C48DC0C0D8669C|Son Saat Burcu
 !19DECAAA412A049E|Ölü insanları görüyorsun.
+!1A01CD4FBF66D9AC|{1}İş tamam! Saldırmak için güzel bir an! Düşman şaşkın ve dağınık. Derhal taarruz emrini vereceğim!{2}
+!1A1BBEE654095AA2|{1}Her şey anlaşıldı mı? Güzel. Sana başarılar!{2}
 !1A1E5248EE25CD0C|Engizisyon Hakimi
 !1A4557AA52E62384|Savunucu Ataların Ruhu
 !1A71AE3B4138A031|Omuzluklar
 !1AA4AA7486A8645F|Dil Ayarları
+!1AA58DE219E06771|Ne bende mi?
 !1AADBF3A0CAF5AFF|Silah Görünümü "Ateş Hisarı"
 !1AB080E1A2447FD6|Fıçı at
 !1AB264656BD2BFC6|Komiser'e Has
@@ -490,6 +550,7 @@
 !1B9B7D6A7AC4C59C|Silah Görünümü: Kritik Aşırı Yükleme
 !1BA7656897089E33|Orman Sahibi Fanilası
 !1BAA59C2FA2AC655|{1}Görev iletilirken reddedildi: {2}.{3}
+!1BB4BA5A1C38A434|{1}Zem Isyancıları adına sana tesekkür ederim!{2}
 !1BBB340E0B8D2912|{1}Boyutu değiştirilemez{2}
 !1BD7CAEEC3807F07|Tamir malzemeniz yetersiz
 !1BD997BED61B729F|Yabanilik Postalları
@@ -499,6 +560,7 @@
 !1BE745F692D2280A|Kahin'in Kostümü
 !1BEDC60A8ED07DF2|Tuhaf Karışım
 !1BEF7C4E48AEEC37|Veba
+!1BF29BF12E8B707E|{1}Tuzhan'dan Deli Setina'nın talebi ile çölde Gulyabanilerin ortaya çıkma nedenini bul.{2}
 !1C0261605CBB7AC1|Astral Uyum Kollukları
 !1C144F41174F3D5C|Mechos
 !1C1F182B8015152F|Astrallik
@@ -520,6 +582,7 @@
 !1CE34252B35F5763|Acemi Mistik Asası
 !1CF45983665C7D7A|Astral Din Adamı'nın Koruyucu Zırhı
 !1D1146B5B83984AB|Gaddarlık Hırkası
+!1D16EEB232D2267B|{1}{2}Mükemmel. Yarın savaş olursa batıdan açıkça bir koku gelecek. Korku kokusu. Ha ha.{3}{4}Bu bir şakaydı.{5}{6}
 !1D19F74A930039E1|Fırtına Aurası
 !1D3516AF9A5A2ECA|Astral Fırtına Kalkanı
 !1D3A857A9253C20C|Acemi
@@ -532,13 +595,17 @@
 !1D7A4ADF2A3136A5|Zem Güç Santrali
 !1D8048A47C55149F|Gayet tesirli
 !1D94BCD21329F18D|Korku Çifte Mustaları
+!1DA341116AB833FC|{1}Ha! Gözlerindeki parıltıyı görüyorum. Kazanmak hoşuna gitti, değil mi? Aferin! O İttifak züppeleri bunu hak etti!{2}
 !1DB937B5843DF2AD|Kükreyen Kaput
 !1DBF217FCFB177D4|Bu ürünlerin hepsi özel fiyatla satılıyor.
+!1DCD590875585D95|Hepinizi görmek ne güzel yoldaşlar. Bu gösteride konuşmam istendi. Açlık grevindeki İttifak rahibi Çayan Hrabrov'u desteklemeye geldiğiniz için teşekkürler. Bu, kayıtsız olmadığınız anlamına geliyor. Bu, umursadığınız anlamına geliyor! Bu, doğrunun kazanacağı anlamına geliyor!
 !1DCD7209CB9501A0|Blok
 !1DD0AEB4B18D06CD|Ozan'a Has
 !1E2171722483DC5F|Gece Tuvaleti "Tenebra Alacakaranlıgı"
 !1E2BEEB9A007574C|Zihnini Bilinçaltı etkisinden korur.
+!1E31BA96B2F9F1EB|Harikulade! Bizim belalı askerlerden daha fazlasını beklemek tuhaf olurdu!
 !1E4775868ABB4234|Kurban İşareti
+!1E552C4CDAA1133B|{1}{2}Küp biçiminde tuz... Hm, daha önce hiç görülmemiş bir şey! Bunu hemen Yedinci Katman'a götürüp Mikail Kornilin'e göstermek gerek.{3}{4}
 !1E566745273CDBFB|Hızlı dönüş yenileme zamanı: 
 !1E6EC45EBF30B0CD|Ölümsüz Büyücü
 !1EA9E8D3ED4A1A16|Mahir Yandaş Seti
@@ -557,7 +624,9 @@
 !1FA6D6ACD68B7FA3|Seçilmiş Elf
 !1FD7B685F0D66B74|Zehirliyoruz
 !1FDEFCF9C24C2920|Çifte Ölü Igneleri
+!1FECFC93E7A3C060|Kırmızı Bayrak
 !20118ECAB741D34B|Astral Asit Şişesi
+!20122AD4AC7AD72A|{1}{2}Seni Gri Aile mi gönderdi diyorsun? İnanalım mı, bilmiyoruz. Yaşlıyız ama daha bunamadık. Ya casussan? Sana bir sınav hazırlamamız gerek!{3}{4}
 !2048448F8355807E|{1}Zihinsel Arayıcı yardımıyla Allodun doğusundaki Zem mezarlığı civarında Yaver Matez'i bul.{2}
 !206DCC817690234E|Arı Sürüsü
 !2076DA906EE2BFDC|Birlikler
@@ -566,6 +635,10 @@
 !209E718C9529DBAA|Işık Mabedi Keşişi
 !20B17778DDE458B5|Kontrole karşı bağışık
 !20B649303D99AE66|Gelenek Avukatı
+!20E7E83EFEFDD5B5|{1}Sivri Kanatlı Ejderha'nın kafasını, Cinli Agaç'ın kökünü ve Dev Mantar'ın özünü elde et ve onları Ölü Sehir Tikanna'da bulunan Serbest Tüccar Lisa Çalıkusu'na götür.{2}
+!20E8B0ED88B62754|{1}{2}13. Laboratuvar'da işler yolunda gitmiyor. Üstelik bu çok hafif bir ifade! Olan bitene taze bir gözle bakmanın zararı olmaz. Ah, ne yazık ki Nefer Ur Kutsal Topraklar'a gitti!{3}{4}O olsaydı her şeyi hemen çözerdi. Ama o uzakta, sen ise buradasın. Bu yüzden bu işi sen üstleneceksin. Şimdi Kolovrat'a git. Sanırım o, fazla soru sormadan imzasını atar.{5}{6}
+!20F553E9B5C1CD92|Neye ihtiyacın var?
+!20F6C21C561EF036|{1}O korkunç iblisi, Mentorların önderini görünce buraya saklandım. Ortaya çıkması tesadüf değil! Teorimi tümüyle doğruluyor...{2}
 !2103B42F4DEF9D6E|İyi Kalite Omuzluklar
 !210FB09CE684E5EB|Yön Dümeni
 !2111D20ECD49B785|Komplocu Ceketi
@@ -578,29 +651,38 @@
 !21E2C008417D9480|Garanti Ölümsüzlük Buhurdanı
 !21E4564D332BB4A4|Mahir Başkeser Seti
 !21E76250CF6A8537|Aygıt yakında
+!21F0317CD5288AE3|Kırmızı Bayrak
 !2200981189C0C355|Zeki Başkeser Seti
 !22029110C1BC4B5F|Başka bir sunucuda
 !222F1A319445D7DB|Küresel Isınma
 !2240D11C536ABA9E|Lider
 !2261FD6DAEFEB7D3|Keser
 !2282E5F424FB31CD|Silah Görünümü "Tanrıların Gazabı"
+!2295567F965228B1|Ne için oldugunu anlamak zor. Su Cunlara dair her sey hep karısıktır!
 !22A9E6CB0AA32C29|Acı Baharat
 !22BF34FF0C99E4CC|Serbest Tüccarlar Bileti
 !22D7E3084358B2F5|Düşünür'e Has
+!22D9943753FDE0F8|{1}Isık korusun, deniz tuzunu deneme!{2}
+!22E9ABC2B178C7C0|Başlayalım.
 !2302FFB9A91320E5|Geliştirilmiş nesneye sahipsiniz
 !2307A275C4BEAE42|Günah Salvarı
 !230B6982635B1D12|Koruyucular için her şey.
 !23263FF1AD27414C|Koruma
 !2332905BAA5FFF5F|Astral Din Adamı'nın Zırhlı İş Eldivenleri
 !2340CCDB8110369E|İnanılmaz sarsılmaz
+!234168C45FE4E795|{1}Olamaz! Artık korkmadan denize açılıp dünyanın kenarından dökülen şelalelerin güzelliğini seyredebilecek miyiz? Bu kahramanlığın için sana şan olsun!{2}
 !234DB611BD0FE333|Beni yedi kişi iyileştirin!
 !234EA1F30384B83E|Vahşi Orkların lideri
 !2351D2318078A244|{1}Bu ne? Hadi göster? Deniz tuzu mu?{2}
+!23563428E8F14BB4|{1}Özel ağılda bulunan Zombi Gergedan'ı öldür ve görevin tamamlandığını Kara Büyü İnkübatörü'ndeki Sarhan Kladun-Kenev'e bildir.{2}
+!237D28B08FA7AE27|{1}{2}Uyardıgım gibi Zombi Gergedan'ı öldürmek çok zor olacak!{3}{4}
 !239E20D228387E39|Yönlendirilmiş Saldırılar
+!23A6B73156A1CA95|Gulyabani Testi
 !23A71F7A9BCC24F3|Enerji İçeceği
 !23DEF46F88060CF4|Yanan Toprak
 !23EDD3A8A2497C6D|Ayaz Pelerini
 !23F434921127DDC6|Astral Kahin'in Pelerini
+!23FDFC150E4D2E32|{1}Ee? Memurlar ne dedi?{2}
 !2402ED2A72611165|Korku Cübbesi
 !2405ABB431D35A6B|Kurutulmuş Domuz Burnu
 !241039697184E585|Karatıcı Kâfir
@@ -610,12 +692,17 @@
 !24477405C9F34DE3|Yaşasın güneş! Gelecek sene geri geleceğiz!
 !245063ED8CBE5428|Silah Görünümü: Koruyucu Lütuf
 !24522C673D0D91C4|Orman Örümceği
+!2458FF7720D943B4|{1}{2}Binbaşı olmadan İmparatorluk birliği dağınık bir koyun sürüsüne döner.{3}{4}Gerçi şimdi de sürüden pek farkları yok...{5}{6}
+!245B594F4465209E|Eline silah tutabilen, savas büyüleri yapabilen ya da lanet yagdırabilen herkes, acımasız haydutlar çetesine karsı savasa!
 !245C67992C002B69|Müttefik Desteği
+!24620A9091A1CE9F|Sende mi?
 !246757C69CED5771|Silah Görünümü "Gizemli Alacakaranlık"
 !24692DF1F774FC0A|Ruh Görüşü
 !247E89F724966E9D|Av Sandaletleri
+!2486FEC4D2AAB96A|{1}{2}Cunların Tapınağı'na git ve Lekelenmiş Sunak'ı kullan.{3}{4}Kaçınılmaz Ölüm adlı iblislerin önderi ortaya çıkana kadar dayan ve onu yen. Sonra Lord Zullo'ya dön.{5}{6}
 !249A22EB35E564DB|Bir yardımcıya ihtiyacınız var
 !249E0BECE43FF47E|İsabetli Çürüme Tatar Yayı
+!24AE6607F6555E33|{1}{2}Alacakaranlık Ormanı'nda Mila Dubovskaya'yı ve Veles Severeski'yi bul, Veles'i yen ve Amanda'ya geri verilecek olan meteorit tası mahfazasını onun elinden al.{3}{4}
 !24B8E704DA4D4F9A|Tüm zararlara karşı bağışık.
 !24BCE426C9AF4011|Sergen Purasan
 !24C8408685CA1FBB|Süvari Kılıçları
@@ -625,12 +712,14 @@
 !24E148B58C8C68B3|Çok yüksek
 !24EDD12454AE77C5|Bodur Hizmetkârı
 !24F2F792DB57AA72|Hızlı Savurmalar
+!24F71B833238E7F4|{1}{2}İşte deri de geldi. Harika! Hemen terziye koşuyoruz. Bu da sana bizim İşaretimiz!{3}{4}Kutsal Topraklar'a yolun düşerse uğra.{5}{6}
 !24FDA1F4447ED38C|Devlet Sırrı Çifte Kancaları
 !251F14CCB0B29A1B|Peki bizi ne zaman subay yapacaksın?
 !2529603AB0474511|Mesajı sil
 !253D12E881A28DB0|Gaddarlık Tozlukları
 !2543B66D43699800|Hedefin aldığı zararı arttırır.
 !2543DE93E23FA6B9|Bu nesne bir anahtar değil
+!255739516C4DD450|Kuryenin İtirafları
 !25606DB02D0BA7B7|Astral Barıs Yüzügü
 !2565F8A2536E7754|Vasakları serbest bırak
 !25664A17C7895DCF|Operasyon Görevlisi
@@ -649,12 +738,14 @@
 !26287D832DC990A5|Bölge Tasarımı
 !26430330C277C977|Ne oldu?
 !2648933D4A373229|Motor yok edildi.
+!265AB05C98E7F2B1|{1}Kara Suların kıyılarında yasayan Derin Korku'nun öldürülmesine katıl ve zaferini Slobodka'da bulunan Ihtiyar Foma Krutov'a bildir.{2}
 !2665093C6F8B800F|Nadir Nesne Dükkanı'nda yeni ürünler.
 !266F00A05FCE7983|Aygıtlar
 !267E6C091E6F7BCC|Kıymetlileri takas et
 !268AEC5E43E5952E|Levye Rengi
 !2697134CD61CBE71|Düğme
 !2697F482761972AA|Zarif Atkı
+!269897ABD3EA26AD|{1}{2}Tesekkür ederim. Artık çocukların Iblisi görünce silahlarını bırakmayacaklarından emin olabiliriz.{3}{4}
 !26B23C0100A417FC|Tehlikeli Etekler
 !26B6CC2F5462DC9B|Nişancı
 !26D4DCB37AD4F41F|İyi Kalite Gömlek
@@ -670,6 +761,7 @@
 !274ACCDC5137B8F0|Zeki Dövüşçü Seti
 !2751437E44DEE7BB|Bozkırlı Zırh Yelegi
 !275156ED6BF79F37|Göçük
+!2756A0C0C1FA2D73|{1}{2}Evet, nasıl koktugumun farkındayım ben. Bu resmen bir isgal tehlikesi! Simdi en önemli olan sey, bu serserilerden kurtulmak. Dün bütün gün sıkıstırdık bunları sonları bir türlü gelmedi...{3}{4}
 !275900DAD02DA76B|Kurtlar için alev renk düzeni
 !275C478A87873FAF|Çürümüş Ölü
 !27688F5930AC59F5|Herhangi biri
@@ -685,6 +777,7 @@
 !27D0B607E4DA3FB8|Yükseklik Dümeni
 !27D62FD2C19643EA|Inci Avcısı'nın Cenazesi
 !27E8789A269B5671|Olağanüstü ünlü
+!27E899B7FA2232A5|{1}Yüzümdeki yara izini görüyor musun? Grom'un işi!{2}
 !28019EDA6A495811|Devlet Sırrı Asası
 !280F3123BE325CFD|Eylem kesildi: hareket ettiniz
 !282E2917101EA868|Zıplamak için hız kazanılıyor
@@ -698,6 +791,7 @@
 !28B387FFEF82EBAE|Lider'in Zırhı
 !28F56A0AF3CA5929|Saydamlık
 !28FF858CF1342B3A|Siddetli Çöküs
+!2914881B3057E5E0|{1}{2}Harika. Ümitsizlik anında is yapmak gerekir. Mesela, düsmanı incelemek. Bu bizim daha verimli savasmamızı saglayacak. Hayatta kalırsak tabii ki.{3}{4}
 !291C507166888930|"Böyle devam!"
 !292F02FEDF199945|Zararlı
 !292FA37384086DAD|Al
@@ -714,12 +808,15 @@
 !29EB965CDB3F326E|Ekim
 !29EE80F61F56C074|Büyük Şişlik
 !29F045D3CA6ED1D9|Dokuzuncu Adım
+!29F5F27B198E8CDC|{1}{2}Meydana gelen her sey hakkında Novograd'daki Dedektif Yurdu'na bilgi ver.{3}{4}
 !29F618061E4F304B|Pinti Kuhul
 !2A0A2AF8D172C1CE|Mühendisin süreli zararı
 !2A12495DF28A5791|Hesaplı Düşünür Seti
 !2A2F3802B26CBB1D|Seçilmişler
+!2A34DB4F76E68457|{1}Aha, demek haklıymışım! Hazine konusunda burnum çok iyi koku alır!{2}
 !2A447747E827014C|Kaçakçı Zırh Yelegi
 !2A46A7CE8EE9CADB|Astral Uyum Zırhı
+!2A48D53D88E5C824|{1}{2}Hmm... Zem Lahiti. Ilginç, onun burada ne isi var...{3}{4}
 !2A714D2B4942C360|Hacı
 !2A7E5A36CAA22A0A|Koruma Lideri'nin Pençeleri
 !2A844B60A765653B|Yiyor
@@ -733,13 +830,18 @@
 !2AACE01ED5E605A0|Hakimiyet Omuzlukları
 !2ABAF93FDE274C30|İnanılmaz inatçı
 !2AC412396FB84D4A|Sürat Deri Montu
+!2AD1BF7657F78BC6|{1}Yasamak istiyorsan kapısmayı ögrenmelisin. Bu; doganın kanunudur, Kutsal Topraklar'ın kanunu ve savasın kanunu.{2}
+!2AF16A1CECB4C139|{1}{2}Umarız yangının kendiliğinden çıktığını düşünmüyorsundur. Ateş Taş Devler tarafından geldi. Söner sönmez oraya gittik. Ne gördük dersin?{3}{4}Koca bir beyaz Ork birliği! Ormanı onlar yakmış! Orklar hâlâ orada ve herhâlde yeni bir alçaklık planlıyorlar. Ama biz bekleyecek değiliz! Değil mi?{5}{6}
 !2B15BA3749D191D2|Müzayedelerim
+!2B1C2D8778743AAA|{1}Sadece Meteorit Demiri'ni alıp götürme! Yoksa ada bizimle beraber yok olur!{2}
 !2B29D19C765735DB|Kumaşlar
 !2B2AF418216344B6|Sıra dışı heybetli
 !2B2DA99FE570A33D|Kuşak
 !2B3BA031A69A0FA3|Drakonidlerle savaş
 !2B45090B8D925633|Çifte Ölü Baltaları
+!2B47A693468605E3|{1}Ölü Deniz'in dört Sınır Tası'nı arayıp bul, onlara dokun ve görevi yerine getirildigini etnograf Velidemir Kaluçan'a bildir.{2}
 !2B698D34C113EF3A|Zeki Komiser Seti
+!2B851AE045666DBF|{1}{2}Teşekkür ederim, onları hemen incelemeye başlayacağım. Yardımın paha biçilmez, seni ödüllendirmek istiyorum.{3}{4}
 !2B88313B631A013D|Sağlamlar Ailesi
 !2B89B8E87551240E|Borç al
 !2B9BD6C81B9C11C7|İğrenç Zehir
@@ -750,7 +852,10 @@
 !2BE0CEA8AA48F8C0|Kıyı Güvenligi'nin Deri Pantolonu
 !2BFAD8218429251C|Taslı Dayanıklılık Yüzügü
 !2C06A312E1032077|Hedefin özelliklerini kopyala
+!2C15567EE3D0D76D|Güney Berestiyan'da Antoni di Vuvar'ı ara.
+!2C1B9CEA25DB1B5A|Emirleri Selifan Boykov'a ulaştır
 !2C1C75E3E87032FA|Safra Kâsesi
+!2C35404881A1CACF|Süspansiyon atılıyor
 !2C357ACA01E882A4|Bilgi
 !2C5D98D316741CFA|Acemi Asker Seti
 !2C72A63EE17562F5|Savunma Efsunu
@@ -758,6 +863,7 @@
 !2C9B40ED35775357|Zifiri Karanlık
 !2C9E7161434AB5AE|Talihsizlik Gögüs Destegi
 !2C9F9DD048F7D5C0|Müren
+!2CA5845A0E38096C|Şu akılsız enciklere bak, para işlerine burunlarını sokmaya kalktılar!
 !2CB15FB9C4C11D1C| (sıyıran vuruş)
 !2CD5F1C86F7B157B|Kara Büyücü'nün Taslasmıs Özü
 !2CDB48465B8F88BA|Askı Kayışı
@@ -769,6 +875,7 @@
 !2D151D3A9393A50C|İyi Kalite Bot
 !2D17E5F346421824|Dağ Fatihi
 !2D21F26AD9A06DE5|Silah Görünümü "Yıldız Yolu"
+!2D2439A2C4C2BEA2|{1}{2}Aha, demek artık taş ocaklarına madencileri gönderebiliriz... Bunlar harika haberler! Yaşasın!{3}{4}
 !2D3226D1CE6797D4|Hedef hayatta
 !2D39FBD4A379BA30|Kemirme
 !2D47CF85903DB21E|Menzilli Dövüş
@@ -778,6 +885,7 @@
 !2D733043684C1024|Sıra dışı otoriter
 !2D7BB6A0602F0A52|Şanslı Avcı Botu
 !2D7EA85BE5175E7B|Ağır Düşünceler Kitabı
+!2D7FAA2838F97732|Kusurlu Yıkıcı Zombi
 !2D903ED7A910CFD3|Silah Görünümü "Donmuş Zaman"
 !2DA0C81CA13D2FC7|Nazar Parmaksız Eldivenleri
 !2DC9E545BD04A7B0|Ateş Yele
@@ -786,6 +894,7 @@
 !2E08052B16E1B145|Ölü
 !2E158ED64983ED55|Bağlantı
 !2E46D18B699086A1|Olumsuz
+!2E6436B5F4B39E5D|{1}Güneye, Lanetli Topraklar diye adlandırılan yere git ve Drakonidlerin neden Treks Yumurtalarına ihtiyacı oldugunu açıkla.{2}
 !2E6E50C61EF158E2|Elementler Ustası
 !2E8B636815604474|Yakıcı Göz Yaşı İndirimi
 !2E8BAE197A50AF57|Kraliyet Beyazı Yelkenler
@@ -795,16 +904,21 @@
 !2EC79271753070A3|Hakimiyet Pelerini
 !2ECDEEF695466719|Nar Bülbülü Nehri
 !2ED352DD29AAD25F|Atış
+!2ED61C97876B662B|{1}{2}Yazık, orada değildim... Neyse, herkes kendi işini yapmalı. Ben düşünüp analiz ederim, sen öldürürsün. Herkes kendi işinin uzmanı. Bu da tanışmamızın hatırasına.{3}{4}
 !2ED9700F98542030|Bronz Ejder
 !2EEFF41FDCE68FEE|Olgun Çıngıraklı Yılan
 !2EF485C8A6B79F1F|{1}Zihinsel Arayıcı yardımıyla Allodun doğusundaki Zem mezarlığı civarında Yaver Matez'i bul.{2}
+!2F04167E49119797|Ne zaman ki Astral Fırtına, gemiyi yumurta kabugu gibi fırlatır, o zaman kaptanların kafasında sadece bir düsünce vardır, sigortanın bunu karsılayacagı umudu!
 !2F097816FEC5A8BD|Tüm zararlara karşı bağışık.
 !2F11C2EEB54CFE26|Günah Kol Koruyucuları
+!2F163028328342BF|Korkarım bu kadarı yeterli degil. Bes ölçü Kıvılcım enerjisi gerekiyor.
 !2F2692904E03505A|Hürdoğanlar'ın lideri
 !2F3731C7A8213782|Gardiyan
 !2F3AAD5ABD05E2D6|bir top
 !2F3DDC37C575F07D|Yaban Tavşanı
 !2F3EF8185BF7BB25|Satın Al
+!2F4661FACF5843D9|{1}{2}Bizzat mafya babasının kuryesi mi? Onu yakalama ve sorgulama işi neden tek başına yapıldı? Şahinler burada ne güne duruyor sence?{3}{4}Neyse, ağzından ne alabildin?{5}{6}
+!2F5F84BCF3BA35BF|{1}{2}Dikilitas köyümüzün kuzeyine dikilmisti. O tarafa asagılık vampirlerin gelip yerleseceklerini bilseydim baska bir yer seçerdim tabii!{3}{4}Onların arasından geçmek zorunda kalacaksın. Sadık dostları olan yarasaları da yabana atma. Ikisine de dikkat et. Casuslarımızdan biri, dikilitasa dev bir yarasanın muhafızlık yaptıgı bilgisini getirdi. Onu öldürüp nesneyi aldıktan sonra hemen Nayan'a gitmen lazım. Bütün umutlarımız ona baglı... Ve tabii ki sana!{5}{6}
 !2F6E3EEA57B7FB47|Korsanların Kaptanı
 !2F8326DBC8CCB290|Astral Muhafızı'nın Tekmeligi
 !2F8B9E35F7AB142F|Sıra dışı kudretli
@@ -815,29 +929,37 @@
 !2FB10A9BBF1A4546|En iyisi ne ile hazırlandıgını bilmemek.
 !2FBCB8F208D8C5E7|Paladin'in Başlığı
 !2FCB62B0D3D01009|Avcıyı sorgula
+!2FCD25A6D6D67C87|Bilinmeyen Tür
 !2FD9953EE47380B3|İnkar Hırkası
 !2FDE887B2C5103BE|Ulu Kâfir
+!2FE53B37961CA6F1|{1}{2}Kahretsin! Kimsenin öğrenmeyeceğini umuyordum.{3}{4}Her şeyi itiraf etmem gerekecek... Bu mağaradaki lahitte sevgilim Tahira'nın bedeni yatıyor. Kıvılcımı ona geri dönmedi ve o bir daha dirilmedi. Ama bir gün bunun olacağına dair umudumu koruyorum. Yasayı çiğnediğimi biliyorum: Dönmeyenlerin bedenleri teslim edilmeli. Ama sevgilimi kimseye emanet edemem!{5}{6}
 !2FE784CFC06A1F2E|Gereken nesne yok:
+!2FFA2D42D0D4F3C6|{1}{2}"Demir alıyoruz çocuklar, demir alıyoruz. Çocukluk oyunlarına veda ediyoruz..." Hmm... Evet?{3}{4}
 !3000FAA71B1B8F84|Bozkır Yaban Domuzu
 !300D613DE3FC8B72|Mukavemet
 !3010CAF4A255C9DC|Kudretli Vuruş'a Karşı Kalkan
 !301560AE777860B4|Ölü insanları görüyorsun.
+!301864EB79CDFC48|{1}{2}Adanma töreni tamam mı? Güzel! Bundan böyle Kutsal Büyü her işinde sana yardım edecek! İş de başımızdan aşkın.{3}{4}İttifak hâlâ adanın yarısını elinde tutuyor, ama eminim ki senin yardımınla işgalcileri kovacağız! Kutsal Topraklar İmparatorluk'un olmalı.{5}{6}
 !301A7AA39E5600E0|Astral İntikam Karanfil Küpesi
 !3023F42465119C4A|Sıcak Tulgası
 !304476D6150B8DED|Temmuz
 !304C9F2A13CA45DA|Nesne çantada bulunamadı
 !307FE47256748365|İnanılmaz makul
 !3086B6D8E25AB747|Bu nesne çıkarılamaz
+!30B8BFEE425E1C98|{1}Sadece Meteorit Demiri'ni alıp götürme! Yoksa ada bizimle beraber yok olur!{2}
 !30D865DC04A657EF|Çifte Yigitlik Hançerleri
+!30DF91B34398121B|{1}{2}Ne istemistin? Ha?! Konus! Bes yasındayken merdivenden düstük ve o zamandan beri duymakta güçlük çekiyoruz.{3}{4}
 !30E9081DC3D86C6A|Bilinçaltı Kalkanı
 !30F135EB37400803|Şiddetli Acı
 !30F3129FDE5F3FBD|Kıyı Muhafızı'nın Güçlendirilmiş Zırhı
+!31071FD888C8156F|{1}{2}Oldukça zekice, degil mi? Adanın ucuna isaretler yerlestirdik. Artık bize inanmayan herkes gidip kendisi görebilir!{3}{4}
 !31171944F5F54370|Panıkırat Udabay
 !3124C382ECC047A4|Vahset
 !3130A03A436467E3|Kemirme
 !3135379A4AE5909C|Normal Tatula
 !3138837FE33CDE00|Ateş büyüleri
 !3139E6DBC1219FF4|Çantanız dolu
+!3158351C4FC54A94|Sınır Korusu'nun revirinde çavus Can de Blizar ile görüs.
 !31652C075AA92A15|İgş. Film Stüdyosu
 !316630CF3F21555B|Gaddarlık Paçavrası
 !3171E1A7616E1174|Zehirli bir aura oluşturur.
@@ -852,12 +974,16 @@
 !31FCA90ACCCBA6E4|Zem mezarı yakınında Zihinsel Arayıcı'yı kullan
 !32058F36AE2C2559|bir sincap
 !3218E0327F36D9DA|Çelik İrade
+!3228027748C6D8D7|{1}{2}Nasıl? Büyük Mühendis'in kalbi, sana duydugu asktan eriyor mu?{3}{4}
 !32288E9942DA9F8B|Meleke
+!322D6F26D09C1569|{1}İttifak ile İmparatorluk arasındaki savaşı önle ve Kavşak'taki Gürizay'a bildir.{2}
 !3240F27E47B6AE2C|Yanan Toprak
 !3243340692CD8EC4|İyi Kalite Eldivenler
 !325719ECD9CEEDBF|Yeri favorilerden çıkar.
 !325919BD66CBF3AC|Silah Görünümü "Muzaffer Lejyon"
+!325B643F2219D8C7|Güç Merkezi'nin yanına levha yerleştir
 !325DA8D89BC5E625|Köleleştirici
+!3265085D81F96E4A|{1}Mükemmel. Şu yamyamlar, bütün ordumuzu geçirmemiz gereken ince bir elek gibi. Onlarla başa çıkan doğru yerdedir. Korkup kaçan ise Igsh'e dönüp lağımda fare kovalasın! Sen öylelerinden değilsin. Saygı duydum!{2}
 !3274A93B6A735517|Ters nesne karşılaştırması
 !327ED40111A03434|Ağır Düşünceler Gerdanlığı
 !328697CCFF4C46C5|Tüccar
@@ -868,6 +994,7 @@
 !32A794CDC2020CEF|İyi Kalite Terlik
 !32B119FF09F08FCC|Dışarı ışınlan.
 !32B868E6151E17AE|Zeki Dövüşçü Seti
+!32B9EC35A1B415F5|{1}{2}Olamaz!{3}{4}Yani gerçek "Sahip" bu gizemli varlık mıydı? Gurlohsor da onun kuklası mı? Kutlamayı erteleyelim. Peki kim bu? Bunu çözmemiz gerek. Hem de çok dikkatlice!{5}{6}
 !32C09FAB3C68C4E1|Deniz Feneri
 !32DABC32012EC49A|Zeki Kafa Rog
 !32DCB7B1FD75AB7E|Başarısız Sanat Eseri
@@ -878,17 +1005,20 @@
 !3319A77DE0F4A779|Tekmele beni
 !331D7A193DA6B191|Sola dön
 !33465816246E246F|Davet edilen oyuncu meşgul
+!334A27C2A1FD058C|{1}Gemiden inen İttifak kâhinlerini karşıla ve koru. Görevin tamamlandığını İttifak'ın Bölük Komutanı Naim Koray'a bildir.{2}
 !3351CC843AF33AB8|Hedef seçilmedi
 !336CF4FDEA803F86|Yeniden adlandır
 !33736E68F8F06213|Astral Ateş İki Uçlu Kesici
 !337BD0009259F00B|Ulu Muhafız
 !33943561D2D09E84|Bodurların Sembolü
 !33C4E40715FFC60A|Başarısızlıklar
+!33CAD4BAE7C244DA|{1}Seni Savar Lov mu gönderdi? Nihayet! Ne zamandır ondan bir haberci bekliyordum. Bizimkiler casusunuzu yakaladı, bunu ona iletmeye gelmiştim. Birleşik Ordu eli kolu bağlı oturmamalı. Suçlular gibi saklandığımız yeter!{2}
 !33D0D5264E052527|Olağanüstü mahir
 !33E245A3451300B6|Gözdağı
 !33F17BA6796D3C4E|Hainlik Eldivenleri
 !341059441CBEE977|Cübbe
 !342F842EA454EF82|Çöküs Kalkanı
+!3435A72310EF63F2|{1}{2}Güç Merkezi için Ittifak'la savasmaktan vazgeçmiyoruz. Kim onlardan fazla sayıda kontrol ediyorsa, o kazançlı çıkar. Anlıyor musun?{3}{4}
 !3436723533B43BE4|Garanti Ölümsüzlük Bileklikleri
 !3436D77ACC48C4D9|Eski Dirilen Savaşçı
 !3468F27A28E1F4B7|Tenses Yandaşı
@@ -897,16 +1027,20 @@
 !34884897E7400F1A|Gergedan Sütü
 !348A3A7C1890027C|Yandaş'ın Kostümü
 !349633F5F5B15A6C|Tarifsiz Dolu Fırtınası
+!34988E0BFFE87CBC|İttifak Onbaşıları
 !34A199CEF56E5DBC|Orman Arısı
 !34B9B3A11C2588DA|Siddetli Kuraklık
+!34E695E266A8F74E|Sesin kaynagı bulundu
 !34F98E03D4EB9BE1|Erin
 !34FF344C89DBE17D|Astral Barıs Asası
 !34FF86B85F01B475|Silah Görünümü "Enfes Koku"
+!34FFC75178A94FEC|Başlayalım.
 !3500DE9CC71A04CB|Kana Susamışlık Taşlı Yüzüğü 
 !35081A2F30C1B9A4|Asit Fıçısı
 !351B3218577C3FCF|Şiddetli Acı
 !3527328C08A7CBCD|Silah Görünümü: İblis Hediyesi
 !35299FE28AF09837|Dümenci
+!352DD28D1C5A9A41|{1}Kuzey Kıyısı'ndaki Ogre Grom'un öldürülmesine katıl. Görevi tamamladıgında Pridonsa'da bulunan, Hürdoganların Lideri Kabadayı'ya bilgi ver.{2}
 !3537E266BE53C737|Ugı
 !353AD71340A60999|Seçkin Şal
 !35617C228133673C|Hayat ve Ölüm Suyu gönderimi.
@@ -917,10 +1051,12 @@
 !359A0F6E99F50741|Nazar Karakon
 !35BCF7332FB71F1B|Alınan zarar artar.
 !35C446A123A4BAB0|Havada süzülmüyor!
+!35DDE6AFA4D83745|{1}{2}Kültistleri ve Iblisleri yok etmemizin serefine festival organize etmek gerekiyor... Aaa, bu sensin! Ne anlatacaksın?{3}{4}
 !35FD237C78E3A3B1|Silah Görünümü: Tarikat Sapkınlığı
 !361E560770116CCA|Kişisel
 !3635FD987D743F52|Cezalı
 !3651E578A7CB9F55|Sunucu bulunamadı
+!366AC409C1CA870C|{1}Tebrikler! Artık bir gemi edinebilirsin.{2}
 !367B79386A4DAA3D|Siper
 !368D953683C08980|Aşındırıcı Sıvı
 !369372C33673DC43|Makul Şeytani Büyücü Seti
@@ -929,6 +1065,7 @@
 !36C6198FAE775A3C|Makul Kurnaz Seti
 !36C94E2FA27EE0DF|Barbar Amblem Parçası
 !36D9A93DD0C66119|Şubat
+!36DD55DB424263EF|{1}{2}Savaşta her yol mubahtır! Lamialar, arkadaşlarına bir İttifak misyonerinin saldırdığını sanmalı. Onları kandırabildin mi?{3}{4}
 !36FC762111926087|Sabotajcı'ya Has
 !3708730866A207B8|Safra Çifte Kancaları
 !370C377D52E36391|Yüzbaşının
@@ -937,6 +1074,7 @@
 !37326434752DE389|Zırh Yelek
 !374F07E983E6EABF|Muşta
 !3763A80FA4118C05|Kaplan Kanı
+!377829308B614C02|{1}{2}Hikayeyi ögrenerek cevaptan çok soru bulacaksın. Sordugum kafatası nerede?{3}{4}
 !3784061439ED9165|Talihsizlik Mızragı
 !3786B7DF639BA1E1|Tütsünüz yok
 !37A7BFDE081FFA6A|Karanlık Nesnenin Isıgı
@@ -947,6 +1085,7 @@
 !380ECAA37247AAF5|Ölümcül Savurma
 !380EE0259B6B6B30|Rahatsız Arı
 !383F2DD4A716CF62|Çöküs Omuzlukları
+!38587F00C1C216A7|{1}{2}Artık sende sonucu bulabilmek için gerekli olan her sey var sanırım.{3}{4}Sona gelince, hikaye anlatmamı ister misin? Ya evet, acele et ama. Her zamanki gibi zaman bitiyor...{5}{6}
 !386249869AD72E51|Zeki Büyücü Seti
 !38667EE3F92EC548|Kültistlerin Lideri
 !386A6440BDC44C47|Gerdanlık
@@ -960,10 +1099,13 @@
 !38E0647072761868|Silah Görünümü: Savaş Makinesi
 !38EC91F9C08B8122|Deri
 !38F7127793B0C108|Gaddarlık Postalları
+!39031658C4E7A460|{1}Zem Isyancıları adına sana tesekkür ederim!{2}
 !3914412FDBDA2F90|Uzak dövüş silahı kuşanmadınız
+!39342FB385604E11|{1}{2}Örümcek salyası, gemi yapanlar için harika bir hediye! Demek ki gemiyi yakında, tam doğum günümüzde suya indireceğiz. Öyle bir eğlence yapacağız ki!{3}{4}
 !393E5F6708EBFD6B|Terbiyeci
 !39478E9D37A92116|Silah Görünümü "Güneş Damlası"
 !396170F717C63B15|Binekler
+!3972066136E8EB99|{1}Üç Zadaganlı'yı, üç Ork'u ve üç Dirilen'i Araf'a gönder. Görevin tamamlandıgını Ittifak koruyucularının voyvodası Rugadan Boykova'ya bildir.{2}
 !397A03DEC470172F|Ölü Zadaganlı
 !3989034B962E1AF5|Tüm Sınıflar
 !3998A3205E8D1CCA|Su Geçirmez Balık Derisi Bot
@@ -973,6 +1115,7 @@
 !39C51973101FBCC3|Hainlik Askı Kayışı
 !39C91695D0AC92FB|Hipnozcu Büyücü
 !39DE7C261612B06A|Onurlu Avcı
+!39E77A1FFA354102|Aşk İlanı
 !39F9D9A0E8EA4D9A|Astral Muhafızı'nın Omuzlukları
 !3A41DDE6FAD610CC|Silah Görünümü "Her Şeyi Gören"
 !3A42D00CA4DFCB31|Çelik Yağmur
@@ -980,16 +1123,21 @@
 !3A532F1D38AD0B81|Pus Yayı
 !3A5C6294EEAF26BD|Temsilci Elf Ayakkabıları
 !3A8C7535EE909B50|Reaktör soğuyor!
+!3AA639BBBB358C2D|{1}{2}Mağaradaki kara büyücüyü öldür, gizemli büyücünün sığınağına git ve onunla konuş.{3}{4}
+!3AB988031771E081|{1}{2}Bu Kültist doğruyu söylüyorsa Gurlohsor Ulu Ejder'i öldürmek için buraya geliyor! Onu kurtarmalıyız! Üstelik bütün Drakonidler ona tapıyor, yani onlarla ittifakı da ancak onun aracılığıyla kurabiliriz.{3}{4}Ulu Ejder'in yanına git ve üzerinde iyi bir izlenim bırakmaya çalış!{5}{6}
 !3AD09078F3BCD078|Astral Din Adamı'nın Tekmelikleri
 !3AE6CE62EF3C5FB2|Subay
 !3AE7F107D53883C8|Ornitolog Çalılığı
 !3AFCE7E2F89A0205|Kalkanların gücü yenilendi.
+!3B02FFB8422713D0|{1}Evet, koşulum yerine geldi, yoluna devam edebilirsin! Artık hiçbir şeyin seni gerçek Yol'dan saptıramayacağına inanıyorum. Yaptıkların aklında uzun süre kalsın diye bu hediyeyi kabul et.{2}
 !3B0B2BF5C208BBD4|Gazi Paralı Asker
 !3B19C862CB80B679|Cübbe
 !3B23CC17A03EBB82|Silah Görünümü "Göz Kamaştıran Şafak"
 !3B281538426B28BB|Gulyabanilerle savaş
 !3B32C526BBE44638|Er
 !3B41170600A1B4D0|Hayatın Temel Deney Tüpü
+!3B474373FB6FFD1A|{1}Vahsi'yi bulabildin mi? Orkların tüm umutları ona baglı!{2}
+!3B58A50C81D2216C|{1}{2}Şimdi yolun İblisler Şehri'nin mezarlığına çıkıyor. Ne yazık ki burası Astral yaratıklarının gömüldüğü yer değil. Burada, ırkında eşi görülmemiş yeteneklere sahip Ork Vahşi Strina gulyabani yaratıyor.{3}{4}Artık ona Ölümün Hükümdarı diyorlar. Bu hükümranlığa son ver, sonra altıncı geçidi kır. Gurlohsor'a çok, çok yakınız!{5}{6}
 !3B5DA89DDF8885BC|Asgari
 !3B94D9D734391888|Kaçakçı Pelerini
 !3B94FFA879CF49EB|Düşünür
@@ -999,18 +1147,25 @@
 !3BDEA29704B4FAC0|Acemi Tapınak Bilgesi Seti
 !3BE5623A41AC23E7|Alacakaranlık Vampiri
 !3BEC2A39640E69B7|Siddetli Gök Gürültüsü
+!3BEF124AC38CB9AE|{1}Kemik örneklerinin her türünden birer tane topla ve onları Miktlan Harabelerinde bulunan Tarihçi Nurvas Subus-Taltal'a getir.{2}
 !3BF10871F6767A0F|Mahir Kahraman Seti
+!3BFD9CA19D018720|{1}{2}Köknarlarda kozalak, kozalaklarda tohumlar, tohumlarda ise gelecegin ormanı var.{3}{4}
 !3C035B2091F442C8|Mühendisin tabanca büyüleri
 !3C0A1E4814A46B48|Siper Al
 !3C1CB7E938A22B9B|Ayaz Deri Montu
 !3C20B57D19299FD5|{1}{2}Tılsımı bir an evvel yeniden doldurmamız gerekiyor. Sonucunu görmek için sabırsızlanıyorum!{3}{4}
+!3C39874384A54E07|{1}{2}Buradaki Orkları gördün mü? Alçak bunlar! Biz yanlarına iyi niyetle gittik, onlar ise... Canımızı zor kurtardık.{3}{4}Bizi bir güzel dövdükleri yetmezmiş gibi en değerli şeylerimizi de aldılar!{5}{6}Onlara ders vermek lazım. Öfkelerini goblinlerden çıkarsınlar! Hançerlerini ve yüzüklerini ellerinden al. Bu onlara ders olsun!{7}{8}
+!3C7E88665A39B948|{1}Mükemmel! Artık gemimiz gelince buradan gönül rahatlığıyla gidebiliriz. İş tamam!{2}
 !3C87140E9BB128E6|Geriye fırlatıldı.
 !3C9DE3B601661451|Bağlantı başarıyla kuruldu
 !3CA50886A1FA3867|Yaklasan Çöküs
 !3CA891815967CFCE|Ateş büyüleri
 !3CA9C04418C9CA88|Paniklemiş İşçi
+!3CAF29B9A5D8609F|Güney Adası'nın İblisleri
 !3CB0FCE1A17D965E|Yumurta
 !3CB803DF192C0B18|Nesneler
+!3CDC5F870D9A7C43|Kırmızı Bayrak
+!3CF0427B88FD0894|Kornilin'in korumasını bir psişik yayıcıyla kırabilirsin!
 !3CFE0488FC0B2950|Genlun'un Gazabı
 !3D0936F6BE99FFE5|Verilen zarar artar.
 !3D1FC087B1DB31DF|İnanılmaz heybetli
@@ -1025,11 +1180,13 @@
 !3D920EE956295AAD|Gözcü
 !3DAC131085A1837C|Yigitlik Giysisi
 !3DEC8CCE1E04191F|İyileşmiş Kanatlı
+!3E048D55991B5D3A|{1}Imparatorluk Lisansı'nı, kendine Astral Gemi alma imkanı elde etmek için Nezebgrad Limanı'nda bulunan Usta Nurvas Huyam'a götür.{2}
 !3E3AC5F14082D843|Olgun Nar
 !3E493499760EBF05|Buz Çözülmesi
 !3E4AE51C2B810C17|Bozkırlı Zırh Yelegi
 !3E6857381CE49714|Siz diğer oyunculara ve yaratıklara görünmüyorsunuz.
 !3E7F4BE9175628A1|Kırılmaz Kaya
+!3E86E555EF006F6F|{1}{2}Tabur Komutanı öldürüldü mü? Mükemmelce tamamlanmıs bir operasyon! Onun ölüm öncesi bagırısını buradan duydum!{3}{4}
 !3E906549AF478948|Altın Kartal
 !3ED893944413DCE3|Omuzluk
 !3EE9B70F7BBE8D5B|Bir sistem hatası oluştu
@@ -1037,6 +1194,7 @@
 !3EF16C5D3706863C|Gümüş Siren
 !3EF77714DBA1F808|Aygıt bozuk
 !3EFCF8A2399F804B|Vahset Baltası
+!3F30D3A3C60CD6B9|Geçit oluşturuluyor
 !3F3F4B1883863689|Yenilenme Sepili Pantolonu
 !3F4C15BDABD10031|Kırmızıların Asteğmeni
 !3F5845F334879308|Patlama
@@ -1045,10 +1203,13 @@
 !3F5DFAF30EBC0DB6|Kuzey Kıyısı Çetesi lideri
 !3F7CDFCBE4364DED|Keskin Dönüş
 !3F7E94F27ABFEB98|Olağanüstü Kaba Masa Örtüsü
+!3F7FFAE553664ABE|{1}{2}İyi iş! Görünüşe göre Juga seni bu soruşturmaya katmakla yanılmamış. Ama iş daha bitmedi.{3}{4}
 !3F8A7C1DBA735B8E|Zarar verir ve sağlığını yeniler.
 !3F9C3A20FF1B52EA|Şu anda hedefe gidemezsin
+!3FB79033024FEF66|Ise yarıyor... Çalıstıgına inanamıyorum! Simdi Tepa'yı çabucak halledip yeni katmanın hazinelerine el atabiliriz!
 !3FB7D8509853A368|Astral Devriyesi'nin Çift Bıçakları
 !3FCF2B857795BFFB|Reaktör bir şaşırtma atışıyla kapatıldı!
+!3FD40C7C47C00CBE|Çok ilginç bir nesne... Teknik ve büyü ayrı ayrı düsünüldügünde, belki de Cunları büyük ölçüde geçmis olabiliriz. Ama büyünün ve fizigin iç içe geçtigi tek bir fonksiyonel mekanizma söz konusu olunca, onlarla asık atmak için daha çok ama çok çalısmamız gerekiyor!
 !3FDA2CFCB167DC5C|Cüzzam Savaşçısı
 !3FEBF0CA48B2BA2C|Bilinmeyen hata oluştu
 !3FED3847B5014098|Mahir Okçu Seti
@@ -1057,8 +1218,11 @@
 !3FF572709BB8BDBA|Sonbahar'ı korur.
 !40033918C1BF2D0D|Zihnini Bilinç etkisinden korur.
 !4004E4BFF4D33710|Bir Kararsız Yakıcı Ejder Gözyaşı Parçası takası mevcut.
+!400B118A2EA24702|Kirah'taki Zaman Geçidi muhafızının görülerini sor
 !40235E9DA87794A0|Banşi
 !40298472CBB79814|Vertuz Nehri
+!402A04D014202A82|{1}Dün yine iki cin kayboldu! Vadideki sersemler onları çaldı.{2}
+!40462DDEF7C4465F|{1}Tuzhan'dan Deli Setina'nın talebi ile çölde Gulyabanilerin ortaya çıkma nedenini bul.{2}
 !404ACCD53D5D3800|Saf Deri Çaylak Yelegi
 !404EC0E83F15E591|Silah Görünümü "Siyah Kıskançlık"
 !4053B93436CFADDB|Geçit Sistemi
@@ -1089,6 +1253,7 @@
 !41D1832DFC2EC15F|Konuşma balonlarını aç/kapat
 !41E4F2F12EC3FA8C|Reaktörü yönetiyor
 !41F3564189B9DDE4|Alacakaranlık Çifte Hançerleri
+!41F4D68139B3B344|Eline silah tutabilen, savas büyüleri yapabilen ya da lanet yagdırabilen herkes, acımasız haydutlar çetesine karsı savasa!
 !420388DAE5AABBD8|İnanılmaz ünlü
 !4215B8132BD3B9C1|Büyücünün Hiddeti
 !421867F078BF7B1F|Bitir
@@ -1098,20 +1263,27 @@
 !425E2E08E166D75F|Haydi gidelim!
 !427BFF4D06CA2FDB|Gönüllü Sandıgı
 !4283ABBA5E67DBC7|İyi Kalite Bot
+!42923465557462F3|{1}{2}Demircilik mi? İnan bana, bu gerçek bir sanat! Öyle boş boş çekiç sallamakla olmaz: Hem parmaklarını ezersin hem de malzemeyi bozarsın! Ama işini düzgün yaparsan zırh giyen herkes kapında sıraya girer!{3}{4}Demirci olmaya karar verirsen bana gel. Kitap da var, alet de. Ucuza satarım!{5}{6}
 !429CF9EFB3985A75|Ahırda yer yok
 !42D920F71B955A1D|Dayanıklılık Çizmeleri
 !42E586BB1791E14C|Astral Intikam Gögüs Isareti
 !42FE0ED90A842D93|Asalet Fanilası
 !43150110B2792C05|Astral Lord
+!4332C89969EA889D|Değiştirilmiş havai fişeğin kurbanı göğe fırlıyor!
+!4337DB4BD25CD52B|Ne oldu? 
 !434038280A021460|Fare Avcıları Ailesi
 !43428B04B59FEB96|Beyin patlaması baş ağrısına yol açar
+!434C58BFC5F3C087|{1}Nereye gitmeye hazırlanıyorsun?{2}
+!437DE2F10FD7DAB6|{1}{2}İşte tuz! Aferin! Artık o Zadaganlı oltamızda.{3}{4}
 !4383DADA558676ED|Birinci Seviye
 !4390CF6C1264E1F2|Zalim Kafatası
 !439692CCF575D482|Reanimatör'ün Başlığı
 !439F03922AA8803B|Bodur'un sözü
+!43A03112CBB9F3C9|{1}Kurtuldum! Büyük bir zekâ gelecek için kurtarıldı! Aferin!{2}
 !43BAB0763968434E|Seçkin Elf Ceketi
 !43BBF55EE68A2F2C|Acemi Mistik Asası
 !43C0B7BF1AA66AC6|Entomolog'un Göğüslüğü
+!43C89CC93CDF581F|İttifak'ın Yardımı
 !43D23904AEB9735D|İsyankar Değneği
 !43D39563EEA526C5|Görev bilinmeyen bir haritada tamamlanıyor
 !43DA8D4E1C9B03DC|Dövüşçü
@@ -1120,6 +1292,8 @@
 !43F63AC6BC3F868F|Tayfa
 !43FB0123066A4188|Zadagan Küheylanı
 !43FE1EB166FDB59A|Tsunami
+!43FE653E158A79AD|Narin bir kadın olduğuma bakma, en iri yarı adamı bile tek vuruşta yere sererim! Denemek ister misin? Hayır mı? İyi edersin!
+!440D1323C3F498CE|{1}{2}Altı parça Lanetli Kabuk, iki Tüccar Senedi ediyor! He he!{3}{4}Dünya ne tuhaf bir yer!{5}{6}
 !4413EA595F9ECEA7|Nekro-Kuluçka Çalışanı
 !441AC7BB62EC0D3C|Garanti Ölümsüzlük Kusagı
 !441AFC901C1958F3|Kanlı Ayin
@@ -1137,6 +1311,7 @@
 !44DC83CBE4732983|Elementler Ustası
 !44E28197CD952467|Ağustos
 !44E9C64CBB67790E|Etkinleştirme desteklenmiyor
+!4524A1A59A060F3B|{1}Yazılmıs olan kaderlerini degistirmeye çalısan seçilmislere, üzülerek bakıyorum. Kaçınılmaz ceza!{2}
 !452B7C793EC9409C|Sağlam Boynuz
 !452BF2787D65875D|Şaşkın
 !452CE4E7951B1BB6|Kızıl
@@ -1159,6 +1334,7 @@
 !46163E3BE7D3F2F5|Davet edilen oyuncu meşgul
 !4656572CAEBDC7D9|İyi Kalite Pantolon
 !46631DF21A5716E4|Deli Fişek
+!467A83B7CBA70D39|{1}İblis susuyor... Ya da sesi duyulmuyor...{2}
 !46847AE57AB5B27D|İsyancı Karartıcı Zombi
 !46A10A730452E28C|Sıradan düşmanları yenince kıymetli ganimetler kazanma şansı artar.
 !46AA3E6481142891|Kaçakçı Sandıgı
@@ -1173,6 +1349,7 @@
 !4760F44B4A4904AA|Korsanların Büyücüsü
 !478F1F44BB1A93CB|Asilik Pantolonu
 !479171A0A6178E1B|Ölümcül Gaddar Likan
+!47929484AB6E2C2B|Geçen sefer yeteneklerime fazla güvenmisim. Gözünü dört aç ve bu sefer bana yaklasan herkesi, her seyi temizle!
 !479540C216E08E3F|Kıyı Güvenliği'nin Zırh Eldivenleri
 !47CE52DE697B32DA|yemek
 !47D0211130F3FF7B|Silinecek karakter bulunamadı
@@ -1189,6 +1366,7 @@
 !48539A1C4D73899A|İnanılmaz otoriter
 !4856B574C1C90B4C|Bugulu Pus Küçük Kalkanı
 !4856BF28EA7F8A54|Şehidin Uçurumu
+!4857322984E30CEC|İblislerin hakkından gel
 !485DA4B507A08DE6|Koruyucunuz yok
 !4878DD1EE14AC8D6|İyi Niyetler
 !488169DD24462F34|Bu görev zaten tamamlandı
@@ -1200,6 +1378,7 @@
 !48EE62AD55E55248|"Topluma Meydan Okuma" Gece Ayakkabıları
 !48F62D235240210A|Parçalanmış Beden
 !49050750C2A78E2D|Bilgi Desteği
+!49064EF519BB02A3|{1}Merak etme, biz zaten iktidarın ele geçirilmesini engellemek ve her şeyi kökünden kesmek için buradayız!{2}
 !490EE273B8B9C993|Tarifsiz Gök Gürültüsü
 !4945BD5CCCA39CA8|Haritacı
 !494F515C4935D4FD|Olağanüstü inatçı
@@ -1234,6 +1413,9 @@
 !4B1073B8CB7AF1EB|Cezalandırıcı
 !4B1CA3B62A81BCED|Yarasa
 !4B26C1792661F9F7|Sinsi Emir
+!4B4768717B94F489|{1}Bilinmeyenin Korkusu{2}
+!4B57F61890624A9B|{1}{2}Pekala, artık hayaletleri görebiliyor olmamız gerek. Abartıp çok fazla içtik!{3}{4}
+!4B5CE71FE4E4FAD0|{1}{2}Böylece, tüm imzalar toplandı. Baska bir tane daha beklemedim. Artık açık açık konusalım.{3}{4}
 !4B6235BB81BFF10C|Eldivenler
 !4B715BEB8AB85121|Kahin'e Has
 !4B8EF15914AAF9DE|Meleke
@@ -1251,22 +1433,28 @@
 !4C72D5C89DC04EDC|Kaçakçı Ayakkabıları
 !4C7A10FFEA1ED8D7|Kış Sanatoryumu'nda kazanılan kar tanesi miktarı artırıldı.
 !4C8BAE77EA439E2C|Kuzey Kıyısı'nın sınır tası
+!4C91DA2F451AA708|{1}{2}Anlasma anlasmadır. Sen bana et ver, ben sana bilgi. Aksi takdirde hiçbir sey alamazsın!{3}{4}
 !4C9481A3619D97E7|Bahçedeki bayrak
 !4C9630C94C34BD99|Karanlık Bakış
 !4C9EEAD37AA938EE|Kampanya!
 !4CA73FA4062DA508|Yüzükler
 !4CAF8AF5AB368CBB|Miğferler
 !4CBC435D68EB21FB|Mahir Politikacı Seti
+!4CCDD2FE085DFEC0|{1}{2}Bu Ittifak Koruyucularından biri olan Ebuslan Çuvanay'dır! Bak ona ne olmus, ben digerleri ile ilgilenirim. Belki hala yardım edilebilir...{3}{4}
 !4CD3BB82483EAA3F|Önceki Donanım
 !4CEB2051FA981D4D|Silah Görünümü: Alevli Motor
+!4CF827979C126B78|Bebeklerin Borcu
 !4D226528913034A5|Stoacılık Sarıgı
+!4D39A4E5BEBCE842|{1}{2}Kan dökülmesi gerçekten kötü bir seydir fakat bu durumda baska bir seçenek yok.{3}{4}
 !4D5484E93FF9ED9B|Dayanıklılık Gögüs Destegi
 !4D6395A3C9186F3F|Kanlı Nehir
 !4D6540E63A3DED1A|Zihinsel Temas için gereken etki eksik
 !4D7BA33FD333907D|On Üçüncü Adım
 !4D82AE099B206133|Yarma
 !4D9F9BFD9A7E4301|Daha yüksek
+!4DA3333BF1026348|{1}Su ejderhalar korkunç yaratıklar. Korkunç ve tehlikeli.{2}
 !4DAE626C2FFF6363|Genel duyurular
+!4DBE8A9D31C7B8C7|Ise yarar olan her seyi bize getir! Su anda özellikle bogucu ekstraktına ihtiyaç var.
 !4DC6FBAF3A9309F6|Psikofizyolog
 !4DCD277357A9E478|Vahset Apoletleri
 !4DD632A6258BC1D1|Firari Ork
@@ -1277,10 +1465,13 @@
 !4E26AB73ACEBE521|Al bakalım
 !4E284E5321B10611|İyi Kalite Omuzluklar
 !4E360C375F4A9DF3|Süreli zarar alıyor.
+!4E78709D7D6DD5E7|{1}{2}İblislerin saldırısına rağmen meteorit cevheri çıkarmayı durdurmayacağız.{3}{4}Madenin ortasında bir meteorit damarı var. Oradan bir parça cevher kopar ve jeoloğa götür. Unutma, ham cevher ağırdır; tek parça bile seni yavaşlatır. Üstelik dönüş yolunda düşmanlarla da savaşacaksın. Kısacası kolay bir görev olmayacak.{5}{6}
 !4E8518A67DDC38B9|Kıvılcım Avcısı'nın duyguları yoğunlaştı, büyüleri daha güçlü.
 !4E8F2FE9725A1927|Olağanüstü Kutular
 !4E92CCD15641B9C9|Silah Görünümü: Ayazlı Şafak
+!4E96B9391C3F78CB|{1}{2}Iyi ki belirleyici muharebe gerçeklesmedi! Bir de Imparatorluk sakinleri bize saldırsaydı... Hiç kimse hayatta kalmazdı!{3}{4}
 !4E977C78CD8A72AF|Su fenerini suya bırak.
+!4EA05280C03706F2|Astral'ın Laneti
 !4EAE45654D371A4E|Ne oldu?
 !4EB923CCF43718E2|Tapınak Savaşçısı
 !4EC10B45A5BAC28E|Gemi imha olmak üzere.
@@ -1305,9 +1496,11 @@
 !502D6A283EF573C1|Desenli Şal
 !50311AE3A47E8072|Giyildiğinde
 !503F7DBB7B1A09A0|Lider'in Pençeleri
+!504D838535FA2713|{1}{2}Şimdi Yasker'e git. Bütün imzalar toplandı, artık 13.{3}{4}Laboratuvar'a gitmene engel yok. Hm, ben oraya hiç gitmedim. Bu mistik işler hiçbir zaman ilgimi çekmedi. Astral, iblisler...{5}{6}Bunlardan kimse bir şey anlamıyor! Ne Dirilenler ne de Komite! Ben ne diye burnumu sokayım!{7}{8}
 !5054F22ACC118800|Element Krallığı'na nasıl gidileceğini sor
 !50574EE4EB2988FE|Gurlohsor'un Kulesi
 !5064BCEE04E23156|Şifacı Ataların Ruhu
+!507C6789D0F73363|{1}{2}Gözlerimize inanamıyoruz! Nefes alıyorsun! Yanakların al! Sanki hiçbir yerin de donmamıs. Buraya gelmeyi nasıl basardın?{3}{4}
 !508AD97B8CB9991A|Gizli Bilgelik
 !50964CAD27B75D70|Prens Postalları
 !509FB169E7DEF97A|Astral Bilgin'in Kayısı
@@ -1318,15 +1511,19 @@
 !50CDB0A43B5B9069|Sekizinci Adım
 !50D00E63F9B3B4AF|Kana Susamıslık Çifte Kılıçları 
 !50E1989C5E21D5BB|Pençe gibi bir tadı var. Çok eskimis ve yıpranmıs pençe gibi.
+!50E250DA6F065207|Siveriya'da bir yerde olan Frederik de Kurandar ile konus.
 !50ED0C69E0DC834E|Yavaş yavaş aklını yitiriyor...
 !5102BEA96BFAC924|Tüccarlar
 !511251E3F5F44A51|Saf Deri Cellat Gömleği
 !512BFD171D5BB0B9|Çöküs Kalkanı
+!512DEF6976B725F9|{1}{2}Eldzhun, Tarihçiler için harika bir yer: Burada o kadar çok Cun kalıntısı var ki! Keşke savaş olmasaydı, kalıntılar da su altında kalmasaydı...{3}{4}
 !5136F1A2C957C192|Gaddarlık Mızrağı
+!51403578F4439098|{1}Kısa süre önce önemli bir karar aldık: Kültistler hakkında bildiğimiz her şeyi herkese açıklayacağız. Böylece düşman artık gizemli olmaktan çıkacak ve en büyük silahını kaybedecek.{2}
 !51469974B756E0A4|Devlet Sırrı Bileşik Yayı
 !516649D1C26EB7F0|Orman Arısı
 !519DC15A2059F8F5|Avcı Goblin
 !51A7CF6B4B5ADBAE|Karanlık Veba'ya karşı bağışık.
+!51B0686BBF328B70|{1}Kemik örneklerinin her türünden birer tane topla ve onları Miktlan Harabelerinde bulunan Tarihçi Nurvas Subus-Taltal'a getir.{2}
 !51B0D5E530BEBDDF|Bilim Adamı
 !51B45C4F8B772834|Ata
 !51CE9AE5BB5B7887|Zaman zaman hareket edemez ve yetenek kullanamaz.
@@ -1347,21 +1544,25 @@
 !5265F869320162F6|Asalet Postalları
 !5287F019D358E215|Yıldız Dövüşçüsü'nün Çizmeleri
 !52AE150A0F4A353D|Uğursuz Saat
+!52BEBA7DFE1A0445|{1}Sivri Kanatlı Ejderha'nın kafasını, Cinli Agaç'ın kökünü ve Dev Mantar'ın özünü elde et ve onları Ölü Sehir Tikanna'da bulunan Serbest Tüccar Lisa Çalıkusu'na götür.{2}
 !52C376A20DFFB653|Gök Gürültüsü
 !52C4634DD1C828A4|Öfke Kıskacı
 !52D5DD4D20A890E8|Soğuk Yıldızlar
 !52E3EAB67BDC4F12|Atılım Çifte Baltaları
 !530312E37DECB183|Dayanıklı Jımık
 !530B3A28BE8A3F8B|{1}Yeterli Kristal yok{2}
+!532567C3E3443A5C|{1}{2}Ejderha'nın ölü kafası bile korkutucu görünüyor! Şimdi onu totemin tepesine yerleştireceğim, altına da mantarın özünü ve ağacın kökünü asacağım. İşte oldu! Lamiaları etkileyecektir, ama korkarım tek başına bu korkuluk yetmeyecek!{3}{4}
 !532A308E15682582|Zarar verir.
 !532D3232584D7E09|Grup
 !533A20F5F1D77AF9|Alev Alev Kalp Gözlüğü
 !53613ED93F6F0FE3|Yenilenme Kanvas Pelerini
 !5366ACFBA3B02E81|Hizmetleri sor
+!536CB7C561455D2C|Avilon Vampirleri
 !5380AF861C6A1C44|Gelen Kutusu
 !538A91FAEDF0D9E8|İkinci Seviye
 !538FC0AA4BDE071B|İrade
 !53A31FC0475ECF1C|Gaddarlık Migferi
+!53A5764480BE605D|{1}{2}Kemik Ovası'ndaki kemik yıgınlarının arasından Öküz Iskeleti'nin dört parçasını bul ve Vertas Hapishanesi küllerinde bulunan Alfred de Delice'e getir.{3}{4}
 !53AB6CBCD5B2060E|Zarar verir.
 !53AE2A4F124E5AD7|Asi Vıdrızg
 !53AFEE7CD3F2B304|Garanti Ölümsüzlük Gerdanlığı
@@ -1374,6 +1575,7 @@
 !54192E78D2E132D5|Katerina'nın Muhafızları
 !541C96780BF4FAF1|Çift Ellik Kılıçlar
 !5445FD26259C5005|Hayvan Dalı
+!546A2218622B0795|Aşk İlanı
 !5478E2140D1ACB28|Kontrol büyülerine karşı bağışık
 !549E282E4A71D164|Âlim'e Has
 !54CF491642ED4585|Makul Kurnaz Seti
@@ -1385,11 +1587,14 @@
 !5552C7FB64CE8525|Besleyici Kokteyl
 !5557F87893572BBE|Savaş Bayrağınız inik
 !556DF9E7B9A799D8|Beceriklilik Çifte Çekiçleri
+!55905440244201CF|{1}{2}Hikayeyi ögrenerek cevaptan çok soru bulacaksın. Sordugum kafatası nerede?{3}{4}
 !55C4C912D9A9B6C8|Özgürsün, koş!
 !55D1B8D80ECC66CF|Arayıcı
 !55D7EB0225627416|Çok fazla teklif
 !55DD09C1576BEFFF|Tek Ellik Balta
 !55F987D366E6D3E5|Ayaz Degnegi
+!5605B7C71732BB2B|{1}{2}Kutsal Silah, sonraki nesil silahıdır! O kadar güçlü yıkımları Allodlar, Tufan zamanlarından beri görmemis! Ittifak mı Imparatorluk mu, Imparatorluk mu Ittifak mı; ancak Kutsal Silah bu ebedi tartısmayı çözer. Ancak Kutsal Silah, Sarnaut Allodlarındaki güç dagıtımını sonsuza dek degistirebilir! Sadece burada ve sadece bu mucize silahı pratikte deneme sansınız var!{3}{4}
+!560F86B5871605B1|{1}Ates Gorna Iblislerin ve Kültistlerin Asagı Ada'ya yaptıgı saldırı hakkında mesaj gönderdi. Hm, oraya Avcıların gemisini göndermeye deger mi dersin?{2}
 !56172045EC335467|At
 !561C3C9B7451729C|Isyankar Deri Yelegi
 !561D7CC240AED364|İmha
@@ -1411,6 +1616,7 @@
 !56BB052BF1F74443|Uzaktaki Gök Gürültüsü
 !56BFD9D9957CD97F|İnanılmaz makul
 !56D10B6B1F7C15EE|Sihirli Taşlar
+!56D1CE7921BB6F62|Ne düsünüyorsun dostum? Söyleme. Tanrılarımız sana faydası olmayan bir sey yaratmıs olamazlar.
 !56EA1DF587F7BB06|Tarifsiz Çığ
 !56ED3004D8F7ED7C|İyi Kalite Zırh Yelek
 !56EEBB351303B306|Deprem
@@ -1471,6 +1677,7 @@
 !59B5C8726A7FBA17|Deli Büyücünün Hayaleti
 !59C6FD3940EAE014|Lanetli Asker Seti
 !5A0623335E6A87DB|Politikacı'nın Kostümü
+!5A099D0775D0CC95|{1}{2}Gel buraya seni balıkçık... Yok, iyi bir yem olmadan olmayacak.{3}{4}
 !5A11AD20A1213445|Paralı Büyücü
 !5A3A14AFB74B2694|Ateş Işını
 !5A48222E644C00B7|Sat
@@ -1482,12 +1689,15 @@
 !5AAA8FA0414C6B8A|Elmas Ejder Gözyaşı İndirimi
 !5AB4D74B945017E9|Kudurmuş Şiş
 !5ABEF861109D16D4|Mavilerin Askeri
+!5AC76B4CE4CFFDEF|{1}{2}Evet, anlıyorum, kemikleri karıştırmak pek hoş bir iş değil, ama güvenliğimiz buna bağlı!{3}{4}
 !5AD2C6585F4FFA16|İblis Avcısı
 !5AD8B0E3046CF92C|Derviş
 !5ADC52650C3E800A|Taze Peynir
 !5ADD40280C70E598|Gösterişli Şal
+!5AE1D2341EADDDF4|Al işte, benden imkânsızı isteyen bir kâğıt daha! Silahımız yokken bu emri nasıl yerine getireyim?!
 !5AF7B5F1613605BE|Hırçın Zadagan Küheylanı
 !5B0175C64BE3335B|Orman Sahibi Pençeleri
+!5B02F6E2136F984D|Bir Kişi Beklenmez
 !5B182CB6B9C12F44|İnşaatçı'nın Çifte Bıçakları
 !5B1D450E2024EB0C|Mantı
 !5B1D89A58E8AE415|Gaddarlık Tılsımı
@@ -1495,10 +1705,14 @@
 !5B295C2DB25E9ABF|Kolluk
 !5B2D2EE8EB3A1B51|Yenilenme Pirinç Küpesi
 !5B581151847C46A5|Binekler
+!5B59DF0E028CAE68|Amacımız Nefer Ur’un Yeni Gerçeklik projesini hayata geçirmekti. Onu ortaya çıkarabilmek için Zem Dirilenlerinin tüm katmanlarının kol kola çalısması gerekiyordu. Her yeni katılımla amacımıza daha da yaklasıyorduk. Bu yüzden mevcut gelisim hızını sürdürmek için kültür ve moral düzeyi gittikçe daha önemli hale geliyordu.
+!5B7E742BD15DF95C|{1}Edam Vurahan'a dön ve takasın başarıyla gerçekleştiğini bildir. "Birleşik Ordu" ne uydurmaymış ne de tuzak. Şimdi İttifak'la ortak bir harekât düzenleyip düşmana birlikte vurmalıyız! Sen git, ben de şu Elf'le konuşayım.{2}
 !5B88270C390D71F8|Çifte Sıcaklık Baltaları
 !5B88B77CC884B778|Felç olmuş ve hareket edemez
 !5B919762251A2CBD|Yardımcı El Nesneleri
+!5BA147ABD88B70D7|{1}{2}Senin her gelisin için benim için bir test oluyor. Ne türde olaganüstü bir haber getirdigini tahmin etmek zorunda kalıyorum!{3}{4}
 !5BD0B9C251E4C0BC|Arkeolog
+!5C065DD7504C0106|Yer Altı Sırrı
 !5C0CC20AF2BA9444|Koruyucu
 !5C15D545F8B8A7F0|Astral Uyum Kemeri
 !5C16F653A17A016C|Etkinleştir
@@ -1529,7 +1743,9 @@
 !5D58BC7ED2380F6B|Bu kıyafetleri göçmenlere ver
 !5D606C0AE11755F1|"Tipi"
 !5D70FC5055F7CC60|Uçan platform büyüleri
+!5D8E5896F599922C|{1}{2}Alacakaranlık Ormanı'nda Mila Dubovskaya'yı ve Veles Severeski'yi bul, Veles'i yen ve Amanda'ya geri verilecek olan meteorit tası mahfazasını onun elinden al.{3}{4}
 !5DA8DE0583FCF6C4|Deprem
+!5DAFF528AE8ED77A|{1}{2}Ha, bir şey daha var. Kordonun ötesindeyken goblin terbiyecilerinin kurtları hemen burnumuzun dibinde evcilleştirdiğini duydum.{3}{4}Bence onları, yanlarında korumaları yokken bozkırda dolaşırlarken haklamak akıllıca olur.{5}{6}
 !5DED2B8BC577772F|Karanlık Alev
 !5E015FB83A2DD172|Sinsi Dokunuş
 !5E0755260E32DB61|Ocak
@@ -1541,17 +1757,20 @@
 !5EA3080E63032484|Silah Görünümü: Gün Batımı Karanlığı
 !5EACEF5FB85A6C7A|Tüylü Kuyruk
 !5EAD613A3DB678FA|Çelik Kasırga
+!5EB0F358D3948B2E|{1}Yıkılan Avilon'un külü boynumda asılı olan tılsımda saklı. Kül içimi intikam atesiyle yanıp tutusturuyor!{2}
 !5EB98646F4EE3F5F|Hedefin dehşet içinde kaçmasına yol açar.
 !5EC51799FEC1E659|Silah Görünümü "Ölülerin Fısıltısı"
 !5ECD94AD9AB37919|Iki Ellik Komplocu Baltası
 !5ED2996298540553|Ölü Cun
 !5EE2CA55082DBA41|Mavna Gücünü kapatmak istediğinden emin misin?
 !5EE75EB1EDD0EF00|Veba Paçavrası
+!5F06C40CE24B7E72|{1}{2}Artık Büyük Maden Sahası'na gidebilirsin. Köstebek'e giderken muhtemelen bir sürü iblisin saldırısına uğrayacaksın. Yeni sancak onlarla başa çıkmana yardım eder. İlk görev basit: Köstebek'e ulaş.{3}{4}Orada benim ikizimi çağır, etrafa bakıp bundan sonra ne yapacağına karar verelim.{5}{6}
 !5F09794AED955E3F|Heves Aynası
 !5F1193019C57CB8E|Canavardan bir öfke pıhtısını alır.
 !5F19CE4A039201D0|Elf Kitabı
 !5F2309CA151DA1BC|Asi Keskin
 !5F32A7E93F6B67B7|Bana çanta lazım
+!5F33B773359847FD|Kılık değiştir
 !5F57229E8CC0B37C|büyücü sayacı
 !5F58F18B8A88DACD|Vaiz
 !5F5B43B202AA5C7E|Saglam Çürüme Kalkanı
@@ -1577,6 +1796,7 @@
 !604B75F5DF9B5B8A|Kurye Atı
 !604D3104BD5E3689|Mahir Savaşçı Seti
 !605633AF7D98C365|Vahset Fanilası
+!60696B123C0B4CF3|İşte, her şey hazır! Gereksiz parçaları çıkardım, birkaç ayar yaptım ve enerjiyle doldurdum. Bu alet artık buradan çıkış biletin. Onunla Muhafız'ı rahatsız etmeden eski geçide kolayca girebilirsin. Yerinde olsam onu yine de yok ederdim, çünkü hepimiz için ciddi bir tehdit. Hem içinde ne olduğunu da çok merak ediyorum!
 !60773EB40C5C26D3|Beceriklilik Zırh Yelegi
 !60918581C0FBB7DC|Silah Görünümü "Kutup Yıldızı"
 !6098BDD2018BCF29|Saf Deri Cellat Yeleği
@@ -1590,10 +1810,13 @@
 !614F8DEC69ABE245|Paralı askerlerle tanışma
 !615AE99215B449D2| (KRİTİK VURUŞ)
 !615B0D360FEAA9BF|Tenet Çift Ellik Topuzu
+!615BC5E9B7767686|{1}Acele et! Köprüye gelen yolu tarafından temizlememiz lazım.{2}
 !6166491072EF9182|Kodamanların Temsilcisi
 !616F3BAA78EE63B6|Bunlar eşsiz!
+!6178E3D989AB716C|{1}{2}Kanyalı büyücüyü yenerek Yasker'in öldürülmesini önle. Görevin tamamlandıgını Yüce Büyücü Yasker'e bildir.{3}{4}
 !61829D935F950A20|Galeri
 !61A3195F7F97BB6A|Alınan zarar artar.
+!61A4D457EEDB6BC9|Önlemler
 !61A69F55FE3DA2E6|Siper
 !61A8B08A8E9806BD|Çifte Yigitlik Hançerleri
 !61B0CDF91BE3C790|Sıcak ve tuzu tam kıvamında.
@@ -1611,12 +1834,15 @@
 !625045B3BC21F61D|Ters nesne karşılaştırması
 !62568BE459A0F320|Glif kalitesi çok yüksek.
 !6268B7294948DD76|Olağanüstü heybetli
+!626C727B276F73D4|{1}{2}Güç Merkezi için Ittifak'la savasmaktan vazgeçmiyoruz. Kim onlardan fazla sayıda kontrol ediyorsa, o kazançlı çıkar. Anlıyor musun?{3}{4}
+!627148245DE04699|{1}{2}Yermola'yla yollarımızı ayırmak zorunda kaldık. Men Hattona mezarlığının ardındaki Lanetli Tapınak'a gitti ve o günden beri onu kimse görmedi. Ben ise diğerleriyle birlikte kıyıya dayanan gulyabanileri durdurmaya çalışıyorum. Ama kaçak suçlunun yerini artık biliyorum ve yardımınla onu yakalamayı umuyorum.{3}{4}
 !627439FAE5EB4F24|Güneş Işını
 !62755E49C91E931A|Yerlestiriyoruz
 !6284F58FF7DED8C2|Kazak Şapkası
 !62879B4006E04DDF|Âlim
 !628B35CD6D44E001|Zümrüt Pul
 !62A96182A8E093D5|Nadir Yorgan
+!62C008EB65CDE882|{1}{2}Et mi? Harika! Bu da sağ salim atlattığım on yedinci denetim olacak.{3}{4}Sana ne söz vermiştim? Ha, evet, Fırıldak'ı anlatacaktım!{5}{6}
 !62D873E1347CDA4E|Silah Görünümü "Her Şeyi Gören"
 !62E64408A9BE3559|Korkunç Gök Gürültüsü
 !62E843CEB9566EE6|Yiyor
@@ -1625,8 +1851,10 @@
 !62FF673D2F36FA28|Bu hedefe saldıramazsınız
 !63075429D0D4C31C|Savaşçı'nın Başlığı
 !630ED2DA6E7DE47E|Devlet Sırrı Kalkanı
+!631438E12F0F0D7E|Çöldeki Gulyabaniler
 !63216A053F146A06|Hayalet Yaban Domuzu'nun Kırılmıs Disi
 !63219862DF2E4FC1|Tenet Postalları
+!634FCA9389AFD318|{1}Goblinler ve Karanlık Nesneleri arasındaki baglantı açıkça ortada. O zaman bu küçük yaramazları izlemek gerekiyor.{2}
 !6353730ADA733A5E|Okunuyor
 !636189D1232F2558|Av Postalları
 !636520C0C6ACECD6|Astral Fırtına Çekici
@@ -1638,10 +1866,12 @@
 !63937DCE1EF3C494|Buzlanma
 !63A98C85737A49EA|Büyülü Mahluk
 !63C0CE8650B0C402|Nehir Taşkını
+!63D0B416470F8B5A|{1}Acele et! Köprüye gelen yolu tarafından temizlememiz lazım.{2}
 !63EA5BA8D8C49B03|"Piruet"
 !63F46696ACB73836|Orman Sahibi Montu
 !63F8EC9E502E5820|Maceralar
 !63FBBC3E1EA4E845|Sınır Karakolu
+!63FC4750F6830838|Yıldız Izi'ne dönmek için Kapılardan geç.
 !64229B94B5D58A84|Lanetli Üstat Seti
 !6428B4E2A8341758|Dayanıklı Masa Örtüsü
 !64311999E67E9DD5|Kilitli Sandık
@@ -1654,8 +1884,10 @@
 !648E85E6A4C50B0A|Gizli Güç Süsleri
 !64B6AEE55F220FD9|Düz git!
 !64D61AB300EA3494|Çifte Ayaz Hançerleri
+!64D8548442FC102A|{1}{2}Son görevin tamamlandıgı haberini sabırsızlıkla bekliyorum. Gurlohsor yok edilmeli. Sonsuza dek!{3}{4}
 !64DD4F8130401C68|Kayıp Kardesler! Dügünçiçegi ve Kıprak! Kız kardesiniz sizi arıyor. Hemen gelin! 
 !64ECFDD6162777CB|Uzak Köydeki Bayrak
+!6505399953FEE22C|Kayalık: Istirahatimi bozma cüretini kim gösteriyor? Ez!
 !6508AA352BB7F173|Keskin Orman
 !6519B2C6D8008966|Pazarlama ve Halkla İlişkiler
 !6539D5BCAAFA2BF7|Kana Susamışlık Omuzlukları
@@ -1670,6 +1902,8 @@
 !65B31E583D2DE0EE|Vahşilik Tokmağı
 !65B88F5BC379AE5B|Görev kitapçığı dolu
 !65BB4F678751E622|Yanıma gelin, değersiz cesetler!
+!65D6E7E0686EF411|Geminin insasını ya da tamiratını tamamla
+!65DBA90DAD457CC2|{1}{2}Teşekkürler! Senin için de işe yarar bir şeyim var! Evet, bu tılsımın ta kendisi. Onu akıllıca kullan! Druidlerin büyüsü tehlikeli bir silah olabilir!{3}{4}Bu arada tılsımlarım Molotovların da ilgisini çekti. Onlarla dost olmak istersen kaplan öfkesi toplamama yardım etmeyi sürdürebilirsin.{5}{6}
 !65E5EACBA62DDDC0|Azılı Taşlı Gürültücü
 !65E697A26D9810AF|Hünerli Arkeolog
 !65F34C12B644E58D|Sanatçılar ve Tasarımcılar
@@ -1686,6 +1920,7 @@
 !66B7DA45322BB542|Kızgın Zırh
 !66C0FB20E79FFAF2|Komplocu Deri Montu
 !66CFFCD97F4C01E2|Sunucuya erişim sınırlı. Özel bir nesne satın alarak bu sınırı kaldırabilirsin (etkinlik bilgileri oyunun sitesinde bulunur).
+!66D8F9234848E74E|Ne oldu?
 !66E498359A172A98|Zeki Şaman Seti
 !66ED5572B795DE94|Sessiz hareket
 !66F34DACC7387A62|Hedef şu ırktan olmalı:
@@ -1702,18 +1937,24 @@
 !67B3A413BCFA26BC|Dinlenme Giysisi
 !67B7D59F0423B436|Ölümler
 !67C4F9821B3F65E7|Alacakaranlık Hançeri
+!67C96382BE74A806|Volot Kononov, Demirci. Demirci de ne demek? Demirci güç, beceri, azim demek! Iste böyle! Bilir misin, isimi mükemmel yaparım! Zırh takımlarını ben yaptım... Bütün Ittifak Ordusu benim zırhlarımın içinde geziyor! Ne yapıyorsun orada? Neyle ilgileniyorsun?
+!67D87E039F64CBD7|Yarasa Muhafızı'nı yen
 !67EB6C9A161DCDD4|Kültistlerin Lideri
+!67FFFADE2CE34FB2|{1}Her gün ben gaddar yamyamlarla mücadele etmek için en cesur adamlarımı Asee-Teph ormanlarına gönderiyorum. Hepsi geri dönemiyor...{2}
 !6800DF0A7CA3208D|Kraliçe Yandaşı
 !68094DDCA2325DCF|Av Zırh Yelegi
 !6813149896256CC8|Tarihçilerin Arşivcisi
 !68257ABF527149A0|Acemi Yandaş Seti
+!682AD0D05BE46D93|Iblis ve kız
 !68522374ED558FA0|Silah Görünümü "Lanetli Harabeler"
 !6853A2CA0F2CF98A|Diriltici
+!6873ACC23F29D641|{1}Güzel. Artık temizlenen madene bir Koruyucu birliği ile madencileri gönderebiliriz. Meteorit cevheri üretimini artırmalıyız.{2}
 !68788AEBE89AF0E0|Pusudaki Ölüm
 !6882CE1147EAF5FD|İşlem yapılamaz: burada bulunamazsınız
 !6885102C9FC6DF2D|Barbut Miğfer
 !688B134246184E3D|Zeki Kahin Seti
 !689045947D1CC246|Hayalet Salyangoz
+!689A01C94D81B42A|{1}Batı Boynuzu Adası'nda üç Cun Enerji Kartusu bul ve onları Karanlık Tas'ta bulunan Dövüsçü Cun Golem Baskanı'na götür.{2}
 !68A0165958A29F4F|Çevrimiçi
 !68B32AD7980F7BA9|Savaş Bayrağınız çekili değil
 !68D51E925C5B9EA8|Liman
@@ -1737,6 +1978,7 @@
 !69D64BA989EF109B|Vahşilik Zincir Zırhı
 !69F75AACD80669A2|Çifte Flas Baltaları
 !69FAD8FF5AA1AF7A|Kükreyen Küre
+!69FBD5C41A56797F|Cihazı "Kapılar-3" alanının batı tarafında kullan
 !6A068D295473F0A2|Siddetli Kasırga
 !6A1138A1A8BC045F|İntikam
 !6A1BACFE65FBE875|Sakatlanmış
@@ -1749,22 +1991,29 @@
 !6A45DDA2A6769510|Beceriklilik Tozlukları
 !6A5B8294A268D745|Çılgınlık Postalları
 !6A5CF7F655469DEB|İşgal Edilmiş Kereste Fabrikası
+!6A6870B64AE26493|{1}{2}Kemik Ovası'ndaki kemik yıgınlarının arasından Öküz Iskeleti'nin dört parçasını bul ve Vertas Hapishanesi küllerinde bulunan Alfred de Delice'e getir.{3}{4}
 !6A78084FE64FC3DC|Kemerler
 !6A880C46289D9600|Asalet Bıçagı
+!6AA159B3C3634DD7|Emirleri Selifan Boykov'a ulaştır
 !6AA7134C3DCECA3F|Yüksek
 !6AA8054342105BDB|Ölü Postalları
 !6AB280798D243794|Sert Yün Parçaları
 !6AE90FBBFCB48100|Apolet
 !6AF184269509BC04|Bulaşıcı Asker hayattayken, Fibroit yenilmez olur.
 !6AFEE38FC4E40633|Psişik Gözcü
+!6B01B591E6FB3C3B|{1}{2}Umarım haberler iyidir. Bütün hazırlıklarımız bosa gittiyse çok kötü olur.{3}{4}
 !6B0371D07618D96B|Vizör "Şahin"
 !6B0461A7A8B82B56|İkinci Adım
 !6B07AE697899B981|{1}{2}Tılsımı bir an evvel yeniden doldurmamız gerekiyor. Sonucunu görmek için sabırsızlanıyorum!{3}{4}
 !6B0DD7AD68CC321C|Yüzükler
+!6B0F3755428CFFA1|{1}Bitti! Artık bir süre dinlenebiliriz! Kamp bu hastalıktan temizlendi. Hem de senin sayende! Işık, sadakatin için seni yalnız bırakmayacak!{2}
+!6B0F720097E4B6EF|{1}{2}Biraz kafa yordum. Madem durum böyle, Küçük Kubbe de bütün bu illeti ortadan kaldırmak istiyor, o zaman iyi. Pridonsa tek başına bunun altından kalkamaz.{3}{4}Komite'deki adama söyle, onunla iş birliği yapmaya hazırız. Ama yalnızca bu lanet tuzu yenene kadar! Sonra herkes kendi yoluna.{5}{6}Aynen böyle söyle. Özgür halk kimsenin ayağını öpmedi, öpmeyecek!{7}{8}
 !6B287D93A7CEC427|Silah Görünümü: Eski Öyküler
+!6B318CF4EC970AD9|{1}Kendi Astral Gemini alma imkânına sahip olmak için İttifak Lisansı'nı, Novograd Limanı'nda bulunan Usta Muras de Arder'e götür.{2}
 !6B42F9432BE04858|Mahir Şifacı Seti
 !6B583B103B884875|Gayet azimli
 !6B5848371B655D0A|Kıyı Muhafızı'nın Deri Omuzlukları
+!6B677352EE55B97B|Bodurlar şaşırtıcı bir halk. Hiçbir şey onların ruhunu kıramaz! Artık yeni vatanları İttifak toprakları olacak ve yeni bir yuva bulmak için her engeli aşmaya hazırlar. Ne yazık ki önlerinde daha çok zorluk var...
 !6B6CA5BE809179CB|Yiyor
 !6B732BC2B1023199|Yönlendirilmiş Saldırılar
 !6B9D3FA4D974459B|Ayağa Darbe
@@ -1782,10 +2031,12 @@
 !6BFBC2C392780BCB|Günah Giysisi
 !6C051478AC0E4442|Suyu kutsuyoruz
 !6C0A6C560DDB7441|Tapınak Sövalyesi'nin Taslasmıs Özü
+!6C1B015BCA235F8E|{1}{2}Bize Iblisler dısında bir de Ittifak saldırsaydı... Oh!..{3}{4}
 !6C2147E11FB1C911|Cinayet Peşinde
 !6C2307A733160992|Iki Ellik Veba Baltası
 !6C3153C1FEC490D9|Haberci
 !6C3CF5D08576468C|Sonraki Kart
+!6C4A118BE76D22A6|{1}Ates Gorna Iblislerin ve Kültistlerin Asagı Ada'ya yaptıgı saldırı hakkında mesaj gönderdi. Hm, oraya Avcıların gemisini göndermeye deger mi dersin?{2}
 !6C7E69D99819C964|Cezalandırıcı'ya Has
 !6C80BEF8BC5D17D3|Karanlık Düşünceler
 !6CA3D4D787E5025D|Kaçakçı Pençeleri
@@ -1807,6 +2058,7 @@
 !6DA4AEDCEBC2BACC|Büyülü Orman
 !6DA4DF337B9B599C|Seçkin Şal
 !6DA6768C4CA53DD3|Zıpkınla onu!
+!6DA7D15A54A97D40|{1}Bu ne? Aydanus'un kisisel stokundan Ejder Kanı mı? Cömert bir hediye! Evet, simdi elimde ısına karsı koymak için bir sey var!{2}
 !6DB15927CE66DAE6|Coskulu Kuraklık
 !6DB64EE209F29AEE|Avcıya kulüp katkısı yap
 !6DBF07277904FB2F|Deri
@@ -1824,10 +2076,13 @@
 !6E7D7E45F7CC74C0|Karakteristik Puanları
 !6EBB135F823A512B|Cun Nesnesi
 !6ECC0A3E5EE0E73E|Negus Sphacelus
+!6ECF7D0674BBF53E|Mükemmel! Ulastık! Oley! Simdi Imparatorluk görecek!
+!6EDCA92A689074E9|{1}{2}Son zamanlarda ne çok şey oldu! Çaluzar bana her şeyi anlattı. Kanya Ruhu'nu da, Karga Baba'yı da... Sanırım Ağaç Muhafızı artık görevimizi tamamlanmış sayabilir. Kara Sular temizlendi! Git ona, her şeyi anlat.{3}{4}
 !6EDD0D3FDD7590F5|Ulu Tapınak Savaşçısı
 !6EF54573BD311FBB|Silah Görünümü "Büyük Keder"
 !6EF9BF3FFCEBA79C|Üst seviyeye giden yol
 !6F026F32D3BF7971|Yorgay Pravdin
+!6F27692464B15B89|{1}Ölü Deniz'in sınır taşları seni bekliyor!{2}
 !6F6E0F7CECBF6434|Kostümler ve Aksesuarlar
 !6F70607FF68AEEC9|Yarma
 !6F7BB6DCA6C76700|Arvov Hanlığı Reisi
@@ -1835,7 +2090,9 @@
 !6F839118BDCC3341|Deneyci
 !6F84E48F61357E73|Bu aygıt henüz kullanılamaz
 !6F86A2AA61F8D98C|Yok Etme Amblemi
+!6FB57DDAE1EEF2EF|{1}{2}Nasıl bir mutluluk! Zosma haber yollamıs! Görüyor musun, Tekboynuzun boynunda mektup var! Bekle simdi onu okurum!{3}{4}
 !6FB68EB8CA30334A|Şans Nalı
+!70003ABB430526A7|Minnetini zaten gösterdin
 !7022BEB9A4DB0BAD|Hedef
 !703CC351CA605900|Göçmen Ekipmanı
 !705BF3DA1C7FDCC3|İnanılmaz vahşi
@@ -1854,10 +2111,12 @@
 !70F1DF6EFE6BC4E1|İttifak Milisi
 !70FDEEE53CB7AD05|Derviş
 !7105FC1C3A866C41|Hainlik Çifte Silahları
+!710DCEF8F751C3D3|Öldürme beni! Her seyi anlatacagım, her seyi!
 !7110ED694CE4A58A|Kaos Pelerini
 !711F157ED5D0EF52|Atılım Gürzü
 !711F653698430413|Zeki Turneci Seti
 !711FFEF0B42B3ECE|Silah Görünümü "Hükümdar"
+!712327BAEB6DAAA2|Öldün
 !712FF239BAF82DA3|Sağ El için
 !715D114E41D73EC2|Bir grupta değilsiniz.
 !717A725E0E78E8A8|Hakimiyet Tolgası
@@ -1867,6 +2126,7 @@
 !719E22D1E0CF9A12|Insaatçı'nın Çifte Kalasları
 !71A3D2C39D17C0C2|{1}Hayat mükemmel bir sey! Her zaman ilginç bir sey oluyor...{2}
 !71A6D0198DA6FA0A|Neşeli Gong
+!71A95680647BB7B5|Ogul babanın yaptıklarından sorumlu degil
 !71AEB5BA6FDF84BC|Kıyı Muhafızı'nın Cübbesi
 !71BA7283B28E348F|Bodur avcılar
 !71CCC9535B08860F|Büyücü'nün Taslasmıs Özü
@@ -1878,7 +2138,9 @@
 !71F69361FC991B30|Astral Gölge Lordu'nun Omuzlukları
 !7216665E38000252|Senaryo ve Dünyaya Uyarlama
 !7220CD60C847D321|Sürat Degnegi
+!722C86DE3FC5F2EB|Ne oldu?
 !722C8A130E3CE8BB|Savaştayken teçhizat değiştiremezsiniz
+!722D9C7DB44CC865|Yukarı Giden Yol
 !7239E3DEACE14023|Hiçbiri
 !7243C2532EFD324F|Silah Görünümü "Kış Gün Batımı"
 !724B12EDCE13884A|Kafadaki Ses
@@ -1888,18 +2150,23 @@
 !72930CF4E8548176|Aygıt açık
 !7296165396A25C69|Gemi inşa ediliyor
 !72972BA99941E5AD|Öfke Apoleti 
+!729E38996342FA11|Imparatorluk'un Temsilcisi'ni karsıla
 !72AC4564683F35CD|Uçan
 !72C049B7022A386F|Orman Ruhu
 !72D873C724BEC2F2|Haberler
 !72E0198D2EAD1CEF|Münzevi
+!72F26849EFE2631D|{1}Yok Edici'nin kalbini Imparatorluk Merkez Kampı'nda bulunan Muhafız Kanlı Jok'a götür.{2}
 !72FB7091A39A2E33|Yardımcınız engel oluyor
 !7307710CA1EF72C7|Yeni Vampir
 !730AC3D33CE348CB|Sıra dışı ulu
 !731B606329FBF78B|Temsilci Elf Yelegi
+!73263668AECA20DB|Kıl payı yetiştik!
 !7343EE0EA55AC027|Ork Alıştırma Platformu
 !7353897E57562036|Çifte Tehlike Baltaları
 !7354AC8676DA0B2F|Birlik
+!735C2BA76A6651D0|Neye ihtiyacın var?
 !736CFB4B2302E642|İnkar Zırhı
+!7373CC3C2086A4CF|{1}Öldü demek... Bu iyi. Artık huzur içinde ölebilirim! Yalnız... tuhaf bir şey var. Canım hiç ölmek istemiyor! Yeniden silaha sarılıp iblis avlamak istiyorum! Acaba bu uyuşturucu merhem yüzünden mi?{2}
 !737D64ED12C3123E|Hacı
 !7388D07C7839262B|Devlet Sırrı Değneği
 !73974B5C6D2F6242|Meyhaneci
@@ -1910,25 +2177,32 @@
 !7408420D3DD54219|Derin Köklü Nar
 !740E196AF6084196|Kayıp Günlük
 !7415A9E198BB51F3|Tapınak Bilgesi'ne Has
+!74285A8D23B96F00|{1}Lamiaların Gölü'nde saklı olan hazineyi bul ve incele.{2}
 !742EF0CEAAA01282|Ağır Düşünceler Miğferi
+!7443A82E57ABBE03|{1}{2}Sessiz Liman'daki Efran Napusat ile konus.{3}{4}
 !745F3E2FCC9782D6|Temsilci Elf Gömlegi
 !74792DDDD77F9F9F|Çelik Yağmur
 !74877A7217AF9864|Yalnızca teklif verdiğim müzayedeleri göster
 !748A51F41689ED45|Hizmetler
 !748BE4A9A9542213|Metanet
+!7492A6248A11B638|{1}{2}Gerçegin Sesi, Isık Mabedi'nin sözlerini Imparatorluk'un yolunu kaybetmis koyunlarına ulastırıyor mu? Bunu daha fazla erteleyemeyiz! Taarruzumuza kadar kahinlerin, Imparatorluk askerlerinin beyinlerini yıkayacagı konusunda Voyvoda Gorlanov'a bizzat söz verdim.{3}{4}
 !74A77E4616116458|Zırh Yelek
 !74B06E9095EF3D3A|Ölü Cübbesi
 !74B623DE7BCC3D70|Olağanüstü başarılı
 !74CC7E767A3227B1|İttifak Gazisi'nin Zırh Askı Kayışı
 !74D61E28F8F975FD|Arıcı Keçe Çizmeleri
+!74D62CFCF62E0501|Öldürme beni! Her seyi anlatacagım, her seyi!
+!751883038D8F7064|{1}{2}Cevherde sihirli güç mü var? Benim Ulu Agaç Tohumlarında hissettigim güce benziyor mu diye merak ediyorum... Bana biraz zaman ver, tüm bunları bir düsünmem gerek...{3}{4}
 !752AF871276B100D|Kaos Küpesi
 !7530C1AF437D891B|Yalanların Atasının Kuyruğu Paketi
 !754D738B24D4C07C|Biyomorfluk
 !7552BEA1A274C5DA|İnanılmaz His Şalvarı
 !75636C2629B9EF93|Deneme sınırını aşmadınız
 !7580D12518652A18|İzci
+!7586238B43D52876|Bu da... ne?
 !759A9D82B8E76831|Zeki Şair Seti
 !75BC720B61C7C380|İhtiyatlı
+!75D7F85947496C31|{1}{2}Muhteşem! Bu iğrenç yaratıklar ne kadar azalırsa o kadar rahat uyuruz. Umarım adamızın onlardan tamamen temizleneceği gün yakındır!{3}{4}
 !75E7B3CB21EE9AAE|Tarifsiz Kasırga
 !75EB8C6F04D9D17C|Öfke Mokasenleri
 !75F74CD2355A7D3C|Zamanla zarar verir
@@ -1944,6 +2218,7 @@
 !764B5F1E44E02C5D|Çamurlu Kar
 !76503BAB19CF8B29|İnanılmaz otoriter
 !76643DA34E90590F|Av Ayakkabıları
+!76E3B2E6488B10FE|Volot Kononov, Demirci. Demirci de ne demek? Demirci güç, beceri, azim demek! Iste böyle! Bilir misin, isimi mükemmel yaparım! Zırh takımlarını ben yaptım... Bütün Ittifak Ordusu benim zırhlarımın içinde geziyor! Ne yapıyorsun orada? Neyle ilgileniyorsun?
 !76E6C23967BA5A83|Zeki Kahraman Seti
 !76E8FF09303A3CAC| (kritik vuruş)
 !76F4F97C26A3F3BE|Sıra dışı tesirli
@@ -1953,7 +2228,10 @@
 !77421725E05F37AB|Zeki Turneci Seti
 !775D5C36F752828A|Yıkıcı Dalga
 !776CA3B2CC7797F9|Bacak Yaralanması
+!77733A14942EE892|Ise yarar olan her seyi bize getir! Su anda özellikle bogucu ekstraktına ihtiyaç var.
 !778229BC435F25AC|Şöhret
+!7786189FA194D769|Durumu anlat
+!7796E15420E331F7|{1}{2}Görev tamam. Hm, galiba Kırmızılar öne geçti... Böyle devam et!{3}{4}
 !77A12AF4981E90D8|Araştırmacı
 !77D8B7807AB6686D|Kaos Mızrağı
 !77DCA8F760F34D9D|Tapınak Bilgesi'nin Başlığı
@@ -1984,6 +2262,7 @@
 !78E54C71533080AB|Kanyalı Sabotajcı
 !78E76458ECF2D14C|Küpe
 !78F4CF482F82F46C|Bilgi Muhafızı
+!790F76EE2FACF10B|{1}{2}Aa, az kalsın unutuyordum! Tedarikçimiz Nurvas Userkaf acilen seni arıyor. Sana önemli haberleri varmış. Açık artırmayla ilgili bir şeymiş.{3}{4}Onu Ayı Kayranı'nda bul ve neler olduğunu sor. Belki önemlidir.{5}{6}
 !7929E80945C85FFB|Bu nesne bırakılsın mı?
 !79326C981A44B37A|Nikifor Skrijalov
 !7936F5462416691A|Orman Sakini
@@ -1992,13 +2271,16 @@
 !7958228F03267868|İhanet Keseri
 !7965CFB552C2CD58|Büyü yapanın güçlendirmesi
 !7974944CFE6A33EE|Mavi Akçam
+!797C740B00DAAB17|{1}Zehirli balçıkla kaplı yırtıcı mantarlar... Ne hoş!{2}
 !79953D8ADDBFF471|Silah Görünümü "Kış Eğlencesi"
 !79A88803868898DB|Omuz Süsü
 !79AC3A6192BF359A|Astral Kurnazlık Kaması
 !79B99B05D419B694|Insaatçı'nın Kalpagı
 !79E13850AC526BAB|ZEMHABÜMİ AE Geçidi Muhafızı
 !79E5DFF4CD534E8C|Makul Ozan Seti
+!79EA0F476A18917A|{1}Kara Kıyı'daki Iblislerin lideri Hürat-Ukran'ı ve Astral Çukur'daki Kültistlerin lideri Ada Gorabina'yı öldür. Görevin tamamlandıgını Edam Vurahan'a bildir.{2}
 !79EDE41A04E8518B|Komplocu Ayakkabıları
+!79EFC5ADFA51F91D|{1}Birçok ölü Iblis'in hesabını kestim... Ama bu... Avcı Iblis... O öldürülen türdeslerinin intikamını aldı!{2}
 !79F3D22FC29CEFF9|Nadir Zarif Atkı
 !7A04CD1374495D06|Yetersiz kaynak:
 !7A0515E0E52F5A33|Kabile Reisi
@@ -2006,9 +2288,12 @@
 !7A25F0ED71DC7B68|Yaklasan Buz Kayması
 !7A316A0537504FC3|Devlet Sırrı Yüzüğü
 !7A370267722C9CD4|Safra Şapkası
+!7A43FBA2443D95B6|Imparatorluk'un Temsilcisi'ni karsıla
 !7A486CDE36B67EBB|Siddetli Hortum
+!7A57FA0B16C6B69E|Çöldeki Gulyabaniler
 !7A5B830B04447299|Av Ayakkabıları
 !7A6AAB933FDCBC25|Bodur yerleşimciler
+!7A738972B8154CAC|{1}13. Laboratuvar'daki Asi Kozira ile konuş.{2}
 !7A7B44656BFEFD03|Korucu
 !7A7BB4250FC61EC2|Gaddarlık Taslı Yüzügü
 !7A7CA880705639EA|Astral Büyücü'nün Askı Kayısı
@@ -2019,10 +2304,12 @@
 !7AAFE1A544915482|{1}Sandığı aç{2}
 !7AE01D0C30AFF908|Düşünür'ün Başlığı
 !7AE60D7B0417B1F7|Olağanüstü güçlü
+!7AFF5E7B3FB305DB|Gulyabani Testi
 !7B13B21D7E161755|Günah Kollukları
 !7B16C563E54729E6|Ön kalkan işlevini tam olarak yerine getiremiyor.
 !7B2574299FE9D131|Şarkı Söyleyen Pınarlar
 !7B3F14073E0E54A6|Zeki Kahraman Seti
+!7B432D154D242D3D|Mükemmel! Ulastık! Oley! Simdi Imparatorluk görecek!
 !7B454CC1D22E0E77|Bir geyiksin.
 !7B4D0C54C2831E12|Maden
 !7B6CEEC4CAEC4848|Orman Sahibi Kanı
@@ -2052,6 +2339,7 @@
 !7C8844DE15D3FF43|Yandaş'ın Başlığı
 !7C9EE080BDFF3EB5|Yanlış mühimmat
 !7CA13B0A978A232F|Bu eylem artık kullanılabilir
+!7CA319D17B3680C1|Gökkuşağı süspansiyonu çözeltiye dönüştü
 !7CAA2DEFF9146A0F|Kaftan
 !7CBF33BB13A97E2A|Küçük bir baskında olmalısınız
 !7CC286D948BCB319|Sıra dışı vahşi
@@ -2059,6 +2347,7 @@
 !7CF3A667F3FA8E3A|Kaçınılmaz İnfaz
 !7CFBBCF8ABAE0BCE|Ruh
 !7D21E43C6477EF35|Kana Susamıslık Hançeri
+!7D34A7F0B86A6DFB|{1}Tenebra'nın üç sınır taşı seni bekliyor!{2}
 !7D39C21153176AE8|Harabe Muhafızı
 !7D71437E6C0363E3|Tüm zararlara karşı bağışık.
 !7D7B906142AF72D9|{1}Hedefi yakar ve süreli zarar veren kutsal ateşle sarar.{2}
@@ -2078,9 +2367,13 @@
 !7E13867D089A4846|Işınlanma
 !7E1607D7091A0D0A|Tozluk
 !7E251FF1E79266F8|Alacakaranlık Kitabı
+!7E385D7EBA91335C|Nesnenin Dönüsü
+!7E4D7134C1605C1D|{1}Dört Yazes Kesimi Sınır Taşı bul, üzerlerine dokun ve görevin tamamlandığını etnograf Germain de Blizar'a bildir.{2}
 !7E4F9BD33203E41E|Zeki Ozan Seti
 !7E6624C510788895|Kaos Parmaksız Eldivenleri
+!7E66A9EB0B29E6FF|İzin belgesini kullan
 !7E7734DEDA49C7CA|Hakimiyet Tiarası
+!7E783EF451908CF1|{1}Hizmetin için teşekkürler! İttifak'la yeniden savaşmak istersen yarın bana gel. Sana verecek bir işim mutlaka olur.{2}
 !7E7E3CA383BAFBCD|Altın Sandıgı
 !7E7ECB3CCB2F3207|Flas Cübbesi
 !7E8B4A4B5148ED7B|Gayzer Vadisi'nin sınır tası
@@ -2101,10 +2394,12 @@
 !7F7A65321C4A8E85|"Girdap"
 !7F81C2DCC2A6BFF8|Çok az teklif
 !7F953DAC0747E405|Tuzlu Ailesi
+!7FA19EEC58D4736E|{1}{2}Simdi isimiz durgunluktan çıktı! Bu çantada, Agrus'a iletilmesi gereken, Uslayan'ın Büyülü Tılsımı var. Ve baska bir sey daha.{3}{4}
 !7FAB115ED24F0331|Iki Ellik Komplocu Topuzu
 !7FB38D51AD52D34F|Yakalama
 !7FB5068F695C5C1A|Mavi Misafir Cübbesi
 !7FC86E9235EEC1F9|Kaos Botları
+!7FD15C3166F0DD08|{1}{2}Korsanların haritası! Ama bir sey anlasılmıyor… Bütün isimler silinmis. Yazık! Bu çarpı isareti de neyin nesi? Bir hazine mi acaba? Bunu arastırmak lazım... Barkın sana yardımcı olabilir mi?{3}{4}
 !7FD9BEF023C972FB|Tarla Çıyanı
 !7FDA0F524BEA5E74|Hayalet Demirci
 !7FDCF791E3E06E33|Acemi Asker Seti
@@ -2120,6 +2415,7 @@
 !80499517FAF6741D|Korku Çifte Mustaları
 !8052BF2CB605ADDB|Bozkır Yaban Domuzu
 !805B2FE970F85CF2|Bozkırlı Mustaları
+!80A35556ECBF1925|{1}Kuzey Kıyısı'ndaki Ogre Grom'un öldürülmesine katıl. Görevi tamamladıgında Pridonsa'da bulunan, Hürdoganların Lideri Kabadayı'ya bilgi ver.{2}
 !80A5421240FFDB86|Yeni bir görev aldınız
 !80A67AECF722D1BF|Büyücü Mihail Gramotin
 !80B4D652E0B99C9E|Savaşçı takımının eğitmeni
@@ -2132,10 +2428,12 @@
 !810486ACF0715E66|Kesilmiş Umutlar
 !810736A41C96C897|Apolet
 !810BA124B969E7ED|Kül Edici Bakış
+!8119FDBC501D5BA3|{1}{2}Senin her gelisin için benim için bir test oluyor. Ne türde olaganüstü bir haber getirdigini tahmin etmek zorunda kalıyorum!{3}{4}
 !81209BC2635F491D|Büyücü Tomarları
 !8122235482F37D13|Bilge
 !8122F39738A92BFA|Şaman Muskası
 !8128F878E29E111D|Rom Dolu Matara
+!8147678A5A6AC0C1|{1}{2}Öncü Drakonid'in karsısına çık ve onunla baglantı kur. Görüsmenin sonuçlarını Timsah Adası'nda bulunan casus Umarus de Vuvar'a anlat.{3}{4}
 !8147B91D3C367C4D|Tapınak Şövalyesi
 !815DC6BEDAD5F7E9|Doğal bal yalnızca lezzetli değil, aynı zamanda şifalıdır.
 !81609F8F84494EDB|Devam Et
@@ -2149,6 +2447,7 @@
 !81CFE861C00B5B18|Zorlu savaş
 !81E318AFFB1A4240|Kuzeyli
 !81E383DB4284E74C|Astral Kardeşlik Kral Asası
+!81E431A06BDC978B|{1}Artık gelecek zafere inanıyorum! Ama baska bir geçide erisimi simdilik sana açamam! Zamana ihtiyacım var. Iblisler Sehri'ndeki yolculugumuza devam etme imkanı olunca, sana haber veririm.{2}
 !81EBB9235BD13C8C|Gaddarlık Is Eldiveni
 !81EF1D1472879EE2|Gürültü Omuzlukları
 !81F56CAD55AF4681|Vahset Cübbesi
@@ -2156,8 +2455,11 @@
 !821A43579DBF825E|Unvan: Ünlü Kahraman
 !823232E2D3B623A6|İttifak Gazisi
 !824FA3C4BFA39370|Hasta Casus hayattayken, Fibroit yenilmez olur.
+!82533350074A998E|Iblis ve kız
 !825F2B5AF0DD4A36|Gelen
 !8266BEE6260A1A84|Gök Gürültülü Tepinme
+!826AEF23674C053C|{1}Nihayet!{2}
+!826D6C309B626E35|{1}{2}Cevherde sihirli güç mü var? Benim Ulu Agaç Tohumlarında hissettigim güce benziyor mu diye merak ediyorum... Bana biraz zaman ver, tüm bunları bir düsünmem gerek...{3}{4}
 !827D79C9490C64A5|Olgun Çöl Çıyanı
 !829EED8E67C8CD18|Sürat Tılsımı
 !82A3F7A7D47C7CEE|Komiser
@@ -2167,15 +2469,19 @@
 !833A6B9FE4A270EB|Safra Sandaletleri
 !83466153091867E0|Top hedefi ıskaladı!
 !8348F6ADFD7D3D6C|Hedefin görmesini engeller.
+!83565F9047DBFAA6|{1}Orkların Yüce Samanı Kolovrat Kuzey ile bulus ve en üst seviyeye erisim için rızasını al.{2}
 !835CEF43936DD518|On Üçüncü Adım
 !835DDBCF96C72F1B|Ses Tasarım Ekibi
 !835E304B1BE3CA73|Astral Acemi Er'in Koruyucu Zırhı
 !8361359F80647A1F|Gemiyi temel uçuş yüksekliğine döndürür.
 !836DA0F8F4FBE8FE|Nesne
+!839D1EDEDE4BEE87|{1}{2}Bize Iblisler dısında bir de Ittifak saldırsaydı... Oh!..{3}{4}
 !839D63C0DFB0B5B7|Ganimet
+!839E0547FD61705D|{1}{2}Gemi yıkıntılarını ya da kafataslarını incelemek elbette ilginçtir, ancak karsımızdakiler kötü ruhlar. Ilk önce onlarla ilgilenmek gerekir.{3}{4}
 !83A9754219A9666C|Günah Tekmeligi
 !83AB11BAB6B2C02C|Av Kafatası
 !83B355175A9D187B|Çığ
+!83BC6BC17F9B7163|{1}Birçok ölü Iblis'in hesabını kestim... Ama bu... Avcı Iblis... O öldürülen türdeslerinin intikamını aldı!{2}
 !83BE9F22CE3DF084|Meyveler istah açıcı ama zehirli gibi görünüyor.
 !83BF7F6F0A4D6EA8|{1}Açık artırmadan aldınız: {2}.{3}
 !83DBAE59A59786A8|Tipi
@@ -2186,6 +2492,8 @@
 !84381936DB3D402B|Yaklasan Dolu Fırtınası
 !843974E601D1B792|Çift Ellik Baltalar
 !84525147A554E547|Ön kalkan hasar gördü.
+!84538B6C80A16C78|{1}{2}Bogucu düstü! Ilk düello sona erdi! Atalar Samanların düellocularını kutsuyor!{3}{4}
+!845EB939A1D6A4C1|{1}Kırık Sihirli Taşları onarmak herkesin harcı değil. Bunu ben yapabilirim... bir de birkaç Dirilen.{2}
 !849199DB53DE664F|Kitaplar
 !84C1F5538F3EE2D9|Binekler
 !84C2EBEB01911AA5|Seviyeniz yeterli değil
@@ -2215,12 +2523,14 @@
 !863790304AE6331B|Haberci
 !863D4A8C84F3F52C|Destek
 !865F8E7DA9677EBE|Sarf malzemesi satın al
+!8660FD90B4953EC4|{1}Dört Yazes Kesimi Sınır Taşı bul, üzerlerine dokun ve görevin tamamlandığını etnograf Germain de Blizar'a bildir.{2}
 !867289C4EF648091|Kızgın Kül Edici
 !86748ACB64BF1827|İpucu modu
 !86BDBC67202867A9|Gemi imha oldu. Tahliyeye hazırlanın.
 !86E1FC636FA95A63|Astral Kabalacı'nın Postalları
 !86EE716906CF10B8|{1}İblis Saplaması{2}
 !87191318F696916A|Mahir Üstat Seti
+!87224747DF2C4EC7|Sıcak
 !8734FD6CBABF0D69|Kurban serbest bırakılmalı!
 !873F7C1A506E2689|Onuncu Adım
 !87482DFB5043C9E6|Garanti Ölümsüzlük Pelerini
@@ -2236,6 +2546,7 @@
 !87E5FDD525387A11|Statik Alan
 !87F1EB3413E2E321|Sincap Kanı
 !8811AD8E73F3FB6D|Düğme
+!8819680004DAEF14|{1}13. Laboratuvar'a git ve Nezeb'in Komitesi'nin ajanı Velud Esmadilin ile buluş.{2}
 !88260B1EC4C09306|Çürüyen Zombi
 !8828BE2091CE7CF6|Yesil Çay
 !8844E931DBDD5B9E|İblisler
@@ -2258,16 +2569,20 @@
 !88E7B7C6308BB5CC|Nesneyi en yüksek seviyeye yükseltme şansı
 !88EFEE0C79F020EF|Giden
 !88FD64E9DFD66449|Vadim Şnıgin
+!891562C54B98E724|{1}Senin hakkında yanılmış olduğuma sevindim. Yardımın aileme umut veriyor. Hayatta kalma ve yeni bir yaşam umudu.{2}
 !8923A4C112F91BE1|{1}Bizi hiç kimse sevmiyor... Hiç kimse bize bakmıyor...{2}
 !89306C8DD1A82148|Korkunç Hortum
 !8938626DED11E247|Astral Dahi'nin Postalları
+!894CE71077CA9729|{1}{2}İşte İttifak tarihinin bir bölümü daha yazıldı. Hem de senin yardımınla. Ne yazık ki mürekkebi çok kanlı...{3}{4}Hayır, seni suçlamıyorum.{5}{6}Yapılan doğruydu. Bu sadece bir ihtiyarın söylenmesi...{7}{8}Lütfen bu ödülü kabul et. Onu hak ettin.{9}{10}
 !897019AAC17CAE12|Sınıf kaynakları
+!8980ED42FF20A329|{1}{2}Çok mersi!{3}{4}Küs gezmek ne kadar kötü! Bundan dolayı karnımız bile agrıdı. Ama simdi, intikamımız alındıgı için daha iyiyiz! Iste senin ödülün!{5}{6}
 !899D2F0EDD0D3ED9|Buzlu Müren
 !89BB9A9218431292|Ayaz Zırh Yelegi
 !89BDBF3D4F6B5D5A|Refakatçi Muhafız
 !89D0CD1D2FAFE7F5|Ulu Asker
 !89D258DB77B735C8|Hisar Gizli Oda Geçidi
 !89DEEA16B2280409|Siddetli Dikenli Kıragı
+!89F98C3BA5B90FA9|{1}Siyah Taş Parçası'nı 13. Laboratuvar'daki akademisyen Yaskul Kivedas'a götür.{2}
 !8A0BFADB99A74159|Yetenekler
 !8A0F6EF7FB61B693|Güzelin Hayaleti
 !8A0FFC9EA2D374A4|Küpe
@@ -2277,6 +2592,7 @@
 !8A779197274B5CA1|Yenilenme Atlas Ayakkabıları
 !8A81D4B30D079294|Hedefi yere serer
 !8A84AEF74BACB3DB|Mühendis'in Hançeri
+!8A85301E9A333ABA|{1}{2}Geriye önemli bir soru kaldı: Bu büyülü kurbağayı nerede arayacağız?{3}{4}
 !8A92A0CE5D4DAEC2|"Meltem"
 !8A9513375F5821C9|Yedek
 !8A9CBE428B8C7C8D|Silah Görünümü "Donmuş Zaman"
@@ -2293,6 +2609,7 @@
 !8B6572ABB4BD6DDF|Cehennem Gücü
 !8B67BC4BAD9C4FD8|Bu araçla bu nesnenin laneti kaldırılamaz
 !8B69AC9AD42BE467|Korku Flambergi
+!8B6B343818ED2475|"Sivri Kulaklar" Dergisi
 !8B81E57FBCF5D19D|Güç Emme: Işık
 !8B934FA4C5993892|Ölümcüllük
 !8B93D5F7448D50CE|Zarar verir.
@@ -2320,6 +2637,7 @@
 !8CEC970606EDA231|Büyük Şifa
 !8D02B724601593A5|Karakter başarıyla silindi
 !8D2D5DA4079EF478|Bu gemi çağrılamaz
+!8D4FE67F793A8B7D|Hayalet Biçimi
 !8D57956D6D875AEA|Doku Ayarları
 !8D690BB9FA883E58|Üçüncü Adım
 !8D6FAD1BA774216E|Mezarcı Karga
@@ -2328,9 +2646,11 @@
 !8D983376B218C7F5|{1}Işınlanıyor...{2}
 !8D9EF454412518EE|Yılan Derisi Yıpranmış Eldivenler
 !8DAEE6316E75D5C7|Çifte Hırs Baltası
+!8DC6F7587F658EB3|Merhaba sevgili dostlarım! Fabrikamızda iş ve eğlence için mükemmel makineler var. Hem güvenilir hem güçlüler, her işe uygunlar! Bana uğrayın ve kendinize en uygun yardımcıyı seçin!
 !8DD20A1057412DD7|Teğmenin
 !8DE3A9A2C079B612|Savaştasınız
 !8E253BB7269CE059|Hayvanlar Üzerinde Deney
+!8E2B35D120D7E95D|Eğitim Işıktır: Son Ders
 !8E3B27B7BDAF764F|Mahir Komiser Seti
 !8E601C2CEA32CDE2|Her zaman yardıma hazırım.
 !8E762EADB7BD7DF7|Astral İntikam Küpesi
@@ -2341,15 +2661,19 @@
 !8EC99C7771BD9204|Vahşilik Kancası
 !8ED13F03176D0FDD|Gemiyi sağa döndürür.
 !8ED17006BD47B669|Baş Keşiş'e Has
+!8ED2A7D057730F39|Yıldız Izi'ne dönmek için Kapılardan geç.
 !8ED54A6A2F8FC629|{1}İsabet şansı azalır.{2}
 !8ED59535470D878D|Korkulugu kuruyoruz
+!8EDDF1D99AC8DB13|{1}Görünüşe göre Aydanus bu işe özel bir önem veriyor... Kültistlere gösterdiği ilgi anlaşılır bir şey.{2}
 !8EDF2BE2AED3ABDB|Dev Orman Engereği
 !8F1C48860F55F613|Hayaletlik
 !8F3170E0C6EDEB58|Sivri Tepa Bıçağı
 !8F40F745EB586765|Çifte Baltalar
+!8F5E44C900E39ED8|Merhaba emekçiler! Yüksek kaliteli is kıyafetine ihtiyacınız varsa dogru adrestesiniz! Kostümlerimiz hem dayanıklı hem kullanıslıdır. Rahatlıkla çalısabilmenizi ve tarzınızdan ödün vermemenizi saglarlar. Gardırobunuzu tazeleme fırsatını tepmeyin! Hemen satın alın ve isbası yapın!
 !8F746CF70CCAEED2|Kaos Is Eldivenleri
 !8F775E02B835A82C|Nesne başarıyla söküldü
 !8F9F6FA1537F7D57|Tutsak Bodurlar
+!8FA312FD533BB45C|Sahra Hastanesi
 !8FAF8DDBD40D57C6|Çağrılmış
 !8FBAA7CE572C59AD|Nesne başarıyla kuşanıldı
 !8FBAC1A783E1C186|Iki Ellik Ayaz Baltası
@@ -2361,6 +2685,7 @@
 !902E53187B165290|Rakibi geriye fırlatır.
 !9046A71BD0D40B34|İyi Kalite Kolluklar
 !904DE4F2C248C793|Merhametsiz Briyaç
+!906E205E9C49C8B4|{1}{2}İmparatorluk bizi oyuna getirmek istiyor! Casuslarımız, kamplarının yakınında şamanların bir ayin yaptığını bildiriyor. Gemimizi daha kıyıya varmadan yok edecek bir kasırga çağırmaya çalışıyorlar!{3}{4}Bu zalimler kara işlerine başladı bile. Onarılmaz bir şey olmadan onları durdurmalıyız!{5}{6}
 !907D65D27BCE43C5|Fiziksel zararı emer.
 !90837460A2A41908|Küpe
 !908AFF9348051F10|Ayı Yuvası Çalılığı
@@ -2370,11 +2695,13 @@
 !90AB5217B871FB6C|Mayıs Kostümü
 !90B721A97252E83F|Topu karakterin baktığı yöne atar.
 !90DB82A11F5A4416|Halk Ozanı
+!90E23A2AA520929C|{1}{2}Öncü Drakonid'in karsısına çık ve onunla baglantı kur. Görüsmenin sonuçlarını Timsah Adası'nda bulunan casus Umarus de Vuvar'a anlat.{3}{4}
 !90E34D5C1E1AC667|Fırtına Aurası
 !90E6058C5B32EF39|Astral Avcı'nın Kollukları
 !90FAFF76A2D5B464|Yarasa
 !9101DB86A6D2588A|Zarif Şal
 !9112DEF7BC9AE799|Atılgan Kabadayı Lob 
+!91149771A1A4FA76|{1}{2}Bütün lanetli paralar tamam! Artık Agrus canlanabilmek! Agrus'un gücü bu paralarda. Paralar düşmanda kalmak, Agrus ölmek, ada yok olmak!{3}{4}Sen Agrus'u kurtarmak, o da sana bir iyilik yapmak. Şimdi ben paraları ve Uslayan'ın tılsımını almak, Agrus'u iyileştirmek. Sonra sen onunla konuşabilmek.{5}{6}
 !911AEB8987D8D5DE|Mahir Düşünür Seti
 !912DE5147279F5E8|Ekilmiş Mürver
 !915F1DA7C67C669E|Mahir Başkeser Seti
@@ -2385,6 +2712,7 @@
 !91F954175F8E6A7F|Güneşli Tarlalar
 !91FB1CADB72D1647|Hedefin boyutu değiştirilemez
 !92010E98C7A3C5F0|Paralı Asker Kumandanı
+!920B1C3001D13FDF|{1}{2}Ölümü unutma. Halkım bu mevzuu çok iyi anlar, süphen kalmasın!{3}{4}
 !920E0D51553D3325|Zalim Çifte Kılıçları
 !92172FCCDF17559D|Uzaktaki Dolu Fırtınası
 !92197B85A168A054|Kurt Adası'nın Şeytani Ruhu
@@ -2409,32 +2737,41 @@
 !930BAC95F16323E0|Silah Görünümü "Huzursuz Hayaller"
 !933DCE87967848A3|Kanlı Kement
 !935838453EB85EE3|Fırtına Cephesi
+!935EE2AADFB44CCF|Kullam Pusar'a amalgam takası hakkında sorular sor.
 !93699421B5C79E71|Su Deposu
 !936CBE6DBD6D11C6|Paketlenmis Isyancının Tören Zırhı
 !937AD683CC6391D9|Tütsünüz var
 !938224829145626A|Geçit açar; çıkan canavarı öldürünce kalkan kalkar
+!93A5776B6C1916F1|{1}{2}Bogucu düstü! Ilk düello sona erdi! Atalar Samanların düellocularını kutsuyor!{3}{4}
 !93D29DA634634695|Öksürükçüler Ailesi
 !93D5C4FAE13EAADC|Sola Dön
 !93E510D350692E0C|Delip Geçme
 !93F74CD769B76169|Yabanilik Ayakkabıları
 !93FE85921C87AE0A|Sürat Çifte Bıçagı
 !9403EFFB7C077F67|İyi Kalite Göğüslük
+!941BAC81DE1D4F2C|{1}Kara Kıyı'daki Iblislerin lideri Hürat-Ukran'ı ve Astral Çukur'daki Kültistlerin lideri Ada Gorabina'yı öldür. Görevin tamamlandıgını Rugadan Boykova'ya bildir.{2}
+!94476EE55A627FBC|Geçen sefer yeteneklerime fazla güvenmisim. Gözünü dört aç ve bu sefer bana yaklasan herkesi, her seyi temizle!
+!945A01809E1AB014|Geçmiş'in Yaratıkları: Zırhlılar
 !945B847F66676F24|Hacı
 !94679A3D24A294C3|Büyük Güç
 !94691B5A841D32BB|İyi Kalite Pantolon
 !94725FD861AC77F5|Manayı yeniler.
 !947618F9B6DB4782|Silah Görünümü "Ejder Kanı"
+!947773B9A1251ED1|İkinci işaret feneri kuruldu
 !94800F56A21DCB58|Nisan
 !948D5322DA976CAE|Dayanıklı zırh satın al
 !9494D54E4390238E|Karanlık Alev
 !9494EDA7B668CD87|Mahir Bilgin Seti
 !9495433B3D6A8734|Lahiti kaldırıyoruz
+!94B00A039A8B7517|{1}Bu görev her gün yapabileceğin birkaç görevden biridir. Çünkü bu bir savaş. Ve söz konusu olan, Zem halkından Dirilenler.{2}
 !94BC7303AE143613|Silah Görünümü "Kanlı Şövalye"
 !94DBB2D166E7A2E0|İlk kıvılcım
 !94E274DDAA0125BC|Açıyoruz
 !94F0C69B6FE442E5|Astral Büyücü'nün Eldivenleri
 !94FFEF7F1604BDFB|Hazinedar
+!951E5D2DD683A13A|{1}Demek Kanyalı isyancıların peşinde olduğu şey bu tuhaf taşlarmış. Sırlarını çözmeliyiz! Amcam onlar yüzünden öldü!{2}
 !9522C7E2A06D8669|Silah Görünümü: Alacakaranlık Kasveti
+!9532D2DC10D599B7|{1}{2}Sana minnetim sonsuz. Biliyor musun, bu tohumlarda gizemli bir güç hissediyorum. Onları iyice incelemem gerekecek.{3}{4}
 !9538206D1DCA87EF|Mahir Kurnaz Seti
 !955FD4DFDCE9F09E|Kızdırmayı kaldırır
 !956084C2EB6D0869|Kırmızıların Asteğmeni
@@ -2450,17 +2787,23 @@
 !95AE5A804DF808EF|Sıra dışı ünlü
 !95B109A925B56AB7|Sıcaklık Mızragı
 !95DF144C9E3BEB98|{1}Bu ne? Hadi göster? Deniz tuzu mu?{2}
+!95F926CFAABBAB28|{1}Ne var? Yaver Matez'den bir haber var mı?{2}
 !95FA7A765FC8EDAD|Sifacı'nın Taslasmıs Özü
 !960873BC07BCA88B|Binbaşının
 !9622A3E433E1658A|Tüm müzayedeler
 !964DB3127D8E8D36|Süreli zarar verir.
+!968CFF4A41BCCB15|{1}Yazılmıs olan kaderlerini degistirmeye çalısan seçilmislere, üzülerek bakıyorum. Kaçınılmaz ceza!{2}
 !968EC48FED2C64F0|Gizemli Geçit
 !9696471429B1F04E|Patlatıcı
 !969A4819B9B81112|Kuş
 !969CFBF157EACE82|Gizli Yetenekler Cildi uzatması
+!96CA7EC7F5461492|{1}Aha, işte dişler! Ejderhalar yalnızca kas ve öfkeden ibaret değildir, bir sürü işe yarar parçaları da vardır. Ustalar bu dişlerden ölümcül büyü gücüne sahip harika silahlar yapar. Ne o, suratın asıldı? Al, bu da sana kendi stoğumdan. Seç!{2}
 !96D52E9243811D9D|İyi Kalite Omuzluklar
 !96E7B81F6CC6AB74|Mahir Dövüşçü Seti
+!96E8B24D4466BD39|{1}Burada olmayı hak ettiğini artık kanıtladın. Kutsal Topraklar'a hoş geldin!{2}
 !970962CB1733CE73|Kalpak
+!970B5D8FD44BFF0F|Tepegözle bir dakika ağılda kal
+!9711AFE16AD46743|{1}{2}Bu vahsilerin bana yaptıkları asagılamaları hatırlamak bile istemiyorum! Çabuk beni Tarihçilerin üssüne götür ve meslektaslarıma tüm gerçegi anlatayım. Ama korkarım Imparatorluk'un serefsizleri öyle kolay pesimizi bırakmayacak. Kavgaya hazırlan!{3}{4}
 !9717B2F4C3654AA3|Avcı
 !971964D4EDE91C64|Uzaktaki Hortum
 !9728788D31F8BB0E|Hedefi geriye fırlatır.
@@ -2471,6 +2814,7 @@
 !9766F584FCB3B9FE|İyi Kalite Mızrak
 !97680174B09A42B5|Gaddarlık Keseri
 !976BD5705E12A8A4|Hedef şu olmamalı:
+!976C4165FB89711E|Sihirli Taşların nasıl çalıştığını sor.
 !97750ADAF0EC1056|Acemi Yandaş Seti
 !978039AEB084CF8D|Gaddarlık Parmaksız Eldivenleri
 !97823ADD53EED7EC|Karakter bulunamadı
@@ -2478,6 +2822,7 @@
 !978BF8DAA7F8D83D|Bu nesne artık mevcut değil.
 !97907125F4E7B568|Şans Nalı
 !97A472388F065BCE|Astral Arif Dizlikleri
+!97AD3D4163E20073|{1}{2}Hmm... Zem Lahiti. Ilginç, onun burada ne isi var...{3}{4}
 !97C3261F4CB37950|Vahşi Çakıl
 !97CAB8D645252CB7|Bölme doğru
 !97CE5F3EA6A2FB73|Makineli tüfek yok edildi.
@@ -2485,17 +2830,23 @@
 !97DB5AC5C6030365|Oyun devam ediyor
 !97E5BDAD3016363A|Silah Görünümü "Ay Şövalyesi"
 !97EC4BBCFEF7FC42|Tek Ellik Mızraklar
+!97EDC5C4B28E5884|Ne için oldugunu anlamak zor. Su Cunlara dair her sey hep karısıktır!
+!97EE0D4F9B6B90B1|Kırmızı Bayrak dikildi
 !981F1FA22C0CBD7F|Valir Toprakları
 !982FD5B23231F97B|Bozkırlı Kalkanı
 !98424B1CD7FDCC46|"Aksiyon"
 !9844F6B5630459FD|Bu nesne zaten gardırobunuzda
+!98467ACD93A40631|{1}{2}Üstelik Aydanus'tan da emir geldi! Sonuç istiyor! İmparatorluk'un üstünlüğü ele geçirmesinden korkuyor. Kara Kıyı'da bir köprübaşı kurmayı denedik.{3}{4}Geçişi sağladık, ama düşman bizi o kıyıdan söküp atmaya çalışıyor. İşte yeteneklerine uygun yer orası! Karşı kıyıdaki tabyalara git, iblisleri ve Kültistleri yok et.{5}{6}
+!985C0C5FE216BF1A|Keskin Balta
 !986AB898C0D39DEA|Flas Zırh Yelegi
 !986F382E18720B0E|Zehirleme Tozlukları
 !987BA29C3E149A3C|Koba Platosu Savunucusu
 !9882C4479FCC6517|Çifte Ölü Topuzları
 !9888AEA13AF36EE7|Keskin Kanatlı Karga
 !9895F449FB3A42E2|{1}Öfkeli Darbe etkisine karşı bağışık.{2}
+!98A8B5A03872DA35|{1}Basaracagını biliyordum. Simdi yeniden Ileri Karakol'la iletisim halindeyiz ve gerekli olan her seyi ısınlayıcı yardımıyla alabiliyoruz. Tesekkür ederim!{2}
 !98DF7B471AEEB956|Imparatorluk Gazisi'nin Kasketi
+!98FD4F76990A4B7B|{1}Bu oyun gerçek bir Imparatorluk sakini için en iyi mesguliyet! Zafer ihtirası, iste adı Savas olan bu tüketici darbe için gerekli yakıt!{2}
 !98FEE30F76285F35|Silah Görünümü: Gerçek Dindarlık
 !99003F0A971E8EC5|Hasta Casus hayattayken, Fibroit yenilmez olur.
 !9909C92A5E2241D3|Mor
@@ -2523,6 +2874,7 @@
 !9A2683B1C5625A6B|Gök Gürültüsü Kuşu Enkazları
 !9A366B1627C7F9F4|Başka bir Yıkım Amblemi iste
 !9A574CE7D4057029|Kaos Yüzügü
+!9A6B8B2151ADFA94|{1}{2}Gelelim Gurlohsor'a... Izbor geçenlerde ondan söz etmişti. Asee-Teph'te öldürülmüş, hem de sonsuza dek. Kafasını kesmişler ve Izbor o kafayı kendi gözüyle görmüş.{3}{4}Meğer o kafa Gurlohsor'un değilmiş! Kısacası çok karışık bir hikâye. En iyisi Izbor'a git ve onunla Gurlohsor hakkında konuş.{5}{6}
 !9A72F7EFF0870C20|Garanti Ölümsüzlük Küpesi
 !9A7C2AB596F3B58E|"Muhafız"
 !9A88C4F36D442B20|Kapı
@@ -2534,6 +2886,7 @@
 !9AC086494552DA77|Günahkâr Yaratık
 !9AC9B62977735DA8|Flas Degnegi
 !9AD7EB9AAE52D02F|Yarma
+!9AE7A62DC022CE82|{1}Hayatta kalan İmparatorluk kahramanı... Adını duymuştum. Bana ne anlatmak istiyorsun?{2}
 !9AEB6A80BB62E5B3|Yenilenme Sertlestirilmis Eldivenleri
 !9AEE7DD53E483332|{1}Zarar verir.{2}
 !9B2C2AC10BD28820|Başıboş Köpek
@@ -2541,21 +2894,28 @@
 !9B3D3412A2679113|Banka kasasını büyütmeyi sor
 !9B7550C21CA4F62C|Mezarın Çağrısı
 !9B811E339771CC63|Çağrılmış Boğucu İskelet
+!9B9251961126F4C4|{1}{2}Hepimiz geri dönmeyecegiz, bunu herkes anlıyor. Ölenlerin yerine gemilerde meteorit demiri kutuları gidecek.{3}{4}
+!9B9C68A23F6EA3DD|{1}{2}Ne istemistin? Ha?! Konus! Bes yasındayken merdivenden düstük ve o zamandan beri duymakta güçlük çekiyoruz.{3}{4}
 !9BA3D0885710898E|Üye
 !9BAFB65D1D7A4799|Yenilenme Saten Eldivenleri
 !9BB3A26B0373455D|Kaos Flambergi
+!9BB6043D4CB27BA6|{1}{2}Yardımın için teşekkürler! Bu sümüklü böcekler canıma tak etmişti, onlar yüzünden bütün iş durdu. Biraz daha gecikseydin bütün pislik askerlere geri akacaktı. O zaman da askeri mahkemeden kurtulamazdım!{3}{4}
+!9BBAD30ED1E301A1|{1}{2}Soğuk Ada'da Papanların keşif ekibini bul ve onlara Isıtıcı İksir Kutusu'nu teslim et.{3}{4}
 !9BC9DFDFFEC5949E|Vizör
 !9BDA92E99B970A06|Astral Muhafızı'nın Zırhlı İş Eldivenleri
 !9C102D688725B751|Zem Araştırma Projektörü
 !9C1341DE9EDB4A02|Sıcak temas sağlandı!
+!9C17A2F135A17A47|İblislere ölüm!
 !9C194A6FBF352709|Küçük Çürüme: Ateş Patlaması
 !9C26EF019B843E97|Kolluk
 !9C2BF8AC9E7A57F6|Siddetli Dolu Fırtınası
 !9C31940E89D274DC|zehirden gelen zarar
 !9C3477484C8149AD|Sola dön
+!9C4CE43CCC3A1440|{1}{2}Harika! Bu kalplerin a-a-ağırlığını yeniden ellerimde hissetmek ne güzel.{3}{4}
 !9C5966B4EC81CF89|Olağanüstü başarılı
 !9C5AC99FE40A8336|Dışlanmış
 !9C5D0A4C4D0BCD01|Mahir Yandaş Seti
+!9C6911873F3202D4|Selifan Boykov'un emrini ver
 !9C6C9AACF70BF00F|Ağır Düşünceler Savaş Değneği
 !9C71AA27ECD823DE|Teknik Yönetici
 !9C762FACE8568BBB|Mahir Dövüşçü Seti
@@ -2572,6 +2932,7 @@
 !9CDBE0C047781010|Astral Acemi Er'in Kollukları
 !9CEF4FFD818A2E54|Balıkçı Agı
 !9CF5EB4DD3319301|Imparatorluk Gazisi'nin Maskesi
+!9CFF2E75710FB911|{1}{2}İkinci düellocu Öfkeliler kabilesinden! Arenaya, öldürülen Sis'in oğlu ve Öfkeliler kabilesinin yeni reisi Pala çıkıyor!{3}{4}Onu intikam ateşi yönlendiriyor, demek ki Atalar onun yanında! Bakalım Şamanların düellocusu Pala'ya nasıl karşı koyacak. Dövüş başlasın!{5}{6}
 !9D282463635C8582|Baltalar
 !9D3058CFFA29E08E|Teknik Destek
 !9D408829C443074E|Astral Kabalacı'nın Maskesi
@@ -2593,10 +2954,12 @@
 !9DDDE122CC18D5A4|Astral Dahi'nin Kollukları
 !9DE1715AA4F3CB1B|Bu değerli taş kakılsın mı?
 !9DF143892B15A652|Tüm kullanım hakları bitince yok olur.
+!9DF4D02625AA0EA9|Ne oldu?
 !9E05E1FF9063954E|İmparatorluk binbaşısı
 !9E063FA6088F74C4|"Çamur Yaran"ın Kaptanları
 !9E0EAA47EBCA8000|İzci
 !9E12942BB8951B7F|Dikenli Tükürük
+!9E22F42CD83BE119|{1}Kendileriyle nesne getiren gönüllü sayısının az olduguna inanmak isterdim!{2}
 !9E2EA83590D948D6|Sinsi Vuruş
 !9E351FC3F9392B68|Sallama
 !9E400D5944A2ED27|Asilik Giysisi
@@ -2607,20 +2970,24 @@
 !9E80E792436EDA0A|Yaban Arısı
 !9E86EF78E1DE31A4|Sıkıntı
 !9E9EC812BFFE2CB7|"Devriye"
+!9EA411559C37F852|{1}Kıyafetini degistirmeyi unutma; bu sekilde saldırıp buraya Imparatorluk'u karıstırırsan, o zaman ben seni tanımam, sen de beni tanımazsın. Bu çok önemli.{2}
 !9EAC3E58A8322D21|Mahir Üstat Seti
 !9ECBEC61CC3C7C46|Yaban Kazı
 !9EDA2596ED8F9B37|Tutsakla dolu Kafes
 !9EDAEDE0E8EC771B|Bilinmezlik Korkusu
 !9EDCCD612BE9FD19|Talihsizlik Eldivenleri
 !9EE4B18D24DF3FC8|Alisey Susatran
+!9EF020816AAB144F|Merhaba macera meraklıları! Sürülebilir bir ünisikletim var elimde. Alelade bir binek degil, baslı basına bir eglence kaynagı! Kolay sürülen ve sık tasarımlı bu tasıt Zadagan’daki tüm yolculuklarınızda güvenilir yoldasınız olacak!
 !9F0DDDB368D68F5E|Hareket edemez.
 !9F0F4651DCE75F77|Mabet
 !9F52657A83FC6525|Makul Şair Seti
 !9F55666FBBBBC552|Insaatçı'nın Postalları
 !9F853C0C247BE53F|İnanılmaz heybetli
 !9F8BF0C0434E790E|Korkunç Taş Mahluk
+!9F8EA45FB2AA2512|{1}{2}Güzel! Bu nesnede büyük bir güç saklı. Işına karşı koymama yardım edecek. Of... İşte, yine güçlendi! Tam zamanında geldin.{3}{4}Görünüşe göre vampirler iblislerle anlaştı ve bu ışının gücünü benim adamda deniyorlar. Adayı yok etmeyi başarırlarsa ellerinde akıl almaz güçte bir silah olacak. Ama bu kadar laf yeter. Nesnemi çalıştırmanın vakti geldi...{5}{6}
 !9FA5EDE56714DC86|Terzi Kalıpları
 !9FBF7B1F63AB4733|Gelişimi etkin bir birlik yok
+!9FC7AE528DD9CFD9|{1}{2}Kuryenin anlattıklarını Beyaz Vaha'daki Şahinlerin komutanı İrvan Espegon'a ilet.{3}{4}
 !9FDA31ED677A1480|{1}Tuhaf tuz küpünü Mihail Kornilin'e göster.{2}
 !9FDB44BEF1F4BC6C|Üstün Görünmezlik
 !9FF4AA0874D84085|Lanetli Mezarlık Zombisi
@@ -2628,6 +2995,7 @@
 !A00DCFA52FB1CC3B|Kral Asası
 !A01494A073A460D3|İrtibatçı
 !A027446D7FB99906|Grifon için granit renk düzeni.
+!A02844D3EE0BF150|{1}{2}Hayal edebiliyor musunuz kardeslerim, Kutsal Topraklar'a hayalet zırhlarımız içerisinde dönecegiz!{3}{4}Ve su Hassas Ailesi artık yüzümüze kapıları kapatamayacak! Su hayalet zırhı istiyoruz, hayır, ona IHTIYACIMIZ VAR!{5}{6}
 !A032B86F30E3B3BA|Olağanüstü ulu
 !A036E209F92CB716|Yorgay Yuken
 !A053BBE02FC6A3F1|Pis Kokulu Salyangoz
@@ -2650,6 +3018,7 @@
 !A1437E7D6391A726|Yükseklik Dümeni
 !A1454CD6BDCADFD8|Geçersiz bölme numarası
 !A14FDB105F193E8F|Sakin Zadagan Kısrağı
+!A15BDF97997D6F3F|{1}Bu madenler basından beri zaten cinlerinmis... Ama maden Meteorit Demiri bakımından çok zengin! Stratejik olarak önemli kaynaktır.{2}
 !A1636A77024562FA|Bilgiç Ubi
 !A16A20942B12ECCD|Casus'un Taslasmıs Özü
 !A16F42A9D99E1783|Bölmeler
@@ -2674,12 +3043,14 @@
 !A2412CEEC8EDDFDE|Dışlanmış
 !A24EF60C341ADAEB|Lanetli Şair Seti
 !A264346170E9319A|İyi Kalite Eldivenler
+!A26E6B2B581597BD|{1}Tenebra'nın üç Sınır Tası'nı arayıp bul, onlara dokun ve görevin tamamlandıgını Etnograf Hüral de Arder'e bildir.{2}
 !A26EEA18FE933ED3|Iki Ellik Sıcaklık Baltası
 !A289A57AEF9FE236|Kaçakçı Degnegi
 !A29415DFE0FDCD47|"Nabız"
 !A29ED5D125F1EAD6|Acemi Cezalandırıcı Seti
 !A2A745DD4ACCC9BE|Kullanılıyor
 !A2C5751CD79283D3|Megasavaş hayvanları
+!A2D64A5FF3050C72|{1}{2}Ulu Büyücülerin ölümsüzlük sırrı hakkında olan gerçegi artık biliyorsun. Simdi ise koyulalım!{3}{4}
 !A2D68E5663009168|İyi Kalite Kılıç ve Bıçak
 !A2E48DCF7B1AB2FD|Su Geçirmez Balık Derisi Bot
 !A2EB9AF8406BA281|Gerekli araca sahip değilsiniz
@@ -2690,14 +3061,17 @@
 !A308341A741E04BB|Kült Gürzü
 !A32694AB39534751|İttifak Deniz Piyadeleri
 !A3331869E3F68FF4|Mantikor Vadisi
+!A33B01A545B5CE60|Asker Mektupları
 !A33BFA5A2FEAEDC9|Bir kılığa bürün
 !A361B53E093BF452|{1}Uç yavrum! Çabuk dön!{2}
 !A3756C233B874E62|Enerji Çözeltisi
 !A381F2BD1EB3A593|Size oyun kısıtlamaları uygulanmış
 !A399023F6F5F108F|Olağanüstü güçlü
 !A399BEA72A0463DB|Kaynaklardan biri eksik
+!A3ACA5A0D6E6D2F0|{1}{2}Düsman saflarında panik dolasacak! Vakit kaybetmeden saldırı emri verecegim! Eh, düsmanların liderlerini Imparatorluk vatandaslarının degil de bizim ortadan kaldırmamız güzel bir sey! Burada görünen o ki, onlarla bizim aramızda gizli bir yarıs basladı. Inan bana onlar Yasker'e yaranmak ve zaferi elimizden almak için ellerinden geleni yapıyordur! Ama onların senin gibi kahramanları yok ve ben son sözü bizim söyleyecegimize eminim!{3}{4}
 !A3C9D9B87E871A9C|Kanlı Sancak
 !A3CDC039C7755383|Hayvanat
+!A3D1CEE9F80940F2|{1}{2}Ne yabani bir yer! Başkente geçit var ama denizciler için bir meyhane hâlâ yok. Bu yüzden sana bir bardak bira bile ısmarlayamıyoruz. Ama yükü kurtardığın için teşekkürümüzü sunalım! Al bunu, işine yarar!{3}{4}
 !A3EC1C6DB8E6CA00|Vahsilik Zırhı
 !A3F8DFCBFCBAD6C6|Kalkan alınıyor
 !A3FCD4071AC22CBE|Tarihçi Kutusu
@@ -2706,34 +3080,42 @@
 !A41B1EEAE116D328|Cadı Yandaşı
 !A41C6E666FC055ED|Mantar Koyağı
 !A42739AD26C76B0C|Ayakkabı
+!A429F3CB0A681DB8|{1}{2}Dikilitas köyümüzün kuzeyine dikilmisti. O tarafa asagılık vampirlerin gelip yerleseceklerini bilseydim baska bir yer seçerdim tabii!{3}{4}Onların arasından geçmek zorunda kalacaksın. Sadık dostları olan yarasaları da yabana atma. Ikisine de dikkat et. Casuslarımızdan biri, dikilitasa dev bir yarasanın muhafızlık yaptıgı bilgisini getirdi. Onu öldürüp nesneyi aldıktan sonra hemen Nayan'a gitmen lazım. Bütün umutlarımız ona baglı... Ve tabii ki sana!{5}{6}
 !A43412E96D7CAEE2|Komiser'in Deri Postalları
 !A43F5038AF4FA26C|Gaddarlık Baslıgı
+!A44BE76BED500219|Gölden veya kuyudan su çekebilirsiniz.
 !A454C764E43A546C|Yarma
 !A4603BB8E59C510B|Zeki Kahin Seti
 !A46AD8CBC3DC1E75|Lanetli Asker Seti
 !A474DF201F1EF647|Kıyı Muhafızı'nın Zırh Eldivenleri
 !A488AA4897FFBF99|Çiçek Açan Nar
+!A4903F79E23633BE|Kutlarım! Gemin uçusa hazır.
 !A49E9B575CE78595|Düşman gemisinde değilsiniz
 !A4C55B27C59146E2|Kötü davranır
+!A4CA663EA36332D6|{1}{2}Yetilerin aklına bir türlü ulaşamamış olmamız üzücü. Belki de kafalarının içinde gerçekten hiçbir şey yoktur.{3}{4}
 !A4CF9CB2EAFD9C91|Komite Memuru
 !A4FC183182AD4502|Mitik
 !A50337E07298496B|Kül Cübbesi
 !A513893B49BC3E36|Kraliyet Savunma Amblemi
+!A524395DAEAC2062|Ne?
 !A5388F78261FFE99|Işığın Efendisi
 !A5440B6F2F55A8E5|Zadaganlı Paraşütçü
 !A548EFC6299CF2DA|Kıyı Muhafızı'nın Zırh Dizlikleri
 !A5562880EC02FFBA|Yılan Derisi Yıpranmış Eldivenler
+!A5614DC3EEEF007A|{1}{2}Baska ne var? Aaa Paralı Askerlerin istegi... Ruh Gücü Ayini gibi bir ayin yok! Sihir bazen bu safların kafalarına bir seyler sokmaya yardım eder! Tefler çalınarak, anlamsız sözler zırvalanır... Bu Ork Paralı Askerini maskaraya çevirebilirdim ama istemiyorum! Onunla ugrasacak keyfim yok...{3}{4}Bu tüm Orkların basına gelen, onun kederle birlesen üzücü sorun. Bırak en iyisi kendine koca bulsun da rahatlasın!{5}{6}
 !A5682EA1585A990F|Soğutma gücü: 
 !A569AC48361A5F4B|Taş Fırlatma
 !A56CB3CC088E4732|Dev Taş Mahluk
 !A570FC9570CF01D9|Buzu Çözülmüş Bodur
 !A573824036BBAAB2|Astral savaş başlıyor.
+!A5991EB6219C8827|{1}Dört Yazes Kesimi Sınır Tası bul, üzerlerine dokun ve görevin tamamlandıgını etnograf Sarhan Hen'e bildir.{2}
 !A5A19DFDA1701634|Vampir Kalkanı
 !A5A26D9BF8301FDB|Gaddarlık Tokmagı
 !A5A5FFFF1F7806CB|Makul Ozan Seti
 !A5E3ADD13977794D|Banşi
 !A5EF4E10B93EAA60|Sizi kalıcı olarak görünmez yapar.
 !A5FBA941BCDC5619|Silah Görünümü "Olay Ufku"
+!A60567CA6019A69D|{1}Kara Ejderhaların reisi Kuzurgar'ın öldürülmesine katıl, disini al ve Kara Kıyı'daki Rugadan Boykova'ya getir.{2}
 !A612D8DF1C5F7B59|Kurnaz Vuruşlar
 !A61338A6033A1AD5|Zayıf Casus İblis
 !A621AE0D799ED481|Baş Keşiş'in Başlığı
@@ -2742,6 +3124,7 @@
 !A64A8A3EC7284C3A|İblis Avcısı
 !A6588FEBCD6FEC18|İnanılmaz güçlü
 !A679F6AD1AE9227D|Mukabele
+!A682229837476DB6|{1}Su ejderhalar korkunç yaratıklar. Korkunç ve tehlikeli.{2}
 !A685C3B5F6D2DBF1|Veba Deri Montu
 !A6870DBCBFFC6692|Sabotaj Atışı
 !A6903793F9F969C7|Büyülü Mahluk
@@ -2751,6 +3134,7 @@
 !A6AD7B8E310CA47A|Acımasız kuzeyin yırtıcısı, görünmez ve duyulmaz!
 !A6B06547CAA7BAE2|Silah Ustası Şemaları
 !A6C2DBD48B72AED8|Tek Ellik Silah
+!A6D05F9134E7ED7E|{1}{2}Ne?! Vampirler Tenebra'nın dışında da mı ortaya çıktı? Bu iş hiç şaka değil! Işınlanma ağımızda koca bir delik var demek!{3}{4}Oradan her an iblisler, vampirler ve başka yaratıklar girebilir. Bu tarafta ise bir tek ben varım! Hemen Aydanus'a koş ve Avilon'da olan biten her şeyi anlat. Novograd'da iblisler... İnsan aklını kaçırır!{5}{6}
 !A6D343E42B0EE90C|Astral Intikam Gerdanlıgı
 !A6E1B40FD092D74B|Ganimetçi yeniden giriş etkileri
 !A6E87A9C39A36BC2|Komutan
@@ -2760,6 +3144,7 @@
 !A70101C160D3CFA8|Şu anda hedefe gidemezsin
 !A70A43ECE61DFA7F|Pogrom yaklaşıyor. Savaşa hazırlanın!
 !A70E0E3FE9501AF8|Yenilenme Sepili Kayısı
+!A7104587C07FB7E4|{1}{2}Son yaklaştı! Artık seni Gurlohsor'un Kulesi'nin dibine gönderebilirim. Orada seni Gurlohsor'un korkunç bekçisi Kanlı Göz bekliyor. Bizi asıl hedefimizden ayıran son engel o.{3}{4}Onu yendikten sonra yedinci İblis Geçidi'ni kır, ben de sana son görevini vereyim.{5}{6}
 !A716A6B711279D97|Zeki Asker Seti
 !A71F288E050DDDF4|Gurur
 !A72B87637093AC34|Uyumun Efendisi
@@ -2784,6 +3169,7 @@
 !A80AF78C34BC08B3|Dur. Yelkende rüzgâr yoksa hareket de yok.
 !A81BAB1F7BD22175|Son derece makul
 !A83D9548485E6BE0|Giyilemeyen
+!A842B1C2360D34D4|Ne bilmek istiyorsun?
 !A8586EC954CE82B5|Astral Din Adamı'nın Omuzlukları
 !A878FE7F55AAD0D0|Makinelerin Savaşı
 !A87E1E4366723E19|Iblis Etkinligi Tespit Cihazı
@@ -2795,8 +3181,10 @@
 !A8C57D710A1E6746|İzci
 !A8C99B9EE9477D8D|İnanılmaz başarılı
 !A8DC8DECD5936094|İyi Kalite Çifte Topuzlar
+!A8E7B5AD8F3139D0|{1}Imparatorluk Lisansı'nı, kendine Astral Gemi alma imkanı elde etmek için Nezebgrad Limanı'nda bulunan Usta Nurvas Huyam'a götür.{2}
 !A8EB7E61584A8FF8|Issız Arazi
 !A8FA0A60B31CD125|Eylem kesildi: döndünüz
+!A909CE1D0C578D03|{1}{2}Simdilik arastırmamız bir çıkmaza girdi fakat eminiz ki bu geçici bir durum...{3}{4}
 !A912D37C10F39874|Bileşenler
 !A933B9AC94BCB649|Gösterişli Şal
 !A93B3E06275EB817|Nar Bülbülü Nehri
@@ -2808,15 +3196,19 @@
 !A97AAB7B9FA704B0|Siz zaten arandınız!
 !A98B2CC9433AE709|Kumandan
 !A99F64A11D804840|Bu rün nesneye eklensin mi?
+!A9C55943DC8CCA61|{1}{2}Eee? Konus, merakta bırakma!{3}{4}
 !A9D824DA26605564|Hırs Yüzüğü
 !A9EA831990952397|Ork'u dövüşe davet et
 !A9EC75A048CA46BC|Astral Arif Kollukları
 !A9FE41888A1A35B8|Kaçınmalar
 !AA07DF323A866189|Turnuva Ödülleri
 !AA34B325E57D051D|Komiser'in Başlığı
+!AA398D88951376C6|{1}{2}Kanyalı büyücüyü yenerek Yasker'in öldürülmesini önle. Görevin tamamlandıgını Yüce Büyücü Yasker'e bildir.{3}{4}
+!AA41FEC89FDBD1AC|Kayalık: Istirahatimi bozma cüretini kim gösteriyor? Ez!
 !AA420EDA22223C82|Arıcı Süpürgesi
 !AA4531CC12BA2128|Goblin Tamirci
 !AA4586AAFA04A7E3|Korkunç İblis
+!AA486C12748EACD5|{1}Yasamak istiyorsan kapısmayı ögrenmelisin. Bu; doganın kanunudur, Kutsal Topraklar'ın kanunu ve savasın kanunu.{2}
 !AA6CF8E50FD7187D|Önemli olan yere sermek, sonra da biz tekmeleriz!
 !AA6F4A82AC12CAA5|Verilen zararı arttırır
 !AA8058D4B238CA46|Son derece ulu
@@ -2829,6 +3221,7 @@
 !AAC8D9C8E0549A86|Çok Yüksek
 !AAE15101505457D2|Yavru hayvanınız yok
 !AAF1CD7AAF268C81|Zihnini Bilinçaltı etkisinden korur.
+!AB1CA91A1F0AA1F1|{1}Orkların Yüce Samanı Kolovrat Kuzey ile bulus ve en üst seviyeye erisim için rızasını al.{2}
 !AB2861011BAEB4EE|Yıldız Dövüşçüsü'nün Miğferi
 !AB306AF90EB9405E|Arıcı Bastonu
 !AB3C72D9D31FA9F2|Silah Görünümü: Gizli Kanun
@@ -2840,10 +3233,12 @@
 !AB75D26CB3DD3CC6|Baş Ağrısı
 !AB7E24982CF60BAA|Amele Çavuşunun
 !AB9AC252EA721B5C|Astral Muhafızı'nın Koruyucu Zırhı
+!AB9EB76E4967B2CB|{1}{2}Tılsım'ı elde etmek kolay oldu mu? Hmm, bir sürü morluk görüyorum. Sonuçta basın hala omuzlarının üstünde.{3}{4}
 !ABBEC5D0D0ECAF4A|Silah Görünümü: Uğursuz Şafak
 !ABBF3D4412D32FE7|Son Gün Batımı Zırh Altlıgı
 !ABF8C057A27D3D37|Kuru ot kokuyor.
 !ABFFA2F6A5CA8BA3|Sıcaklık Deri Montu
+!AC1500D9C87A3770|{1}Vay! Içgüdülerimiz bizi hayal kırıklıgına ugratmazdı! Ehh eger bu korkunç vampirler olmasaydı! O zaman hazine bizim olurdu!{2}
 !AC1EAF53274E03C8|Dış kaynaklı
 !AC28E7B7C6B78DA8|Karakter silinemedi
 !AC2C9C6BF1C042CA|Görev Nesneleri
@@ -2858,6 +3253,7 @@
 !ACA9FEE2D38AF841|Savunucu'nun Ayin Askı Kayısı
 !ACAA186A5A94391A|İyi Kalite Gömlek
 !ACB59D5DAF8293C4|Astral Kahin'in Postalları
+!ACCFE2DC3D175306|Geminin insasını ya da tamiratını tamamla
 !ACE784D95C3E7178|Ulu Avcı
 !ACE7AF61A41A19B6|Beceriklilik Sandaletleri
 !ACF1EED94828B7F6|Astral Arif Postalları
@@ -2866,15 +3262,18 @@
 !AD423C65A17658A3|Savaş Hırsı
 !AD4715352073C4AE|Ne istiyorsun?
 !AD5B30FD8C5E0A49|İyi Kalite Omuzluklar
+!AD5E1C437A1548BC|{1}{2}Genellikle Tarihçilerin Paralı Askerlerinden yardım alıyorduk... Yedi harika Ork! Ama hepsi de cesurca kusursuz bir ölüme kavustu! Artık senden baska güvenecek kimsemiz yok!{3}{4}Sana yalvarıyorum, Dogu Boynuzu'na gitmelisin! Oradaki Kanatlılara köylerini Vampirlere karsı savunmalarında yardım et. En az on tanesini öldür. Onları durdurmak zorundayız!{5}{6}
 !AD78D9F409398C80|{1}Bu nesnenin satış penceresini açar{2}
 !AD97BC6876545EF8|Silah Görünümü "Kader Dokuyucu"
 !AD992448394E5EA3|Bu bineğe zaten sahipsiniz
 !AD9A28C91F3C0EC3|Gardiyan
 !ADADD78AC1877E19|Yabanilik Kataraları
+!ADB5B9C18B8C2C7A|{1}Üç Zadaganlı'yı, üç Ork'u ve üç Dirilen'i Araf'a gönder. Görevin tamamlandıgını Ittifak koruyucularının voyvodası Rugadan Boykova'ya bildir.{2}
 !ADD88603B8AC160D|Akıncıyı geri çağır
 !ADEAF5D571B51803|Bu görev zaten yapılıyor
 !ADFBC2D2F5548BFB|Maskeler ve omuzluklar
 !AE1F0CB44CF04551|Nesne mevcut
+!AE30BD3A0D50D1EC|Aa, dagınık seni! Eger onu bulmasam, benim görevimi yerine getirmesen, kendi Asa'mı sana verirdim!
 !AE4D65E7DE8E8A95|Asalet Bıçagı
 !AE5D49E9EB846600|Bütün bir böcek uygarlığı kurmayı hayal ediyor.
 !AE638447B4CF1917|Tekmelik
@@ -2885,6 +3284,7 @@
 !AEDBB0126912ACFB|Muştalar
 !AEF6E3D4B982FBEF|Silahlar
 !AF1A1AB2C65E6447|Gözlemevi
+!AF1BBF678AD470C6|{1}Goblinler ve Karanlık Nesneleri arasındaki baglantı açıkça ortada. O zaman bu küçük yaramazları izlemek gerekiyor.{2}
 !AF1E572E2A026CA4|Kaldırılacak bir etki yok
 !AF284B1CC3C7C761|Yıkık Kuleye uç
 !AF2E05ECD13E352C|Meşe Korusu
@@ -2905,10 +3305,13 @@
 !AFD61BA82FF269B5|İnanılmaz otoriter
 !AFDE0221A903250C|Gaddarlık Hançeri
 !AFEE4959F4643A95|Dikkat!
+!AFF602BC070CE50A|Korkarım bu kadarı yeterli degil. Bes ölçü Kıvılcım enerjisi gerekiyor.
+!B0051E5E8DEEC800|{1}Demek sadece kulaklarımdaymış! Artık uluyan iskelet yok! Işık'a şükürler olsun! Şimdi sevinçten ben bağıracağım!{2}
 !B00BF90D94DA7D80|Malakit Pul
 !B01C4A195AA3E786|Hayalet Şifacı Drakonid
 !B033A50C5123A1C7|Astral Uyum Omuzlukları
 !B049FA40CC7B57B2|Yırtıcı Cübbesi
+!B053B2A3EDADDBB5|Zor Bir Konuşma
 !B05E7F51E6003CA2|Genel
 !B060C8FB7F66E286|Hedef çok uzakta
 !B060EE890BB48CC4|Korku Postalları
@@ -2924,6 +3327,7 @@
 !B0CA0B27F02697BC|Ateşe karşı bağışıklık
 !B0CF4A9495583E57|Statik Elektrik
 !B0DA604FD31AF745|Balo Askı Kayısı
+!B0EBD55393CA0CD8|{1}{2}Ayrılma vaktimiz geldi. Sağlık yurdumdan nice İmparatorluk kahramanı geçti. Umarım bir gün senin adını da duyduğumda gururla "Bu benim hastam!" diyebilirim.{3}{4}Al, bu izin belgesi yer altı yoluyla doğruca Nezebgrad'a ulaşmanı sağlar. Orada seni Binbaşı Oleg Pravdin bekliyor. Bundan sonra ne yapacağını ondan öğrenirsin.{5}{6}
 !B120D056E033DC3A|Astral Arif Is Eldiveni
 !B12410F16C44B509|Yavru Alakarga
 !B12AB64E43D9FB91|Derici Kalıpları
@@ -2931,12 +3335,18 @@
 !B15982F37AD7BD08|İyi Kalite Bot
 !B181CE8A132E4B8E|Filizlenen Sumak
 !B18CCA64F2E572A6|{1}Çağırıcı{2}
+!B1A80203DE33EB4F|{1}Ne kadar ilginç... Okuyalım mı?{2}
+!B1B716761AB1CB02|{1}{2}Yani Gurlohsor'dan bile güçlü, bilinmeyen bir varlıkla karşılaştığını mı söylüyorsun?!{3}{4}Asıl "Sahip" o mu? Zaferi kutlamak için erken mi davrandık? Peki kim bu? Şimdilik buna verecek cevabım yok.{5}{6}
+!B1B73C552DCAEBCE|Gemiye çıkın!
 !B1B8387B405A3CC4|Ağır Düşünceler Pelerini
 !B1BD674DD0C1C0DE|Bora
 !B1BEFBE7BC49099B|{1}{2}Gereken gelişim aşaması: {3}{4}{5}
 !B1CAF5B4DB6388AA|Savaş
 !B1EA4BF305580D7D|Yaratılış
 !B2070151B87689CA|Silah Görünümü "Masmavi Gökyüzü"
+!B215DB6CC25BF720|Kullam Pusar'a amalgam takası hakkında sorular sor.
+!B22278569ACCC7ED|{1}{2}Birkaç yıl önce biz Magara G-g-gölgeolaylarının yasadıgı adaya çıkmıstık. Iste gerçek gülle, onların tas yürekleri!{3}{4}
+!B22A838A2F19921A|Fidye
 !B23FA443FEBEED98|Mahir
 !B2515406BD497AD7|Ön kalkan işlevini tam olarak yerine getiremiyor.
 !B255729BEBA8E617|Yenilenme Atlas Kollukları
@@ -2958,6 +3368,7 @@
 !B3320F026B93D72C|Yola bu noktadan başlamak mümkün değil
 !B333D3DCD1EA920D|Olağanüstü azimli
 !B334971F26D877A3|Görev kitapçığı çok dolu
+!B34F4C2368D89324|{1}{2}Hm... Galiba aradığımız bu. Yok Edici'nin ilk kurbanı.{3}{4}
 !B369559372A02E17|Astral Muhafızı'nın Çizmeleri
 !B373717199EB4747|Bozkırlı Çaydanlıgı
 !B37DCF8378F1D259|Sıra dışı ünlü
@@ -2993,7 +3404,9 @@
 !B521F752B7C462DF|Kiralık Katil
 !B542BCE7CC6FF3E2|Arabacı
 !B55EB8120ED4E3B2|Kayış
+!B5698A4A0FDA9A95|Hayaletle konuşmanı Veronika'ya bildir
 !B56A42451B9C3193|Zeki Yandaş Seti
+!B572F85B301FCD8B|{1}Bu yarasalar halkım için ciddi tehlike!{2}
 !B576692082591589|Iki Ellik Heves Baltası
 !B58848B9FC3133F2|Yetenekler
 !B58CF859AF2B7EBB|Bodurların Sembolü
@@ -3002,9 +3415,12 @@
 !B5AA8E39A2A37A76|Davet edilen oyuncu ölü
 !B5BAB82DDD5D002F|Çift Ellik Hayvan Baltası
 !B5C425875D5DCE67|Zeki Dövüşçü Seti
+!B5DBAD6D18D64C9F|Macera Kanıtı kazanmak için sancak açıkken İmparatorluk oyuncularını öldürmelisin.
+!B5E778BD1AED4064|{1}Çevreyi ara ve Muhafız'ın gördüğü eski sandığı bul.{2}
 !B5ECE94A1BA55216|Büyücü Mihail Gramotin
 !B5EE52DA2647A27B|Açlık Postalları
 !B5F0E9BC61F5ECB2|Dirseklik
+!B6000AB0C15BD707|{1}Kara Kıyı'daki Iblislerin lideri Hürat-Ukran'ı ve Astral Çukur'daki Kültistlerin lideri Ada Gorabina'yı öldür. Görevin tamamlandıgını Rugadan Boykova'ya bildir.{2}
 !B6198A94E1EC8260|Stil eşyaları satın al
 !B61B34622E8A8193|Kabadayı
 !B624B463E018C8B5|Yenilenme Deri Postalları
@@ -3016,18 +3432,24 @@
 !B69844EF73FD769D|Mühendisin Saldırı Cihazları
 !B6BF248D617279D2|Kullanılıyor
 !B6DB45F12D2B9B9C|Çifte Asalet Bıçakları
+!B7037B2F703CCD2E|{1}{2}Nayan'ın hediyesini büyük bir saygıyla koruduk ve geri vermeye hazırız!{3}{4}Ancak hediye burada, köyde değil. Ulu Büyücü Nayan Kanatlılarla ittifak kurduğunda, bu olayın anısına bir dikilitaş diktik ve hediye edilen nesneyi onun tepesine koyduk. O zamanlar topraklarımızda barış ve huzur vardı, kimse vampirlerin adını bile duymamıştı.{5}{6}
 !B7258199CF8F8FC0|Kuru meyve parçacıklı.
 !B7287024426D147B|Kül Mızragı
 !B7317A6B363A226B|Hedefin özellikleri
 !B7360588E5561042|Kabadayı
+!B7371951E23243B5|{1}{2}Hm... Galiba aradığımız bu. Yok Edici'nin ilk kurbanı.{3}{4}
 !B73A895FC4F86336|Başka bir İmha Amblemi iste
+!B746F14A1E3B8FBE|{1}{2}Ne lazımsa! Artık benim büyü sıram!{3}{4}Sana gençken, sadece güzel esyalar yaratacagıma dair bir yemin etmistim. O zamandan beri bu yemini bir kere bile bozmak zorunda kalmadım.{5}{6}Iste dünya böyle bir yer!{7}{8}
 !B74CAB3BBD6AC216|Altın Siren
 !B74E2D57EB9D1228|Masayı örtmekten çekinmeyin.
 !B758BD0F4F35CD56|Çöküs Maskesi
 !B75BF75B08B1F158|Bakır Tel Parçası
 !B764619A3C9F6F4F|Yabanilik Fanilası
 !B791861AAFABCFE2|Bronz Kerpeten
+!B79DF339CFD48761|{1}Teşekkür ederim. Avcılar dostluğun ve yardımın değerini bilir. Bunu yakında kendin de göreceksin.{2}
 !B7C265146D637FE1|Kurtarıcı
+!B7D100A9CDF93D0C|{1}Kara Ejderhaların reisi Kuzurgar'ın öldürülmesine katıl, disini al ve Kara Kıyı'daki Rugadan Boykova'ya getir.{2}
+!B7DFC0D0C7872B66|{1}Gaak! İşte kuzgun da geldi. Nastur Gülenay'a gönderecek haberlerim var.{2}
 !B7EC20B0C65D3CB7|Dev Pis Kokulu Salyangoz
 !B80E6C579A16D4E8|İskelet Savaşçı
 !B82DCDE304BB24C8|Süreli zarar alıyor.
@@ -3043,6 +3465,7 @@
 !B8DF00D6CA502DC7|{1}Güçlü Temizlik Merhemi{2}
 !B8FB62C4AF89AB0A|Velidemir Dalan
 !B90E4CB660774D92|Beceriklilik Kalkanı
+!B916E70C2F31F634|{1}{2}Tılsım'ı elde etmek kolay oldu mu? Hmm, bir sürü morluk görüyorum. Sonuçta basın hala omuzlarının üstünde.{3}{4}
 !B91C903DC0562F01|Safra Cübbesi
 !B9223EE1A8182E2A|Komplocu Postalları
 !B923EF46B45D21CE|Ayin Yaraları
@@ -3052,6 +3475,7 @@
 !B9A7E8379353FE8D|Büyük bir allod bulunamadı
 !B9B3B62CF185E65F|Ejder Görünümü henüz kullanılamaz
 !B9B7411F930FFBC4|Sürgün
+!B9C20F833D7F19CF|{1}{2}Musem'den duymak, sen artık Karanlık Taşlar'a gidebilmek. Doğru mu? Bu iyi. O zaman sen oraya gitmek, kötü vampiri bulmak ve öldürmek. Yap bunu! Bu vampir çok akrabamı öldürmek!{3}{4}Onun ölmesini istemek. Yandaşları ona Fildiduser demek ve o çok tehlikeli! Tek başına gitmemek, yanına arkadaş sürüsü almak!{5}{6}
 !B9D18235DA01E443|Zem Dikilitası
 !B9DDA95484AEBC26|Uzaktaki Buz Kayması
 !B9DECADA6141144F|Buhurdanı dolduruyoruz
@@ -3060,8 +3484,10 @@
 !BA048D931E3DDD91|Örtü
 !BA4C2311D77B50D9|Ulu Bilge
 !BA513B09F1B5FAE3|Bu karakter zaten arkadaş listende!
+!BA76C6804AE34F15|{1}Mükemmel! Amaca giden yolda her şey mubahtır, kazananlar da yargılanmaz. İblisleri durdurmasaydık bizi yok edip şehirlerimize saldıracaklardı. İtiraf etmesi utanç verici ama bu felaketten ancak İmparatorluk'la yaptığımız ittifak sayesinde kurtulduk. Aydanus için bir rapor hazırlayacağım; başka çaremiz olmadığını anlamalı.{2}
 !BA837357EC5B0C6E|Hedefin seviyesi çok yüksek
 !BA8A118FE989E0F3|Özel Koruma
+!BA92C014BD471F20|Ejderha Avcısı'nın Ruhu'nun verdiği görevleri tamamla
 !BA94218315A5B470|Ümit Burnu
 !BAA929B9A4E03E4E|Astral Büyücü'nün Omuzlukları
 !BAA9A21EE2C6BBBB|Karakteristikler
@@ -3070,6 +3496,7 @@
 !BAE22A5A1925DEB5|Şifalı Ot Suyu
 !BAF4C40329139F57|Bu nesne artık mevcut değil.
 !BAF5D65E5DE2F9B4|Kehribar
+!BAFC9B0F4CBAE3EC|{1}Çantam! Al, borcum burada. Barış'a söyle, zaten ödeyecektim. Ben borçlarımı unutmam!{2}
 !BAFF1B414578E989|Mavilerin Subayı
 !BB042CE560E9A236|Hesap durumu denetlenirken bir hata oluştu
 !BB09C15A3BC5A411|Mühendis'in Hançeri
@@ -3077,12 +3504,17 @@
 !BB20D2833F3FEB3D|Laborant
 !BB217EAFC8B72C67|Sıcaklık Sandaletleri
 !BB28C1BAA589A764|Karakter Seçimi
+!BB3A33821D04EFFF|{1}{2}Ebedi Karanlık Bölgesi'ne dogru yola çıkmamızı mı istiyorsun? Bütün hayvanların içinden kaçtıgı yere yani? Ama biz hayvan degiliz. Ve yavrum, rüyanda bile göremeyecegin yerlere de gitmisligimiz oldu! Fakat... Pahalı bir zevktir bu! Cüzdanını bir daha göstersene… Hmm…{3}{4}
 !BB3A9C2B5AF58B23|Dürüst Barıga
 !BB3F6F3179EFBC34|Kene Isırığı
 !BB40AC119CAB65BA|Şaman Muskası
+!BB500A7C02EB9F03|{1}{2}Olamaz! Nayan'ın bu lanet ışını durdurabileceğini son ana kadar ummuştuk. Vampirlerin kurnazlığı olmasaydı başarırdı!{3}{4}Ama adadan ayrılmayacağız. Kaçacak yerimiz yok! İttifak'ta da İmparatorluk'ta da bizi hapis ve idam bekliyor. Burada, düşmanla savaşarak ölmek daha iyi. Ama belki de... hâlâ umut vardır?{5}{6}
 !BB88A478D81989A4|Sadık Muhafız
 !BB94E680A11892AC|Gizli Suikastçı
+!BBA122A93C25FFD2|{1}{2}Evet, herkes yerini aldı! Seyirciler çoktan sarhoş oldu... Yani coştu demek istedim! Orklar ısındı, takımlar hazır. Vakit geldi!{3}{4}Arenaya git ve başhakeme "vakti geldi" de! Unutma, tam olarak böyle söylemelisin. Hakem anlar...{5}{6}
 !BBC3DA7D9211B5A7|Hareket
+!BBC7086605911E18|Asker Mektupları
+!BBD05EE7C3956259|{1}Bu madenler basından beri zaten cinlerinmis... Ama maden Meteorit Demiri bakımından çok zengin! Stratejik olarak önemli kaynaktır.{2}
 !BBDE2B600C53DC98|Yabanilik Ayakkabıları
 !BBEA451AD4BA5F05|Çok Başlı Ejderha
 !BBEDD10D5FD8AD34|Bitkiler
@@ -3100,13 +3532,16 @@
 !BCA5B8D7689FFD77|Astral Savasçısı'nın Migferi
 !BCE560624C4A023D|Çağrılmış İşkenceci İskelet
 !BCE94A8080655D3C|Bu seçenek sunucu ayarlarında kapalı
+!BCEDFF74C16F27F3|Ben buralı değilim...
 !BD135CA337442907|İsabetli Çürüme Tatar Yayı
 !BD15E2C26EA1A3B6|Yükseklik dümeni kullanılıyor.
 !BD2FD5A9F863F022|Bir şey çok fazla
 !BD3507BA25403DD0|Acemi Bilgin Seti
 !BD3BE847D12C81ED|Kullan
+!BD433EFE2A2D4DE8|Sıcak
 !BD4EF87B3A6946C7|değerli taş
 !BD5B33AF0D32222D|Arıcı Kalkanı
+!BD7DBBDFC5AD7827|{1}{2}Harika! Artık bu adayı araştırmaya yeniden başlayabiliriz. Burada trol sırrından başka daha pek çok sır olduğundan eminiz!{3}{4}
 !BD83FEA5BE8E8615|Tepa Büyücüsü
 !BD84884B229BE703|Zarar verir ve sağlığını yeniler.
 !BD95781F4254B131|Safra Keseri
@@ -3116,11 +3551,14 @@
 !BDA52309BFEBB101|Ihanet Çekici
 !BDBFC5CC8DB763B3| (sıyıran vuruş)
 !BDCAC77BEF690642|İyi Kalite Omuzluklar
+!BDDC80A81BB41D9E|{1}{2}Daha ilk darbede kafan Astralevo'ya uçup doğruca Tufan'ın çorbasına düşer. Gı! Goblinler de günlerce arenada dişlerini toplar. Ha ha! Neyse, sana şartları anlatayım: Üç adamımı yenmen gerek.{3}{4}Şimdiden sabırsızlanıyorum! Kısacası anladın, değil mi? Haydi başla. Ben izlemeye hazırım.{5}{6}
 !BDDDDABCF30A88EE|Olgun Bozkır Yaban Domuzu
 !BDE371EB8607B680|Teşekkürler yoldaş! Hayatımı kurtardın!
 !BE00AFF25AE31485|Bluz
 !BE22DE66AE5E8309|Günah Askı Kayısı
+!BE389E34B5100044|{1}Tarihçiler mi? Nasıl yani? Peki... kimin tarafındalar? Bizim mi, İttifak'ın mı?{2}
 !BE3FE3B1ED00A7AA|Empatik Temas
+!BE43348F2A5B9A6C|Senin için ne yapabilirim?
 !BE64BAC77605372C|Delip Geçme
 !BE7CFCF0F7415199|Dur. Yelkende rüzgâr yoksa hareket de yok.
 !BE90B00D82C8E040|B Tılsımı
@@ -3136,8 +3574,12 @@
 !BEC8A151E0E412BB|Rastgele oyuncu
 !BED604BD4C84E409|Safra Tacı
 !BEE00CCAB2E5FDBB|Arvov Hanlığı Savaşçısı
+!BF1AA1E78812EF12|{1}Kanıtı toplayabildin mi? Nesneleri mafyadan Ittifak mı satın aldı?{2}
+!BF2E94CF838C8DA3|{1}{2}Tamam, şakayı bir kenara bırakalım. Sana bir sır vereceğim, çünkü bir sonraki görevinle doğrudan ilgili. Bu sıradan bir sır değil, Büyük bir Sır. Seni bekleyen görev de kendince büyük olacak. Biraz yaklaş.{3}{4}Kulağına Ulu Büyücüler hakkında bir şey fısıldayacağım...{5}{6}
+!BF392CACBA146D77|{1}Harika! Umarım o Ahtapotkafa'nın canı yanmıştır. Hem de çok! Bu saldırıyı ilk fırsatta tekrarlamalıyız. Yarın gel, düşmana bir darbe daha indirelim!{2}
 !BF42250398D8786E|Beceriklilik Kısa Pelerini
 !BF45E86AFDA176AB|Asilik Giysisi
+!BF4AED76FC3441F7|{1}{2}Artık hersey olması gerektigi gibi. Sonsuz Isık'a sükürler olsun! Sona yaklasıyoruz.{3}{4}
 !BF509F09C5861E37|Silah Görünümü "Ölümcül Güzellik"
 !BF520EF5B4040A98|Astral Fırtına Degnegi
 !BF707542370C5D81|fiziksel zarar
@@ -3145,8 +3587,11 @@
 !BF840502399D03C1|Tasarılar
 !BFAC498F7B1B7DE8|Astral Devriyesi'nin Aksesuarı
 !BFB0204565B8A1F2|İnkar Botları
+!BFB4EE04CD1EA64F|{1}{2}Bu vahsilerin bana yaptıkları asagılamaları hatırlamak bile istemiyorum! Çabuk beni Tarihçilerin üssüne götür ve meslektaslarıma tüm gerçegi anlatayım. Ama korkarım Imparatorluk'un serefsizleri öyle kolay pesimizi bırakmayacak. Kavgaya hazırlan!{3}{4}
 !BFBBE92BF371A725|Gardiyan
+!BFC2F0896550CF40|{1}{2}Simdi isimiz durgunluktan çıktı! Bu çantada, Agrus'a iletilmesi gereken, Uslayan'ın Büyülü Tılsımı var. Ve baska bir sey daha.{3}{4}
 !BFCA4463A6047303|ön
+!BFD6C7F05A169334|Avın kaçıyor!
 !BFE01F393079FC93|Geminin tüm manevralarını durdurur.
 !BFEA166D01154B64|Orman Çıyanı
 !BFEEAE4B12ED370D|Maceracı
@@ -3155,14 +3600,17 @@
 !C02390E0F4ECB117|Devlet Sırrı Taşlı Yüzüğü
 !C02E6F44D12F905C|Enerji Çözeltisi
 !C031450D37CE40DE|Silah Ustası Şemaları
+!C031F814B2B51216|{1}Dört Yazes Kesimi Sınır Tası bul, üzerlerine dokun ve görevin tamamlandıgını etnograf Sarhan Hen'e bildir.{2}
 !C044F2B545F6338D|Orman Sahibi Botları
 !C0496450369CC042|Son derece şanlı
 !C04D92A07F3CCD5C|Lider
 !C0661ACD33313B9A|Hızlı dönüş süresi: 
 !C06F621BD4CEE122|Gerçek Hız
 !C0778417F06C0147|Meleke azalır.
+!C09D5CA15704539E|Gölden veya kuyudan su çekebilirsiniz.
 !C0A2DD7A6F30E265|Büyülü Güç
 !C0DDCCFF05F3BDBC|Talihsizlik Mızragı
+!C0E099DCAC33F108|{1}{2}Gerçegin Sesi, Isık Mabedi'nin sözlerini Imparatorluk'un yolunu kaybetmis koyunlarına ulastırıyor mu? Bunu daha fazla erteleyemeyiz! Taarruzumuza kadar kahinlerin, Imparatorluk askerlerinin beyinlerini yıkayacagı konusunda Voyvoda Gorlanov'a bizzat söz verdim.{3}{4}
 !C0EB185F41340B54|Özel
 !C0FA537188E24CE3|Kaos Bilezikleri
 !C1092E7146DD1479|İkinci Desenli Taş
@@ -3173,6 +3621,8 @@
 !C1397B5F22BBE6A5|Mahir Politikacı Seti
 !C142351D0F99FFB1|Astral Dahi'nin Salvarı
 !C1425B22B5D057F5|İttifak Milisi
+!C143479D30E724C0|Güney Berestiyan'da Antoni di Vuvar'ı ara.
+!C164DEFD0CA2E34B|{1}Isaret Fisegi'ni fırlat ve Iblisler Sehri'nin kapısının önündeki büyülü geçidin kilidini etkinlestir. Sonra geçit mühürlenene kadar bes dakika boyunca bekle. Operasyonun sona ermesinin ardından ölen Kültistlerin üstlerini ara ve Rugadan Boykova'ya dön.{2}
 !C16D01B7F92F419F|Gümüş Kartal
 !C18FA42352113867|Ölüyken konuşamazsınız
 !C1993A57886EDE0C|Hareket edemez ve yetenek kullanamaz.
@@ -3183,6 +3633,7 @@
 !C1EF943002A31865|Sihirli Taşlar
 !C1F28BF37DD0C890|Ozan'a Has
 !C1FCB5EA3551F4AE|Balık Kılçığı
+!C1FEDA5DDFA8129B|{1}Bu yarasalar halkım için ciddi tehlike!{2}
 !C2002F29F5CFAAA2|Ne istiyorsun?
 !C205C69AE856B78D|Kalinov Köprüsü
 !C2203ECA4E9F95B5|Asa
@@ -3193,6 +3644,7 @@
 !C2638F2D7CFDD3FC|Yenilenme Zırhlı Gögüs Destegi
 !C26D6F9CDE7FE685|Silah Görünümü: Kaosun Renkleri
 !C274A93B3B6F6A58|İyi Kalite Omuzluklar
+!C275D6A549EB3C2B|{1}{2}Oooh, onlara günlerini gösterecegiz! Düzen egitimimiz en üst düzeyde, gögüs gögse çarpısma egitimlerimiz tam... Imparatorluk'un serefsizleri, arkanızı kollayın! Onların kıçına tekmeyi basabildiniz mi?{3}{4}
 !C28EAA3A1A21DAE1|Çağrılmış Boğucu İskelet
 !C29526B54705AC7D|Zaleskaya Muhafızı
 !C29E3E276D1E9A87|Karanlık Bakış
@@ -3203,14 +3655,17 @@
 !C2C80C84915FA984|Tenet Degnegi
 !C2F8C74FD8742F8A|Güzel Hanımefendiye Tavsiye
 !C2FE0BD74175565D|Ekim
+!C304022B69BEE85F|Sihirli Ayna
 !C318BC07DEC6774E|Acemi Tapınak Bilgesi Seti
 !C3224701818C0DCA|İttifak Elçisi
 !C325123C7618F62B|Astral Acemi Er'in Zırhlı İş Eldivenleri
+!C328E81BBAAABBEF|{1}Terzi'yi kadromuza alsak... Iyisi birkaç düzine! O zaman her sey sahane olurdu.{2}
 !C32DAF9DE02CB642|Mahir Şaman Seti
 !C33A2825C1A4A0B0|Hızlı dönüş modu: 
 !C33F89FEFDA6432F|Silah Görünümü: Buzlu Gün Batımı
 !C349BF12039B150A|Astral Avcı'nın Is Eldiveni
 !C35FC3D6CEB5712A|Karanlık İskelet Savaşçı
+!C36E538D320BDA1E|{1}Tenebra'nın üç Sınır Tası'nı arayıp bul, onlara dokun ve görevin tamamlandıgını Etnograf Hüral de Arder'e bildir.{2}
 !C3736CE3CEB5F069|Kaptan Vular
 !C3C08AC5BF3B5484|Meşaleci Ak Ork
 !C3C39C5A45D3EB8C|Çantanız çok küçük
@@ -3225,6 +3680,8 @@
 !C436A41D206FE4F4|Al bakalım bir tane daha. Güvenlik her şeyden önemli!
 !C443C49693FB54FF|Olağanüstü kudretli
 !C44D8252944CC4BE|Düz git!
+!C45253106DD862A7|{1}{2}Oooh, onlara günlerini gösterecegiz! Düzen egitimimiz en üst düzeyde, gögüs gögse çarpısma egitimlerimiz tam... Imparatorluk'un serefsizleri, arkanızı kollayın! Onların kıçına tekmeyi basabildiniz mi?{3}{4}
+!C45C29474CF69467|Ağır Prangalar
 !C466B25470EB9B5E|Gergedan Boynuzu
 !C46972C8F004AAF5|Yetenekler
 !C46A6D239EDA6A80|Nadir Zarif Masa Örtüsü
@@ -3247,15 +3704,20 @@
 !C4D4DBE70645CEE5|Gaddarlık Askı Kayısı
 !C4DA5AD62F951398|Geçersiz bölme numarası
 !C4E83C22EC4A4E92|Ayağa Darbe
+!C4EF477F8347C00D|{1}{2}Anlasma anlasmadır. Sen bana et ver, ben sana bilgi. Aksi takdirde hiçbir sey alamazsın!{3}{4}
 !C4EF908E5183772B|Ak Orkların Şamanı
 !C52BE05BAF58F378|Tehlike Gögüs Destegi
 !C53F10D3802FC7F7|Şanslılar Ailesi
 !C55DFFDD240A9EB4|Bahar ormanlarından.
 !C55F2D6B2960EA3C|Stoacılık Çifte Topuzları
+!C5835A7F170090BC|{1}Yıkılan Avilon'un külü boynumda asılı olan tılsımda saklı. Kül içimi intikam atesiyle yanıp tutusturuyor!{2}
 !C5929940C79F2DD6|Engerek
 !C5A693B9DE044F83|Mükemmel Trol
+!C5ADBE6856009593|{1}{2}Karnım agrıyor! Tabii ki kayıs kaynatabiliriz. Uzun bir süre kullanılmıs eldivenler de güzel oluyor. Ama en iyisi hindi eti!{3}{4}
 !C5B613DED732E1D3|Soğuk Ruh
 !C5BF554D9DE55D4C|Coskulu Hortum
+!C5C7C933F8F242B6|{1}Isaret Fisegi'ni fırlat ve Iblisler Sehri'nin kapısının önündeki büyülü geçidin kilidini etkinlestir. Sonra geçit mühürlenene kadar bes dakika boyunca bekle. Operasyonun sona ermesinin ardından ölen Kültistlerin üstlerini ara ve Rugadan Boykova'ya dön.{2}
+!C5CF8E9AF292BDC7|{1}{2}Bu, Yol'un önemli bir parçasıydı. Güç sana boyun eğiyor, çevikliğin de var. Yakında ilerlemeye yetecek cesaretin olup olmadığını öğreneceğiz. Çok yakında Kasaba'ya girebileceksin. İşte ödülün: Seçilmişin İşareti.{3}{4}
 !C5E3507F26B6B240|Önemli
 !C5ECF1B91D556017|Laborant
 !C5EEC5F38F5A740E|Kükreyen Kalkan
@@ -3269,18 +3731,22 @@
 !C656450B7D1AB85D|Devlet Sırrı Çifte Baltaları
 !C657D11CEB1B7639|Zeki Şifacı Seti
 !C66A9BE53B7A362F|"Bebek"
+!C676990B03ED1F0D|{1}{2}Bana öyle bakma! Evet, korkuyorum! Bu iblisler... Yalnızca beni değil, herkesi korkutuyorlar.{3}{4}Bu yüzden şimdi bir zafere hava kadar ihtiyacımız var. Senin hakkında çok şey anlatıyorlar. En önemlisi de iblisleri yenmeyi bildiğini söylüyorlar. Öyleyse yap şunu! Şimdi tam zamanı!{5}{6}
 !C6884E8FB8C42BA5|Geri 
 !C6A0E13043BC1F6F|Astral Arif Kemeri
 !C6A8012ACE37E7DE|Kanlı İntikamcılar Haydudu
 !C6B4DFCBAFC056DC|İç Kanama
 !C6B72BD8283E7CE8|Kara Sular
+!C6CA9F980A005E67|{1}{2}Düsman saflarında panik dolasacak! Vakit kaybetmeden saldırı emri verecegim! Eh, düsmanların liderlerini Imparatorluk vatandaslarının degil de bizim ortadan kaldırmamız güzel bir sey! Burada görünen o ki, onlarla bizim aramızda gizli bir yarıs basladı. Inan bana onlar Yasker'e yaranmak ve zaferi elimizden almak için ellerinden geleni yapıyordur! Ama onların senin gibi kahramanları yok ve ben son sözü bizim söyleyecegimize eminim!{3}{4}
 !C6CAC8BB6C7C12A2|Ön kalkan hasar gördü.
 !C6D0452AD07FAA47|Satıcı
+!C6D0D8C6D565D8A2|{1}Anlaşıldı... Bu Drakonid'in mesajı çok açık. Bizimle hiçbir işleri olsun istemiyorlar! Ama Avcılar öyle kolay pes etmez!{2}
 !C6D2FB976CCC5433|Silah Görünümü: Aldatıcı Sis
 !C6DF47D2BA3F6F84|"Nöbetçi"
 !C6EAFCD0B7CFF5E0|Kızgın Kül Edici
 !C6F5762B2E7FD25D|Dul
 !C706598D805E5146|Büyüyen Nar
+!C7161AB6EEB32B50|{1}{2}Soğuk Ada'ya Isıtıcı İksir almadan gitmek düşüncesizlik bile değil. Düpedüz suç!{3}{4}Al bakalım.{5}{6}
 !C72341FEEF10CD14|Druid'in Başlığı
 !C7278894529BD672|Kasım
 !C738471D9DB71277|Buz Çözülmesi
@@ -3293,16 +3759,19 @@
 !C785E511880FC38D|Su Baskını
 !C791824F864F98F0|Pus Çekici
 !C79FF3B98EB4A0C5|Kötü Haydut
+!C7AF9799A1EEF8D1|{1}{2}Bu gececi yaratıklar çok fazla soruna sebep oluyor - yok edilmeleri gerek. Bu isin pesini bırakma.{3}{4}
 !C7B1BC53D7AC5642|Düşman gemisindesiniz
 !C7B6F720643D3B21|Acemi Cezalandırıcı Seti
 !C7C9E92DACACE944|Gayet mahir
 !C7CC4AD1728CA205|Giden
 !C7D288943DFE17FF|Yaratılış
+!C7D62855B42DE12C|{1}Yarasa Muhafızı'nı öldür ve Kanatlıların dikilitasından Nayan'ın Nesnesini Dogu Boynuzu Adası'nın güneyine getir. Nesnenin Tarihçiler Kampı'nda bulunan Ulu Büyücü Nayan'a atfedilmis olması gerek.{2}
 !C7DA9B5F09E5DCE6|Açlık Degnegi
 !C7E5EDDF1E1A26E9|Druidlerin Akıl Hocası
 !C7E61C7E3D7A17E7|Lordun Himayesi'nin Renk Düzeni: Astral Baskı
 !C804A6194412F6E3|Enerji Mızragı
 !C814D01282A673E6|Geçidi kullanmayı dene
+!C8168BEC53BD75EC|{1}Nezebgrad ve IAA'daki bes Sihirli Tasın Sürekli Müsterilerini dolas ve kırılmıs Sihirli Taslarını toplayıp Nezebgrad'daki Semer Nemara'ya götür.{2}
 !C832A1300DFF8612|Çöküş Pantolonu
 !C835373CE6161856|Taşı bile eritebilir!
 !C83B8733B0364060|Ayakkabı
@@ -3311,7 +3780,10 @@
 !C8612E1FAE8225DD|Karanlık Bakış
 !C86D91E17D8B0AC2|Buz okulu ile ilgili etkiler
 !C874F761BBCBFADD|Astral Din Adamı'nın Migferi
+!C8799B9CDE04E958|Selam sana! Cunların intikamı alınacak!
 !C87F65E0BA473C92|Modernizasyon
+!C88B298556FA07AE|{1}{2}Vil seni bana anlatmak. Yardımın kabul etmek karar almak!{3}{4}
+!C898008E205794DE|{1}{2}Ajanlarımızın yaptıgı aletleri nasıl buldun? Oldukça iyiler bence.{3}{4}
 !C8A493E0FBBA8429|Seni görebiliyor!
 !C8B4B92D29DECBBE|Bu parlak yesil Tekuan içkisine çay denir.
 !C8C4D518379C1FDC|Astral İntikam Adamantit Küpesi
@@ -3327,6 +3799,7 @@
 !C9286791DEEC2363|Alınan zarar azalır.
 !C933A626FCB9BD91|Önce ticareti onaylamalısınız
 !C93ABF55376FDD37|Gece Yarısı Ayı Uzun Ceketi
+!C9560DCD76E394C5|Durumu bildir
 !C96055357700005E|Epik Kutular
 !C967167B44BC5594|Yönünü şaşırtır.
 !C97B81873ADB85C2|Topun başında
@@ -3339,6 +3812,7 @@
 !C9BBF806959843D6|Hırs Kalkanı
 !C9BC82A4247B6A2A|Diğer oyuncuların görsel efektlerinin çoğunu azaltır
 !C9FAB695EF874ACE|Zırhlı Eldiven
+!CA02CD0E4FD1AA94|{1}Casus iblisler yok edilmedigi sürece senin kefaretini kaldırmıyorum. Denemeye devam et çocugum, görevini tamamla!{2}
 !CA1DC5A2E40C170C|Zeki Ozan Seti
 !CA204558474179E0|Besleyici Kokteyl
 !CA57DEA012E3D054|Savunma Efsunu
@@ -3382,7 +3856,9 @@
 !CC8F13D3DEAF650B|Mühendisin Savunma Cihazları
 !CCA65E8D46DAB94D|Bu tür nesneleri henüz giyemezsiniz
 !CCBD50057FCA4A40|Safra Kalkanı
+!CCC6AA98FBCDAC2F|Aa, dagınık seni! Eger onu bulmasam, benim görevimi yerine getirmesen, kendi Asa'mı sana verirdim!
 !CCEA5AD3B09C0E47|Buzul Alakargası
+!CCEDC86F706FAD46|{1}Iskeletler yok edildi mi? Bayrak asıldı mı?{2}
 !CCF0752928E882C0|Çok yüksek
 !CD03E74FF4F32174|Hain goblinler öldürüldü
 !CD060EF487D0676D|Tomarı uyguluyoruz
@@ -3390,12 +3866,15 @@
 !CD1F6D14D848A900|Ölü Nekro-Yak
 !CD234322260EBCFF|Yenilenme Sertlestirilmis Omuzlukları
 !CD2D7D95DB06D34F|İmha
+!CD3911E7F3F29301|{1}{2}Ebedi Karanlık Bölgesi'ne dogru yola çıkmamızı mı istiyorsun? Bütün hayvanların içinden kaçtıgı yere yani? Ama biz hayvan degiliz. Ve yavrum, rüyanda bile göremeyecegin yerlere de gitmisligimiz oldu! Fakat... Pahalı bir zevktir bu! Cüzdanını bir daha göstersene… Hmm…{3}{4}
+!CD3AE7A12AA037FB|{1}{2}Vorotilov'un raporu mu? Nihayet! Buraya ver!{3}{4}
 !CD57EAEC74065131|Çavuş
 !CD5905DE4FB297EB|Göl Konağı
 !CD65D413A478BB99|Silah Görünümü "Delilik"
 !CD6C5F712ECDABF3|Aralık
 !CD8E2A41F96CE98D|Çöküş Çekici
 !CDA17D64728CC14C|Sonbahar
+!CDA6BF2924BF0262|Ne?
 !CDB980FE5DE43C3C|Zalim Keseri
 !CDCC68A4692438B5|Silah Görünümü "Ateşli Tutku"
 !CDD42A5213E7B7F4|Hedefi sersemletir; hedef hareket edemez ve yetenek kullanamaz.
@@ -3409,44 +3888,57 @@
 !CE2A7EA45A338D00|Nadir Kaba Atkı
 !CE3C9B15B519D5B5|İyi Kalite Bot
 !CE4A92555F17551C|Veba Migferi
+!CE4AF27A91CF2D18|{1}{2}Kültistleri ve Iblisleri yok etmemizin serefine festival organize etmek gerekiyor... Aaa, bu sensin! Ne anlatacaksın?{3}{4}
 !CE4D3132919127CA|Veba Deri Montu
+!CE50EA2137B6856C|{1}{2}Evet, nasıl koktugumun farkındayım ben. Bu resmen bir isgal tehlikesi! Simdi en önemli olan sey, bu serserilerden kurtulmak. Dün bütün gün sıkıstırdık bunları sonları bir türlü gelmedi...{3}{4}
 !CE571D49FC7AEF6A|Patrik'in Anahtarı
 !CE6976F4E338DF34|Kuzeyli
 !CE7B86FB14AEEABF|Asit Fıçısı
 !CE7DFE30267156BC|Çöküs Fanilası
 !CE94790F468B7F63|Al sana anahtar. Kendime bir kopyasını çıkardım bile.
+!CE98126138497FD9|{1}Bu görev her gün yapabileceğin birkaç görevden biridir. Çünkü bu bir savaş. Ve söz konusu olan, Zem halkından Dirilenler.{2}
+!CE9E21765B5F176A|Sınır Korusu'nun revirinde çavus Can de Blizar ile görüs.
 !CEA4C81BC5C2A562|Astral Büyücü'nün Maskesi
 !CEA8F916BB4D8C34|Garanti Ölümsüzlük Migferi
+!CEBD4DA541ADD426|{1}{2}Ajanlarımızın yaptıgı aletleri nasıl buldun? Oldukça iyiler bence.{3}{4}
 !CEE0BF8FCB2F8016|Gemi hangarda
 !CEF4E0AB18E8027A|Ates Fıçısı
+!CF0C01E58D6F2E16|{1}{2}Mükemmel.{3}{4}Demek yarın Yasker ile Aniyel iblisleri tam hazırlıklı karşılayacak. Yani yarın değil, yüz yıl önce. Ama gerçekten öyle mi oldu, onu sonra öğreneceğiz. Ha!{5}{6}Şu zaman işi ne kadar karışık, görüyor musun?{7}{8}
 !CF0E631219506241|İnşa
 !CF2DAE6A54EC3E5A|Takip
 !CF3140AEBC4D2871|Yoruluyor!
 !CF364864A2311ED4|Değerli ganimet!
+!CF3B753531EC486A|Nasıl? GKDT'de her sey sakin mi?
 !CF4A9078D95BB8F6|Ölümcül Dolu
 !CF4F28354CEAAC7C|Büyücü Doktor'un Kostümü
 !CF5766EDC0633C78|Açgözlülük
 !CF8399A4064843E4|Gayet ulu
 !CF89F3144645AEBB|Hapis
 !CF8F4B396F7B81D0|Hasta
+!CF990302CD00BE33|{1}{2}Kan Kardeşliği Ayini bir yalan mı? Olamaz! İnsan böyle bir şeyle nasıl dalga geçer? Demek eski atasözümüz doğruymuş: "Orkların kalbi yoktur."{3}{4}Bir kardeşimiz olacak diye ne kadar umutlanmıştık! Demek artık hiç umut yok... Neyse, birbirimize tutunacağız. Sonuçta iki kişiyiz! Yardımın için teşekkürler.{5}{6}Bu senin suçun değil!{7}{8}
 !CFBD7A86F4D49D6F|Yaban Atı
 !CFC22E23E66D803A|Yanlış türde aygıt kullanıldı
 !CFC3B78E15FF60B3|Dirilen Zem
 !CFC62552D9E63372|Bilim Adamı
+!CFD4A62EBC9B5497|{1}Teşekkürler! Hemen merhemi hazırlamaya başlıyorum. Belki yaralıları kurtarmaz ama acılarını hafifletir. Bu da az şey değil!{2}
 !CFE00C76EC0FF6AE|Garez Mührü
 !CFE673087B30A0CA|İyi Kalite Kolluklar
+!D00F44DB5DA78025|{1}{2}Doğru yoldayız! Biraz daha, sonra doğa bize sırlarını açacak. Tamam, bu kadar sohbet yeter, cevheri incelememiz lazım.{3}{4}
 !D012CD29A5145C97|Giriş yasak: takım arkadaşlarınız savaşta değil
 !D016BD80F90C3883|Şurada!
 !D019727B5918B1FB|Gelişim Aşaması Toplayıcı
 !D01C45579510E37A|Ölünün Çift Ellik Baltası
+!D02350DDFDDF906C|Ne oldu?
 !D039FF97FE42137C|Saf Deri Katil Gömleği
 !D03AA6579D3987D6|Pelte
 !D04C94F12BB719C8|Bozkır Kafatası'ndan Mesaj
 !D068DF7C66368DAB|Kaçakçı Kalkanı
+!D096000544F2C39F|İttifak Sabotajcıları
 !D09D7AC23C556ACC|Son derece otoriter
 !D0BEA0B6DEA41F37|Atış
 !D0C3FE2D78146DE4|Asalet Fanilası
 !D0CBC86C6F15DF62|Doktor'a Has
+!D0CD141EBBD1778B|Paslanmıs Cevher
 !D0E603E7D43F3446|bağış
 !D10308BEFCDE433A|Bora
 !D103DD54488559BB|Tarihçi
@@ -3463,6 +3955,7 @@
 !D16D353C57E6C204|Konuşma Balonu Ayarları
 !D181BC233AFAD3CC|Öfkeli Örümcek
 !D1927BDB25D4BD28|Lider
+!D1A484FB696ADABA|Yine ne oldu?
 !D1A6296FE69D2880|Geminin tamir edilmesi gerekiyor
 !D1AC58CE7FAB10A4|Katakomplar
 !D1BF95E54AA858B2|Hacı Mahfazası satışıyla birlikte etkinleşir ve sürekli çalışır
@@ -3472,12 +3965,15 @@
 !D1E8C392D4B97CC9|Üstün Görünmezlik
 !D1F77269F050A41A|Ödenen oyun süresi doldu.
 !D20F64C8593B7FB2|Zombi
+!D21A485AA9C3FB1A|{1}Kıyıda iblisler, Astral'da iblisler! Bunların sonu yok galiba!{2}
 !D22CBBDDA1C1F001|İttifak reisleri
 !D23475296429D4F3|Tüm mahlukları öldür, yoksa bos iyileşir.
 !D23BE631B134AC3F|Yanlış konum
+!D24EAC3CF54D8AE4|Ne?
 !D2638EBFDFA6F58B|Astral Acemi Er'in Migferi
 !D28499B26F1B07F8|Hayalet Demirci
 !D29D90CC594E957D|Işık Mabedi Başrahibesi
+!D2AE0A01A13A4474|{1}{2}Ölümü unutma. Halkım bu mevzuu çok iyi anlar, süphen kalmasın!{3}{4}
 !D2B1FE5332B42CDA|Hedef bir oyuncu
 !D2C7B5A405DD28A8|Günahkâr Yaratık
 !D2D7DDD885BC76D3|Silah Görünümü: Ay Peçesi
@@ -3487,6 +3983,7 @@
 !D31064537B2694C3|Karakter listesi yüklenemedi
 !D320415C3C83E13A|Av Cübbesi
 !D33A3FEA53150969|Özel Operasyon Birimi
+!D3472C2A1CD9DCD1|Yaklaşan Fırtına
 !D3476EC10903318A|İnanılmaz tesirli
 !D37C0E848E3DF1A4|Özel Silah
 !D38374659ED97BDB|Yenilenme Saten Dizlikleri
@@ -3496,42 +3993,60 @@
 !D3B57E2E58512E4C|Veba Yarı Maskesi
 !D3B86654C47F4935|Sıra dışı şanlı
 !D3C57B4141A72BFC|Sıra dışı güçlü
+!D3C7F58919A6E853|{1}Yoksa... Görünüşe göre Drakonidler çalınan Treks yumurtalarını büyüyle etkiliyor. Sonuçta yumurtadan Treks değil, yeni bir Drakonid çıkıyor! Tıpkı bunun gibi.{2}
+!D3E58B34FF0BFCE1|Anomaliden geçmeden önce dengeleyiciyi etkinleştirmek gerekiyor.
 !D3E8522129FBAC87|Arif
+!D3EA4B25CB691E2D|{1}{2}Hepimiz geri dönmeyecegiz, bunu herkes anlıyor. Ölenlerin yerine gemilerde meteorit demiri kutuları gidecek.{3}{4}
 !D4021950BF3281C5|Keser
 !D41D5DF1F09EBEA5|Mahir Dövüşçü Seti
 !D41DF3F5070E6141|Ulu Düşünür
+!D42403A72483FFD0|Bebeklerin Borcu
+!D42C18FC4FD8BC3E|{1}Ucuz atlattık! Hazinem benim! Umarım Ulu Nezeb gücenmez...{2}
 !D43CA8B7C7DBD4E1|Yenilenme Saten Kusagı
 !D44578EAFD4A39D7|Sil
+!D449F23710CB936A|{1}{2}Tamam! Sonuçta gidip Ebedi Karanlık Bölgesi'ne bakmak, İttifak gemilerinin ateşi altında İmparatorluk'a silah taşımaya benzemez. Anlaştık! Yakında dönüp sana neler olduğunu anlatırız.{3}{4}
 !D44ADE8B6A91B001|Enerji Mokasenleri
 !D46E156A2CA5FE62|Küçük Çürüme: Felç
 !D48FB8CA93B29522|Banşi
 !D4B5EF473DC03E33|Yetenekler
+!D4B62B442517B002|{1}{2}Artık seni kulenin dibine gönderebilirim. Bu yolda son adımı atman kaldı.{3}{4}Bu kanlı bir adım olacak, çünkü kulede seni Gurlohsor'un bekçisi Kanlı Göz bekliyor. Sahibini koruduğu için iki kat tehlikeli. Onu yendikten sonra yedinci İblis Geçidi'ni kır, ben de sana son görevini vereyim.{5}{6}
 !D4C030025A998285|Vahset Baltası
 !D4D8646C906AAB64|Orta
 !D4E6D21DB2637C1F|Yigitlik Topuzu
+!D4F54A80185B1B97|{1}{2}Ne diyorsun? Hiçbir şey duymuyoruz! Ama yüzündeki memnun ifadeye bakılırsa görev tamam. Yaşasın!{3}{4}Bundan böyle düşmana hep böyle saldırıp onu sokacağız! Yıpratıp çileden çıkaracağız! Senin yardımınla işgalcileri yakında Kutsal Topraklar'dan kovarız.{5}{6}
 !D506D2BE89181364|Masanın üstüne gururla örtebilirsiniz.
 !D50F0FF26157D8AE|Orman Muhafızı
 !D511603425C9CE84|Silah Görünümü "Beyaz Gece"
 !D514A83218CEA8F8|Süreli zarar
 !D515BA51FB9C0807|Haziran
 !D53E2C4CBD5266CE|İttifak'ın icra memuru
+!D53F63F1445B7C2E|Bana çanta lazım 
+!D547BA3D27A91C2F|{1}{2}Tamam! Sonuçta gidip Ebedi Karanlık Bölgesi'ne bakmak, İmparatorluk gemilerinin ateşi altında İttifak'a silah taşımaya benzemez. Anlaştık! Yakında dönüp sana neler gördüğümüzü anlatırız.{3}{4}
 !D55AE74E04201309|İblisler Şehri'nin kapılarına ışınlan
 !D55B04197B6E00B0|Şahin
 !D58DA546D11ED384|Mahir Ozan Seti
 !D5934305B7454CFF|Gezgin Taşı'nı bu yere bağla
 !D59945D3408B15D8|Gereken hedef:
 !D5A0D11C7FFFE630|Silah Görünümü "Kara Delik"
+!D5AA0695062956BB|{1}{2}Tek bir hayalet bile boyun eğmedi mi? Demek yanılmışım, mesele kara büyü değil. Bu daha da ilginç...{3}{4}Bin yıl önce burada ne oldu da bu yiğit denizcilerin hepsi öldü?{5}{6}
+!D5C02687F655E127|{1}{2}İmparatorluk askerlerinin hakkını vermek lazım: Yenilgileri kaçınılmaz olsa da inatla savaşıyorlar. Bunun sebebi teğmenleri!{3}{4}Nezeb'in adını anarak ölen fanatikler! Böyle bir iki subay öldürülünce erlerin morali bozuluyor. Görev anlaşıldı mı? Teğmenler özel subay künyesi taşır. Bana onlardan yedi tane getir.{5}{6}
 !D5C32121E7DB6CE7|Tenet Güçlendirilmis Zırhı
+!D5D33D77390C2BE3|Ulu Ejder'in Yeniden Doğuşu
 !D6298110EC6A75E4|Yaz Bosu etkinliğinin etkileri
 !D62A9A7EF58A65F1|Çürük Diş İy
 !D64BE997AEC991AF|Yükseklik dümeni kullanılıyor.
 !D661A1752B6AAB0D|Parlak Günes Is Gömlegi
 !D6724C68837E5C8F|Zihnini Bilinç etkisinden korur.
+!D672DD2FF1D0B05F|{1}{2}Tesekkür ederim. Artık çocukların Iblisi görünce silahlarını bırakmayacaklarından emin olabiliriz.{3}{4}
 !D677C11E2DEDAAA2|Barış Koruyucusu
 !D67FCF29372B229E|Bizi kurtarmaya geldin, değil mi?
 !D689414446F39864|Doğrusal
 !D68E4060E2C785A5|Zeki Başkeser Seti
+!D6993DA745684660|{1}Ohhoho... Her zamanki gibi! Aniden korkunç bir seyler meydana gelirse diye, sadece ilginç seylere dikkat edelim!{2}
 !D6A352DA31CB97E8|Ulu Okültist
+!D6AB3DC034D48240|{1}Ohhoho... Her zamanki gibi! Aniden korkunç bir seyler meydana gelirse diye, sadece ilginç seylere dikkat edelim!{2}
+!D6D590B9F5E188C7|{1}Nezebgrad ve IAA'daki bes Sihirli Tasın Sürekli Müsterilerini dolas ve kırılmıs Sihirli Taslarını toplayıp Nezebgrad'daki Semer Nemara'ya götür.{2}
+!D6E83B84A2DBF560|{1}{2}Şu anda İttifak'la ortak bir düşmanımız olsa da meteorit cevheri çıkarmayı durdurmayacağız. Cevher bizim! İttifak'a kırıntısı bile düşmemeli!{3}{4}Madenin ortasında bir meteorit damarı var. Oradan bir parça cevher kopar ve jeolog Sarbaz Habit'e götür. Bir seferde çok fazla alma, çok ağır olur. Üstelik dönüş yolunda düşmanlarla da savaşacaksın.{5}{6}
 !D6EE009756563ECB|Hayalet Asası
 !D721B5D3BF4272D7|Silah Görünümü "Karanlık Hisar"
 !D725DFA826D8F3DA|Nazar Migferi
@@ -3539,18 +4054,22 @@
 !D781EA27C66ADE5E|Geminin hazinesi dolu
 !D794C1C7C6A87013|Çift Ellik Mızraklar
 !D7B556FD2DD8CFA3|Madenci
+!D7BA57D2AAB4C12F|{1}{2}Bu iskeletler de nerden çıktı? Bunların yakında mafyadan geriye kalacak olan seyler oldugunu düsünüyorum… Ancak bunların bile Ivan'ı tatmin etmemesinden korkuyorum.{3}{4}
 !D7C346D9C657FE9D|Sadece olağanüstü durumlarda kullan!
 !D7CF758598DA874A|Kraliyet Savunma Amblemi
 !D7E49B1B1C5ED932|Tuhaf Ekidna
 !D80F41637EF490EF|Bağlantı kurulamadı
+!D81DD8E0E0D88E58|{1}{2}Öldürme beni, duyuyor musun? Bütün gerçeği anlatacağım! Kimi arıyorsun? Elf büyücüsünü mü? Tabii tanıyorum. Sessiz, sakin biri, kimseye sataşmaz. Keşke bütün Elfler böyle olsa!{3}{4}
 !D81EBB8416A8314D| (sıyıran vuruş)
 !D82CE85FE7AE5993|Ugrov Hanlığı Savaşçısı
 !D8BB9CD71BE7F312|Makul Yandaş Seti
 !D8EBF6BBE23AEBDD|Kaos Tatar Yayı
+!D8F371927E1A8D6A|{1}{2}Ooo… Ben zorla… Zor tuttum seni. Öyle bir kuvvet ki! Yoksa bu Nezeb mi!{3}{4}Hayatta mı?! Hayır, gerçekten kendi halkını uyusturucu bagımlısı yapar mı? Biz zaten onu seviyoruz ve saygı duyuyoruz, bir de geri dönseydi...herkes onun tarafına geçerdi. Öyle degil mi? Endiseliyim… Yalnız kalmaya ihtiyacım var... Ve her seyi iyice düsünmeye!{5}{6}
 !D8FE24FE990F79AA|Kış
 !D90BA34967760982|Asidik bir balgam birikintisi bırakır.
 !D9184B31C3B45E3D|Dirençler
 !D9351417684BFD50|Kanlı Nehir
+!D94EED2CE70A9EC5|{1}8 Cun Tektaşı yok et ve başarını Katruna Dura'ya bildir.{2}
 !D94F29CA159C1B8B|Değişimi yapılacak olan yer dolu
 !D95487D238754843|Gizli Ajan
 !D966625361564515|Binek al.
@@ -3567,10 +4086,14 @@
 !D9E52B73FBE3AB6D|Acil İletişim Cihazı
 !D9E9CA5A83C0C302|Karakterin yerini değiştirme büyüleri
 !D9F0AA5C444CDE37|Bayram Komitesi Memuru
+!D9F448AD3A515597|{1}{2}Ee? Haklıymışız, değil mi? Sence bu ne anlama geliyor? Gözetlememiz gereken alan büyüyor! Demek ki artık maaşımıza zam yapılmalı!{3}{4}
+!D9F76FDCA4F85829|{1}Kendimi zor kurtardım, çantayı düsünecek durumda degildim! Zar zor kaçtım diyorum sana! Bitti artık, kurtulamam diye düsünüyordum...{2}
 !D9FFB7A27443462A|Çifte Zalim Topuzları
 !DA061E3576C1DA18|Gezgin
+!DA10CCE237E41697|Paslanmıs Cevher
 !DA20626B651D1BE2|Bu beceriyi öğrenmediniz
 !DA240EF894A2724F|Arıcı Pençeleri
+!DA2C2BC7B55D8B02|{1}Ismim Yaskul Kivedas. Sana ne lazım?{2}
 !DA49F6A30C4C70B8|Hayalet dünyasında bulunuyor.
 !DA54D5605E32DD5D|Yarasa
 !DA6F82EEB98FBF7E|Deneyci
@@ -3580,12 +4103,15 @@
 !DAC610E485CCE9DA|Deri Zırh
 !DAC97A83361CC0FF|Orman Sahibi Kısa Yakalı Gömleği
 !DAE6F8C6F57A14D7|Mahir Kahraman Seti
+!DAE748DF92587BD5|Kuzey Devriyesi
 !DB069E797D548BB0|Zaleskaya Muhafızı
+!DB37F06E34325C6D|{1}{2}Kurtulduk! Şimdi eti taşların üzerinde pişirir, birazını da kurutup saklarız. Yağından kıtır da yaparız! Karnı tok olan daha iyi savaşır. Kork bizden İttifak!{3}{4}
 !DB3FF50B8328196A|Tayfa
 !DB4CBCC1A9113134|Makul Asker Seti
 !DB4E82D9A02BB1D7|Açıyoruz
 !DB520CDADA320FAF|Sporcu Miğferi
 !DB56BA2CF84C75EE|Gaddarlık Çifte Silahları
+!DB6131D9DB724EDB|{1}Ölü Deniz'in dört Sınır Tası'nı arayıp bul, onlara dokun ve görevi yerine getirildigini etnograf Velidemir Kaluçan'a bildir.{2}
 !DB700D9A8D4B9153|Astral Avcı'nın Zırhı
 !DB77FC8778D17EED|Canilik Yüzüğü
 !DB8791624AC074AC|Eski Masrapa
@@ -3607,6 +4133,7 @@
 !DCB6F44A59AAFDA8|Bunu yapmamalıydın.
 !DCC9BE684063D9CB|Lanetli Şeytani Büyücü Seti
 !DCCC7C527534A7A0|Silah Görünümü "Yıldız Yolu"
+!DCD0921A85CBC3B7|Kolezyum'a.
 !DCF51F8744B8B522|Astral Acemi Er'in Çizmeleri
 !DCF68A35346A3298|Atamanın
 !DD03012511E178FE|İyi Kalite Omuzluklar
@@ -3616,14 +4143,17 @@
 !DD2AA0544B9F3BEE|İvan Gubarevski
 !DD30751CE5E6C979|İblis Prangaları
 !DD50A5E580CB047A|Fatih
+!DD525C8BBCCE9D1F|{1}{2}Sana açık söyleyeyim, gönüllülerimizin morali beni kaygılandırıyor. Onlara görevlerinden istediğimiz kadar söz edelim, bir iblisin ölümünü kendi gözleriyle görmedikçe inanmazlar.{3}{4}Kampın kuzeydoğusundaki karakola git ve nöbetçilerden biriyle konuş. Seni izlediğinden emin ol. Sonra on kadar iblis öldürüp zaferin mümkün olduğunu göster!{5}{6}
 !DD528648B218D129|Bıkkın Ork
 !DD5B858F1A5CAA3D|Çift Ellik Baltalar
 !DD69192255B7C539|Silah Görünümü: Korkutucu Delilik
+!DD742B100E91C554|{1}{2}Harika. Ümitsizlik anında is yapmak gerekir. Mesela, düsmanı incelemek. Bu bizim daha verimli savasmamızı saglayacak. Hayatta kalırsak tabii ki.{3}{4}
 !DD7D9BB651C89F24|Çığ
 !DD7EDEE5E03DAD6C|{1}{2}{3} kalıcı olarak yok edilecek. Emin misiniz?{4}{5}{6}{7}{8}
 !DD9FCE4E7DA07109|Silah Görünümü "Boşluğun Sesi"
 !DDA8C060FA7A0707|Tesirli
 !DDB49B7FDE0E1E54|Yenilenme Degnegi
+!DDB970D585249A7C|{1}{2}Bu gececi yaratıklar çok fazla soruna sebep oluyor - yok edilmeleri gerek. Bu isin pesini bırakma.{3}{4}
 !DDBF310BFBBD2BDF|Büyü yapamaz.
 !DDC0393116CB5AA1|Yenilenme Sepili Cengaver Atleti
 !DDCF68428FB6866B|Pençe
@@ -3638,6 +4168,7 @@
 !DE690039F7514D89|Deprem
 !DE6FCAA2D7CBC1C9|Zarar verir.
 !DE950E8DA2025618|Bora
+!DE99CE4B5AB08BA0|{1}Ufff... Çabalarımız bosa gitmedi! Umarım bu sandıgın içinde isime yarar bir seyler bulunuyordur!{2}
 !DEBAF730E85035BC|Süreli zarar verir.
 !DEBB0906881CC70F|Astral Intikam Efsunu
 !DECFDE2C91D502D2|Tenet Ulu Kılıcı
@@ -3659,6 +4190,7 @@
 !DF5154F68E50B8C6|İmparatorluk Toplulukları ve Tarafsız Kurumlar
 !DF5AA18FB8F25E3B|İnanılmaz şanlı
 !DF6457F2EF54430D|Silah Görünümü: Kaosun Renkleri
+!DF76678604E05E81|Sende mi?
 !DF77383872FACFEE|"Çöküş"
 !DF78B494B7F1B0B6|Zeki Kurnaz Seti
 !DF88E3C5DB4B327A|Savaş Hırsı
@@ -3671,13 +4203,17 @@
 !DFE55C019C98E0CB|Kuru meyve parçacıklı.
 !DFFC34309B7574BD|Kaplan Hanlığı Muhafızı
 !E0247EFE6D1BB0BF|Daha iyi nişan al!
+!E02B84B2315D3A8D|{1}{2}Bu ağır zincirler belli ki çok büyük yaratıklar içinmiş. Peki ama Cunlar burada kimi tutmuş olabilir? İşte asıl soru bu! İstediğim kemik örnekleri nerede?{3}{4}
+!E03112A4F3FC9A40|{1}{2}Umarım haberler iyidir. Bütün hazırlıklarımız bosa gittiyse çok kötü olur.{3}{4}
 !E04788C156E31EEC|Takası onayla. Nesne karakterine bağlanacak.
+!E04AEFD04B2F9036|Üçüncü karakolu ziyaret et
 !E04EDC27F0880191|Unvan: Hevesli Kahraman
 !E0726F814726ED75|Tenet Kalkanı
 !E07290CF26BC8821|Zalim'in Zırhlı Tekmelikleri
 !E081AD1791E96414|Aletler için geliştirme satın al
 !E0A28AF1D98254E3|Tüccarların paralı askeri
 !E0A463886A053597|Olaganüstü Kaba Atkı
+!E0B8ED805C0468BF|{1}{2}Dinle! Bu Plato'da başımıza en çok bela açanlar Bodurlar. Onları hafife almaya gelmez. Bu ufak, kıvrak haylazlar sürekli bir numara çevirmenin peşinde.{3}{4}Beni çileden çıkarıyorlar! İşte sana emir: Beş Bodur ailesini öldür. Emri yerine getirince de durma, istersen her gün tekrarla. Ordu seni unutmayacaktır!{5}{6}
 !E0BBF0AE7BBE759A|Astral Muhafızı'nın Kayısı
 !E0C47904C7835EC7|Orman Satiri
 !E0CA2C29BCC54F20|Kapıcı Goblin
@@ -3686,13 +4222,17 @@
 !E0F1A56C38A11DC4|Sertleşmiş Deri
 !E0F453378C668C39|İpuçlarını açar/kapatır.
 !E0FB2EA2355B091C|Gerekli birlik haklarına sahipsiniz
+!E121386DCE63EB0E|{1}Batı Boynuzu Adası'nda üç Cun Enerji Kartusu bul ve onları Karanlık Tas'ta bulunan Dövüsçü Cun Golem Baskanı'na götür.{2}
 !E12D5B2AAD8D826E|Hayalet
 !E12F3934844AF598|Astral Arif Omuzlukları
+!E1386697A2CB24CB|İblisleri püskürtür.
 !E13E7E85A09274BD|Kuru Soğuk Toprak
 !E14EB0218C15C05D|Astral Bilgin'in Migferi
+!E15900B1278B3C58|{1}{2}Harika! Senin gibilerin burada olması ne güzel. Birlikte güçlüyüz! Sana bir silah vereceğim, işine yarar.{3}{4}
 !E17216DDE5DD9575|Alınan şifa azalır.
 !E18523032A2ED200|Saf Deri Cellat Yeleği
 !E1A6A7C465A2E8D4|Cüzzamlı
+!E1AA242FB51BD273|{1}{2}Onların anladıgı tek dil, ölümün dilidir!{3}{4}
 !E1B36E5743744D87|Sağlığı yeniler.
 !E1C8BC8962178334|Karanlık Himaye
 !E1D84D10779DB282|Son derece güçlü
@@ -3709,16 +4249,21 @@
 !E2E4C8A8AFB915BB|Mistik Toksin
 !E2FA2A8709731F39|Astral Savasçısı'nın Kayısı
 !E3045724E3FC4EB0|Hakimiyet Çifte Hançerleri
+!E3450059B98AA82C|{1}{2}Iyi ki belirleyici muharebe gerçeklesmedi! Bir de Imparatorluk sakinleri bize saldırsaydı... Hiç kimse hayatta kalmazdı!{3}{4}
 !E346C8FC8515365E|Çamurlu Bataklık
 !E352B99594DD0CAE|Ele Geçirilmiş
+!E354FA02B4604252|{1}{2}Hm, sence bu bacaklarla bir şey çıkar mı? Pek emin değilim. Deneyelim bakalım!{3}{4}
 !E356F2ED0788D169|Kana Susamışlar Hanlığı Başkeseri
 !E35DE08F2B830A60|Astral Barıs Çifte Topuzları
+!E362A24414F69AD1|Amacımız Nefer Ur’un Yeni Gerçeklik projesini hayata geçirmekti. Onu ortaya çıkarabilmek için Zem Dirilenlerinin tüm katmanlarının kol kola çalısması gerekiyordu. Her yeni katılımla amacımıza daha da yaklasıyorduk. Bu yüzden mevcut gelisim hızını sürdürmek için kültür ve moral düzeyi gittikçe daha önemli hale geliyordu.
+!E37BD260914959F1|{1}{2}Dinle, şöyle bir bildiri yazdım: "Karanlık Nesnelerden kazanç sağlamaya çalıştılar. Kıvılcımlarını lanetli Astral sonsuza dek yuttu. Karanlığa kapılıp altın peşinde koşarken Işık Savaşçısı olduğunu unutan herkesin sonu böyle olacak! Büyük Engizisyoncu." Bence harika!{3}{4}Bu bildirilerden beş tanesini kampa as.{5}{6}
 !E387F9638AC55CBF|Amis'in Yüzüğü
 !E38FB21EE90180B0|Karıncalar Ailesi
 !E390C3A7594BE55C|Kendi geminizde değilsiniz
 !E3AD47E2570AC8C3|Prens Miğferi
 !E3C02862FBFD26B4|Olumlu
 !E3D2569E0F531524|Kesici
+!E3D5A4F00C89474A|{1}Mükemmel! Şimdi savunmayı nasıl kuracağımızı düşünelim.{2}
 !E3DA7A81E7D471BB|Aletler için geliştirme satın al
 !E3E0E212C9DF3838|Nazar Omuzlukları
 !E3F11C2435FF5DE2|İmparatorluk Muhafızları Asteğmeni
@@ -3732,6 +4277,9 @@
 !E474EB62F3FAFA39|Neşeli Turistler
 !E4765AFA365CBC5B|{1}Koruyucusu var{2}
 !E4A0EEE72373485F|Geminiz zaten çağrılmış
+!E4A45745ABFF4F52|{1}Yok Edici'nin kalbini Imparatorluk Merkez Kampı'nda bulunan Muhafız Kanlı Jok'a götür.{2}
+!E4D9F6F74949C662|{1}{2}Ulu Büyücülerin ölümsüzlük sırrı hakkında olan gerçegi artık biliyorsun. Simdi ise koyulalım!{3}{4}
+!E4EC1B2BDFFF8CA5|{1}Ne kadar ilginç... Okuyalım mı?{2}
 !E50264658BB0B4EE|Çöküş Hırkası
 !E503AC788E6E1FDE|Balık Kılçığı
 !E5049BF23E92EF7C|İnfazcı
@@ -3739,7 +4287,10 @@
 !E51E1401F443ADEE|Dördüncü Adım
 !E52F9CDC391F2013|Sahibi
 !E542350C5E95D937|Hırçın At
+!E54896E76B469BEF|Gemiye bin
 !E55B30A228D0E995|Çantalar, banka ve şehir hizmetlerine hızlı erişim.
+!E59CAB4AFF709E78|Yumruk
+!E5B0B4DED94AE850|{1}{2}İşte canım bataryamız! Yaşasın! Çok teşekkürler! Sana ömür boyu borçluyuz!{3}{4}
 !E5B3E04B0044D1E2|Asgari
 !E5D8530A10C78D19|Gemi inşa ediliyor
 !E5E65768E1AE76B6|Nadir Masa Örtüsü
@@ -3770,8 +4321,10 @@
 !E72F608137114698|Görev Veren
 !E73216E527214C42|Koleksiyon sikkelerini sor
 !E732CBCA3002B940|Geminin hazinesinde yer var
+!E74C2890270F9A14|Ne düsünüyorsun dostum? Söyleme. Tanrılarımız sana faydası olmayan bir sey yaratmıs olamazlar.
 !E74D2F400287CFA5|İyi Kalite Kolluklar
 !E74FC80690D6A54C|Mahir Komiser Seti
+!E766890837B68D85|{1}Son çadırın kurulma emrini verdik. Bu kadar! Artık askerleri yerlestirecek yer kalmadı!{2}
 !E7757A965319570F|Zırhlı Askı Kayışı
 !E775E4C5AE3B6D95|Sürat Apoletleri
 !E790A64740C5E56E|Altıncı Adım
@@ -3780,6 +4333,7 @@
 !E7C2DA482A4A791C|Bu görev henüz alınamaz
 !E7C6E93E060699D7|Nezebgrad İmkanları
 !E7C9F699D6339E05|İmparatorluk Eğitim Kampı Geçidi
+!E7EB40898041F429|{1}Isık korusun, deniz tuzunu deneme!{2}
 !E7F44479DEC61AD2|Sihirli Deriden
 !E809DAF7A78B430F|Zadagan Bayragı (kırmızı)
 !E811EF6CF912DD55|Başka Boyuta Geçiş
@@ -3791,10 +4345,13 @@
 !E85CC5FB1FF35848|Dümeni kullanıyor.
 !E8605B1DC87FF1AC|Hedef görüş alanınızda
 !E8696D7362A9E5FA|Asalet Kandili
+!E876B415BDA79AB9|{1}{2}Baska ne var? Aaa Paralı Askerlerin istegi... Ruh Gücü Ayini gibi bir ayin yok! Sihir bazen bu safların kafalarına bir seyler sokmaya yardım eder! Tefler çalınarak, anlamsız sözler zırvalanır... Bu Ork Paralı Askerini maskaraya çevirebilirdim ama istemiyorum! Onunla ugrasacak keyfim yok...{3}{4}Bu tüm Orkların basına gelen, onun kederle birlesen üzücü sorun. Bırak en iyisi kendine koca bulsun da rahatlasın!{5}{6}
 !E87BC827B08DC411|Barbar Savunma Amblemi
 !E883C272F7EBEC32|Vahsilik Migferi
+!E88930D43506373A|Nesnenin Dönüsü
 !E88DD4F1611A853F|Klod de Dazire
 !E8A2E07EB42BF8A0|Tenebra Geçidi Muhafızı
+!E8A76E124C7C37E7|{1}Nayan'ın tahliye emrini Yaver Musem'e ilet.{2}
 !E8BA9A328A322D72|Beni yedi kişi iyileştirin!
 !E8CBCB6537589275|Arıcı Rehberi
 !E8D08B9FC0FCD367|Gemiyi sola döndürür.
@@ -3805,13 +4362,17 @@
 !E91062F803458432|Gayet kudretli
 !E9198D7F2ED636BE|Zihinsel Uyumsuzluk
 !E91AFDD5BF44D0AD|Talihsizlik Küpesi
+!E91F4C60FE6507FC|{1}{2}Nasıl? Büyük Mühendis'in kalbi, sana duydugu asktan eriyor mu?{3}{4}
 !E923669E24336A90|Kuvvetlilik Parmaksız Eldivenleri
 !E9495B700EC1F97C|Canavarlık Tırpanı
+!E95808201588F662|{1}Kanıtı toplayabildin mi? Nesneleri mafyadan Ittifak mı satın aldı?{2}
 !E963D8C4E6B32421|Dış kaynaklı
 !E96F2F4014D6D641|Güçlendirilmiş Direniş
 !E981A461920FACED|Önemli
 !E9876800C101E8D0|Mezarcı'nın Kılıcı
+!E98E5FEE9B42B650|Yumruk
 !E98EA3E2EFF6D525|İyi Kalite Çifte Baltalar
+!E9968B46B05D5F6C|{1}Iskeletler yok edildi mi? Bayrak asıldı mı?{2}
 !E99FE58E38C3D7F0|Şu etki eksik:
 !E9C4152B83E24B1A|Garanti Ölümsüzlük Kılıcı
 !E9D0A7BC6E4A0962|Misafir Kaldıracı
@@ -3820,20 +4381,27 @@
 !E9E062519900373A|"Böyle devam!"
 !E9E47263C71C6965|Çifte Zalim Mustaları
 !E9F3B6AA3BD557CA|İttifak Gazisi'nin Kumaş Kuşağı
+!EA1A954F7DB8B05C|{1}{2}Ne o, sarılmak mı istiyorsun?{3}{4}
+!EA26654DE0E10CC0|{1}Vay! Içgüdülerimiz bizi hayal kırıklıgına ugratmazdı! Ehh eger bu korkunç vampirler olmasaydı! O zaman hazine bizim olurdu!{2}
+!EA35CC4D4E1B9DD1|{1}{2}Vay vay vay... İlginç bir taş. Cunlardan kalmaya benziyor. Cunların olduğu yerde hazine de olur!{3}{4}Hadi şu parçayı kaldırıp altında ne saklandığına bakalım.{5}{6}
 !EA5ED2573C46E57F|{1}Nesneyi bağlama{2}
+!EA65A6A2C2267B0E|{1}Üç Kanyalı'yı, üç Elf'i ve üç Bodur ailesini Araf'a gönder. Görevin tamamlandıgını Imparatorluk muhafızları generali Edam Vurahan'a bildir.{2}
 !EA65CDB01788E9B2|Yok Etme
 !EA72EC670E897FA1|Zeki Komiser Seti
 !EA7FB5E3D6A1832B|Yer dekorları koyma yeri
 !EA8089771B30411E|Kararlılık
 !EA85FAEDAA318624|Kıyı Güvenliği'nin Deri Paçalı Pantolonu
 !EA906F16C8CCAD56|Astral Dahi'nin Askı Kayısı
+!EA989C36F13410CF|{1}{2}Bu Ittifak Koruyucularından biri olan Ebuslan Çuvanay'dır! Bak ona ne olmus, ben digerleri ile ilgilenirim. Belki hala yardım edilebilir...{3}{4}
 !EA99730E11828BCC|Karakter bulunamadı
 !EAA8355984A1201E|Yadigar Kutular
 !EAABB877F45BE62C|Gemi Sandıgı
 !EAD339D6CC72582D|Siddetli Patlama
+!EAD7177E5753BFC2|{1}Nereye gitmeye hazırlanıyorsun?{2}
 !EADD0F7ECC74BEE7|Vampirlerin Prensi ile savaşa hazırlanın!
 !EAFD07CDD841AA87|Yenilenme Sepili Tozlukları
 !EB045B2196A08045|Yaklasan Kuraklık
+!EB168E42C6BA5357|{1}{2}Ufaklıgın gövdesinin bakımını yaptım, tuz kalıntılarını tamamen temizledim. Ama bu belanın tekrar etmeyeceginin garantisi yok...{3}{4}
 !EB18EADCFF61C921|Asilik Pantolonu
 !EB2330AD0EA2C60A|Korkunç Kuraklık
 !EB2ECDDC56D10483|Üstat
@@ -3859,6 +4427,7 @@
 !EC8467747EA532F7|Silah Görünümü: Dipsiz Derinlik
 !EC897B7A4DA0E46C|Astral Kabalacı'nın Kollukları
 !EC915F57E675F341|Kalın Eldiven
+!EC96072EC423DEE3|{1}{2}Soğuk Ada'ya mı gidiyorsun? Unutma, orada insan bir anda donup gider. Isıtıcı İksir olmadan oraya adımını bile atma.{3}{4}Yola çıkmadan önce mutlaka Pürdikkat Ailesi'ne uğra. Sonra bize teşekkür edeceksin!{5}{6}
 !ECAB312374C2A8A7|Düşman Varlıkların Bilgi Ayarları
 !ECB8D71A06E5EB31|Çürümekte Olan Ağaçsakal
 !ECD4435011910C8D|Kara Kıyı
@@ -3887,19 +4456,27 @@
 !EE13FDA3BF022380|Büyü yap
 !EE29E5F07A5EECED|Astral Kardeslik Degnegi
 !EE2C4EB8E23D6491|Astral Devriyesi'nin Keseri
+!EE39C5883EF34942|Sesin kaynagı bulundu
 !EE49A83C744999BB|Astral Acemi Er'in Pelerini
 !EE4D4EE9414366FF|Aşırı ısınma tehlikesi, yükseklik dümeni kapatıldı!
 !EE4DB6E31478E61D|Yeniden adlandırma
+!EE4FA8F0E6085ACD|{1}{2}Baksana, kemiklerden biri kesinlikle bir insana ait degil. Bunu anlamak için bir kere bakmam yeterli. Bu kemik parçası kesinlikle tuhaf bir mahluka ait. Hiç buna benzer bir seye rastlamadım! Ilginç, çok ilginç!{3}{4}
+!EE580CB6ADEA5A4A|Hepimiz yüce önderimiz Nefer Ur'a bağlıyız. Halkımıza yönelik tüm tehditleri ortadan kaldırmamızı ve Tepa'nın üstesinden gelmemizi sağlayacak Yeni Gerçeklik planını yalnızca o biliyor. Hisar'daki eidos'ta toplanan ilahi güç, en cesur aklın bile hayal edemeyeceği şeyleri yapmamızı sağlayacak.
 !EE690D1614544BF9|Ahh... Sahada çok daha iyiyimdir, yemin ederim!
 !EE6AE7D5B7A48D82|Kanyalı Baş Melek
 !EE740E6D59CD1D5D|Bu nesne kullanımda
 !EE94B0B96F697D01|Reyting
 !EE9D9F4315B0D839|Kaya Parçası
+!EEA64FD8287B2243|{1}{2}Gördün mü, verdiğim kefaret herkesin işine yaradı! Bu casuslar Astral'dan çıkıp geliyor, bir şeylerin kokusunu alıyorlar!{3}{4}Ama hemen sonuç çıkarmayalım. Bir araya toplanmış on kadar iblis ciddi bir tehdit sayılmaz. Sakin kalmalı ve inancımızı korumalıyız. Önemli olan bu!{5}{6}
+!EEB3B99CC3A47A43|{1}{2}Sen burada olduguna göre, o halde astral bataryalar Soguk Ada civarında sürükleniyorlar demektir…{3}{4}
 !EEBE604088E1413A|Kaya Matkabı
 !EEDB44DAAD832C6F|Yenilenme Sertlestirilmis Tekmeligi
 !EEF19A074803D7DE|Kabiliyet hazır
+!EEFA69990226BCE2|{1}{2}Mükemmel.{3}{4}Demek yarın Yasker ile Aniyel iblisleri tam hazırlıklı karşılayacak. Yani yarın değil, yüz yıl önce. Ama gerçekten öyle mi oldu, onu sonra öğreneceğiz. Ha!{5}{6}Şu zaman işi ne kadar karışık, görüyor musun?{7}{8}
 !EF004882630D7C39|Heves Gögüs Destegi
+!EF1504FB47ED839F|{1}Bu oyun gerçek bir Imparatorluk sakini için en iyi mesguliyet! Zafer ihtirası, iste adı Savas olan bu tüketici darbe için gerekli yakıt!{2}
 !EF1F6FE9D47B490A|Astral Devriyesi'nin Tılsımı
+!EF2480904CF6A227|Kırmızı Bayrak
 !EF26994230392ADB|Geriye fırlatır
 !EF2CB70EAEFA3948|Silah Görünümü: Ejderha Fırtınası
 !EF419F5F8776F765|Öfkeye kapılır.
@@ -3908,13 +4485,17 @@
 !EF7A4B8F825105B7|Zeki Üstat Seti
 !EF8111B8B5379CFC|Astral Kardeslik Yüzügü
 !EF92EBDCD5B6D4DC|Yelkeni indir
+!EFBB5D781D2BF72F|Güzel kule!
 !EFC8A1D5B40B1446|Kampanya!
 !EFC8DF5907F22A30|Elf Avcı Postalları
 !EFD0136931ECBEA5|Komposto
 !EFD66AED9FA1D736|Olaganüstü Zarif Atkı
 !EFEBB0881C576E78|Astral Kahin'in Migferi
+!EFEBBD619B80BE50|{1}Ismim Yaskul Kivedas. Sana ne lazım?{2}
+!EFF3D51A337D62CC|Ogul babanın yaptıklarından sorumlu degil
 !EFFA7BBACAEE6E53|Mahir Şair Seti
 !EFFABA84AB52ADB1|Maymun
+!F00C8BBC317598C2|{1}{2}Ah, nedir bu başıma gelenler! Önce madenciler çıldırdı, şimdi de korkunç iskeletler! Sözleşmemde bunlar yoktu!{3}{4}
 !F0140EC9F271C3E7|Nemli Karazem
 !F0164DC521B9A0AF|Acemi Baş Keşiş Seti
 !F01AB5AC92F23356|Seçilmişler
@@ -3922,11 +4503,13 @@
 !F03F8C6CA8B4DB99|Yarasa
 !F04F218976E97C52|Direnme
 !F061BF8F8DC9D716|Kaledeki top
+!F0676792A4B8A35D|Merhaba macera meraklıları! Astral denizlerde geçen bir yolculuktan henüz döndüm, yanımda da özgün ganimetler getirdim! Her nesnenin kendi hikâyesi var. Burada beni ziyaret edip kendinize özel bir sey alın!
 !F0737F5CE37CF7E2|Hakimiyet Migferi
 !F07C137A2606535F|Son derece mahir
 !F0A318DA846BD0CC|Sıra dışı güçlü
 !F0B957C9101214C2|İntikamcı
 !F0D579C80B0B317E|Hayaletimsi Asker
+!F0FADA9CDFF0D00A|{1}Kartuşlar kabul edildi ve güç ünitesine yerleştirildi. Analiz başlatılıyor.{2}
 !F124F1D05A6D5D3A|Tüccar
 !F136FB0789914212|Süvari Kılıçları
 !F1377AE15B3B9972|Kaçınılmaz İnfaz
@@ -3945,17 +4528,21 @@
 !F1D0A04D1418A0CA|Karanlık Muhafızı
 !F1D2E8F2364EECD3|Silah Görünümü: Kızıl Pus
 !F1FB479FD1027681|Göçmen Ekipmanı
+!F206670F11270A4E|Kaybın Acısı
 !F21192742A380868|Gümüş Ejder
 !F211B4FDF65CD79B|Hayalet Toz
 !F214C417F6D0678D|Hancı
 !F21785157109984D|Karlı Kartal
 !F21B1818BCF007B1|Mahir Düşünür Seti
+!F21CD8BB7607A48B|{1}Son çadırın kurulma emrini verdik. Bu kadar! Artık askerleri yerlestirecek yer kalmadı!{2}
 !F226A2917B4A6481|Arama sürüyor. Lütfen bekleyin...
+!F226EEA53A2F6C0C|Siveriya'da bir yerde olan Frederik de Kurandar ile konus.
 !F23CA22FD6135A90|Enerji Kaynağı
 !F24A6E3335D72D2D|Saf Deri Çaylak Gömleği
 !F258CE1A23343B5F|Gözü doymuş ama zarar görmüş kurt adam.
 !F261FA56281D6EEB|Yandaş
 !F28FB93FDD549987|Haydut Kampı
+!F29DFC7BDEF2291B|{1}Basaracagını biliyordum. Simdi yeniden Ileri Karakol'la iletisim halindeyiz ve gerekli olan her seyi ısınlayıcı yardımıyla alabiliyoruz. Tesekkür ederim!{2}
 !F2A24DFFC6B35B9D|Top sahanın merkezine geri döndü
 !F2A273DD6DF971B6|Tenet Çifte Kılıçları
 !F2A57FBB1354C8D9|Çılgınlık Asası
@@ -3967,21 +4554,26 @@
 !F373AB284EAF40D4|Yelken açıldı
 !F3781C7F51399EB8|Bir birliğin üyesi değilsiniz
 !F380F1F331EFE7EE|Eylem başarısız
+!F3833DDC5FA5EFFF|{1}Troller tam olarak yok edilmedigi sürece sana güvenemem!{2}
 !F38F1EDC8549041C|Zadagan Küheylanı
 !F396ED805158C733|Bir Değişken Gökkuşağı Ejder Gözyaşı Parçası takası mevcut.
 !F3990887A4DEA4B3|Banşi
 !F3A5824829824395|Astral Kardeşlik Taşlı Yüzüğü
+!F3B5D07113EEE5BB|{1}Geminin kıyıya yanaşıp durmasını bekle. Sonra iniş cihazının üzerine çık ve onu etkinleştir. Gemiden de aynı şekilde inilir. İyi yolculuklar!{2}
+!F3BE5026CDDA14DF|{1}{2}Harika! Zihinsel etki, savaşmanın en insancıl yoludur. İmparatorluk askerleri kazanma isteklerini yitirip teslim olmaya başlayacak. En azından ben öyle umuyorum!{3}{4}Böylece boş yere can kaybı olmaz. Bodurların bizi yarı yolda bırakmayacağından eminim. Bir akıl iyidir, üç akıl daha iyi!{5}{6}
 !F3D53CD37074C6E3|Nazar Tılsımı
 !F3EC8C7E83AB710E|Bilgiçler Ailesi
 !F3F8285E2F067726|Kırmızı Takım kazandı!
 !F404C807B733D0ED|Işınlanma
 !F409EEC0E449E90A|Reaktör patladı!
 !F40D591D8084F417|Av Kalkanı
+!F411FB1E1398FCA0|Gemiye bin
 !F41B06ADC4C60E83|Okültist
 !F41B9010AA8B8E78|Masanın üstüne örtülebilir.
 !F41E1A4843E4ADED|Kana Susamıslık Postalları 
 !F4261E8FDD0F9B85|Gayet deneyimli
 !F439DECBC464828B|İyi Kalite Pantolon
+!F43A5D7BD210605B|{1}Troller tam olarak yok edilmedigi sürece sana güvenemem!{2}
 !F43B236ACB7755BA|Zem Nakliyatı
 !F453E40B7A6180A7|Yeniden adlandırma
 !F46DF7DDA7745DB1|Kıyafet Panayırı
@@ -3993,10 +4585,14 @@
 !F4DF3D63616FA71B|Manayı yeniler.
 !F4E14C0E1FBE808D|Zehirleme
 !F4FA81E76F13EFC7|Çift Elli Silah
+!F50F85C54BB4BDAE|Lütfen çantamı bul!
+!F52ECFA4157CA225|{1}{2}Üzgünüm, Arhivin şu an burada değil. Nasıl yardımcı olabilirim? Ah... Gece saldırısından sonra Arhivin kampta sıkıyönetim ilan etti, eşyalarını toplayıp Tenses Tapınağı'na gitti.{3}{4}Bana hiçbir şey açıklamadı. Yalnızca kampı toplamamızı ve hiçbir görüşmeye girmememizi emretti. İttifak ile İmparatorluk'un meseleyi kendi aralarında çözmesini istiyor.{5}{6}
 !F543C9A9636EDBA6|Arıcı Fanilası
 !F547B018BC7DBFCE|Vaşaklar
 !F555A2340EB7832A|Garanti Ölümsüzlük Omuzlugu
 !F55FC5B156657511|Ölü Baslıgı
+!F5646AFD499B51F3|Kundakçılar
+!F567D2775A9C02C7|Yer Altı Sırrı
 !F56A257F95933F9F|Astral Kahin'in Kemeri
 !F59E280A474AB6D4|Durdur
 !F5A3DA326FCD287F|Daha yüksek
@@ -4013,6 +4609,7 @@
 !F653C2F9B8152867|Atılım Tılsımı
 !F65C32A310BFAF98|Adil Bural
 !F66BA7C377A3D581|Senaryo ve Dünyaya Uyarlama
+!F66EF4616A303DF6|{1}{2}Çok mersi!{3}{4}Küs gezmek ne kadar kötü! Bundan dolayı karnımız bile agrıdı. Ama simdi, intikamımız alındıgı için daha iyiyiz! Iste senin ödülün!{5}{6}
 !F67857B5001776E4|Madencilerin Ustabaşısı
 !F6A73ECDFABE9937|Vahşi Tek Boynuz
 !F6A7F121FDC9443F|Ağır Düşünceler Mühür Yüzüğü
@@ -4027,19 +4624,25 @@
 !F7040B8DD3696EB4|Taşlı Gürültücü
 !F71C887E65F6F9C5|Refakatçi Muhafız
 !F71F1C592F293008|Görünüm değiştirilebilir
+!F72D689AF0AAD535|{1}{2}Kan dökülmesi gerçekten kötü bir seydir fakat bu durumda baska bir seçenek yok.{3}{4}
 !F7452613AAEEC285|Ruh Görüşü
 !F763B38BE3126611|Görev Geçmişini Temizle
+!F76994A1B69839C4|{1}{2}Ooo… Ben zorla… Zor tuttum seni. Öyle bir kuvvet ki! Yoksa bu Nezeb mi!{3}{4}Hayatta mı?! Hayır, gerçekten kendi halkını uyusturucu bagımlısı yapar mı? Biz zaten onu seviyoruz ve saygı duyuyoruz, bir de geri dönseydi...herkes onun tarafına geçerdi. Öyle degil mi? Endiseliyim… Yalnız kalmaya ihtiyacım var... Ve her seyi iyice düsünmeye!{5}{6}
+!F775CE27D37DF625|{1}{2}Meydana gelen her sey hakkında Novograd'daki Dedektif Yurdu'na bilgi ver.{3}{4}
 !F790AC259EDD461C|Astral Savasçısı'nın Omuzlukları
+!F79745B2A2B4F299|{1}Ne var? Yaver Matez'den bir haber var mı?{2}
 !F79AF372BE8E85AE|Tadı çocukluktan kalma.
 !F7A627BE5F2686F5|Psişik İblis
 !F7B124FDD6770CD7| (KRİTİK)
 !F7B2AAEC9A40FEF6|Mahir Kahin Seti
 !F7B6A458575B58AF|İblisçik Çağırma
+!F7BF1FF3E0AD3448|{1}{2}Karnım agrıyor! Tabii ki kayıs kaynatabiliriz. Uzun bir süre kullanılmıs eldivenler de güzel oluyor. Ama en iyisi hindi eti!{3}{4}
 !F7C53FE812A28624|Çete Lideri
 !F7EAB6F5D765F58F|İnanılmaz vahşi
 !F7EEAC283A26207C|Özel Yetenekler
 !F7F64A0E367CD871|Velimurad Visenay
 !F82A016E5E0E3011|Kuvvetlilik Küpesi
+!F83C92190BDE8A3D|{1}Üç Kanyalı'yı, üç Elf'i ve üç Bodur ailesini Araf'a gönder. Görevin tamamlandıgını Imparatorluk muhafızları generali Edam Vurahan'a bildir.{2}
 !F851606262B04A40|Silah Görünümü "Kuasar"
 !F8686D4C15CFE8AB|Şair
 !F8743D629EF4C81A|Zem Arazi Jeneratörü
@@ -4048,9 +4651,12 @@
 !F8975A4339E0367B|Geçici olarak devre dışı
 !F8A10DE444016293|Öfke Palası
 !F8A7771A577FBF76|Agır Düsünceler Bluzu
+!F8AD35F1B9ED6830|{1}Düşman örgütlü ve birlik içinde olduğu sürece savunmada kalmak çok zor olacak. Onu başsız bırakmak, işte asıl görev bu!{2}
 !F8B60F0DFAC8FC0C|Taç
+!F8CAD133DF2BA835|{1}{2}Böylece, tüm imzalar toplandı. Baska bir tane daha beklemedim. Artık açık açık konusalım.{3}{4}
 !F8CCD86C0F47DB1B|Bu hedef dönüştürülemez
 !F8D295702216CD3F|Büyük Torba Mika
+!F8F32F08A4C250B0|{1}Iste böyle anlarda, özel birlige degil de, analitik düsünceye basvurdugun için pisman oluyorsun!{2}
 !F90E5C6C971FF274|Boynuzlu
 !F91BB818E3816D01|Zalim Değneği
 !F92AD7989016D626|Beyin patlaması baş ağrısına yol açar
@@ -4058,6 +4664,7 @@
 !F93E44991AAD04A2|Casus İblis
 !F948F1610C780042|İmparatorluk Elçisi
 !F94E954955E1D52C|Tüm müzayedeleri göster
+!F9548E599DC2BE98|Topu al
 !F969EC19CA8309EF|{1}Yapılan şifa: {2}{3}Bariyerlerle: {4}{5}
 !F991121F4ABE423C|Çöl Çıyanı
 !F99EACE5F54AEE5F|Beceriklilik Postalları
@@ -4068,10 +4675,15 @@
 !F9C1C7313902CB7B|Kraliyet İşgal Amblemi
 !F9C27C0B2F919451|Bozkırlı Degnegi
 !F9CDCC9A73FB1CF5|Heykeltıraş
+!F9F06D993C6877CC|Nasıl? GKDT'de her sey sakin mi?
+!F9F2ACE12240C075|{1}{2}Gemi yıkıntılarını ya da kafataslarını incelemek elbette ilginçtir, ancak karsımızdakiler kötü ruhlar. Ilk önce onlarla ilgilenmek gerekir.{3}{4}
 !F9FA4ED82AC42469|Rüzgârın Kutsaması
+!FA0F081F94FE74F4|Ah, ne çok hastalıklı yaratık türedi... Adım atılmıyor, Cüzzam her yere sızmış...
 !FA219657F2249BBF|Genç Cadı'nın Yüzügü
 !FA30B778B09CE11D|Asidik bir balgam birikintisi bırakır.
 !FA35FD73D18D288A|Astral Büyücü'nün Kollukları
+!FA3AFA5B24A65A5F|Neye ihtiyacın var?
+!FA4A44B57C69FB07|Olanları Vasul'a bildir
 !FA4B6ED4A08D3D3F|İttifak kahinleri
 !FA4F3DA458FDEC14|Zeki Politikacı Seti
 !FA609A5B0E2C4FFA|Karakteristikler
@@ -4082,17 +4694,22 @@
 !FACC946DF41B46E0|Lanetli Üstat Seti
 !FADD6DC715542A2C|Asansör Muhafızı
 !FAE524A4C82B33AA|Aşağılama
+!FAFE69EBDE8CDC5D|Çok ilginç bir nesne... Teknik ve büyü ayrı ayrı düsünüldügünde, belki de Cunları büyük ölçüde geçmis olabiliriz. Ama büyünün ve fizigin iç içe geçtigi tek bir fonksiyonel mekanizma söz konusu olunca, onlarla asık atmak için daha çok ama çok çalısmamız gerekiyor!
+!FB27093788DF940C|{1}Bu ne? Aydanus'un kisisel stokundan Ejder Kanı mı? Cömert bir hediye! Evet, simdi elimde ısına karsı koymak için bir sey var!{2}
 !FB29832D6BED868A|Yiğit Koruyucu
 !FB332AFEA42F8ED0|Uzaklaştır
 !FB3452999D94869D|Kundakçı Büyücü
 !FB4487B79DCEEFD8|Enerji Yanması
 !FB6EB829F5445D00|Alınan zarar artar.
+!FB73AC5B3FB473B9|{1}{2}Artık sende sonucu bulabilmek için gerekli olan her sey var sanırım.{3}{4}Sona gelince, hikaye anlatmamı ister misin? Ya evet, acele et ama. Her zamanki gibi zaman bitiyor...{5}{6}
 !FB77756E862ABD1E|Av Postalları
 !FBA0F82A184EC151|Lanetli Şair Seti
 !FBAF92E382046BED|Paketlenmis Isyancının Gögüs Destegi
 !FBC53A2AAF564D43|Komutanın
 !FBDA88BBEA40793B|Zeki Şaman Seti
 !FBE09A1A23CB6654|Işık Huzmesi
+!FC0582F4670141A0|{1}{2}Ne lazımsa! Artık benim büyü sıram!{3}{4}Sana gençken, sadece güzel esyalar yaratacagıma dair bir yemin etmistim. O zamandan beri bu yemini bir kere bile bozmak zorunda kalmadım.{5}{6}Iste dünya böyle bir yer!{7}{8}
+!FC165F21E2BFE3FB|{1}{2}Kutsal Silah, sonraki nesil silahıdır! O kadar güçlü yıkımları Allodlar, Tufan zamanlarından beri görmemis! Ittifak mı Imparatorluk mu, Imparatorluk mu Ittifak mı; ancak Kutsal Silah bu ebedi tartısmayı çözer. Ancak Kutsal Silah, Sarnaut Allodlarındaki güç dagıtımını sonsuza dek degistirebilir! Sadece burada ve sadece bu mucize silahı pratikte deneme sansınız var!{3}{4}
 !FC16EF90227E2A5C|Gök Mavisi
 !FC36B3D8695F116A|Gayet deneyimli
 !FC3AD9A80B4C36A3|Kıyı Güvenligi'nin Cübbesi
@@ -4112,6 +4729,10 @@
 !FCB77E382FBAD11F|Kara Garez
 !FCBC45E01269AAF4|Vahşi Adalar etnografı
 !FCD2703827FA21D5|Makul
+!FCD648E040A60EC3|Lütfen çantamı bul!
+!FCD8DD49CB9C9591|{1}{2}Tabur Komutanı öldürüldü mü? Mükemmelce tamamlanmıs bir operasyon! Onun ölüm öncesi bagırısını buradan duydum!{3}{4}
+!FCDDA7D9141785AD|{1}{2}Şimdilik bildirecek bir şeyim yok. Bu kurt adam işi hâlâ hiç net değil.{3}{4}
+!FCE78619639ED319|{1}Dün yine iki cin kayboldu! Vadideki sersemler onları çaldı.{2}
 !FCE866F9CA7AF0EB|Sandık Muhafızı Ağaçsakal
 !FCF72850E419F139|Kaynaklardan biri fazla
 !FD07C669AEAB35D4|Karanlık Nesneleri Kutusu
@@ -4134,21 +4755,28 @@
 !FE0E0D8AB2B3AFDC|Korsanların Ajanı
 !FE1C6AE8F968B77D|Astral Fırtına Çifte Hançerleri
 !FE1EEDBE14F02CBB|Son derece azimli
+!FE26C6CBF69386A4|Bana çanta lazım 
+!FE28653B8D507D19|{1}{2}Sen burada olduguna göre, o halde astral bataryalar Soguk Ada civarında sürükleniyorlar demektir…{3}{4}
 !FE29CF30D58C0D2E|Hedef bağışık
 !FE330C3F6618A5AF|Kusurlu Boğucu Zombi
+!FE4519E2C25A446A|{1}{2}Ufaklıgın gövdesinin bakımını yaptım, tuz kalıntılarını tamamen temizledim. Ama bu belanın tekrar etmeyeceginin garantisi yok...{3}{4}
 !FE54D5D8DD396043|Kemirme
 !FE92F8EDC191C1A1|Tek Ellik Topuzlar
 !FE942F1B620C4EE8|Sürgün Arv
 !FEBA2E4FCB62C149|{1}Esir takasının başarıyla bittiğini Adam Verhovin'e bildir.{2}
+!FEBA497C575BD533|Ah, eskiden ne savaşçılar vardı! Şimdi ise... "Belden aşağı vurma, yere düşene dokunma"... Tüh! Peki boyumuz daha yukarısına yetişmiyorsa ne yapalım?
 !FEBC3974785B0E54|Komutan
 !FECEDC877093D834|Agır Düsünceler Kemeri
 !FED9DE25360F264E|Zanaat Bileşenleri
+!FEED1B0BF5BEDFF0|Harikulade! Bizim belalı askerlerden daha fazlasını beklemek tuhaf olurdu!
 !FEF22AA509339914| (KRİTİK VURUŞ)
 !FEF54AED1D644906|Altına dönüştürülebilir
 !FEF9E4E38A61D445|Banşi
 !FEFDAFCAF48BEA4E|Vahşi Av
 !FEFDCDD072B6D9F9|Elf Avcı Gömlegi
+!FF20C1DD12FE1860|Tutun onu!
 !FF267788AA5F6401|Ak Orkların Elebaşı
+!FF28580EA8255C10|{1}{2}Son görevin tamamlandıgı haberini sabırsızlıkla bekliyorum. Gurlohsor yok edilmeli. Sonsuza dek!{3}{4}
 !FF2C9412CE4E4246|Birinci Adım
 !FF3A182B81F7E2DE|Kapılar
 !FF3F260AFEC2D4A8|Son derece ulu
@@ -4162,6 +4790,7 @@
 !FF9F582CDF05AD11|Meşe Esteyarohan
 !FFA1440FD30CCD74|Dinlenme Omuzlukları
 !FFA4CC590B93C5F8|Silah Görünümü: Yaldızlı Odalar
+!FFB2499253FAFA28|{1}Vay canına, şu dişe bak! Bunu Avcılara göndereceğim, Uslayan'larını sevindirsinler. Bu da sana. Ondan.{2}
 !FFB5DD1FDBAC2BF3|Agır Düsünceler Bilekligi
 !FFBFDD38D7B18977|Masanın üstüne gururla örtebilirsiniz.
 !FFD6619B05891EED|Omuz Süsü

@@ -1,5 +1,5 @@
 {
-    "surum":  15,
+    "surum":  16,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
@@ -23,7 +23,7 @@
                      },
                      {
                          "yol":  "src/AllodsPack.cs",
-                         "sha256":  "72B98AAB4B8550B7774805B4FF40C76CEDB5C30BCABF7A8EC7F10774A4DBAABD"
+                         "sha256":  "CAF4288FF1A91BFB08F2E1C377A97AB9AC336A0A495653EF086569F5561A99F6"
                      },
                      {
                          "yol":  "src/Baslat.ps1",
@@ -51,7 +51,7 @@
                      },
                      {
                          "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "3BA77451F1E460E04586F2271B0A38292D62F3C586CDA2038C3FDD756ECE2D8A"
+                         "sha256":  "98CE48EB276484ABC317050846C38FE10EFE44BEF707F3E05C5F9282CE1376A3"
                      },
                      {
                          "yol":  "veri/esleme.txt",
