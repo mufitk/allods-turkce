@@ -1,40 +1,61 @@
 !00161F16EAB9FBFE|Koruma
+!0017044AA143A8A2|Kudretli Vuruş'tan korur
+!001D27D5E841318C|Küçük Çürüme
+!00299A7FEFA5CE37|Baş Dönmesi
 !003ACD18F13B59D0|Yigitlik Cübbesi
 !003C8AE8C352A11D|Reanimatör'ün Kostümü
 !003EA97B128C0806|Hünerli Arkeolog
+!004EED9BD3D2658D|Çürüme Hazırlığı
 !005ECA8CADEE9EF7|İstiridye Mantarı
+!0081E7F49B7BC247|Tep aşkına! Daha hızlı!
 !00D3A323AA3B274F|Yabani Adalar, Hunhar Adası
 !00D97616BB25EEB3|Mahir Büyücü Seti
 !00F75B1E7C5EDB83|Iki Ellik Ölü Baltası
 !011E2CF07AE8EA2B|Dövüşçü'nün Başlığı
 !01256AED879082E8|Kapıda
 !012D075E71CB7B82|Taslı Veba Yüzügü
+!013A39157ED09568|Plaka Zırh
 !013FFBD5E75F6053|Tek Ellik Kılıçlar
 !0165D6036E5FD6EC|Vahset Küpesi
 !01678C492CB740FE|Çılgınlık Taşlı Yüzüğü
 !019524D3165479F8|Yigitlik Sapkası
 !0198AC47AD325FFE|Yabanilik Gömlegi
 !019F9A8247D92310|Olağanüstü ulu
+!021BA918A16760DB|Agro yönetimi
 !021D8D5583BDE04D|Balo Pelerini
 !0250E286AFE45CEE|Gece Tuvaleti "Topluma Meydan Okuma"
+!0252B5A45FC10BB1|Güçlü düşmanlar
 !025909EBE272E454|Kıyı Güvenligi'nin Zırh Kolçagı
+!0264D39E4E6515B9|Fırıldak
+!0284B3A8243FB59C|Ateş ile yapılan saldırılar zarar vermez.
 !029446F29E81D37A|Tuzlu ve hafif ekşi süt tadındadır.
 !029BC01CFAF9173D|Satın alma
 !02A5412207548EC5|Bir terslik var
+!02AA04FC1154942D|Labirent Sıralaması
 !02BDEAD5305DF5D4|Zarif Masa Örtüsü
 !030A8053453ADE97|Silah Görünümü: Filizin Gücü
 !031AEE4093C3D692|Komite Üyesi
 !032249B3E472DD2F|Yıkık Kule
+!033AB7496AD75C12|Fatih
 !0353673B97AE4EED|Okçu'nun Başlığı
 !0377AE6D2C6A51D5|Dümen kırıldı!
 !037A67B3F080A9F6|Astral Muhafızı'nın Migferi
+!039390C93438131D|Doğrudan saldırı prototipi
 !0394EA7EDBEA64D7|Agır Düsünceler Pantolonu
+!03987121AB77EE85|Beşinci Adım
 !03B41F7AB7F7FE40|Alacakaranlık Değneği
 !03CD32D87A6B3E50|Görünmezsiniz
 !03CF56EB7FD021B1|Taç
+!03E1A18F0D9D7DDB|Çılgınlık Testi
+!03F401781F9DA983|Bronz Siren
 !03FE0EC79E361672|Bu oyuncu başka bir gemide
 !041AA91A65F67E81|Derviş
+!0424C82D0BF614C0|Okunuyor
+!04390FF3D4ED4166|Zindan
+!045AC405028159AA|Isırık
+!046543B9EB50D801|Ulu Savaş Cadısı
 !04796BFA5ABFA3E2|Yaralılar hâlâ iyileşiyor!
+!04797A3656105122|Mühendisin etkilerini tetikleme testi
 !048C3442C25BB14B|Azami
 !04B8F3040E505353|Sonraki Kart
 !04CC355BA8579F99|Tam blok
@@ -43,18 +64,27 @@
 !04F625B5ED4A7D53|Kıyı Muhafızı'nın Zırh Tekmeligi
 !04FDA28B2BBAC6AD|Devlet Sırrı Çift Elli Çekici
 !0501E8AD87AB4D3F|Vahsilik Postalları
+!050703F104C56AC7|Gözlerini balgam kaplıyor.
+!054E291355B39B99|Savunmada Gedik
 !055C26621802C794|Yırtıcı Paçavrası
+!055E73B745932499|Bir Kararsız Elmas Ejder Gözyaşı Parçası takası mevcut.
 !056A8B2FE9822753|Kendi karakterlerinizin müzayedeye koyduğu nesnelere teklif veremezsiniz
+!05A1FB13B637B25C|Yiyor
+!05A6BF8F3958C09E|Ulu Fatih
 !05BAB0904191FB19|Mahir
 !05C9EA7C70B4A2B3|Gayet otoriter
 !05D13D626554433A|Stoacılık Cübbesi
+!05DA2ACBC731FC3D|Demirci Şemaları
 !05F7950DB1334BC1|Arkeolog
 !060A4BAB19142AA1|İyi Kalite Kemer
 !061BBCF238DD22A8|{1}Kulaklarda rüzgarın sesi ugulduyor!{2}
+!0632E2D6AB424D76|Verilen zarar büyük oranda azalır.
 !063E6809CDAC39CB|Uzaktaki Kasırga
 !063F7424893D0C22|Astral Kabalacı'nın Mantosu
 !06596A2680D0968E|Beceriklilik Çift Elli Baltası
+!067453B7EA4B1E37|Et
 !067D5293827E03DD|Kavgacı'nın Başlığı
+!0699EA050AAD055D|İyileştirici Tükürük
 !06A86CD5E0CD892A|Mayıs
 !06A914BE5D702992|Vahset Dizlikleri
 !06AEF5EAB3BDAE81|Mahir Turneci Seti
@@ -62,16 +92,25 @@
 !06C826583112221E|Astral Dahi'nin Omuzlukları
 !06DF30603B73426C|Denge Çemberi
 !06E19659CDA2156C|Komplocu Fanilası
+!06E6E7D9FCFDFD66|Renk Düzeni: Mutlak
 !071E72D700EF860D|Silah Görünümü "Güneş Damlası"
+!077858EFDE82F2E1|Gizemli Ses
+!077C17CFA90F9AB4|Blok
 !077F4B259F98A12E|Pus Asası
 !079C2F25A4614187|Mahir Şifacı Seti
 !07A0CC0097FEC325|Geyik Boynuzları
+!07C25F7EBBF0D6A9|Şövalye Hayaleti
 !07DD5011318CA9E9|Görgülü Asker Seti
 !07E33442A9B02841|Silah Görünümü: Narin Çiçeklenme
 !07F8FB2291C2ED85|Astral Barıs Tatar Yayı
+!07FA12DE5CCA7CDB|İndirim: Karnifeks Doktrini
 !07FEF4B480375664|Yenilenme Zırhlı Askı Kayısı
 !080B8F7AE727135B|Garip Karısım
 !08188101C0AC57D0|Derin Köklü Nar
+!082C099CAFA55275|Göz kapaklarımı kaldırın!
+!083403D22C9C686A|Titreşen Dokunaç
+!083EABF435AB67E8|Lord'un Tahtı'nın Renk Düzeni: Uygun Adım
+!08460935704E41CC|Topçuluk Yetenekleri
 !0869A159D77EFD5E|Talihsizlik Migferi
 !086CBA71FD4DC6C3|Vahsilik Ayakkabısı
 !08826C549B5DA2C8|Acemi Bilgin Seti
@@ -80,6 +119,7 @@
 !08C55916265317A3|Çift Ellik Hayvan Çekici
 !08CCB4D8B3953F81|Hedefin hedefi üzerindeki olumlu etkileri göster
 !08D6A06FB2563976|Çift Ellik Topuzlar
+!08D85879F6B7477C|Çifte Hançerler
 !08DEEA3F65DDFBF1|Kaos Kayısı
 !08E8EE406F213FF7|Öfke Kıskacı
 !092FCE95CB673F61|Öfke
@@ -94,27 +134,42 @@
 !09C55EA230C049FC|Bu bölme boş
 !09EA1E956F258E6C|Araf
 !09F0519EE4D0A438|Uzaktaki Kuraklık
+!09F239CDAFBCF029|Göremez.
+!09FD9CBC6A99081F|Bozulma otomatik saldırıları
 !0A0CB670676B34AA|Paralı asker hazır değil
+!0A3332F807A5E714|Dümen
 !0A44B5E7B49DE8BE|Gizleme
 !0A453D0930951F9E|Inanılmaz His Boyun Aksesuarı
 !0A4B1837D32C6A13|Korsan Topu
+!0A54C12B1F1D1567|Oyuncaklar
 !0A571AAE18D47FFA|Kanatlıyı çağırmaya yarar.
 !0A5D3682F0443656|Şövalye'nin Başlığı
+!0A66F1C7E43525A7|Korkunun Kokusu
 !0A8EA5380CAFAAF0|Astral Büyücü'nün Mantosu
 !0A9BCD349124CA2B|Kaos Asası
+!0AD1306119A9CDC6|Hareket edemez
+!0AEE711CA636A72E|Issız
+!0AFE1C4FA38323B7|Zehir Patlaması
+!0B0BBAA4C5CBC478|Tuzakta
 !0B117586DE9B3B98|İnanılmaz tesirli
 !0B26897D63D9A182|Zeki Savaşçı Seti
 !0B27F1E478CC9AD0|Donmus Bodur
 !0B38ADF4A2BD3A20|Deli Fişek
 !0B47C3F85C5EAFE2|Saydamlık
 !0B6D21B486B3B7CF|Canilik Mızrağı
+!0B94CE8F179C40C2|Yanıma gelin, değersiz cesetler!
+!0BA06387FFD2875E|Her zaman yardıma hazırım!
 !0BC1FAFC77E4F113|Ayaz Kalkanı
 !0BE8CB8DFAE4C0B4|Kanlı Hasat
 !0BFF1377CC0CADF9|Tadı çocukluktan kalma.
 !0BFFA07D292D8518|Sürat Omuzlukları
 !0C043FEC2B089F3A|Ayin Yaraları
+!0C0D3D65D19A1C16|On Birinci Adım
 !0C15EB281E0899E4|İyi Kalite Kemer
+!0C1D022F857DDD0A|Ölü Deniz Geçitleri
 !0C3553AE492FADB3|Kamera Otomatik İzleme
+!0C4048523BA29C5E|Kıdemli
+!0C43A39D568F0C23|Buzdan Kuyruklu Yıldız
 !0C4803D6AED6D25B|Veba Tırpanı
 !0C574A8F25D402CE|Yardım sinyali
 !0C5BC120C8C02316|Son Alınan Fısıltıya Yanıt Ver
@@ -130,31 +185,44 @@
 !0D9A6AB387BE3CC4|Binekler
 !0DB0AD4FCD9BB2F4|{1}Savaş Bayrağı çekili{2}
 !0DBD23E8C7C1B2FA|Elf Sehir Lambası
+!0DED69AA2AD87164|Hamleler
 !0E09D3AD4A2F3706|Orman Sahibi Zırhı
 !0E0FF1AB5FF6E359|Hainlik Eldivenleri
 !0E1284314B4881FA|Psisik'in Günlügü
+!0E1EECDE60B441A2|Evcil Hayvanlar
 !0E28D09E0A53C50B|İyi Kalite Gömlek
+!0E29DA7D5ADD5BF4|Daha fazla kana ihtiyacım var!
 !0E2D77F1CE44316A|Arıcı Değneği
 !0E5498CB94A25BF4|Vahsilik Keseri
+!0E69677C95E4EFFC|Birlikte dans
 !0E6F8D5EBD8A24F1|Eylem dönüş nedeniyle kesilmedi
 !0E7EC5D97BE51F4B|Ölüm Kupası
+!0E9EF9D6F39A9903|Gerekli Enerji: 
+!0EB43546B5C66A02|Zifiri Karanlık
 !0EEA13A31127A186|Tarifsiz Çöküs
 !0F21C20384F6C11C|Özel
 !0F380D34844E64C7|Silah Görünümü "Boşluğun Sesi"
 !0F4F0BBC9C08D6DF|Hırka
 !0F72736332E177F8|Bombarda
 !0F7311C94F620D99|Barbar Savunma Amblemi
+!0F859A9434A80DD5|Araç Gereç Kutuları
 !0F9A2F2B8D05D9C4|Astral Cehennem Degnegi
+!0FC82AD995F9B26A|Empatik Bağlantılar
 !0FD8D4CE0DA92111|Insaatçı'nın Pençeleri
+!0FE3EE568F5DDD54|Altın Ejder
 !100B269E87E57B77|Iki Ellik Tehlike Baltası
 !101692C7B5F9859E|Acemi Şaman Seti
 !102E7DFB70F2FE7D|Iki Ellik Flas Baltaları
 !104338251D4842F9|Atılım Gürzü
+!1058A23F7DC25EF6|Goblin Teknisyen 
+!106053F69CC1BC2F|Toplama Ustası
 !106BDF0CF1643F67|Muhafız
 !106DC0F3240CDE66|Yanlış konumdasınız
 !10830A2882AA3CC4|Asilik Yüzügü
 !108C152E3E2D4799|Oyun berabere bitti
 !109393CBCF54E721|Güçlendirme modu kesildi!
+!10A23B7EF905D3DC|Tipi
+!10CF87B45B5DAFB6|Moda Tasarımcısı'nın görevi için Baş Dekorasyonu
 !10EB26C3C9CDB0BC|Dinlenme Fanilası
 !10F5ED35720B862D|Safra Taşlı Yüzüğü
 !10F73D625A303887|Kutsal kaynak
@@ -162,34 +230,50 @@
 !1125165FA91DD745|Şalvar
 !113292D6950BCED9|Cezalandırıcı'nın Başlığı
 !1150CB2D43A23DA6|Stoacılık Baslıgı
+!11670E0FDCE77309|Enerji Dalgası
 !117598C33609D52C|Astral Kahin'in Omuzlukları
+!1184931BAB71D076|Ast Subay
 !118A8B90CE348F26|Yavru hayvanınız çağrılmış durumda
 !11B4D701EC7A45F0|Gömlek ve pelerin
 !11B73BF31075B0E1|Çöküs Dizlikleri
 !11D69458DD7CF765|Sıra dışı inatçı
+!11ECF6C65321C1EC|Savaş dışındaki gemiye zarar verir.
+!11EDFB724C62D385|Koruyucular
 !121931EF76168D45|İşareti dikiyoruz
 !121B73A26D2375B6|Hedefin hedefi üzerindeki olumlu etkiler
 !123F6B41F86A1FED|Silah Görünümü: Fısıldayan Cehennem
+!124216B838C18771|Zem İnceleme Materyalleri
 !12437ABC1FFAE286|Gergedan sütü!
 !124A435F1E2CC031|Dinlenme Parmaksız Eldivenleri
+!125C988A0088FEB6|Boyalı Tebrik Kartı
 !126CC81CBA059D57|Coskulu Çöküs
 !127177039B560F32|Stoacılık Kalkanı
 !12718625BF4F2052|Çift Silah
 !127A119D065654C5|Apolet
+!1282660B98C29D6E|Hacının Mührü sürelerinin birleştirilmesi
 !12D3C1BB9D648DC4|Mahir Şeytani Büyücü Seti
 !12DE1C5896E32DD2|Lanetli Şeytani Büyücü Seti
+!12EB2C1EF7C2C649|Bir tavşansın.
 !12EF0F9FDC2D3D99|Sanslı Asker
 !12F0CB2703678C63|Silah Görünümü: Saf Korku
 !12FEDDF37D0C0734|Engelle
 !130754F5018281B5|Bal Petekleri
+!130C1545DF9758B4|Elementalist
 !130F4DC71B711FD1|Astral Bilgin'in Pelerini
+!1311A0C1E5BA86FF|Canavar Kafası
+!13243D5C32B74F65|İndirim: Goblin Paraları
+!13514411E9D7D257|Küçük Sandık
 !13575684BAC966EB|Astral Kabalacı'nın Salvarı
 !1366AB80E8322041|Motor durdu!
+!136BBACCA2FBADBC|Oyuncu ayağa darbeye açık
+!136CB9E66BE3FE86|Delme
 !138162750B87757D|Bu nesne o bölmeye uymuyor
 !13860DB6F62C93D4|Sökülemez: nesne lanetli
 !1398FFF246A2D16C|İnşaatçı'nın Çizmesi
 !13A8088278029A50|Hedefin sağlığı çok düşük
+!13C86C702F89FECC|Şeytani Kuvvet
 !13DF86DD306BA3CE|Kısayollar
+!13F7EF0A4B740BCD|Göz Yaralanması
 !1404C49BEAA4CCB3|Kaos Kollukları
 !14259A5553293927|Mahir Kurnaz Seti
 !1429C992BFDB1409|Astral Büyücü'nün Pelerini
@@ -199,22 +283,29 @@
 !1469E446EFFFC065|Şehir Yöneticisinin
 !1475D9E5DDC12F4C|Astral Muhafız Pelerini
 !14A3468D997C1785|Iki Ellik Sıcaklık Çekici
+!14A40451D89CB641|Alınan Ateş zararı artar
+!14AF9779D13AACC2|Sinsi Vuruş
 !14B92DDD464ED12D|Işık Hizmetkârı
+!14CBB3E0EFEC75FB|{1}Nogrom'a dönüştürür{2}
 !14D30E79FBB8F6B1|Heves Migferi 
 !14D9930D34A38E4C|Koruyucu Zırh
 !14DFE9251DB38949|Kana Susamışlar Hanlığı Orklarının bir şişe kanı
 !14F4CC91606301AA|Kundakçı'nın Başlığı
+!15059BDBD6A495E9|Düşünür
 !1519131EC5572975|Çöküs Çifte Silahları
 !151D48F5863052E6|Kayıp Arazi
 !152877A44E714F95|İyi Kalite Kemer
 !154596D218093180|Çifte Açlık Mustaları
 !157BDC1B776CCCED|Olaganüstü Yorgan
+!159752B44A8AC983|Üçlü Güçlendirme
 !15C3800B295275A0|Makul Şair Seti
 !1609C6B951CDD7E3|Özel
 !16198F3DEA6501E0|Öfke
 !161AD45D6D9C25E8|Hus Fidanı
 !16253C749BDBDE09|Zalim Hançeri
 !16451D6A6A6D5C38|Kraliyet Amblem Parçası
+!164CCD247A7AFE87|Savaş Sancağı
+!166001F55307281F|Unvan
 !166F56A22DBA3BA0|Zeki Üstat Seti
 !16B52041E95AF2D8|Bu görev etkin değil
 !16E20213A6EE604E|Vertuz Kıyısı
@@ -224,20 +315,29 @@
 !17366CFDD166772A|Gaddarlık Eldivenleri
 !173FE441FBADB81A|Canavarlık Çekici
 !177BA20579687394|Bulunduuu!!! Oley!
+!178822A47D3636C3|Alakargayı besle
 !179BD32C95CECBC5|Yenilenme Çelik Kollukları
+!17CBB3C5E8802BA3|Tipi
 !17DDDF6FE8E521F1|Silah Görünümü "Yükselen Güneş"
 !17E589C859BA2429|İyi Kalite Omuzluklar
+!17E8A4A04ABF1837|Kararsız İç Mekân Rengi
+!17F0D5CC44DE7915|Hücum
 !17F1CE036FBE31F6|Deneme Uzmanı
 !17F1EC7A798C1AD9|Hesaplı Asker Seti
+!17F24BEF3839DBA4|Çaylak
 !17F48C9094D551A4|Silah Görünümü: Hızlı İlerleme
+!17F5254EBF85EC08|Alınan zarar artar.
 !18015153183A8EFD|Siddetli Buz Kayması
 !18101255577A7CA2|Hakimiyet Kollukları
+!1823BB8C304AC8C7|Tamircilerin güçlendirmeleri
+!1836C2D1CF4E5499|"Ölçek"
 !184E8A99E814CD54|İç mekân
 !185483DD921C3C35|Gürültü Kalkanı
 !1863FB5B22A8832F|Talihsizlik Çifte Silahları
 !1865C533249BED31|Silah Görünümü: Sadık Tümen
 !1890E1A33CA7918B|Kıyı Güvenliği'nin Kumaş Eldivenleri
 !18D1EBCC3EEE00C6|Bu eylem kullanılamıyor
+!18F26784AA344424|Resim
 !190F03E0437D9773|Yaklaşan Çığ
 !19191C133432FDDE|Bitir
 !19192FEE774C3A7E|Astrallik
@@ -246,29 +346,41 @@
 !192E2D06354D7795|Hedef Zihinsel Temas etkisi altında
 !19395D00A0A2ECBF|Olağanüstü otoriter
 !1947BDD216742B59|Gayet sarsılmaz
+!1960475AF2907EE3|Tüm toplama büyülerinin bekleme sürelerini sıfırlar.
 !19813C8F4FCF4E00|Zeki Bilgin Seti
+!1982029ABCE5A218|Savaşçılar
+!198E61D910E13012|Süreli Zehir zararı alıyor.
 !198F7AB310E5B58A|Potis'in Yüzügü
 !19B88A32933304FE|İyi Kalite Göğüslük
 !19C48DC0C0D8669C|Son Saat Burcu
+!19DECAAA412A049E|Ölü insanları görüyorsun.
 !1A1E5248EE25CD0C|Engizisyon Hakimi
 !1A71AE3B4138A031|Omuzluklar
 !1AA4AA7486A8645F|Dil Ayarları
 !1AADBF3A0CAF5AFF|Silah Görünümü "Ateş Hisarı"
+!1AB080E1A2447FD6|Fıçı at
 !1AB264656BD2BFC6|Komiser'e Has
 !1AB83959D2BBE626|İyi Kalite Çifte Kılıçlar
 !1ABDB0D24CF7865A|Sınıfınız uygun değil
 !1AED307BD12AF9B6|Bozulmuş Köy
 !1B1A2680DAF93EC3|Astral Blok
 !1B20850424FCC716|Olağanüstü tesirli
+!1B32E71D44A8CEA4|"Ayaz"
+!1B55E1EF56138F32|Zanaat Bileşenleri
 !1B9B7D6A7AC4C59C|Silah Görünümü: Kritik Aşırı Yükleme
 !1BA7656897089E33|Orman Sahibi Fanilası
 !1BBB340E0B8D2912|{1}Boyutu değiştirilemez{2}
 !1BD7CAEEC3807F07|Tamir malzemeniz yetersiz
 !1BD997BED61B729F|Yabanilik Postalları
 !1BE36248931F0A87|Ünlü
+!1BE6F15EC1EF6ADF|Cihazlar
 !1BE745F692D2280A|Kahin'in Kostümü
+!1BEDC60A8ED07DF2|Tuhaf Karışım
+!1BEF7C4E48AEEC37|Veba
 !1C0261605CBB7AC1|Astral Uyum Kollukları
+!1C144F41174F3D5C|Mechos
 !1C1F182B8015152F|Astrallik
+!1C26F71A65152F8D|Teknik kışkırtma etkisi
 !1C30671E0E12FB05|Talihsizlik Çifte Silahları
 !1C41900DBA8657A4|Olağanüstü otoriter
 !1C57223CD8647177|Astral Kabalacı'nın Eldivenleri
@@ -276,12 +388,14 @@
 !1C5F4F7621EB5687|Acemi Paladin Seti
 !1C755014ACF5181E|İmparatorluk Eri
 !1C9E3EEF29880511|Kurnaz'ın Kostümü
+!1CB0BAD5EB4DAE72|Hedefi geriye fırlatır.
 !1CB654C5B3933984|Bir şey çok fazla
 !1CC91A06FA124629|Mahir Savaşçı Seti
 !1CD710F0065AFB58|Stoacılık Migferi
 !1CE278A63A9AB210|Astral Arif Zırhı
 !1CF45983665C7D7A|Astral Din Adamı'nın Koruyucu Zırhı
 !1D1146B5B83984AB|Gaddarlık Hırkası
+!1D19F74A930039E1|Fırtına Aurası
 !1D3516AF9A5A2ECA|Astral Fırtına Kalkanı
 !1D3A857A9253C20C|Acemi
 !1D4D414A2BFA2018|Insaatçı'nın Küçük Kalkanı
@@ -290,27 +404,42 @@
 !1D5CB139BCD25AFA|Küpe
 !1D7340C3FD97F12A|Silah Görünümü: Bozkır Kurnazlığı
 !1D737088DE5CCB80|Sivri Igne
+!1D7A4ADF2A3136A5|Zem Güç Santrali
 !1D8048A47C55149F|Gayet tesirli
 !1D94BCD21329F18D|Korku Çifte Mustaları
 !1DB937B5843DF2AD|Kükreyen Kaput
+!1DCD7209CB9501A0|Blok
 !1DD0AEB4B18D06CD|Ozan'a Has
 !1E2171722483DC5F|Gece Tuvaleti "Tenebra Alacakaranlıgı"
+!1E2BEEB9A007574C|Zihnini Bilinçaltı etkisinden korur.
 !1E4775868ABB4234|Kurban İşareti
+!1E566745273CDBFB|Hızlı dönüş yenileme zamanı: 
+!1E6EC45EBF30B0CD|Ölümsüz Büyücü
 !1EA9E8D3ED4A1A16|Mahir Yandaş Seti
 !1EBDCA82457A8CC9|Bozkır Kafatası'ndan Mesaj
+!1ED0BED5BCF37DB6|Nişan
+!1EDEC11B83477B1F|Ahh! Yardım edin!
 !1F087C1BEE8B7ED5|Son derece heybetli
 !1F1A6F267F99143C|Cübbe
+!1F3BEFBB3EBD3588|Kıvılcım Avcısı'nın duyguları o kadar yoğun ki, siz bile onun hissettiklerini yaşıyorsunuz.
 !1F4B24C79A3C10A6|büyülü
 !1F5F2BC865DB2CE0|Şalvar
+!1F6A2F8BE55DE65C|Yükseklik Dümeni
 !1F9EC9EE1EB1DF64|Araf
 !1FD7B685F0D66B74|Zehirliyoruz
 !1FDEFCF9C24C2920|Çifte Ölü Igneleri
 !20118ECAB741D34B|Astral Asit Şişesi
+!206DCC817690234E|Arı Sürüsü
 !2076DA906EE2BFDC|Birlikler
+!208FB993F1D4A9EC|Ulu Avcı
+!20B17778DDE458B5|Kontrole karşı bağışık
 !20B649303D99AE66|Gelenek Avukatı
 !2103B42F4DEF9D6E|İyi Kalite Omuzluklar
+!210FB09CE684E5EB|Yön Dümeni
 !2111D20ECD49B785|Komplocu Ceketi
+!2117ECC7CA0594AF|Bir kedisin.
 !212681342967CCE0|Görev kitapçığı yeterince büyük değil
+!2147F7785D80B27E|Bacak Yaralanması
 !217D887781B90F5B|Komplocu Kafatası
 !218DB604B19191DF|Bu Şaman Totemi'ni Kafatası'nın ayin ateşinin yanına dikmelisin.
 !21E2C008417D9480|Garanti Ölümsüzlük Buhurdanı
@@ -318,9 +447,11 @@
 !21E76250CF6A8537|Aygıt yakında
 !2200981189C0C355|Zeki Başkeser Seti
 !22029110C1BC4B5F|Başka bir sunucuda
+!222F1A319445D7DB|Küresel Isınma
 !2240D11C536ABA9E|Lider
 !2261FD6DAEFEB7D3|Keser
 !2282E5F424FB31CD|Silah Görünümü "Tanrıların Gazabı"
+!22A9E6CB0AA32C29|Acı Baharat
 !22BF34FF0C99E4CC|Serbest Tüccarlar Bileti
 !22D7E3084358B2F5|Düşünür'e Has
 !2302FFB9A91320E5|Geliştirilmiş nesneye sahipsiniz
@@ -328,30 +459,38 @@
 !23263FF1AD27414C|Koruma
 !2332905BAA5FFF5F|Astral Din Adamı'nın Zırhlı İş Eldivenleri
 !2340CCDB8110369E|İnanılmaz sarsılmaz
+!239E20D228387E39|Yönlendirilmiş Saldırılar
 !23A71F7A9BCC24F3|Enerji İçeceği
+!23DEF46F88060CF4|Yanan Toprak
 !23EDD3A8A2497C6D|Ayaz Pelerini
 !23F434921127DDC6|Astral Kahin'in Pelerini
 !2402ED2A72611165|Korku Cübbesi
+!2405ABB431D35A6B|Kurutulmuş Domuz Burnu
 !2411437A81A0DD29|Yavru hayvan etkin
 !2429D574C0AE3DA3|Mühür Yüzük
 !242B70194B1A4559|İlk Desenli Taş
 !245063ED8CBE5428|Silah Görünümü: Koruyucu Lütuf
+!245C67992C002B69|Müttefik Desteği
 !246757C69CED5771|Silah Görünümü "Gizemli Alacakaranlık"
 !24692DF1F774FC0A|Ruh Görüşü
 !247E89F724966E9D|Av Sandaletleri
 !249A22EB35E564DB|Bir yardımcıya ihtiyacınız var
 !249E0BECE43FF47E|İsabetli Çürüme Tatar Yayı
+!24B8E704DA4D4F9A|Tüm zararlara karşı bağışık.
 !24C8408685CA1FBB|Süvari Kılıçları
+!24DB65E09671B788|Aşılmaz Kabuk
 !24DC6CBAF658FE93|Enerji Savasçı Çekici
 !24E148B58C8C68B3|Çok yüksek
 !24F2F792DB57AA72|Hızlı Savurmalar
 !24FDA1F4447ED38C|Devlet Sırrı Çifte Kancaları
 !2529603AB0474511|Mesajı sil
 !253D12E881A28DB0|Gaddarlık Tozlukları
+!2543B66D43699800|Hedefin aldığı zararı arttırır.
 !2543DE93E23FA6B9|Bu nesne bir anahtar değil
 !25606DB02D0BA7B7|Astral Barıs Yüzügü
 !2565F8A2536E7754|Vasakları serbest bırak
 !25664A17C7895DCF|Operasyon Görevlisi
+!257DD9CCC76FAC3E|ev
 !25821F9949B9F5D2|Ittifak Çadırı
 !25847829A51A3062|Safra Tacı
 !25DF479E96B04B69|Hedef çok uzakta
@@ -360,7 +499,10 @@
 !260378C0311AF118|Kaos Flambergi
 !260749BE583069E8|Bu muska ile hayalet izci vaşaklarını serbest bırakmalısın.
 !26185BFDB95BDF68|Çifte Zalim Pençeleri
+!261DFB43A168BF2A|Düşünce Uçuşu
+!2665093C6F8B800F|Nadir Nesne Dükkanı'nda yeni ürünler.
 !266F00A05FCE7983|Aygıtlar
+!268AEC5E43E5952E|Levye Rengi
 !2697134CD61CBE71|Düğme
 !2697F482761972AA|Zarif Atkı
 !26B23C0100A417FC|Tehlikeli Etekler
@@ -368,14 +510,21 @@
 !26D4DCB37AD4F41F|İyi Kalite Gömlek
 !26F2F81BFF7ED62F|Silah Görünümü "Açık Perspektif"
 !26F9A901932B66BE|Korku Omuzlukları
+!27018E19834DC69B|İyileştirici Tükürük
 !2713267177E30E27|Astral Uyum Postalları
+!271AFE59999EF9B7|Hadi yapalım.
 !2733F963C663E184|Yırtıcı Taslı Yüzügü
+!273824A6EFBCBCCE|Hız Artışı
 !274ACCDC5137B8F0|Zeki Dövüşçü Seti
 !2751437E44DEE7BB|Bozkırlı Zırh Yelegi
+!275900DAD02DA76B|Kurtlar için alev renk düzeni
 !27688F5930AC59F5|Herhangi biri
 !276EC30FE97F1AF7|Açlık Kalkanı
+!2782BE4E92BDBEE5|Unvan: Kudretli Şampiyon
+!27895925E813B653|Goblin Tamirci
 !278AECA3B012DE8D|Hakimiyet Omuzlukları
 !27A23289D87CDC9D|Dayanıklılık Postalları
+!27A6CEBC7DCE4F2E|Ruhsal Bağ
 !27BC8EEC486CCF52|Açlık Gömlegi
 !27CCD94C958C6D6C|Keşif Heyeti
 !27D62FD2C19643EA|Inci Avcısı'nın Cenazesi
@@ -391,17 +540,23 @@
 !28FF858CF1342B3A|Siddetli Çöküs
 !292F02FEDF199945|Zararlı
 !292FA37384086DAD|Al
+!295A26A795163298|Zem Nakliyatı
 !296C064903D126A1|Kaçakçı Pelerini
 !2975BBBBB0596318|Kül Kalpağı 
 !29820C45EDB57A96|İyi Kalite Eldivenler
+!2999C936A075171C|Işınlayıcılar
 !299CD72D6453E34D|Sıra dışı mahir
 !29A5FA6AB3B34647|Bu tür nesneleri henüz giyemezsiniz
 !29AA53510C43FF97|İnanılmaz His Şalvarı
+!29E5F11FFE5C6AFD|Delme
 !29EB965CDB3F326E|Ekim
+!29F045D3CA6ED1D9|Dokuzuncu Adım
+!2A0A2AF8D172C1CE|Mühendisin süreli zararı
 !2A12495DF28A5791|Hesaplı Düşünür Seti
 !2A447747E827014C|Kaçakçı Zırh Yelegi
 !2A46A7CE8EE9CADB|Astral Uyum Zırhı
 !2A7E5A36CAA22A0A|Koruma Lideri'nin Pençeleri
+!2A844B60A765653B|Yiyor
 !2A91915A0771F7B6|Astral Kabalacı'nın Omuzlukları
 !2A92CA9A1E5FD25F|Coskulu Kasırga
 !2A95C704A5A06486|Acemi Paladin Seti
@@ -412,17 +567,24 @@
 !2ABAF93FDE274C30|İnanılmaz inatçı
 !2AC412396FB84D4A|Sürat Deri Montu
 !2B15BA3749D191D2|Müzayedelerim
+!2B29D19C765735DB|Kumaşlar
 !2B2AF418216344B6|Sıra dışı heybetli
 !2B2DA99FE570A33D|Kuşak
 !2B45090B8D925633|Çifte Ölü Baltaları
 !2B698D34C113EF3A|Zeki Komiser Seti
+!2B9BD6C81B9C11C7|İğrenç Zehir
+!2B9DE3E63DE9FE2C|Şifreli Tomarları binek parçaları ile takas etmeyi sağlar.
 !2BA69878F4A805E1|İşlemeli Şal
 !2BB37D3EBA4650EE|Güneşlilik
 !2BE0CEA8AA48F8C0|Kıyı Güvenligi'nin Deri Pantolonu
 !2BFAD8218429251C|Taslı Dayanıklılık Yüzügü
+!2C06A312E1032077|Hedefin özelliklerini kopyala
 !2C1C75E3E87032FA|Safra Kâsesi
+!2C357ACA01E882A4|Bilgi
 !2C5D98D316741CFA|Acemi Asker Seti
 !2C72A63EE17562F5|Savunma Efsunu
+!2C83743D3CF9CC20|{1}Zaman zaman yere serilir. {2}
+!2C9B40ED35775357|Zifiri Karanlık
 !2C9E7161434AB5AE|Talihsizlik Gögüs Destegi
 !2CB15FB9C4C11D1C| (sıyıran vuruş)
 !2CD5F1C86F7B157B|Kara Büyücü'nün Taslasmıs Özü
@@ -430,11 +592,14 @@
 !2CE98C84C68F8091|Stoacılık Deri Zırhı
 !2CEC6F37966A65ED|Garanti Ölümsüzlük Gömlegi
 !2CF01898934D3AE1|Parmaksız Eldiven
+!2CFC44149BB54BE2|Çaylak
 !2D0B2B1E4752EAC9|Öncü
 !2D151D3A9393A50C|İyi Kalite Bot
 !2D17E5F346421824|Dağ Fatihi
 !2D21F26AD9A06DE5|Silah Görünümü "Yıldız Yolu"
 !2D3226D1CE6797D4|Hedef hayatta
+!2D39FBD4A379BA30|Kemirme
+!2D47CF85903DB21E|Menzilli Dövüş
 !2D5367BEC6F349AA|Yakınlaştır
 !2D733043684C1024|Sıra dışı otoriter
 !2D7EA85BE5175E7B|Ağır Düşünceler Kitabı
@@ -445,11 +610,18 @@
 !2E08052B16E1B145|Ölü
 !2E46D18B699086A1|Olumsuz
 !2E6E50C61EF158E2|Elementler Ustası
+!2E8B636815604474|Yakıcı Göz Yaşı İndirimi
+!2E8BAE197A50AF57|Kraliyet Beyazı Yelkenler
 !2E8F30DFC716D124|Çifte Kül Kılıçları
+!2E9E185E3F662B0E|Yaratık
 !2EB9561EDFC9FF97|Pus Mızragı
 !2EC79271753070A3|Hakimiyet Pelerini
 !2ECDEEF695466719|Nar Bülbülü Nehri
+!2ED352DD29AAD25F|Atış
+!2ED9700F98542030|Bronz Ejder
+!2F097816FEC5A8BD|Tüm zararlara karşı bağışık.
 !2F11C2EEB54CFE26|Günah Kol Koruyucuları
+!2F3AAD5ABD05E2D6|bir top
 !2F3EF8185BF7BB25|Satın Al
 !2F8326DBC8CCB290|Astral Muhafızı'nın Tekmeligi
 !2F8B9E35F7AB142F|Sıra dışı kudretli
@@ -458,8 +630,11 @@
 !2FB10A9BBF1A4546|En iyisi ne ile hazırlandıgını bilmemek.
 !2FBCB8F208D8C5E7|Paladin'in Başlığı
 !2FD9953EE47380B3|İnkar Hırkası
+!2FDE887B2C5103BE|Ulu Kâfir
 !2FE784CFC06A1F2E|Gereken nesne yok:
 !300D613DE3FC8B72|Mukavemet
+!3010CAF4A255C9DC|Kudretli Vuruş'a Karşı Kalkan
+!301560AE777860B4|Ölü insanları görüyorsun.
 !301A7AA39E5600E0|Astral İntikam Karanfil Küpesi
 !3023F42465119C4A|Sıcak Tulgası
 !304476D6150B8DED|Temmuz
@@ -467,18 +642,26 @@
 !307FE47256748365|İnanılmaz makul
 !3086B6D8E25AB747|Bu nesne çıkarılamaz
 !30D865DC04A657EF|Çifte Yigitlik Hançerleri
+!30E9081DC3D86C6A|Bilinçaltı Kalkanı
 !30F135EB37400803|Şiddetli Acı
 !30F3129FDE5F3FBD|Kıyı Muhafızı'nın Güçlendirilmiş Zırhı
 !3124C382ECC047A4|Vahset
+!3130A03A436467E3|Kemirme
 !3135379A4AE5909C|Normal Tatula
+!3138837FE33CDE00|Ateş büyüleri
 !3139E6DBC1219FF4|Çantanız dolu
 !31652C075AA92A15|İgş. Film Stüdyosu
 !316630CF3F21555B|Gaddarlık Paçavrası
+!3171E1A7616E1174|Zehirli bir aura oluşturur.
 !319156D8EE64DA87|Bu aygıt kapalı
 !319D8010AB4ECAFD|Gaddarlık Yakası
 !31CBEE17096CF021|Av Kalkanı
+!31E2CA52D52DD105|Azgın Saldırı
 !31FB57899B2DC98C|Bilgin Gömleği
+!32058F36AE2C2559|bir sincap
+!3218E0327F36D9DA|Çelik İrade
 !32288E9942DA9F8B|Meleke
+!3240F27E47B6AE2C|Yanan Toprak
 !3243340692CD8EC4|İyi Kalite Eldivenler
 !325919BD66CBF3AC|Silah Görünümü "Muzaffer Lejyon"
 !325DA8D89BC5E625|Köleleştirici
@@ -495,16 +678,22 @@
 !32EB6B64EBE45D22|Büyücü'nün Başlığı
 !32EBAAD5A725BAD5|Dev Kubbe Geçidi
 !3308C224879E4F99|İnanılmaz şanlı
+!3319A77DE0F4A779|Tekmele beni
+!331D7A193DA6B191|Sola dön
 !3351CC843AF33AB8|Hedef seçilmedi
 !336CF4FDEA803F86|Yeniden adlandır
 !33736E68F8F06213|Astral Ateş İki Uçlu Kesici
+!337BD0009259F00B|Ulu Muhafız
+!33943561D2D09E84|Bodurların Sembolü
 !33C4E40715FFC60A|Başarısızlıklar
 !33D0D5264E052527|Olağanüstü mahir
+!33E245A3451300B6|Gözdağı
 !33F17BA6796D3C4E|Hainlik Eldivenleri
 !341059441CBEE977|Cübbe
 !342F842EA454EF82|Çöküs Kalkanı
 !3436723533B43BE4|Garanti Ölümsüzlük Bileklikleri
 !3468F27A28E1F4B7|Tenses Yandaşı
+!34732BAC3A1A04AB|"Göz"
 !347AB36E771C8A85|Mahir Turneci Seti
 !34884897E7400F1A|Gergedan Sütü
 !348A3A7C1890027C|Yandaş'ın Kostümü
@@ -515,16 +704,21 @@
 !34FF86B85F01B475|Silah Görünümü "Enfes Koku"
 !3500DE9CC71A04CB|Kana Susamışlık Taşlı Yüzüğü 
 !35081A2F30C1B9A4|Asit Fıçısı
+!351B3218577C3FCF|Şiddetli Acı
 !3527328C08A7CBCD|Silah Görünümü: İblis Hediyesi
 !35299FE28AF09837|Dümenci
 !353AD71340A60999|Seçkin Şal
+!35617C228133673C|Hayat ve Ölüm Suyu gönderimi.
 !356868EA1AF1D669|Hayalet Asası
 !3571344301987328|Safra Değneği
 !3585381CF19C5857|Olaganüstü Masa Örtüsü
+!35BCF7332FB71F1B|Alınan zarar artar.
 !35C446A123A4BAB0|Havada süzülmüyor!
 !35FD237C78E3A3B1|Silah Görünümü: Tarikat Sapkınlığı
 !361E560770116CCA|Kişisel
+!3635FD987D743F52|Cezalı
 !367B79386A4DAA3D|Siper
+!368D953683C08980|Aşındırıcı Sıvı
 !369372C33673DC43|Makul Şeytani Büyücü Seti
 !36C2EBBAA25E32C1|Boynuzlu Çalılık
 !36C6198FAE775A3C|Makul Kurnaz Seti
@@ -551,17 +745,21 @@
 !386B58962EE09C6D|İnkar Hırkası
 !386CC931979F3FA8|Bataklıktaki bayrak
 !38972AE2CB04EAC1|Giyilemeyen
+!389E8F3B0B45B5F8|Tembellik
 !38B97FF9504200C8|Zalim Koru
+!38D17FFEDEBE538F|{1}Ateş zararı verir.{2}
 !38E0647072761868|Silah Görünümü: Savaş Makinesi
 !38EC91F9C08B8122|Deri
 !38F7127793B0C108|Gaddarlık Postalları
 !3914412FDBDA2F90|Uzak dövüş silahı kuşanmadınız
+!393E5F6708EBFD6B|Terbiyeci
 !39478E9D37A92116|Silah Görünümü "Güneş Damlası"
 !396170F717C63B15|Binekler
 !39A53C89F30CE5D6|İnanılmaz ulu
 !39A72F93BD263F00|Politikacı
 !39AC08957BE58BC1|Ayakkabılar
 !39C51973101FBCC3|Hainlik Askı Kayışı
+!39C91695D0AC92FB|Hipnozcu Büyücü
 !39DE7C261612B06A|Onurlu Avcı
 !39F9D9A0E8EA4D9A|Astral Muhafızı'nın Omuzlukları
 !3A41DDE6FAD610CC|Silah Görünümü "Her Şeyi Gören"
@@ -578,13 +776,22 @@
 !3B32C526BBE44638|Er
 !3B41170600A1B4D0|Hayatın Temel Deney Tüpü
 !3B94D9D734391888|Kaçakçı Pelerini
+!3B94FFA879CF49EB|Düşünür
 !3BD480318D5BAFA7|Astral Devriyesi'nin Sopası
+!3BD5727D09088747|Lord'un Tahtı'nın Renk Düzeni: Marş
 !3BDEA29704B4FAC0|Acemi Tapınak Bilgesi Seti
 !3BEC2A39640E69B7|Siddetli Gök Gürültüsü
 !3BF10871F6767A0F|Mahir Kahraman Seti
+!3C035B2091F442C8|Mühendisin tabanca büyüleri
+!3C0A1E4814A46B48|Siper Al
 !3C1CB7E938A22B9B|Ayaz Deri Montu
+!3C87140E9BB128E6|Geriye fırlatıldı.
 !3CA50886A1FA3867|Yaklasan Çöküs
+!3CA891815967CFCE|Ateş büyüleri
+!3CB0FCE1A17D965E|Yumurta
 !3CB803DF192C0B18|Nesneler
+!3CFE0488FC0B2950|Genlun'un Gazabı
+!3D0936F6BE99FFE5|Verilen zarar artar.
 !3D1FC087B1DB31DF|İnanılmaz heybetli
 !3D2ED71D419C17DD|Astral Kabalacı'nın Eldivenleri
 !3D454724B1D44AD7|Komplocu Kalkanı
@@ -596,13 +803,19 @@
 !3E3AC5F14082D843|Olgun Nar
 !3E493499760EBF05|Buz Çözülmesi
 !3E4AE51C2B810C17|Bozkırlı Zırh Yelegi
+!3E6857381CE49714|Siz diğer oyunculara ve yaratıklara görünmüyorsunuz.
 !3E7F4BE9175628A1|Kırılmaz Kaya
+!3E906549AF478948|Altın Kartal
 !3ED893944413DCE3|Omuzluk
 !3EF05428E1E0B864|Kan Nesnesi
+!3EF16C5D3706863C|Gümüş Siren
 !3EFCF8A2399F804B|Vahset Baltası
 !3F3F4B1883863689|Yenilenme Sepili Pantolonu
+!3F5845F334879308|Patlama
 !3F58E60DB597E8AC|Çiçek Açan Nar
+!3F7CDFCBE4364DED|Keskin Dönüş
 !3F7E94F27ABFEB98|Olağanüstü Kaba Masa Örtüsü
+!3F8A7C1DBA735B8E|Zarar verir ve sağlığını yeniler.
 !3FB7D8509853A368|Astral Devriyesi'nin Çift Bıçakları
 !3FCF2B857795BFFB|Reaktör bir şaşırtma atışıyla kapatıldı!
 !3FDA2CFCB167DC5C|Cüzzam Savaşçısı
@@ -610,36 +823,50 @@
 !3FED3847B5014098|Mahir Okçu Seti
 !3FF3BAD96D911BED|Astral Gölge Lordu'nun Cübbesi
 !3FF569217E677166|{1}Bu nesnenin satın alma penceresini açar{2}
+!3FF572709BB8BDBA|Sonbahar'ı korur.
+!40033918C1BF2D0D|Zihnini Bilinç etkisinden korur.
+!4004E4BFF4D33710|Bir Kararsız Yakıcı Ejder Gözyaşı Parçası takası mevcut.
 !40298472CBB79814|Vertuz Nehri
 !404ACCD53D5D3800|Saf Deri Çaylak Yelegi
 !404EC0E83F15E591|Silah Görünümü "Siyah Kıskançlık"
+!4053B93436CFADDB|Geçit Sistemi
 !4058A6137A608B6F|Gürültü Zırhı
 !4093E018136949C9|İyi Kalite Muştalar
+!40A8FD926CC6F7C4|Geminin Yok Edilmesi
 !40BC2AD32180D630|Cübbe
 !40BD586644ECBCA6|Hainlik Kemeri
+!40DCCAC2BD76D1C9|Gökkuşağı Göz Yaşı İndirimi
 !40E577BFA08D32AE|Tekmelik
 !40E9B90CBCB4BE1E|Alacakaranlık Pelerini
 !40FF398461E63A12|Kaba Yorgan
 !40FFFAD9D42105BA|Ağaçsakal Çalılığı
 !4118BC1635E8873B|Korucu
 !41366F81D1198D20|Sıcaklık Yarı Maskesi
+!4179E85046B6E0CD|Karanlık Veba
 !417E291E11C3C748|Kritik vuruşlar
 !41860ED4AC401C89|Çifte Ölü Baltaları
 !41D1832DFC2EC15F|Konuşma balonlarını aç/kapat
+!41E4F2F12EC3FA8C|Reaktörü yönetiyor
 !41F3564189B9DDE4|Alacakaranlık Çifte Hançerleri
 !420388DAE5AABBD8|İnanılmaz ünlü
+!4215B8132BD3B9C1|Büyücünün Hiddeti
 !421867F078BF7B1F|Bitir
 !4222C5E39EA2F280|Aksesuar
+!42491696DAD8ACC5|Muştalar
+!425E2E08E166D75F|Haydi gidelim!
 !427BFF4D06CA2FDB|Gönüllü Sandıgı
 !4283ABBA5E67DBC7|İyi Kalite Bot
 !429CF9EFB3985A75|Ahırda yer yok
 !42D920F71B955A1D|Dayanıklılık Çizmeleri
 !42E586BB1791E14C|Astral Intikam Gögüs Isareti
 !42FE0ED90A842D93|Asalet Fanilası
+!43428B04B59FEB96|Beyin patlaması baş ağrısına yol açar
+!4383DADA558676ED|Birinci Seviye
 !4390CF6C1264E1F2|Zalim Kafatası
 !439692CCF575D482|Reanimatör'ün Başlığı
 !43BAB0763968434E|Seçkin Elf Ceketi
 !43D23904AEB9735D|İsyankar Değneği
+!43DA8D4E1C9B03DC|Dövüşçü
 !43E5AF713FB71ABE|Göknar Kozalagı
 !43F4293BD9989191|Savasçı'nın Taslasmıs Özü
 !43F63AC6BC3F868F|Tayfa
@@ -653,15 +880,21 @@
 !4453D5D3112E3E1E|Çöküs Kılıcı
 !448E9D8C57B5E0E7|Zaten başka bir Astral Çatışmaya katılıyorsunuz
 !448ECAF59FB1DD63|Zadagan. Uzay Üssü
+!4499B703ACC759C8|Moda Tasarımcısı'nın görevi için Sırt Dekorasyonu
 !44B858871B6BA914|Kazanan
 !44C6EA6C93002AB1|Silah Görünümü "Kuasar"
 !44DC83CBE4732983|Elementler Ustası
 !44E28197CD952467|Ağustos
 !44E9C64CBB67790E|Etkinleştirme desteklenmiyor
+!452B7C793EC9409C|Sağlam Boynuz
+!452BF2787D65875D|Şaşkın
 !452CE4E7951B1BB6|Kızıl
 !453320623E3A9BD9|Dahi'ye Has
+!453BD8A82EE3D38D|Yanlış hedef.
 !4549D6EC4B7FD603|Bu nesneden sahip olabileceğiniz azami sayıyı aştınız
 !458C84378336F3B1|Zeki
+!45976723910F7FD0|Bosun öfkesini giderir
+!45A52135E8749A3F|Yarma
 !45A92D8EE40B23A7|Tarifsiz Hortum
 !45B2C86561606614|Tenet Taslı Yüzügü
 !45CFCA0AC10F3F1D|Hesaplı
@@ -669,9 +902,11 @@
 !46102F11D66DA83A|Önemsiz
 !4656572CAEBDC7D9|İyi Kalite Pantolon
 !46631DF21A5716E4|Deli Fişek
+!46A10A730452E28C|Sıradan düşmanları yenince kıymetli ganimetler kazanma şansı artar.
 !46AA3E6481142891|Kaçakçı Sandıgı
 !46CA3B3C3AF6A645|Müneccim
 !46DB8600BFA28DBB|Tünelci
+!46FBD6D35571821F|Astral Boynuz
 !47021FBBD59F2881|Coskulu Dikenli Kıragı
 !4711089C6333C135|İzci
 !4716583EA491E947|Etkinlik
@@ -679,12 +914,15 @@
 !474886630114B50B|Sıra dışı otoriter
 !478F1F44BB1A93CB|Asilik Pantolonu
 !479540C216E08E3F|Kıyı Güvenliği'nin Zırh Eldivenleri
+!47CE52DE697B32DA|yemek
 !47D43008C7C0EFF0|Veba Kandili
 !47D68BEF9332E7C1|Kalın Eldiven
+!47F3D185BB375113|Yutma
 !47F9E00CEBFAB470|Uğursuz Saat
 !47FBE433D04B02C8|Kundakçı'nın Kostümü
 !48237B9AB4F34A40|Yenilenme Saten Fanilası
 !483945B8751B71C2|Ağır Düşünceler Çizmesi
+!484593E3AF862475|Bir vaşaksın.
 !4851B8CA3D6BA34B|Son Kale
 !48539A1C4D73899A|İnanılmaz otoriter
 !4856B574C1C90B4C|Bugulu Pus Küçük Kalkanı
@@ -697,12 +935,14 @@
 !48E0F0D264D409EE|Silah Görünümü "Kızıl Gün Batımı"
 !48E3B7AEBBA801BA|Zeki Bilgin Seti
 !48EE62AD55E55248|"Topluma Meydan Okuma" Gece Ayakkabıları
+!48F62D235240210A|Parçalanmış Beden
 !490EE273B8B9C993|Tarifsiz Gök Gürültüsü
 !4945BD5CCCA39CA8|Haritacı
 !494F515C4935D4FD|Olağanüstü inatçı
 !49519B62F5F1220F|Sel
 !4978E5A33E836FA2|Hayvan Botları
 !49987DE120F2FC5F|Astral Acemi Er'in Tekmeligi
+!49B429DD574A0B82|Geminin tüm manevralarını durdurur.
 !49BA0A1A350348E9|Filizlenen Nar
 !49D19FFA5ADC64C5|İnanılmaz kudretli
 !4A0C9AB98FDD192F|Dayanıklılık Cübbesi
@@ -713,14 +953,21 @@
 !4A65CA9CB6FE5074|Olaganüstü Zarif Masa Örtüsü
 !4A68C1AD7657E72C|Çifte Açlık Tokmakları
 !4A68E47E91084D74|Astral Gölge Lordu'nun Postalları
+!4A6D89FDA44D4877|Mutlak
+!4A711F3210D37F4C|Yedinci Adım
+!4AAE80A990EF5B4B|Karanlık Bakış
+!4ACF5927E1E3825A|Işınlanmayı kısıtlayıcı etkiler
 !4AEFBD7151F01725|Son derece kudretli
 !4B051701DAE18A6F|Hesaplı Düşünür Seti
+!4B1073B8CB7AF1EB|Cezalandırıcı
+!4B26C1792661F9F7|Sinsi Emir
 !4B6235BB81BFF10C|Eldivenler
 !4B715BEB8AB85121|Kahin'e Has
 !4B8EF15914AAF9DE|Meleke
 !4BA4D17EEA39F124|Astral Dahi'nin Mantosu
 !4BB3960274E0573C|Kül Tulgası 
 !4BCD488B0D13FF33|{1}Etki yansıtılmadı{2}
+!4C0F8557D108C42E|Karanlık Alev
 !4C141D12BAB46D25|Hesaplı Asker Seti
 !4C3956A2D9646CB3|Beceriklilik Degnegi
 !4C4E73AC51E99531|Alacakaranlık Taşlı Yüzüğü
@@ -728,8 +975,10 @@
 !4C6FB763AF7621E7|Av Pençeleri
 !4C706A39FD5B2153|Olağanüstü mahir
 !4C72D5C89DC04EDC|Kaçakçı Ayakkabıları
+!4C7A10FFEA1ED8D7|Kış Sanatoryumu'nda kazanılan kar tanesi miktarı artırıldı.
 !4C8BAE77EA439E2C|Kuzey Kıyısı'nın sınır tası
 !4C9481A3619D97E7|Bahçedeki bayrak
+!4C9630C94C34BD99|Karanlık Bakış
 !4CA73FA4062DA508|Yüzükler
 !4CAF8AF5AB368CBB|Miğferler
 !4CBC435D68EB21FB|Mahir Politikacı Seti
@@ -739,15 +988,24 @@
 !4D5484E93FF9ED9B|Dayanıklılık Gögüs Destegi
 !4D6395A3C9186F3F|Kanlı Nehir
 !4D6540E63A3DED1A|Zihinsel Temas için gereken etki eksik
+!4D7BA33FD333907D|On Üçüncü Adım
+!4D82AE099B206133|Yarma
 !4D9F9BFD9A7E4301|Daha yüksek
 !4DAE626C2FFF6363|Genel duyurular
+!4DC6FBAF3A9309F6|Psikofizyolog
 !4DCD277357A9E478|Vahset Apoletleri
 !4DF15A83976E6B15|Baş Çavuşun
 !4E1E56A34C589990|Kaptanın
 !4E284E5321B10611|İyi Kalite Omuzluklar
+!4E360C375F4A9DF3|Süreli zarar alıyor.
+!4E8518A67DDC38B9|Kıvılcım Avcısı'nın duyguları yoğunlaştı, büyüleri daha güçlü.
+!4E8F2FE9725A1927|Olağanüstü Kutular
 !4E92CCD15641B9C9|Silah Görünümü: Ayazlı Şafak
+!4EAE45654D371A4E|Ne oldu?
+!4EB923CCF43718E2|Tapınak Savaşçısı
 !4EC7F757CDFCF184|Normal Temizlik Merhemi
 !4F0FEB8361484B9E|Gerekli araca sahipsiniz
+!4F4563E7F9EB6498|Uçuş yüksekliğini bir süreliğine azaltır.
 !4F8EB07EA509EB95|Astral Savasçısı'nın Koruyucu Zırhı
 !4FA43E3DDFC45BD9|Barbut Miğfer
 !4FCF6F3333AEE97B|Silah Görünümü "Muzaffer Lejyon"
@@ -763,19 +1021,27 @@
 !50A07CFB01E276F5|Alevli Bakış
 !50B330C84A527DBA|Kül Hançeri
 !50C27C6D0238979D|Albayın
+!50CDB0A43B5B9069|Sekizinci Adım
 !50D00E63F9B3B4AF|Kana Susamıslık Çifte Kılıçları 
 !50E1989C5E21D5BB|Pençe gibi bir tadı var. Çok eskimis ve yıpranmıs pençe gibi.
+!50ED0C69E0DC834E|Yavaş yavaş aklını yitiriyor...
 !5102BEA96BFAC924|Tüccarlar
 !511251E3F5F44A51|Saf Deri Cellat Gömleği
 !512BFD171D5BB0B9|Çöküs Kalkanı
 !5136F1A2C957C192|Gaddarlık Mızrağı
 !51469974B756E0A4|Devlet Sırrı Bileşik Yayı
+!51A7CF6B4B5ADBAE|Karanlık Veba'ya karşı bağışık.
 !51B0D5E530BEBDDF|Bilim Adamı
 !51B45C4F8B772834|Ata
+!51CE9AE5BB5B7887|Zaman zaman hareket edemez ve yetenek kullanamaz.
+!51D23B6C08EE370E|Süreli zarar verir.
+!51DA5EB3D2B5C31D|Uzak durulmalı.
+!52138C734C905EFC|Karanlığın Mührü
 !521DEF817CCD58F1|Sıra dışı otoriter
 !5228F3A01ECAB51E|Silah Görünümü "Donuk Gurur"
 !522A3DF95E602413|Gayet makul
 !5246D5FDD470042D|Cübbe
+!5255314A70E879F2|Uçuş yüksekliğini bir süreliğine artırır.
 !525D67BB5A851EFD|Bu alloda inemezsiniz
 !5265F869320162F6|Asalet Postalları
 !5287F019D358E215|Yıldız Dövüşçüsü'nün Çizmeleri
@@ -784,18 +1050,24 @@
 !52C4634DD1C828A4|Öfke Kıskacı
 !52D5DD4D20A890E8|Soğuk Yıldızlar
 !52E3EAB67BDC4F12|Atılım Çifte Baltaları
+!532A308E15682582|Zarar verir.
 !532D3232584D7E09|Grup
 !53613ED93F6F0FE3|Yenilenme Kanvas Pelerini
 !5380AF861C6A1C44|Gelen Kutusu
+!538A91FAEDF0D9E8|İkinci Seviye
 !538FC0AA4BDE071B|İrade
 !53A31FC0475ECF1C|Gaddarlık Migferi
+!53AB6CBCD5B2060E|Zarar verir.
 !53AFEE7CD3F2B304|Garanti Ölümsüzlük Gerdanlığı
 !53BCECB5106EB188|Ayaz Postalları
 !53BE00A97F29D518|İyi Kalite Cübbe
+!53D1DABE252BD70D|Hayat Atışı
 !53D47399137DCC48|Münzevi
 !53DA3A82B697A84A|Gayet başarılı
 !540BB4005AEF045E|Sürat Çizmeleri
+!54192E78D2E132D5|Katerina'nın Muhafızları
 !5445FD26259C5005|Hayvan Dalı
+!5478E2140D1ACB28|Kontrol büyülerine karşı bağışık
 !549E282E4A71D164|Âlim'e Has
 !54CF491642ED4585|Makul Kurnaz Seti
 !54F3152BE5439C78|Hakimiyet Gögüs Destegi
@@ -804,11 +1076,13 @@
 !5552C7FB64CE8525|Besleyici Kokteyl
 !5557F87893572BBE|Savaş Bayrağınız inik
 !556DF9E7B9A799D8|Beceriklilik Çifte Çekiçleri
+!55D1B8D80ECC66CF|Arayıcı
 !55D7EB0225627416|Çok fazla teklif
 !55DD09C1576BEFFF|Tek Ellik Balta
 !55F987D366E6D3E5|Ayaz Degnegi
 !561C3C9B7451729C|Isyankar Deri Yelegi
 !561D7CC240AED364|İmha
+!562698FF68CEF190|Moda Tasarımcısı'nın görevi için Göğüs Dekorasyonu
 !563D0D521254EAA6|Teknoloji
 !564CD0A285BD6FDA|Elementler Çemberi
 !56557A1ABF1579A1|Kıyı Güvenliği'nin Zırhlı Dizlikleri
@@ -822,22 +1096,28 @@
 !569AD474B7B32D94|Astral Savasçısı'nın Zırhlı Is Eldivenleri
 !56BB052BF1F74443|Uzaktaki Gök Gürültüsü
 !56BFD9D9957CD97F|İnanılmaz makul
+!56D10B6B1F7C15EE|Sihirli Taşlar
 !56EA1DF587F7BB06|Tarifsiz Çığ
 !56ED3004D8F7ED7C|İyi Kalite Zırh Yelek
+!56EEBB351303B306|Deprem
 !5710184BB952F093|Mahir Kahin Seti
+!5719178E3DE7E2A2|Moda Tasarımcısı'nın görevi için Sırt Dekorasyonu
 !57276A9FF9DC4CE7|Kaba Yorgan
 !572AAF66B3538BBB|Binekler
 !5732276C15EE63B5|Kuşanılmış nesne geliştirilemez
 !574AA32A119FBC94|Bayragı kaldırıyoruz
 !57567F38FC8CFD81|Zümrüt Vadi
 !5767AD18CA4B432E|Gayet şanlı
+!577E900BE2680B76|Buzlu Hortum
 !57A70652EAA002A8|Tenses Yandaşı
 !57B5DC2AD0699A0A|Yabanilik Kalkanı
 !57E8380160653933|Son derece ünlü
 !57EB63CE539BE580|Agır Düsünceler Omuzlugu
+!580DB0C75C329943|Soğuk zararı veren büyüler
 !5812D749339E912A|Astral Avcı'nın Kemeri
 !581C162F78C76115|Öldürme
 !581C6AFF563CCC73|Eski ordu stoklarından.
+!58287C77E88F698A|Etkinleştirme kuralı
 !5832E245918CB59D|Bu muska ile hayalet izci vaşaklarını serbest bırakmalısın.
 !583E54CCF0BBC762|Parmaksız Eldiven
 !5842613F93864A5A|Asalet Kalkanı
@@ -847,21 +1127,29 @@
 !588EB00A31000C45|Olağanüstü şanlı
 !589E0D46A4FE5058|Atılım Boynuzu
 !58A4BBF5700A51F9|İşlemeli Şal
+!58AFB0D8E2F97FDC|Prizmatik Direnç İksiri
 !58BAE168FF9B0AB8|Ölü Yüzüğü
 !58EF40D74FFFA585|İyi Kalite Kemer
 !591EEE95882DE1BE|Saf Deri Hakim Yeleği
 !593C67B5F7E02C58|"Tenebra Alacakaranlığı" Gece Ayakkabıları
+!594959A2482F6C45|Dövüşçünün Sadakati 
 !594BB92F45876785|Kaos Postalları
 !594FFCD8C2508106|Dinlenme Kayısı
 !596A78F8C46C08E2|Coskulu Patlama
+!597112C93E2C2C7B|"Denge"
 !597234C81DBDD30E|Tamam
 !5978CD69F4CBD6FC|Iki Ellik Stoacılık Kılıcı
 !599F6F77D1656544|Zeki Şifacı Seti
 !59C6FD3940EAE014|Lanetli Asker Seti
 !5A0623335E6A87DB|Politikacı'nın Kostümü
+!5A3A14AFB74B2694|Ateş Işını
 !5A48222E644C00B7|Sat
+!5A4E2438D6460D28|Saldırı Askeri
 !5A6F85BCE92B8037|Coskulu Dolu Fırtınası
 !5A85971E10E599B7|Astral Din Adamı'nın Kollukları
+!5A8B4DA66B633C04|İndirim: Mükemmellik Sahteliği
+!5A92D8F73365530F|Renk Düzeni: Donmuş Çorak Topraklar
+!5AAA8FA0414C6B8A|Elmas Ejder Gözyaşı İndirimi
 !5AD8B0E3046CF92C|Derviş
 !5ADC52650C3E800A|Taze Peynir
 !5ADD40280C70E598|Gösterişli Şal
@@ -869,10 +1157,13 @@
 !5B182CB6B9C12F44|İnşaatçı'nın Çifte Bıçakları
 !5B1D450E2024EB0C|Mantı
 !5B1D89A58E8AE415|Gaddarlık Tılsımı
+!5B215A7E8162340F|Araç Gereç Kutuları
 !5B295C2DB25E9ABF|Kolluk
 !5B2D2EE8EB3A1B51|Yenilenme Pirinç Küpesi
 !5B581151847C46A5|Binekler
 !5B88270C390D71F8|Çifte Sıcaklık Baltaları
+!5B88B77CC884B778|Felç olmuş ve hareket edemez
+!5B919762251A2CBD|Yardımcı El Nesneleri
 !5BD0B9C251E4C0BC|Arkeolog
 !5C0CC20AF2BA9444|Koruyucu
 !5C15D545F8B8A7F0|Astral Uyum Kemeri
@@ -882,6 +1173,7 @@
 !5C2F1977A5BC589B|Hayvan Bandı
 !5C32030C85F9E906|Yedi Arşın Postalları
 !5C55B00349FB0466|Garanti Ölümsüzlük Kısa Pantolonu
+!5C916476294CDF13|Kutsal Temsilci'nin Işıyan Mahfazası
 !5CA6C16156118B7B|Geçit Kontrol Cihazı
 !5CBEEBE030B66323|Pelerinsiz
 !5CC24CC7430E97E1|Son derece makul
@@ -896,20 +1188,32 @@
 !5D33DB370C629179|Silah Görünümü: Destansı Kuvvet
 !5D414A5D57CDDDF7|Dayanıklılık Kalkanı
 !5D43B4D988202223|Son derece şanlı
+!5D58BC7ED2380F6B|Bu kıyafetleri göçmenlere ver
+!5D606C0AE11755F1|"Tipi"
+!5D70FC5055F7CC60|Uçan platform büyüleri
 !5DA8DE0583FCF6C4|Deprem
+!5DED2B8BC577772F|Karanlık Alev
+!5E015FB83A2DD172|Sinsi Dokunuş
 !5E0755260E32DB61|Ocak
+!5E16A8D3BF837DB1|Konsantre
+!5E1D6BCD0B0B93FA|Ölümcül Öfke
 !5E4AA3A150BAF51D|İyi Kalite Kemer
 !5E622EB6F16871DD|Elf Avcı Hırkası
 !5EA3080E63032484|Silah Görünümü: Gün Batımı Karanlığı
 !5EACEF5FB85A6C7A|Tüylü Kuyruk
 !5EAD613A3DB678FA|Çelik Kasırga
+!5EB98646F4EE3F5F|Hedefin dehşet içinde kaçmasına yol açar.
 !5EC51799FEC1E659|Silah Görünümü "Ölülerin Fısıltısı"
 !5ECD94AD9AB37919|Iki Ellik Komplocu Baltası
+!5EE2CA55082DBA41|Mavna Gücünü kapatmak istediğinden emin misin?
 !5EE75EB1EDD0EF00|Veba Paçavrası
 !5F09794AED955E3F|Heves Aynası
+!5F1193019C57CB8E|Canavardan bir öfke pıhtısını alır.
 !5F19CE4A039201D0|Elf Kitabı
+!5F57229E8CC0B37C|büyücü sayacı
 !5F58F18B8A88DACD|Vaiz
 !5F5B43B202AA5C7E|Saglam Çürüme Kalkanı
+!5F6562D541734AB7|Soba
 !5F731820F543C0CB|Astral Kurnazlık Bıçagı
 !5F739C0816479F63|Kana Susamıslık Koruyucu Zırhı
 !5F79720B2A112CF0|Açlık Zırh Yelegi
@@ -920,7 +1224,9 @@
 !5FEFD0BA26CC08F0|İyi Kalite Kemer
 !600DF712FB8B2ACF|Kükreyen Deri Mont
 !6016431BEE8185BA|Dayanıklı Yorgan
+!6025728CDFCB5A78|Büyücü alternatifi
 !604A9D031947B36B|Açlık Çifte Kılıçları
+!604B75F5DF9B5B8A|Kurye Atı
 !604D3104BD5E3689|Mahir Savaşçı Seti
 !605633AF7D98C365|Vahset Fanilası
 !60773EB40C5C26D3|Beceriklilik Zırh Yelegi
@@ -931,28 +1237,37 @@
 !60EE36F013B06B77|Kararlılık
 !60F0536F3106EF05|İmparatorluk Gazisi
 !6114CBE363A8201F|Alacakaranlık Sandaletleri
+!61269A49C4E7F0DB|Zarar verir
+!6139A9A0A4E9180E|"Ok"
 !615AE99215B449D2| (KRİTİK VURUŞ)
 !615B0D360FEAA9BF|Tenet Çift Ellik Topuzu
 !61829D935F950A20|Galeri
+!61A3195F7F97BB6A|Alınan zarar artar.
 !61A69F55FE3DA2E6|Siper
 !61A8B08A8E9806BD|Çifte Yigitlik Hançerleri
 !61B0CDF91BE3C790|Sıcak ve tuzu tam kıvamında.
 !61B4EABF347FD67F|Soğuk Yıldızlar
 !61BF13F3C800BBE8|Gaddarlık Mızragı
+!61CCFE4116ED0605|Sıcaklık
 !61CDE54445516387|Asilik Mızrağı
 !61D296240EE63F09|Sporcu Miğferi
+!61E91A85FB4771EA|"Mum"
 !61EAC876AA00C635|Eski Zem Kupası
+!61FC20715E69615B|Çürük Odun
 !620BF0EDCBA1FA00|Taslı Ölü Yüzügü
 !620ED5261C45D49E|Bayrak'ı kuruyoruz
+!622DF81CA7C169B3|Kanyalı Melek Tanımı
 !62568BE459A0F320|Glif kalitesi çok yüksek.
 !6268B7294948DD76|Olağanüstü heybetli
 !627439FAE5EB4F24|Güneş Işını
 !62755E49C91E931A|Yerlestiriyoruz
 !6284F58FF7DED8C2|Kazak Şapkası
 !62879B4006E04DDF|Âlim
+!628B35CD6D44E001|Zümrüt Pul
 !62A96182A8E093D5|Nadir Yorgan
 !62D873E1347CDA4E|Silah Görünümü "Her Şeyi Gören"
 !62E64408A9BE3559|Korkunç Gök Gürültüsü
+!62E843CEB9566EE6|Yiyor
 !62EB86F20386C488|Yıldız Dövüşçüsü'nün Omuzlukları
 !62FB0D04B8A31370|Nehir Suyu
 !62FF673D2F36FA28|Bu hedefe saldıramazsınız
@@ -960,6 +1275,7 @@
 !630ED2DA6E7DE47E|Devlet Sırrı Kalkanı
 !63216A053F146A06|Hayalet Yaban Domuzu'nun Kırılmıs Disi
 !63219862DF2E4FC1|Tenet Postalları
+!6353730ADA733A5E|Okunuyor
 !636189D1232F2558|Av Postalları
 !636520C0C6ACECD6|Astral Fırtına Çekici
 !63677DE8E47FFE5A|Kara Kalp
@@ -969,14 +1285,18 @@
 !6389ABF0764920C9|Adalet
 !63937DCE1EF3C494|Buzlanma
 !63C0CE8650B0C402|Nehir Taşkını
+!63EA5BA8D8C49B03|"Piruet"
 !63F46696ACB73836|Orman Sahibi Montu
 !63FBBC3E1EA4E845|Sınır Karakolu
 !64229B94B5D58A84|Lanetli Üstat Seti
 !6428B4E2A8341758|Dayanıklı Masa Örtüsü
+!64311999E67E9DD5|Kilitli Sandık
 !64330FC1EC8B9982|Astral Ateş Uzun Yayı
 !6439F30029A0A4D0|Hainlik Pelerini
 !643F644F125DAD61|Çavuşun
 !6445BFB6CC6E5403|Keşfedilmemiş
+!6459D263EF49267C|Hedefi sersemletir; hedef hareket edemez ve yetenek kullanamaz.
+!64B6AEE55F220FD9|Düz git!
 !64D61AB300EA3494|Çifte Ayaz Hançerleri
 !64DD4F8130401C68|Kayıp Kardesler! Dügünçiçegi ve Kıprak! Kız kardesiniz sizi arıyor. Hemen gelin! 
 !64ECFDD6162777CB|Uzak Köydeki Bayrak
@@ -992,8 +1312,12 @@
 !65A906F581553EC8|Gönder
 !65B31E583D2DE0EE|Vahşilik Tokmağı
 !65B88F5BC379AE5B|Görev kitapçığı dolu
+!65BB4F678751E622|Yanıma gelin, değersiz cesetler!
 !65E697A26D9810AF|Hünerli Arkeolog
+!663BD030B8416AAF|Elektrikle zarar veren büyüler
 !664C313409F546FC|Kana Susamıslık Çifte Baltaları 
+!66585FDC061FF66B|Uçuş Makinisti
+!6658B4559D07C9D9|İnşa ediliyor
 !665DBD33076E3D9F|Veba Değneği
 !6676A231BF0FDABD|Elf Avcı Kuşağı
 !668714D42F4B215D|Kanlı Bandajlar
@@ -1016,6 +1340,7 @@
 !68094DDCA2325DCF|Av Zırh Yelegi
 !68257ABF527149A0|Acemi Yandaş Seti
 !68522374ED558FA0|Silah Görünümü "Lanetli Harabeler"
+!6853A2CA0F2CF98A|Diriltici
 !68788AEBE89AF0E0|Pusudaki Ölüm
 !6882CE1147EAF5FD|İşlem yapılamaz: burada bulunamazsınız
 !6885102C9FC6DF2D|Barbut Miğfer
@@ -1023,6 +1348,10 @@
 !68A0165958A29F4F|Çevrimiçi
 !68B32AD7980F7BA9|Savaş Bayrağınız çekili değil
 !68D51E925C5B9EA8|Liman
+!68D7CDBD7D1F4032|Zihnini Üst Bilinç etkisinden korur.
+!68E23155CC54A5ED|Zarif Tebrik Kartı
+!68FCDBDB52E1FCD1|Büyük Büyücülerin Eserleri
+!68FF6D27DBE5A172|Merhaba Muhafız! Ne kadar utanç verici...
 !690232D1BC0C26C3|Bu nesneyi kuşanamazsınız
 !691CD7BD6F44AB8F|Astral Arif Pelerini
 !6921F09185AB0CEF|Reaktör kapandı!
@@ -1032,13 +1361,19 @@
 !695C67FBDB837FFF|Silah Görünümü: Kudurmuş Fırtına
 !69A5D31CAF19A908|Rahat uyumanızı sağlar.
 !69B3B3B13E9CD36D|Pantolon
+!69D5FD990225976D|Elf Arması
 !69D64BA989EF109B|Vahşilik Zincir Zırhı
 !69F75AACD80669A2|Çifte Flas Baltaları
 !69FAD8FF5AA1AF7A|Kükreyen Küre
 !6A068D295473F0A2|Siddetli Kasırga
+!6A1138A1A8BC045F|İntikam
+!6A1BACFE65FBE875|Sakatlanmış
 !6A1D09F0CBBB1C74|Karanlık Düşünceler
 !6A27550B6FAAAF09|Olağanüstü vahşi
+!6A39E82E96B4EBEF|Yadigar Kutular
+!6A3AD7FE987E0920|Ulu Üstat
 !6A3D0669E45D3932|Agır Düsünceler Küpesi
+!6A41C0D8F4491D01|Evcil Hayvanlar
 !6A45DDA2A6769510|Beceriklilik Tozlukları
 !6A5B8294A268D745|Çılgınlık Postalları
 !6A5CF7F655469DEB|İşgal Edilmiş Kereste Fabrikası
@@ -1048,32 +1383,45 @@
 !6AA8054342105BDB|Ölü Postalları
 !6AB280798D243794|Sert Yün Parçaları
 !6AE90FBBFCB48100|Apolet
+!6AF184269509BC04|Bulaşıcı Asker hayattayken, Fibroit yenilmez olur.
+!6B0371D07618D96B|Vizör "Şahin"
+!6B0461A7A8B82B56|İkinci Adım
 !6B0DD7AD68CC321C|Yüzükler
 !6B287D93A7CEC427|Silah Görünümü: Eski Öyküler
 !6B42F9432BE04858|Mahir Şifacı Seti
 !6B583B103B884875|Gayet azimli
 !6B5848371B655D0A|Kıyı Muhafızı'nın Deri Omuzlukları
+!6B6CA5BE809179CB|Yiyor
+!6B732BC2B1023199|Yönlendirilmiş Saldırılar
+!6B9D3FA4D974459B|Ayağa Darbe
 !6BA2B07BE7561E63|Tehlike Yüzügü
 !6BA6171ED5A74B61|Asker'in Kostümü
+!6BB283B8A6CE495F|Güç Sözü: Öl
+!6BBB9A34F07D32FA|Zayıflamış Akıl
 !6BC9109182D91ACF|Gayet otoriter
 !6BCB1EFD8CA7002B|Silah Görünümü "Enfes Koku"
 !6BCB2BC2EE511C15|Kül Topuzu
 !6BD5E025B6E46E4A|Ceket
+!6BE8D33166B54BC0|Hızlı dönüş yenileme zamanı: 
 !6BE91298749E4AFC|İyi Kalite Eldivenler
+!6BE97E6E159C6BC0|Parçalara Ayırma
 !6BFBC2C392780BCB|Günah Giysisi
 !6C051478AC0E4442|Suyu kutsuyoruz
 !6C0A6C560DDB7441|Tapınak Sövalyesi'nin Taslasmıs Özü
+!6C2147E11FB1C911|Cinayet Peşinde
 !6C2307A733160992|Iki Ellik Veba Baltası
 !6C3CF5D08576468C|Sonraki Kart
 !6C7E69D99819C964|Cezalandırıcı'ya Has
 !6C80BEF8BC5D17D3|Karanlık Düşünceler
 !6CA3D4D787E5025D|Kaçakçı Pençeleri
 !6CBB8C5E94C25063|Gemiler
+!6CD37269BEFB40FD|Oyuncaklar
 !6CFAB9534ADBD9D6|Lahit
 !6D0BFFE51876E086|Askı Kayışı
 !6D53173B1DF82C43|Kükreyen Hançer
 !6D5841CB1FC22643|Kazanan
 !6D5D67B0D6D222BE|İnkar Zırhı
+!6D6C17F256FD9B8B|Güç çarpanı: 
 !6D6FD1A6CAD56F06|Faydalı
 !6D79F23780E70C68|gölgeden gelen zarar
 !6D8C4527DBD56CA0|Makul Yandaş Seti
@@ -1081,6 +1429,7 @@
 !6DA4DF337B9B599C|Seçkin Şal
 !6DB15927CE66DAE6|Coskulu Kuraklık
 !6DBF07277904FB2F|Deri
+!6E17C8B3A70F2B0B|Harika Kutular
 !6E31BA0E2319348B|Garanti Ölümsüzlük Çizmeleri
 !6E35D2A2F51DB1CA|Canavarlık Çekici
 !6E660A32C7A0C8CA|Savaşçı Günü
@@ -1088,13 +1437,18 @@
 !6E6E026E748900E0|Son derece otoriter
 !6E71C75E451D9456|Bir grupta değilsiniz.
 !6EBB135F823A512B|Cun Nesnesi
+!6ECC0A3E5EE0E73E|Negus Sphacelus
+!6EDD0D3FDD7590F5|Ulu Tapınak Savaşçısı
 !6EF54573BD311FBB|Silah Görünümü "Büyük Keder"
 !6EF9BF3FFCEBA79C|Üst seviyeye giden yol
+!6F70607FF68AEEC9|Yarma
+!6F8158C8CC9C6347|Cezalandırıcı
 !6F839118BDCC3341|Deneyci
 !6F84E48F61357E73|Bu aygıt henüz kullanılamaz
 !6F86A2AA61F8D98C|Yok Etme Amblemi
 !6FB68EB8CA30334A|Şans Nalı
 !7022BEB9A4DB0BAD|Hedef
+!703CC351CA605900|Göçmen Ekipmanı
 !705BF3DA1C7FDCC3|İnanılmaz vahşi
 !7062A0487D826BFE|Hırs Kalkanı
 !70897395F14C176F|Tasfiyeci
@@ -1102,7 +1456,10 @@
 !7094667D95CA0691|Tarifsiz Dikenli Kıragı
 !70A39D65334F946A|Kurtarıcı
 !70B1A9066C4C0283|Acemi Politikacı Seti
+!70BC2DA2D43BDB8C|Sihirli At için mekanik renk düzeni
+!70D33D2D8BDE9E9E|Buhar Mahluku
 !70DF6315CA8B0D1C|Devam Et
+!70E681E64AEBC6AB|Bir kaplumbağasın.
 !70F1DF6EFE6BC4E1|İttifak Milisi
 !70FDEEE53CB7AD05|Derviş
 !7105FC1C3A866C41|Hainlik Çifte Silahları
@@ -1114,6 +1471,7 @@
 !715D114E41D73EC2|Bir grupta değilsiniz.
 !717A725E0E78E8A8|Hakimiyet Tolgası
 !718F1119C9C68BEC|Uyusturucu Mafyası Çekici
+!7195A0DAA6460DE4|Güç Emme: Ateş
 !719E22D1E0CF9A12|Insaatçı'nın Çifte Kalasları
 !71A3D2C39D17C0C2|{1}Hayat mükemmel bir sey! Her zaman ilginç bir sey oluyor...{2}
 !71AEB5BA6FDF84BC|Kıyı Muhafızı'nın Cübbesi
@@ -1121,6 +1479,7 @@
 !71D4A16D713AFA35|Agır Çürüme Kral Asası
 !71DC544DEEB33018|Kameranın karakteri otomatik izlemesini aç/kapat
 !71EF39E055CEC9B0|Kaos Bilezikleri
+!71F272F4B1E989FE|Buz Fırtınası
 !71F52E6187648134|Bölme kilitli.
 !71F69361FC991B30|Astral Gölge Lordu'nun Omuzlukları
 !7220CD60C847D321|Sürat Degnegi
@@ -1131,11 +1490,13 @@
 !724E79383DA5CA97|Tedarikçi
 !72930CF4E8548176|Aygıt açık
 !72972BA99941E5AD|Öfke Apoleti 
+!72C049B7022A386F|Orman Ruhu
 !72D873C724BEC2F2|Haberler
 !72E0198D2EAD1CEF|Münzevi
 !72FB7091A39A2E33|Yardımcınız engel oluyor
 !730AC3D33CE348CB|Sıra dışı ulu
 !731B606329FBF78B|Temsilci Elf Yelegi
+!7343EE0EA55AC027|Ork Alıştırma Platformu
 !7353897E57562036|Çifte Tehlike Baltaları
 !7354AC8676DA0B2F|Birlik
 !736CFB4B2302E642|İnkar Zırhı
@@ -1166,28 +1527,39 @@
 !75BC720B61C7C380|İhtiyatlı
 !75E7B3CB21EE9AAE|Tarifsiz Kasırga
 !75EB8C6F04D9D17C|Öfke Mokasenleri
+!75F74CD2355A7D3C|Zamanla zarar verir
 !75FDF1AF53BE1232|Satış
 !761DEE884764589B|Çaresiz Savaşçı
 !7627EEB2DF95AF99|Tarihçi
 !76356CE99BD1F0E0|Eski Degnek
+!763D9E92AF5CFDBC|Reaktör sıcaklığı büyüleri
 !76441E9CE3933717|Mühür Yüzük
 !76466FBF06C26297|Insaatçı'nın Migferi 
+!7648685A70360268|Astral Bilgisi
 !764B5F1E44E02C5D|Çamurlu Kar
 !76503BAB19CF8B29|İnanılmaz otoriter
 !76643DA34E90590F|Av Ayakkabıları
 !76E6C23967BA5A83|Zeki Kahraman Seti
 !76E8FF09303A3CAC| (kritik vuruş)
 !76F4F97C26A3F3BE|Sıra dışı tesirli
+!773966AC44D89444|{1}Hız Alma{2}
 !773ACC287DC0D3B8|Kıyı Güvenligi'nin Zırh Yelegi
 !77421725E05F37AB|Zeki Turneci Seti
+!775D5C36F752828A|Yıkıcı Dalga
+!776CA3B2CC7797F9|Bacak Yaralanması
 !778229BC435F25AC|Şöhret
 !77A12AF4981E90D8|Araştırmacı
 !77D8B7807AB6686D|Kaos Mızrağı
 !77DCA8F760F34D9D|Tapınak Bilgesi'nin Başlığı
+!78090691083010D8|Renk Düzeni: Eşek Arısı
+!783B734C08A73A3C|Orman Masalı Kader Kartı
 !783CCEDE3D8009F1|Hatip'e Has
 !784131A871324115|Astralometre
 !78434C29BF4B1C97|Kurnaz'ın Başlığı
 !785290B2C9654874|Savaş Bayrağınız çekili
+!78586E82D7F7B6F7|"Parçalayıcı"
+!786C7B32B080E69C|Bir yengeçsin.
+!787213B408BBCA5E|Büyücünün ruhu özgür.
 !7879AFD01BE684C3|Zalim'in Zırhlı Tekmelikleri
 !789D0901CA9450C4|Zeki Düşünür Seti
 !78B06AE8E8D948A5|Kaos Kollukları
@@ -1199,6 +1571,7 @@
 !7936F5462416691A|Orman Sakini
 !79406A491B43A7D2|Deli Fişek
 !7958228F03267868|İhanet Keseri
+!7965CFB552C2CD58|Büyü yapanın güçlendirmesi
 !7974944CFE6A33EE|Mavi Akçam
 !79953D8ADDBFF471|Silah Görünümü "Kış Eğlencesi"
 !79A88803868898DB|Omuz Süsü
@@ -1217,23 +1590,31 @@
 !7A7B44656BFEFD03|Korucu
 !7A7BB4250FC61EC2|Gaddarlık Taslı Yüzügü
 !7A7CA880705639EA|Astral Büyücü'nün Askı Kayısı
+!7A7DB459622946D1|Nadir Nesne Dükkanı İndirimi
 !7A8649B22F886C55|Pus Kılıcı
+!7A86742C34C1889D|Tüm kaynaklardan kazanılan Hirkalla Yüzüğü sayısını artırır.
+!7AAFE1A544915482|{1}Sandığı aç{2}
 !7AE01D0C30AFF908|Düşünür'ün Başlığı
 !7AE60D7B0417B1F7|Olağanüstü güçlü
 !7B13B21D7E161755|Günah Kollukları
 !7B2574299FE9D131|Şarkı Söyleyen Pınarlar
 !7B3F14073E0E54A6|Zeki Kahraman Seti
+!7B454CC1D22E0E77|Bir geyiksin.
 !7B4D0C54C2831E12|Maden
 !7B6CEEC4CAEC4848|Orman Sahibi Kanı
+!7B75B47DB57D24B4|Sıçrama
 !7B90197DEC41120F|Zeki Dövüşçü Seti
 !7BBFCA8EC4BDD835|Kuvvetlilik Tokmagı
 !7BCAAF1E402EAFF5|Çift Ellik Öfke Baltası
 !7BD650899BF7256E|Silah Görünümü: Kanlı Gün
 !7BE651AE0987B32B|Küçük bir baskındasınız
+!7BE9A0FFF0FF155F|Tüm iyileştirmeler zarara dönüşür.
 !7BECD662FA4E8C64|Silah Görünümü: Düşen Yapraklar
+!7BFBEDB5705E64E5|"Atlet"
 !7C0A4FD28644D743|İnşaatçı'nın Rehberi
 !7C17B9ED0AC400B9|Gayet ünlü
 !7C17BD351A699CAE|Nöbetçilerin bir sonraki saldırısına hazırlanın!
+!7C1818CF6C286096|Yırtıcı Sürü
 !7C26FC318CFC1C50|Coskulu Gök Gürültüsü
 !7C2E3793CB76BC24|Kullan
 !7C3804694D957E6E|Av Tomarı
@@ -1249,9 +1630,12 @@
 !7CD8BC286B35A2B5|Silah Görünümü "Ejder Kanı"
 !7CF3A667F3FA8E3A|Kaçınılmaz İnfaz
 !7D21E43C6477EF35|Kana Susamıslık Hançeri
+!7D71437E6C0363E3|Tüm zararlara karşı bağışık.
+!7D7B906142AF72D9|{1}Hedefi yakar ve süreli zarar veren kutsal ateşle sarar.{2}
 !7D859D0818A30C6B|Kıyı Güvenliği
 !7D86F51BE1EB7E6F|Yetenekler
 !7DC540C4C1AA9D2C|Astral Savasçısı'nın Pelerini
+!7DD7E5F0A0BFF3C9|Hepiniz zavallısınız!
 !7DE10581A6079215|Yenilenme Asası
 !7DE83B7D5C152B2E|Düellocu
 !7DF49A4E41246332|Çıplak Tepe
@@ -1270,12 +1654,15 @@
 !7EE51E0505E154A1|Lanetli
 !7F0BEC08ED336B00|Kitap Kurdu
 !7F0F630B9B75046A|Korkuluk Yeri
+!7F327F0E0B8F8D84|Ulu Okültist
 !7F35898A874A4637|İyi Kalite Terlik
 !7F3F184F169A3A06|Valir Yolu
 !7F49BE9B3186116E|Iki Ellik Açlık Baltası
 !7F590F71FCD178F4|Kalın Tel Parçası
+!7F7A65321C4A8E85|"Girdap"
 !7F81C2DCC2A6BFF8|Çok az teklif
 !7FAB115ED24F0331|Iki Ellik Komplocu Topuzu
+!7FB38D51AD52D34F|Yakalama
 !7FB5068F695C5C1A|Mavi Misafir Cübbesi
 !7FC86E9235EEC1F9|Kaos Botları
 !7FDCF791E3E06E33|Acemi Asker Seti
@@ -1283,6 +1670,7 @@
 !7FE767DE100CD774|Astral Ates Asası
 !7FF901E5708B1C31|Silah Görünümü: Höyük Bilgeliği
 !7FFD534EA058D697|İyi Kalite Kolluklar
+!801581430B684D6C|İrade Özgürlüğü
 !803DB389DF3FC06E|Gayet heybetli
 !8043EF2622CE1FC2|Çifte Flas Kataraları
 !80499517FAF6741D|Korku Çifte Mustaları
@@ -1291,9 +1679,12 @@
 !80B66374F8F6EBBE|Zırhlı Bot
 !80CE1C9BAB1232E6|Arayüz
 !80D5E65AA0CA753F|Yavru Hayvan
+!80E769C2C320F453|Zadaganlı Yardımcı
 !80F008064A37C5C0|Zehirleme Askı Kayışı
 !810486ACF0715E66|Kesilmiş Umutlar
 !810736A41C96C897|Apolet
+!810BA124B969E7ED|Kül Edici Bakış
+!8122235482F37D13|Bilge
 !8122F39738A92BFA|Şaman Muskası
 !8128F878E29E111D|Rom Dolu Matara
 !8147B91D3C367C4D|Tapınak Şövalyesi
@@ -1302,16 +1693,22 @@
 !816481C6983485C8|Orman Muhafızı
 !817186A2E275834C|Arif
 !817DCCE788788705|Astral Barıs Mızragı
+!817EE549D25AB6B7|On İkinci Adım
 !81836FB0B173C1F7|Irk
+!8187FE36083C6F5E|Savaşçı için ücretsiz yetenek ve karakteristik puanı dağıtımı
 !819D4CEA0AB3502E|Bozkırlı Postalları
+!81CFE861C00B5B18|Zorlu savaş
 !81E318AFFB1A4240|Kuzeyli
 !81E383DB4284E74C|Astral Kardeşlik Kral Asası
 !81EBB9235BD13C8C|Gaddarlık Is Eldiveni
 !81EF1D1472879EE2|Gürültü Omuzlukları
 !81F56CAD55AF4681|Vahset Cübbesi
 !821281EEBA3B95B2|Kıyı Güvenliği
+!821A43579DBF825E|Unvan: Ünlü Kahraman
 !823232E2D3B623A6|İttifak Gazisi
+!824FA3C4BFA39370|Hasta Casus hayattayken, Fibroit yenilmez olur.
 !825F2B5AF0DD4A36|Gelen
+!8266BEE6260A1A84|Gök Gürültülü Tepinme
 !829EED8E67C8CD18|Sürat Tılsımı
 !82A3F7A7D47C7CEE|Komiser
 !82A7DA203BD09974|Acemi Baş Keşiş Seti
@@ -1319,51 +1716,73 @@
 !82E5756B8DEBDC13|Direnç
 !833A6B9FE4A270EB|Safra Sandaletleri
 !83466153091867E0|Top hedefi ıskaladı!
+!8348F6ADFD7D3D6C|Hedefin görmesini engeller.
+!835CEF43936DD518|On Üçüncü Adım
 !835E304B1BE3CA73|Astral Acemi Er'in Koruyucu Zırhı
+!8361359F80647A1F|Gemiyi temel uçuş yüksekliğine döndürür.
 !836DA0F8F4FBE8FE|Nesne
 !839D63C0DFB0B5B7|Ganimet
 !83A9754219A9666C|Günah Tekmeligi
 !83AB11BAB6B2C02C|Av Kafatası
+!83B355175A9D187B|Çığ
 !83BE9F22CE3DF084|Meyveler istah açıcı ama zehirli gibi görünüyor.
 !83DBAE59A59786A8|Tipi
+!83DDD9BEE9FC9DFE|Büyük Güç
 !842A1B71D80AE578|Yenilenme Atlas Hırkası
 !84381936DB3D402B|Yaklasan Dolu Fırtınası
+!843974E601D1B792|Çift Ellik Baltalar
+!849199DB53DE664F|Kitaplar
 !84C1F5538F3EE2D9|Binekler
 !84C88F7E1AEA15FD|Kemik Yıgını
+!850A7F26A22A7CE4|Yaz Bosu etkinliği
 !851C327994320F0D|İç Rezerv
 !8538AAD7497D65E5|Lor peynirli ve ekşi kremalı.
 !854E822828D7AC63|Astral Din Adamı'nın Kayışı
+!8551C194AF86FB17|Sep-et-er sizi hor görüyor ve sizi öldürmek için her şeyi yapacak.
+!8591D8DE1251B640|Şimşek topu patlaması
 !85AD571421640C0F|Bozulmuş Yamaç
 !85AE368911D5060C|Astral Avcı'nın Migferi
 !85D992ACC71A7CEF|Tehlike Cübbesi
+!85DFF186C0DBCC6D|Geliştirilmiş Atış
 !85E96017F85C5CF3|Apolet
 !85EF88EE016980A3|Mahir Asker Seti
 !86102DDF2672ADA2|Öfke Zırhı
 !8611F0B8ECA8D2EE|Stoacılık Çifte Baltaları
+!861FDAA9BB577968|Farkındalık
 !862EA06611C9D97F|Hainlik Çekici
 !863790304AE6331B|Haberci
+!863D4A8C84F3F52C|Destek
+!865F8E7DA9677EBE|Sarf malzemesi satın al
 !86748ACB64BF1827|İpucu modu
 !86E1FC636FA95A63|Astral Kabalacı'nın Postalları
+!86EE716906CF10B8|{1}İblis Saplaması{2}
 !87191318F696916A|Mahir Üstat Seti
+!8734FD6CBABF0D69|Kurban serbest bırakılmalı!
+!873F7C1A506E2689|Onuncu Adım
 !87482DFB5043C9E6|Garanti Ölümsüzlük Pelerini
 !8761A352D013F319|Özel
 !876E12BB504B623F|Daha güçlü bir etki zaten etkin
 !877CA26DEF39D743|Tsunami
 !877D1EF53050F6A3|Mahir Bilgin Seti
+!878E83C35A33DF62|"Kar Fırtınası"
 !8794D328251D19A0|Kaçakçı Tomarı
 !87AAC88E4AD50DCB|Vahşilik Miğferi
 !87B844D3318B7AEE|Yerin Derinlikleri
+!87E5FDD525387A11|Statik Alan
 !87F1EB3413E2E321|Sincap Kanı
 !8811AD8E73F3FB6D|Düğme
 !8828BE2091CE7CF6|Yesil Çay
+!884A1E96BD0F1CCA|Canavardan bir öfke pıhtısını alır.
 !884FA9F80E7B8768|Acemi Politikacı Seti
 !885D5DD6FCA693B7|Ağır Düşünceler Eldivenleri
 !886BEE049CBF8176|Silah Görünümü: Tam Hesaplama
+!887554146069F589|Levye Rengi
 !8878A104E0EAE12E|Talihsizlik Tekmeligi
 !8878ED8623F28D0D|Kus Pisligi Yıgını
 !888055F1BCDA4BB6|Çifte Zalim Pençeleri
 !88ABB877A2002060|Astral Bilgin'in Çizmeleri
 !88B6A95ABDC08F6D|Gemi aşırı yüklü
+!88C782750846D40C|Ulu Şair
 !88D32698783162A0|Reyting
 !88DCDE6A9FAF5443|Kanatlıların gizli tarifi.
 !88DE3F28791B6D7B|Alacakaranlık Iki Ellik Baltası
@@ -1373,24 +1792,34 @@
 !8938626DED11E247|Astral Dahi'nin Postalları
 !897019AAC17CAE12|Sınıf kaynakları
 !89BB9A9218431292|Ayaz Zırh Yelegi
+!89D0CD1D2FAFE7F5|Ulu Asker
 !89D258DB77B735C8|Hisar Gizli Oda Geçidi
 !89DEEA16B2280409|Siddetli Dikenli Kıragı
 !8A0BFADB99A74159|Yetenekler
+!8A0F6EF7FB61B693|Güzelin Hayaleti
 !8A0FFC9EA2D374A4|Küpe
 !8A13400B8EF1A2EF|Mühimmat
 !8A475FD214AD336E|Korku Fanilası
 !8A73FE16D3ED5E84|Deneme Uzmanı
 !8A779197274B5CA1|Yenilenme Atlas Ayakkabıları
+!8A81D4B30D079294|Hedefi yere serer
 !8A84AEF74BACB3DB|Mühendis'in Hançeri
+!8A92A0CE5D4DAEC2|"Meltem"
+!8A9513375F5821C9|Yedek
 !8A9CBE428B8C7C8D|Silah Görünümü "Donmuş Zaman"
 !8ADA78D38416B6C0|Meteorit Madeni'nin sınır tası
+!8B250CE4A90B5A73|Vampir'in Kalkanını yeniler.
 !8B3A26A8FC05FE8B|Yenilenme Altın Küpesi
+!8B3B9E0BEF37CA04|Korur.
 !8B4D5DFCED01AFEA|Geri getir
 !8B5859CF87A4182A|Astral Fırtına Keseri
 !8B6089D19F37F483|Yenilenme Deri Migferi
+!8B6572ABB4BD6DDF|Cehennem Gücü
 !8B67BC4BAD9C4FD8|Bu araçla bu nesnenin laneti kaldırılamaz
 !8B69AC9AD42BE467|Korku Flambergi
+!8B81E57FBCF5D19D|Güç Emme: Işık
 !8B934FA4C5993892|Ölümcüllük
+!8B93D5F7448D50CE|Zarar verir.
 !8BA19ABD3B144D7B|Küçük bir allod bulunamadı
 !8BD019922451FCB2|Cellat'ın Baltası
 !8BD63F4E57576066|Yenilenme Çelik Botları
@@ -1398,6 +1827,7 @@
 !8BE3A7C69AE8D2D2|Kabiliyet kullanılabilir
 !8BF20EBAC2FD1449|Silah Görünümü: Dikenli Çiçekler
 !8BF8A75C72C23878|Kanatlıyı çagırıyoruz
+!8C097E444EEB96EE|Mühendisin Saldırı Cihazları
 !8C20CD5E1F2A8DDC|Çöküs Bıçakları
 !8C81489DA14D31A6|Asilik Mızrağı
 !8CB581F269E68175|Korku Giysisi
@@ -1406,35 +1836,53 @@
 !8CC2CD91C7DB9DB1|Kıyı Güvenligi'nin Deri Eldivenleri
 !8CC595DCE73EEC61|Heves Degnegi
 !8CC8EB7B79BF97EF|Makul Üstat Seti
+!8CEC970606EDA231|Büyük Şifa
 !8D2D5DA4079EF478|Bu gemi çağrılamaz
 !8D57956D6D875AEA|Doku Ayarları
+!8D690BB9FA883E58|Üçüncü Adım
 !8D83156BF439C6C7|Uzaktaki Çığ
 !8DAEE6316E75D5C7|Çifte Hırs Baltası
 !8DD20A1057412DD7|Teğmenin
 !8DE3A9A2C079B612|Savaştasınız
+!8E253BB7269CE059|Hayvanlar Üzerinde Deney
 !8E3B27B7BDAF764F|Mahir Komiser Seti
+!8E601C2CEA32CDE2|Her zaman yardıma hazırım.
 !8E762EADB7BD7DF7|Astral İntikam Küpesi
 !8E8E1BF7FAF0037F|Yakın Köydeki Bayrak
+!8EB023918613D0BA|Astral Nabız
+!8EB99EAA402357ED|Tavlama
 !8EC99C7771BD9204|Vahşilik Kancası
+!8ED13F03176D0FDD|Gemiyi sağa döndürür.
 !8ED17006BD47B669|Baş Keşiş'e Has
+!8ED54A6A2F8FC629|{1}İsabet şansı azalır.{2}
 !8ED59535470D878D|Korkulugu kuruyoruz
 !8F1C48860F55F613|Hayaletlik
+!8F40F745EB586765|Çifte Baltalar
 !8F746CF70CCAEED2|Kaos Is Eldivenleri
 !8F775E02B835A82C|Nesne başarıyla söküldü
+!8FAF8DDBD40D57C6|Çağrılmış
 !8FBAA7CE572C59AD|Nesne başarıyla kuşanıldı
 !8FBAC1A783E1C186|Iki Ellik Ayaz Baltası
 !8FBD22A278D4E128|Ölçüm alıyoruz
+!8FDAD10CE8E653DC|Sağlığı yeniler.
+!8FE39149387251F6|Açıyoruz
+!8FEFBB2F03A7DB2B|Kıvılcım Vuruşu
+!902E53187B165290|Rakibi geriye fırlatır.
 !9046A71BD0D40B34|İyi Kalite Kolluklar
+!907D65D27BCE43C5|Fiziksel zararı emer.
 !90837460A2A41908|Küpe
 !908AFF9348051F10|Ayı Yuvası Çalılığı
 !908EF2D2C70A2413|Barbar İşgal Amblemi
 !90A5631E8600049F|Çöküs Migferi
+!90DB82A11F5A4416|Halk Ozanı
+!90E34D5C1E1AC667|Fırtına Aurası
 !90E6058C5B32EF39|Astral Avcı'nın Kollukları
 !9101DB86A6D2588A|Zarif Şal
 !911AEB8987D8D5DE|Mahir Düşünür Seti
 !912DE5147279F5E8|Ekilmiş Mürver
 !915F1DA7C67C669E|Mahir Başkeser Seti
 !9163CB7CDB7B4715|ustaca 
+!9170130E344BC95E|Siz diğer oyunculara ve yaratıklara görünmüyorsunuz.
 !918BEA2B38A69671|Yakında toplanacak kaynak yok
 !91F954175F8E6A7F|Güneşli Tarlalar
 !91FB1CADB72D1647|Hedefin boyutu değiştirilemez
@@ -1442,9 +1890,12 @@
 !92172FCCDF17559D|Uzaktaki Dolu Fırtınası
 !921F9C7C950E084A|Hıyanet Mızragı
 !922E30EAB9B206A5|Inkar Dizlikleri
+!922FBD71354CDCB9|"Himaye"
 !923FE3FD9D240BF5|Bin Kanat Ormanı
+!924EDFD96576F5E6|Unvan: Efsanevi Kahraman
 !925D66CC2C786F83|Tekrarlanabilir görevleriniz çok fazla
 !9272C4BE962EAD92|Çöküs Gögüslügü
+!928EDB3974372031|Baş Döndüren Işık Zerresi (Panayırdan)
 !9295CB94E34268FB|Acemi Şair Seti
 !92A5A1BA8DE55720|Kaos Kolçakları
 !92CE15461D4A1F95|Korkunç Kasırga
@@ -1454,23 +1905,37 @@
 !9303B7C8B43959D0|Astral Kabalacı'nın Askı Kayısı
 !9307005C32A7A199|Silah Görünümü "Zifiri Karanlık"
 !930BAC95F16323E0|Silah Görünümü "Huzursuz Hayaller"
+!935838453EB85EE3|Fırtına Cephesi
 !936CBE6DBD6D11C6|Paketlenmis Isyancının Tören Zırhı
 !937AD683CC6391D9|Tütsünüz var
+!938224829145626A|Geçit açar; çıkan canavarı öldürünce kalkan kalkar
 !93D5C4FAE13EAADC|Sola Dön
 !93E510D350692E0C|Delip Geçme
 !93F74CD769B76169|Yabanilik Ayakkabıları
 !93FE85921C87AE0A|Sürat Çifte Bıçagı
 !9403EFFB7C077F67|İyi Kalite Göğüslük
+!945B847F66676F24|Hacı
+!94679A3D24A294C3|Büyük Güç
 !94691B5A841D32BB|İyi Kalite Pantolon
+!94725FD861AC77F5|Manayı yeniler.
 !947618F9B6DB4782|Silah Görünümü "Ejder Kanı"
 !94800F56A21DCB58|Nisan
+!9494D54E4390238E|Karanlık Alev
 !9494EDA7B668CD87|Mahir Bilgin Seti
 !9495433B3D6A8734|Lahiti kaldırıyoruz
 !94BC7303AE143613|Silah Görünümü "Kanlı Şövalye"
+!94DBB2D166E7A2E0|İlk kıvılcım
+!94E274DDAA0125BC|Açıyoruz
 !94F0C69B6FE442E5|Astral Büyücü'nün Eldivenleri
+!94FFEF7F1604BDFB|Hazinedar
 !9522C7E2A06D8669|Silah Görünümü: Alacakaranlık Kasveti
 !9538206D1DCA87EF|Mahir Kurnaz Seti
+!955FD4DFDCE9F09E|Kızdırmayı kaldırır
+!9563D2D7A71C8A9C|Artık Mükemmellik Anlaşması ile Mükemmellik Sahteliğini takas edebilirsin.
+!957B8675CF4CFC29|Yumurta
 !957CE0A78A4E97A1|Kıyı Güvenligi'nin Zırh Tekmeligi
+!95811CE613020BCB|{1}Tanrıların Mirası eserini oluştur.{2}
+!958B1F477CE2EB11|Efendi Kene
 !95A49B052B78235A|Zem Harabeleri
 !95A4A4D02F7F9FAA|Silah Görünümü: Gerçek İnanç
 !95AE5A804DF808EF|Sıra dışı ünlü
@@ -1478,13 +1943,18 @@
 !95FA7A765FC8EDAD|Sifacı'nın Taslasmıs Özü
 !960873BC07BCA88B|Binbaşının
 !9622A3E433E1658A|Tüm müzayedeler
+!964DB3127D8E8D36|Süreli zarar verir.
 !968EC48FED2C64F0|Gizemli Geçit
 !9696471429B1F04E|Patlatıcı
+!969A4819B9B81112|Kuş
+!969CFBF157EACE82|Gizli Yetenekler Cildi uzatması
 !96D52E9243811D9D|İyi Kalite Omuzluklar
 !96E7B81F6CC6AB74|Mahir Dövüşçü Seti
 !970962CB1733CE73|Kalpak
 !971964D4EDE91C64|Uzaktaki Hortum
+!9728788D31F8BB0E|Hedefi geriye fırlatır.
 !97490DD34CD5221C|Stoacılık Postalları
+!9757DB80A5042841|Kıvılcım Avcısı'nın duyguları yoğunlaştı, büyüleri daha güçlü.
 !975949A0424056D6|Hedefin hedefi üzerindeki olumsuz etkileri göster
 !975A4531FE702652|Haşlanmış Mısır
 !9766F584FCB3B9FE|İyi Kalite Mızrak
@@ -1492,22 +1962,32 @@
 !976BD5705E12A8A4|Hedef şu olmamalı:
 !97750ADAF0EC1056|Acemi Yandaş Seti
 !978039AEB084CF8D|Gaddarlık Parmaksız Eldivenleri
+!97856F5CF6C085FF|Beş kadeh şampanya yaratır.
 !978BF8DAA7F8D83D|Bu nesne artık mevcut değil.
+!97907125F4E7B568|Şans Nalı
 !97A472388F065BCE|Astral Arif Dizlikleri
 !97CAB8D645252CB7|Bölme doğru
+!97DB5AC5C6030365|Oyun devam ediyor
 !97E5BDAD3016363A|Silah Görünümü "Ay Şövalyesi"
 !97EC4BBCFEF7FC42|Tek Ellik Mızraklar
 !981F1FA22C0CBD7F|Valir Toprakları
 !982FD5B23231F97B|Bozkırlı Kalkanı
+!98424B1CD7FDCC46|"Aksiyon"
 !9844F6B5630459FD|Bu nesne zaten gardırobunuzda
 !986AB898C0D39DEA|Flas Zırh Yelegi
 !986F382E18720B0E|Zehirleme Tozlukları
 !987BA29C3E149A3C|Koba Platosu Savunucusu
 !9882C4479FCC6517|Çifte Ölü Topuzları
+!9895F449FB3A42E2|{1}Öfkeli Darbe etkisine karşı bağışık.{2}
 !98DF7B471AEEB956|Imparatorluk Gazisi'nin Kasketi
 !98FEE30F76285F35|Silah Görünümü: Gerçek Dindarlık
+!99003F0A971E8EC5|Hasta Casus hayattayken, Fibroit yenilmez olur.
+!9909C92A5E2241D3|Mor
+!99105E589BB0639F|Karanlık Bakış
 !991368A94851A9AD|Astral Din Adamı'nın Pelerini
 !9939F45D036CF918|Hakimiyet Pelerini
+!993C5A33CDA11B00|Çöküş
+!993EA076204D1450|Kalbe Atış
 !9942A77BB5C7D95A|Gaddarlık Kayısı
 !994E25B51F0D0295|Agır Düsünceler Plaka Zırhı
 !9986E6018D0C862A|Satın Al
@@ -1520,25 +2000,38 @@
 !9A2683B1C5625A6B|Gök Gürültüsü Kuşu Enkazları
 !9A574CE7D4057029|Kaos Yüzügü
 !9A72F7EFF0870C20|Garanti Ölümsüzlük Küpesi
+!9A7C2AB596F3B58E|"Muhafız"
 !9A88C4F36D442B20|Kapı
 !9AA93488F8F62071|Veba Tulgası
+!9AA985EBF8643307|Karanlık Bakış
 !9ABC16CA513D232E|Nazar Omuzlukları
 !9ABEE4452CAF56EC|Kaos Çifte Tokmakları
 !9AC9B62977735DA8|Flas Degnegi
+!9AD7EB9AAE52D02F|Yarma
 !9AEB6A80BB62E5B3|Yenilenme Sertlestirilmis Eldivenleri
+!9AEE7DD53E483332|{1}Zarar verir.{2}
 !9B2F6AA258C61F33|Mahir Büyücü Seti
+!9B7550C21CA4F62C|Mezarın Çağrısı
 !9BA3D0885710898E|Üye
 !9BAFB65D1D7A4799|Yenilenme Saten Eldivenleri
 !9BB3A26B0373455D|Kaos Flambergi
+!9BC9DFDFFEC5949E|Vizör
 !9BDA92E99B970A06|Astral Muhafızı'nın Zırhlı İş Eldivenleri
+!9C102D688725B751|Zem Araştırma Projektörü
+!9C194A6FBF352709|Küçük Çürüme: Ateş Patlaması
 !9C26EF019B843E97|Kolluk
 !9C2BF8AC9E7A57F6|Siddetli Dolu Fırtınası
 !9C31940E89D274DC|zehirden gelen zarar
+!9C3477484C8149AD|Sola dön
 !9C5966B4EC81CF89|Olağanüstü başarılı
+!9C5AC99FE40A8336|Dışlanmış
 !9C5D0A4C4D0BCD01|Mahir Yandaş Seti
 !9C6C9AACF70BF00F|Ağır Düşünceler Savaş Değneği
 !9C762FACE8568BBB|Mahir Dövüşçü Seti
+!9C809DF50755F135|Güzel, siyah bir taş.
+!9CACC9367D55F93D|Tipi
 !9CB06D845E5F6235|Zeki Şeytani Büyücü Seti
+!9CB11F58A5A74C79|Bu imkan, kahramanlık maceralarına katılım sayesinde elde edilir
 !9CB47B426413C9A1|Coskulu Buz Kayması
 !9CBBC0C38647C793|Belediye Başkanının
 !9CBBE082FD337560|Derin Bira Kupası
@@ -1548,42 +2041,60 @@
 !9D282463635C8582|Baltalar
 !9D408829C443074E|Astral Kabalacı'nın Maskesi
 !9D4BDA6E012D5762|Çifte Heves Pençeleri
+!9D573FDF144BB9CB|Kış Tatili
 !9D681A5601701C68|Garanti Ölümsüzlük Eldivenleri
 !9D6C8C26BCF92CA9|Eş
 !9D828A21E732FE3F|Zeki Okçu Seti
+!9D96645206620AB1|Taşlaşma Döngüsü
+!9D97EBBB428D7642|Okültist
 !9D9AF54F5E7AF966|Alacakaranlık Çifte Hançerleri
 !9DB954C7C8BA6D2E|Hedef görüş alanınızda değil
+!9DBCB08FBD6B3522|Daha fazla kana ihtiyacım var!
 !9DCAC568C9473D70|Üye
 !9DCF09DF2F2E91BF|Astral Dahi'nin Baslıgı
 !9DD1205D3B07DB6A|Coskulu Çıg
 !9DDDE122CC18D5A4|Astral Dahi'nin Kollukları
 !9E0EAA47EBCA8000|İzci
+!9E12942BB8951B7F|Dikenli Tükürük
+!9E2EA83590D948D6|Sinsi Vuruş
+!9E351FC3F9392B68|Sallama
 !9E400D5944A2ED27|Asilik Giysisi
 !9E559EFFB172AAFB|Açıklama
 !9E6AEBF6216AAC05|Astral Intikam Muskası
 !9E6C60B15C588CC1|Küpe
+!9E86EF78E1DE31A4|Sıkıntı
+!9E9EC812BFFE2CB7|"Devriye"
 !9EAC3E58A8322D21|Mahir Üstat Seti
 !9EDA2596ED8F9B37|Tutsakla dolu Kafes
+!9EDAEDE0E8EC771B|Bilinmezlik Korkusu
 !9EDCCD612BE9FD19|Talihsizlik Eldivenleri
+!9F0DDDB368D68F5E|Hareket edemez.
 !9F0F4651DCE75F77|Mabet
 !9F52657A83FC6525|Makul Şair Seti
 !9F55666FBBBBC552|Insaatçı'nın Postalları
 !9F853C0C247BE53F|İnanılmaz heybetli
+!9FA5EDE56714DC86|Terzi Kalıpları
 !9FBF7B1F63AB4733|Gelişimi etkin bir birlik yok
+!9FDB44BEF1F4BC6C|Üstün Görünmezlik
 !A00CC6DB21901736|Gök Gürültüsü
 !A00DCFA52FB1CC3B|Kral Asası
 !A01494A073A460D3|İrtibatçı
+!A027446D7FB99906|Grifon için granit renk düzeni.
 !A032B86F30E3B3BA|Olağanüstü ulu
 !A0578392B01BC656|Açlık Çizmesi
 !A084A2D5669E9C52|Çifte Flas Topuzları
 !A0999537FD7A235A|İyi Kalite Kolluklar
+!A0A44D87692BFC07|Hayvanlar Üzerinde Deney
 !A0C3CB3F59BE5E3E|Yırtıcı Mührü
+!A0D1771EA02AF3A7|Hareket edemez ve yetenek kullanamaz.
 !A0FA7B07FF2417F7|Hünerli Cadı'nın Yüzügü
 !A1014C397ABE5348|Komite Memuru
 !A10BBD66FB3ACEAD|Arıcı Postalları
 !A11AE74C8D84C603|Astral Avcı'nın Omuzlukları
 !A121D0C13B32872E|Zehirleme Hançeri
+!A13C4108F8D5D855|Bitkiler
 !A13C8FCC7A09ED03|Korku Gerdanlıgı
+!A1437E7D6391A726|Yükseklik Dümeni
 !A1454CD6BDCADFD8|Geçersiz bölme numarası
 !A16A20942B12ECCD|Casus'un Taslasmıs Özü
 !A16F42A9D99E1783|Bölmeler
@@ -1601,13 +2112,18 @@
 !A1F19FFBE0685499|İyi Kalite Çifte Hançerler
 !A1F446DC36B48560|Beceriklilik Çifte Hançerleri
 !A22EEFD15EE5BA45|Dümen artık sola döndürülemiyor!
+!A2412CEEC8EDDFDE|Dışlanmış
 !A24EF60C341ADAEB|Lanetli Şair Seti
 !A264346170E9319A|İyi Kalite Eldivenler
 !A26EEA18FE933ED3|Iki Ellik Sıcaklık Baltası
 !A289A57AEF9FE236|Kaçakçı Degnegi
+!A29415DFE0FDCD47|"Nabız"
 !A29ED5D125F1EAD6|Acemi Cezalandırıcı Seti
+!A2A745DD4ACCC9BE|Kullanılıyor
+!A2C5751CD79283D3|Megasavaş hayvanları
 !A2D68E5663009168|İyi Kalite Kılıç ve Bıçak
 !A2EB9AF8406BA281|Gerekli araca sahip değilsiniz
+!A2F25DC1543F40BE|Karakterin yerini değiştirme büyüleri
 !A2F2BCC60DB8694A|Sohbet ayarları
 !A2F8093C3BE4060E|Yigitlik Boynuzu
 !A301FF0874E05656|Yıldız Dövüşçüsü'nün Zırhlı İş Eldivenleri
@@ -1622,23 +2138,30 @@
 !A3EC1C6DB8E6CA00|Vahsilik Zırhı
 !A3F8DFCBFCBAD6C6|Kalkan alınıyor
 !A3FCD4071AC22CBE|Tarihçi Kutusu
+!A4164BC19FF0C68C|{1}Hızlandırılmış Çürüme{2}
 !A4164E84C73CD3E5|Teklif verirken bir hata oluştu
 !A41C6E666FC055ED|Mantar Koyağı
 !A42739AD26C76B0C|Ayakkabı
 !A43412E96D7CAEE2|Komiser'in Deri Postalları
 !A43F5038AF4FA26C|Gaddarlık Baslıgı
+!A454C764E43A546C|Yarma
 !A4603BB8E59C510B|Zeki Kahin Seti
 !A46AD8CBC3DC1E75|Lanetli Asker Seti
 !A474DF201F1EF647|Kıyı Muhafızı'nın Zırh Eldivenleri
 !A488AA4897FFBF99|Çiçek Açan Nar
 !A49E9B575CE78595|Düşman gemisinde değilsiniz
 !A4CF9CB2EAFD9C91|Komite Memuru
+!A4FC183182AD4502|Mitik
 !A50337E07298496B|Kül Cübbesi
 !A513893B49BC3E36|Kraliyet Savunma Amblemi
+!A5440B6F2F55A8E5|Zadaganlı Paraşütçü
 !A548EFC6299CF2DA|Kıyı Muhafızı'nın Zırh Dizlikleri
+!A5682EA1585A990F|Soğutma gücü: 
+!A569AC48361A5F4B|Taş Fırlatma
 !A5A19DFDA1701634|Vampir Kalkanı
 !A5A26D9BF8301FDB|Gaddarlık Tokmagı
 !A5A5FFFF1F7806CB|Makul Ozan Seti
+!A5EF4E10B93EAA60|Sizi kalıcı olarak görünmez yapar.
 !A5FBA941BCDC5619|Silah Görünümü "Olay Ufku"
 !A612D8DF1C5F7B59|Kurnaz Vuruşlar
 !A621AE0D799ED481|Baş Keşiş'in Başlığı
@@ -1647,9 +2170,14 @@
 !A6588FEBCD6FEC18|İnanılmaz güçlü
 !A679F6AD1AE9227D|Mukabele
 !A685C3B5F6D2DBF1|Veba Deri Montu
+!A6870DBCBFFC6692|Sabotaj Atışı
+!A694BD117272EA9C|Oyuncu yakalamaya hazır!
 !A69D1A935A1A70D0|Garanti Ölümsüzlük Yüzügü
+!A6AD7B8E310CA47A|Acımasız kuzeyin yırtıcısı, görünmez ve duyulmaz!
+!A6B06547CAA7BAE2|Silah Ustası Şemaları
 !A6C2DBD48B72AED8|Tek Ellik Silah
 !A6D343E42B0EE90C|Astral Intikam Gerdanlıgı
+!A6E1B40FD092D74B|Ganimetçi yeniden giriş etkileri
 !A6E87A9C39A36BC2|Komutan
 !A6FE5563DFA07E9D|Özel
 !A6FF5FDAAD51C7A4|Son görülme
@@ -1657,26 +2185,37 @@
 !A70E0E3FE9501AF8|Yenilenme Sepili Kayısı
 !A716A6B711279D97|Zeki Asker Seti
 !A737C68CF1AB6369|Silah Görünümü "Sayısız Göz"
+!A73F7AEBB567C4BA|Aşırı Isınma
+!A743DC24B91D8259|Felç olma. Bu etki dağıtılabilir.
 !A768BD1C3F04DBC9|Çılgınlık Çifte Kılıçları
 !A771C64251750074|Olaganüstü Hafif Yorgan
+!A7723D1D27F72292|Birlik sıralamalarının sıfırlanması.
 !A7888710EDCDBD25|Astral Bilgin'in Koruyucu Zırhı
 !A78949EF4863480F|Yok Etme
+!A78A5D835AEE925C|Reanimatör
+!A7A8D7EFCBBC8645|Emrin altında bir Muhafız çağırır.
 !A7AD6CFB6A67C5EC|Tam savuşturma
 !A7B6409E2AEB0CC2|Astral İntikam Mitril Küpesi
 !A7C2891341350899| (sıyıran vuruş)
+!A7C603CCE24A77E4|Tapınak Bilgesi
+!A7DE5DA8E2BD8511|Unvan: Büyük Kahraman
 !A7E305FFFB14244B|Dikilitas
 !A802486E145CBFE3|Antik Kadim Nesne Parçası
 !A81BAB1F7BD22175|Son derece makul
 !A83D9548485E6BE0|Giyilemeyen
 !A8586EC954CE82B5|Astral Din Adamı'nın Omuzlukları
+!A878FE7F55AAD0D0|Makinelerin Savaşı
 !A87E1E4366723E19|Iblis Etkinligi Tespit Cihazı
 !A88B441A88F84C93|Zeki Politikacı Seti
+!A89B8D4677B36B3C|Efsanevi Kutular
+!A8AECDB63AC3E721|Toplama Ustası
 !A8B5065DBFBAB296|İyi Kalite Kolluklar
 !A8C57D710A1E6746|İzci
 !A8C99B9EE9477D8D|İnanılmaz başarılı
 !A8DC8DECD5936094|İyi Kalite Çifte Topuzlar
 !A8EB7E61584A8FF8|Issız Arazi
 !A8FA0A60B31CD125|Eylem kesildi: döndünüz
+!A912D37C10F39874|Bileşenler
 !A933B9AC94BCB649|Gösterişli Şal
 !A93B3E06275EB817|Nar Bülbülü Nehri
 !A93E5AD7F69B18F0|Ulu Ağaç
@@ -1688,15 +2227,22 @@
 !A9FE41888A1A35B8|Kaçınmalar
 !AA34B325E57D051D|Komiser'in Başlığı
 !AA420EDA22223C82|Arıcı Süpürgesi
+!AA4531CC12BA2128|Goblin Tamirci
+!AA6F4A82AC12CAA5|Verilen zararı arttırır
 !AA8058D4B238CA46|Son derece ulu
 !AA8CBC4390F17BF8|Devlet Sırrı Mızrağı
 !AA8E14B284E505DE|İttifak Koruyucusu
+!AAC0061519D30C20|Baş Dönmesi
 !AAC8D9C8E0549A86|Çok Yüksek
 !AAE15101505457D2|Yavru hayvanınız yok
+!AAF1CD7AAF268C81|Zihnini Bilinçaltı etkisinden korur.
 !AB2861011BAEB4EE|Yıldız Dövüşçüsü'nün Miğferi
 !AB306AF90EB9405E|Arıcı Bastonu
 !AB3C72D9D31FA9F2|Silah Görünümü: Gizli Kanun
+!AB6551C61643C925|Görev Geçmişini Temizle
+!AB6BBC3040DB9C0C|Kemirme
 !AB7454550B4E8FB4|Sandığı başarıyla açtınız
+!AB75D26CB3DD3CC6|Baş Ağrısı
 !AB7E24982CF60BAA|Amele Çavuşunun
 !AB9AC252EA721B5C|Astral Muhafızı'nın Koruyucu Zırhı
 !ABBEC5D0D0ECAF4A|Silah Görünümü: Uğursuz Şafak
@@ -1704,43 +2250,56 @@
 !ABF8C057A27D3D37|Kuru ot kokuyor.
 !ABFFA2F6A5CA8BA3|Sıcaklık Deri Montu
 !AC1EAF53274E03C8|Dış kaynaklı
+!AC2C9C6BF1C042CA|Görev Nesneleri
 !AC3242A09EF661A9|Beceriler
 !AC32B5F20FC5DCDE|Hareket
 !AC446B45D1A51845|Grup
+!AC8063EC5AAB97DA|"Ok"
+!AC86A1863CD74105|Yutma
 !AC93C81E584C9391|Demir Kerpeten
 !ACA952277AFC58F8|Film Seti
 !ACA954E7CFD5CDC3|Yelek
 !ACA9FEE2D38AF841|Savunucu'nun Ayin Askı Kayısı
 !ACAA186A5A94391A|İyi Kalite Gömlek
 !ACB59D5DAF8293C4|Astral Kahin'in Postalları
+!ACE784D95C3E7178|Ulu Avcı
 !ACE7AF61A41A19B6|Beceriklilik Sandaletleri
 !ACF1EED94828B7F6|Astral Arif Postalları
 !ACFA207CA6E5E6C9|Tesirli Asker Seti
 !AD3208A3D1C84B34|Av Pençeleri
+!AD423C65A17658A3|Savaş Hırsı
 !AD5B30FD8C5E0A49|İyi Kalite Omuzluklar
 !AD78D9F409398C80|{1}Bu nesnenin satış penceresini açar{2}
 !AD97BC6876545EF8|Silah Görünümü "Kader Dokuyucu"
 !AD992448394E5EA3|Bu bineğe zaten sahipsiniz
 !ADADD78AC1877E19|Yabanilik Kataraları
+!ADFBC2D2F5548BFB|Maskeler ve omuzluklar
 !AE1F0CB44CF04551|Nesne mevcut
 !AE4D65E7DE8E8A95|Asalet Bıçagı
+!AE5D49E9EB846600|Bütün bir böcek uygarlığı kurmayı hayal ediyor.
 !AE638447B4CF1917|Tekmelik
 !AE6558CF08309D2C|Hıyanet Yayı
 !AE8ED879C56B8AFA|Dayanıklılık Yarı Maskesi
 !AE9F983D18FC4245|Çılgınlık Hırkası
+!AEDBB0126912ACFB|Muştalar
 !AEF6E3D4B982FBEF|Silahlar
 !AF1A1AB2C65E6447|Gözlemevi
 !AF1E572E2A026CA4|Kaldırılacak bir etki yok
 !AF284B1CC3C7C761|Yıkık Kuleye uç
 !AF2E05ECD13E352C|Meşe Korusu
+!AF383F3F62BD5E4E|Düşmanı geriye fırlatır.
 !AF8391AE7B806498|Gürültü Postalları
+!AF882D240EB70963|Zehirli Sıçramalar
 !AF9165780FA6A5D9|Nadir Kaba Masa Örtüsü
+!AFA0F5134B94225F|Goblin Teknisyen
 !AFA9F72769DB72E0|Astral Devriyesi'nin Taslı Yüzügü
+!AFC519DA2D718DC6|Simya Formülleri
 !AFC6223EA8F0C5E5|Kült Pençeleri
 !AFC819ED7B66E572|Yavru Hayvan
 !AFD61BA82FF269B5|İnanılmaz otoriter
 !AFDE0221A903250C|Gaddarlık Hançeri
 !AFEE4959F4643A95|Dikkat!
+!B00BF90D94DA7D80|Malakit Pul
 !B033A50C5123A1C7|Astral Uyum Omuzlukları
 !B049FA40CC7B57B2|Yırtıcı Cübbesi
 !B05E7F51E6003CA2|Genel
@@ -1749,14 +2308,21 @@
 !B07409E43AA8A6F5|Subay
 !B07920FE8E60E9C4|Silah Görünümü: Keskin Dikenler
 !B0818A2A191896F5|Hizmetler
+!B083BE5D9F97407C|Kanya Güneşi
+!B0A13D090B767095|Çağırma büyüleri
+!B0A6CCCF9BFFE70B|Sandıklar ve Anahtarlar
 !B0B67CA641F51857|Tarifsiz Çığ
 !B0C2C377A5576D03|Tedarikçi
+!B0CA0B27F02697BC|Ateşe karşı bağışıklık
 !B0CF4A9495583E57|Statik Elektrik
 !B0DA604FD31AF745|Balo Askı Kayısı
 !B120D056E033DC3A|Astral Arif Is Eldiveni
+!B12410F16C44B509|Yavru Alakarga
+!B12AB64E43D9FB91|Derici Kalıpları
 !B12EB67EA95D0C3C|Olağanüstü makul
 !B15982F37AD7BD08|İyi Kalite Bot
 !B181CE8A132E4B8E|Filizlenen Sumak
+!B18CCA64F2E572A6|{1}Çağırıcı{2}
 !B1B8387B405A3CC4|Ağır Düşünceler Pelerini
 !B1BD674DD0C1C0DE|Bora
 !B1CAF5B4DB6388AA|Savaş
@@ -1764,36 +2330,49 @@
 !B2070151B87689CA|Silah Görünümü "Masmavi Gökyüzü"
 !B23FA443FEBEED98|Mahir
 !B255729BEBA8E617|Yenilenme Atlas Kollukları
+!B25BD2EA33DBAE56|Mana Emme
 !B264E5B43E8B8BDF|Tarifsiz Patlama
 !B273B3B7A0E61945|Bayragı kuruyorum
 !B2914F8918EC9283|Dağ Fatihi
+!B2B0ABC679C52750|Sırt süsleri
 !B2B106EC1F6146FF|Yavru hayvanınız yok
+!B2EE0F4A60552889|{1}Hareket hızı azalır{2}
 !B2F6D5FC7D7F31CF|Yıldırım
 !B2FAA897B387B708|Vahset Tatar Yayı
 !B3116E91E1DD96CD|Sümük
+!B31BCAB09B427E1A|"Kazan"
 !B333D3DCD1EA920D|Olağanüstü azimli
 !B334971F26D877A3|Görev kitapçığı çok dolu
 !B369559372A02E17|Astral Muhafızı'nın Çizmeleri
 !B373717199EB4747|Bozkırlı Çaydanlıgı
 !B37DCF8378F1D259|Sıra dışı ünlü
 !B3B3B850CF5A6AC1|Sürat Süvari Kılıcı
+!B3BBA3BA565752C2|"Viraj"
+!B3BBB1396D93B32B|Ateş Işını
 !B3C954E3E183A05F|Tek Ellik Baltalar
 !B3D01D6C29DDD60B|Teklifler
 !B3D264AE108C79D7|Asalet Gömlegi
+!B3D2674A8FECA80A|Zümrüt
 !B4011358016EB602|Heves Omuzlukları
 !B4057C4EF7974180|Seçkin Elf Ceketi
 !B407805C8ED7DE62|Hazine odası boş
 !B43B9FA9727C2159|Kuvvetlilik Kollukları
+!B44EC157185EE367|Ruhsal Bağ
 !B4650A2494BAE9D7|Kül Koruyucu Zırhı
 !B46B8A01BCAA6C64|Kuşak
+!B493CB598BAD0C88|Etkinlik açık mı
 !B4B39A69974E01F8|Orman Sahibi Kalkanı
 !B4C76A3A980C3926|Yavru hayvanınız var
+!B4EB36A419843090|Ölüm Yüzüğü
+!B4F07D725C271141|"Hücum"
 !B5104568ED027445|Hakimiyet Tiarası
 !B5181FB661BBE0D7|Kükreyen Küre
 !B55EB8120ED4E3B2|Kayış
 !B56A42451B9C3193|Zeki Yandaş Seti
 !B576692082591589|Iki Ellik Heves Baltası
 !B58848B9FC3133F2|Yetenekler
+!B58CF859AF2B7EBB|Bodurların Sembolü
+!B597B9793359AED4|Kanyalı Melek
 !B5AA8E39A2A37A76|Davet edilen oyuncu ölü
 !B5BAB82DDD5D002F|Çift Ellik Hayvan Baltası
 !B5C425875D5DCE67|Zeki Dövüşçü Seti
@@ -1803,20 +2382,29 @@
 !B624B463E018C8B5|Yenilenme Deri Postalları
 !B629359F1660DC07|Ölü Kafatası
 !B629721D00B6AD51|Arıcı Bastonu
+!B62B006CF5ACF7FD|Bilinmeyen Özellik
+!B632DB4470A9BC7A|Casusun Sadakati
+!B69844EF73FD769D|Mühendisin Saldırı Cihazları
+!B6BF248D617279D2|Kullanılıyor
 !B6DB45F12D2B9B9C|Çifte Asalet Bıçakları
 !B7258199CF8F8FC0|Kuru meyve parçacıklı.
 !B7287024426D147B|Kül Mızragı
+!B7317A6B363A226B|Hedefin özellikleri
 !B7360588E5561042|Kabadayı
+!B74CAB3BBD6AC216|Altın Siren
 !B74E2D57EB9D1228|Masayı örtmekten çekinmeyin.
 !B758BD0F4F35CD56|Çöküs Maskesi
 !B75BF75B08B1F158|Bakır Tel Parçası
 !B764619A3C9F6F4F|Yabanilik Fanilası
 !B791861AAFABCFE2|Bronz Kerpeten
 !B7C265146D637FE1|Kurtarıcı
+!B82DCDE304BB24C8|Süreli zarar alıyor.
 !B8309DB5BD4F5ED1|Veligrad Harabeleri
 !B834C656EBD28FEF|Muşta
 !B8438BE901084391|İttifak Elçisi
+!B872058311ED11E2|Ateş zararı verir.
 !B87A6583F6E6C206|Olağanüstü makul
+!B8C091EAE52AD474|Gölge Patlaması
 !B8C2336BE86887E4|İyi Kalite Gömlek
 !B8D32D0A77A1889F|Şiddetli Çığ
 !B8DF00D6CA502DC7|{1}Güçlü Temizlik Merhemi{2}
@@ -1825,13 +2413,16 @@
 !B9223EE1A8182E2A|Komplocu Postalları
 !B923EF46B45D21CE|Ayin Yaraları
 !B98462C5A308FD05|Yaklasan Gök Gürültüsü
+!B99AB1FFE13EB94E|Terbiyeci'nin Hazinesi
 !B9A7E8379353FE8D|Büyük bir allod bulunamadı
 !B9B3B62CF185E65F|Ejder Görünümü henüz kullanılamaz
 !B9D18235DA01E443|Zem Dikilitası
 !B9DDA95484AEBC26|Uzaktaki Buz Kayması
 !B9DECADA6141144F|Buhurdanı dolduruyoruz
+!B9E78ECBFE01928E|Fiziksel zararı emer.
 !B9EF3DC9FFE55092|Kaftan
 !BA048D931E3DDD91|Örtü
+!BA4C2311D77B50D9|Ulu Bilge
 !BA837357EC5B0C6E|Hedefin seviyesi çok yüksek
 !BA8A118FE989E0F3|Özel Koruma
 !BA94218315A5B470|Ümit Burnu
@@ -1840,27 +2431,36 @@
 !BACD14D7D1A0A9B8|Astral Acemi Er'in Omuzlukları
 !BAE22A5A1925DEB5|Şifalı Ot Suyu
 !BAF4C40329139F57|Bu nesne artık mevcut değil.
+!BAF5D65E5DE2F9B4|Kehribar
 !BB09C15A3BC5A411|Mühendis'in Hançeri
 !BB1773B72801ED53|Savunma Karakteristikleri
 !BB217EAFC8B72C67|Sıcaklık Sandaletleri
 !BB28C1BAA589A764|Karakter Seçimi
+!BB3F6F3179EFBC34|Kene Isırığı
 !BB40AC119CAB65BA|Şaman Muskası
+!BB88A478D81989A4|Sadık Muhafız
 !BB94E680A11892AC|Gizli Suikastçı
 !BBC3DA7D9211B5A7|Hareket
 !BBDE2B600C53DC98|Yabanilik Ayakkabıları
+!BBEDD10D5FD8AD34|Bitkiler
 !BBF76329C3957EAE|Blok
 !BC0B9F7C709BDB79|Tüm Varlıkların Bilgi Ayarları
 !BC13B665F63AD438|Astral Kabalacı'nın Kollukları
+!BC20F51A150A5C9C|Kurban
 !BC3ACD75A5B31D3C|Ölüyken bunu yapamazsınız
+!BC6C80577F62BFC9|Ulu Şair
 !BC9D0969D52D2CF6|Sıra dışı azimli
 !BCA5B8D7689FFD77|Astral Savasçısı'nın Migferi
 !BCE94A8080655D3C|Bu seçenek sunucu ayarlarında kapalı
 !BD135CA337442907|İsabetli Çürüme Tatar Yayı
+!BD15E2C26EA1A3B6|Yükseklik dümeni kullanılıyor.
 !BD2FD5A9F863F022|Bir şey çok fazla
 !BD3507BA25403DD0|Acemi Bilgin Seti
 !BD3BE847D12C81ED|Kullan
 !BD5B33AF0D32222D|Arıcı Kalkanı
+!BD84884B229BE703|Zarar verir ve sağlığını yeniler.
 !BD95781F4254B131|Safra Keseri
+!BD9AFEDAC04E4D0E|Aynı yenilenme süresine sahip ağır atışlar
 !BD9B9B47612E5C71|Silah Görünümü: Buzlu Sular
 !BD9CD2429461264C|Nadir Hafif Yorgan
 !BDA52309BFEBB101|Ihanet Çekici
@@ -1868,10 +2468,13 @@
 !BDCAC77BEF690642|İyi Kalite Omuzluklar
 !BE00AFF25AE31485|Bluz
 !BE22DE66AE5E8309|Günah Askı Kayısı
+!BE3FE3B1ED00A7AA|Empatik Temas
 !BE64BAC77605372C|Delip Geçme
 !BE99994867DBC4D7|Seçkin Elf Fanilası
 !BE9F708B77DC2D64|Uzun Kaçakçı Botları
 !BEA5D99452C466C5|Sert Yün Tutamı
+!BEB1CE1907F1F099|Donma
+!BEBA3DEC299F0788|Gemiyi sağa döndürür.
 !BEBEEAFED5919698|Başkeser'in Başlığı
 !BEBFFCB48ABE97AE|Korkunç Çöküs
 !BEC54799AA9284E0|Zırh Yelek
@@ -1883,15 +2486,21 @@
 !BF520EF5B4040A98|Astral Fırtına Degnegi
 !BF707542370C5D81|fiziksel zarar
 !BF71B80DCD407FC1|Metanet
+!BF840502399D03C1|Tasarılar
 !BFAC498F7B1B7DE8|Astral Devriyesi'nin Aksesuarı
 !BFB0204565B8A1F2|İnkar Botları
 !BFCA4463A6047303|ön
+!BFE01F393079FC93|Geminin tüm manevralarını durdurur.
 !BFEEAE4B12ED370D|Maceracı
+!C01A4AB4BD742633|Goblin Tamirci 
 !C02390E0F4ECB117|Devlet Sırrı Taşlı Yüzüğü
 !C02E6F44D12F905C|Enerji Çözeltisi
+!C031450D37CE40DE|Silah Ustası Şemaları
 !C044F2B545F6338D|Orman Sahibi Botları
 !C0496450369CC042|Son derece şanlı
 !C04D92A07F3CCD5C|Lider
+!C0661ACD33313B9A|Hızlı dönüş süresi: 
+!C06F621BD4CEE122|Gerçek Hız
 !C0778417F06C0147|Meleke azalır.
 !C0A2DD7A6F30E265|Büyülü Güç
 !C0DDCCFF05F3BDBC|Talihsizlik Mızragı
@@ -1900,15 +2509,21 @@
 !C1092E7146DD1479|İkinci Desenli Taş
 !C109FC8D0433CEFB|elektrikten gelen zarar
 !C114899A858FAF24|Bu aygıt kapalı
+!C131ED54E5747DAD|Kırmızı havuz
 !C1354063471512F8|Savaşçı Günü
 !C1397B5F22BBE6A5|Mahir Politikacı Seti
 !C142351D0F99FFB1|Astral Dahi'nin Salvarı
 !C1425B22B5D057F5|İttifak Milisi
+!C16D01B7F92F419F|Gümüş Kartal
+!C1993A57886EDE0C|Hareket edemez ve yetenek kullanamaz.
+!C1A27DD3EEE3AB59|Yaşam Kaynağı
 !C1B2E648C69DB408|Balo Postalları
 !C1DEF746C10D96DC|Yenilenme Zırhlı Parmaksız Eldivenleri
 !C1ED4FD22EFB20B2|Büyücü'nün Kızılağaç Değneği
+!C1EF943002A31865|Sihirli Taşlar
 !C1F28BF37DD0C890|Ozan'a Has
 !C1FCB5EA3551F4AE|Balık Kılçığı
+!C2002F29F5CFAAA2|Ne istiyorsun?
 !C205C69AE856B78D|Kalinov Köprüsü
 !C2203ECA4E9F95B5|Asa
 !C22EA3A58786D7C3|Sert Yün Parçaları
@@ -1916,16 +2531,21 @@
 !C2638F2D7CFDD3FC|Yenilenme Zırhlı Gögüs Destegi
 !C26D6F9CDE7FE685|Silah Görünümü: Kaosun Renkleri
 !C274A93B3B6F6A58|İyi Kalite Omuzluklar
+!C29E3E276D1E9A87|Karanlık Bakış
 !C29FF9252DC41DB3|Bu aygıt devre dışı
+!C2A0FD3A88664A10|Zihinsel Çığlık
+!C2A25D85DC374A19|Azami sağlığı arttırır.
 !C2C80C84915FA984|Tenet Degnegi
 !C2FE0BD74175565D|Ekim
 !C318BC07DEC6774E|Acemi Tapınak Bilgesi Seti
 !C3224701818C0DCA|İttifak Elçisi
 !C325123C7618F62B|Astral Acemi Er'in Zırhlı İş Eldivenleri
 !C32DAF9DE02CB642|Mahir Şaman Seti
+!C33A2825C1A4A0B0|Hızlı dönüş modu: 
 !C33F89FEFDA6432F|Silah Görünümü: Buzlu Gün Batımı
 !C349BF12039B150A|Astral Avcı'nın Is Eldiveni
 !C3C39C5A45D3EB8C|Çantanız çok küçük
+!C3CC15C24114F19D|Örgü Zırh (Umoyra)
 !C3CECA148F31B836|Zeki Büyücü Seti
 !C3DB5331921AF0EF|Ekran Ayarları
 !C3EAB36C201F999D|Seviyeniz çok düşük
@@ -1933,9 +2553,11 @@
 !C422BA692E86CB69|İnfazcı
 !C42BF4112DCE06B1|Iki Ellik Tehlike Topuzu
 !C443C49693FB54FF|Olağanüstü kudretli
+!C44D8252944CC4BE|Düz git!
 !C466B25470EB9B5E|Gergedan Boynuzu
 !C46972C8F004AAF5|Yetenekler
 !C46A6D239EDA6A80|Nadir Zarif Masa Örtüsü
+!C473B891A07E825F|Kanalize Nefret
 !C47A2FB7CD3485EF|Ölüm Fabrikası
 !C480BB637B48EBC7|Taze Meyveler
 !C4968035F0D2BF29|Kolluk
@@ -1943,32 +2565,42 @@
 !C49A83861C071A3B|Yıldız Dövüşçüsü'nün Çizmeleri
 !C49F8020A943BDEF|Gaddarlık Tozlukları
 !C4B30DF621FB6AA5|Makul Üstat Seti
+!C4B60F41B724A16E|Güç Patlaması
 !C4BC021C2744B56A|Hedef görüş alanınızda
 !C4BE2D60BAB97FEC|Makul Okçu Seti
 !C4D4DBE70645CEE5|Gaddarlık Askı Kayısı
 !C4DA5AD62F951398|Geçersiz bölme numarası
+!C4E83C22EC4A4E92|Ayağa Darbe
 !C52BE05BAF58F378|Tehlike Gögüs Destegi
 !C55DFFDD240A9EB4|Bahar ormanlarından.
 !C55F2D6B2960EA3C|Stoacılık Çifte Topuzları
+!C5929940C79F2DD6|Engerek
 !C5A693B9DE044F83|Mükemmel Trol
 !C5B613DED732E1D3|Soğuk Ruh
 !C5BF554D9DE55D4C|Coskulu Hortum
 !C5E3507F26B6B240|Önemli
 !C5ECF1B91D556017|Laborant
 !C5EEC5F38F5A740E|Kükreyen Kalkan
+!C619340CA82E7A9A|Kış Sarayı Ziyareti
 !C62F6093E485EDA3|Bu gemi geliştirilemez
 !C641B67E51D7AF72|İyi Kalite Kolluklar
 !C6461BD606A88841|Ocak
+!C6563E6591653842|İstatistikler, gerekli değerlere güçlendirilir
 !C656450B7D1AB85D|Devlet Sırrı Çifte Baltaları
 !C657D11CEB1B7639|Zeki Şifacı Seti
+!C66A9BE53B7A362F|"Bebek"
 !C6A0E13043BC1F6F|Astral Arif Kemeri
+!C6B4DFCBAFC056DC|İç Kanama
 !C6B72BD8283E7CE8|Kara Sular
 !C6D0452AD07FAA47|Satıcı
 !C6D2FB976CCC5433|Silah Görünümü: Aldatıcı Sis
+!C6DF47D2BA3F6F84|"Nöbetçi"
 !C706598D805E5146|Büyüyen Nar
 !C72341FEEF10CD14|Druid'in Başlığı
 !C7278894529BD672|Kasım
 !C738471D9DB71277|Buz Çözülmesi
+!C73DD38BE78E95A2|Ne oldu? 
+!C76F7D70144A739D|Hayat Atışı
 !C772ECC98863E8E2|Küçük Kalkan
 !C77F5C716636A929|Sıra dışı otoriter
 !C780623AF235DA78|Gaddarlık Tozlukları
@@ -1980,18 +2612,34 @@
 !C7CC4AD1728CA205|Giden
 !C7D288943DFE17FF|Yaratılış
 !C7DA9B5F09E5DCE6|Açlık Degnegi
+!C7E61C7E3D7A17E7|Lordun Himayesi'nin Renk Düzeni: Astral Baskı
 !C804A6194412F6E3|Enerji Mızragı
 !C832A1300DFF8612|Çöküş Pantolonu
+!C835373CE6161856|Taşı bile eritebilir!
 !C83B8733B0364060|Ayakkabı
 !C8412AE3A0B6439D|Gerçek dünya ile hayal dünyası arasındaki sınırları siler.
 !C859B07DD3EE118E|Gizli Suikastçı
+!C8612E1FAE8225DD|Karanlık Bakış
+!C86D91E17D8B0AC2|Buz okulu ile ilgili etkiler
 !C874F761BBCBFADD|Astral Din Adamı'nın Migferi
+!C87F65E0BA473C92|Modernizasyon
+!C8A493E0FBBA8429|Seni görebiliyor!
 !C8B4B92D29DECBBE|Bu parlak yesil Tekuan içkisine çay denir.
 !C8C4D518379C1FDC|Astral İntikam Adamantit Küpesi
+!C8C8139EF2E1E1F4|Üstün Görünmezlik
+!C8CB30CC1499CDDF|Valir Haçı
+!C8DA228FDC3DE73C|bir sincap
+!C8DB690F7DBBF72F|Halk Ozanı
 !C8E2A4E97F446253|Birlik yeniden adlandırılamaz
 !C8E6AAF38E112165|Şefaat Tokmağı
 !C8E7B4C5DDD8816C|Astral Dahi'nin Eldivenleri
+!C8E83865C1315A42|Gol!
+!C8F9F19D939A119D|Tamir Araçları
+!C9286791DEEC2363|Alınan zarar azalır.
 !C93ABF55376FDD37|Gece Yarısı Ayı Uzun Ceketi
+!C96055357700005E|Epik Kutular
+!C967167B44BC5594|Yönünü şaşırtır.
+!C97B81873ADB85C2|Topun başında
 !C98194CA678C6272|Gelin, gelin, kaçırmayın!
 !C99B9B66BA57ACCE|Olağan
 !C9ABEBFDBC25CAE9|Asalet Gömlegi
@@ -2002,12 +2650,15 @@
 !CA1DC5A2E40C170C|Zeki Ozan Seti
 !CA204558474179E0|Besleyici Kokteyl
 !CA57DEA012E3D054|Savunma Efsunu
+!CA70A64387D3D91F|Soğutma gücü: 
 !CAA81F5FA132B01F|Tenet Mızragı
 !CAAA2FA823077036|Gayet vahşi
+!CAACF35784C88D4C|Herkesi geriye fırlatır
 !CABDFC94F8B35305|Mayını yerlestiriyoruz
 !CAC910C8162B6814|Orman Sakini
 !CAD08615A8911BFF|Işık Hizmetkârı
 !CAF8C529338736AF|Seviyeniz çok düşük
+!CB06309035CC51AE|Yukarı
 !CB067D7D01490B97|Zeki Asker Seti
 !CB06CA4C5B07A8EE|Vahsilik Keseri
 !CB0765840FF64FC3|Alacakaranlık Yüzüğü
@@ -2017,11 +2668,14 @@
 !CB7149780C062A38|Size oyun kısıtlaması uygulanmamış
 !CB8BBBE5998B41BC|Silah Görünümü: Soğuk Karanlık
 !CBA274A1DA0F13FD|Atis'in Yüzüğü
+!CBA3363FAF1CD248|Keskin Dönüş
 !CBAA30DB7A5F15FD|Hakimiyet Tekmeligi
+!CBBFC1A5731B4E54|"Muhafız"
 !CBD566D6D61D1BF9|Komiser'in Kostümü
 !CBD585E1DA4ACBFE|Enerji Iki Ellik Kılıcı
 !CBE2DEB400094836|Uzaktaki Dolu Fırtınası
 !CBF6C27F823DC30F|Sihirli Deriden
+!CC0B4BDB2AD59023|Takas kullanılabilir.
 !CC1B11E247F3C4C2|İyi Niyetler
 !CC2BDE73345F4389|Silah Görünümü "Kadim Efsaneler"
 !CC310EC854F81524|Saf Deri Katil Yelegi
@@ -2029,8 +2683,10 @@
 !CC42283CDAE5C21A|Açlık Postalları
 !CC42C737F474EC60|Teknik Destek Adaları
 !CC52451199D00485|İyi Kalite Eldivenler
+!CC8F13D3DEAF650B|Mühendisin Savunma Cihazları
 !CCA65E8D46DAB94D|Bu tür nesneleri henüz giyemezsiniz
 !CCBD50057FCA4A40|Safra Kalkanı
+!CCEA5AD3B09C0E47|Buzul Alakargası
 !CCF0752928E882C0|Çok yüksek
 !CD060EF487D0676D|Tomarı uyguluyoruz
 !CD14DA0D0F15442E|Durgun Su
@@ -2042,6 +2698,8 @@
 !CD8E2A41F96CE98D|Çöküş Çekici
 !CDB980FE5DE43C3C|Zalim Keseri
 !CDCC68A4692438B5|Silah Görünümü "Ateşli Tutku"
+!CDD42A5213E7B7F4|Hedefi sersemletir; hedef hareket edemez ve yetenek kullanamaz.
+!CE02172729D133CC|Dayanıklı Kutular
 !CE1812AD80B01EA5|Çifte Hırs Baltası
 !CE28D3CFD6BBAEB8|Zehirleme Pelerini
 !CE2A7EA45A338D00|Nadir Kaba Atkı
@@ -2056,6 +2714,8 @@
 !CEA8F916BB4D8C34|Garanti Ölümsüzlük Migferi
 !CEF4E0AB18E8027A|Ates Fıçısı
 !CF0E631219506241|İnşa
+!CF2DAE6A54EC3E5A|Takip
+!CF364864A2311ED4|Değerli ganimet!
 !CF4A9078D95BB8F6|Ölümcül Dolu
 !CF4F28354CEAAC7C|Büyücü Doktor'un Kostümü
 !CF8399A4064843E4|Gayet ulu
@@ -2065,12 +2725,15 @@
 !CFE00C76EC0FF6AE|Garez Mührü
 !CFE673087B30A0CA|İyi Kalite Kolluklar
 !D012CD29A5145C97|Giriş yasak: takım arkadaşlarınız savaşta değil
+!D019727B5918B1FB|Gelişim Aşaması Toplayıcı
 !D039FF97FE42137C|Saf Deri Katil Gömleği
 !D04C94F12BB719C8|Bozkır Kafatası'ndan Mesaj
 !D068DF7C66368DAB|Kaçakçı Kalkanı
 !D09D7AC23C556ACC|Son derece otoriter
+!D0BEA0B6DEA41F37|Atış
 !D0C3FE2D78146DE4|Asalet Fanilası
 !D0CBC86C6F15DF62|Doktor'a Has
+!D0E603E7D43F3446|bağış
 !D10308BEFCDE433A|Bora
 !D103DD54488559BB|Tarihçi
 !D10761A27AA6D299|Eş
@@ -2078,30 +2741,39 @@
 !D11331ADD373DE67|İttifak Gazisi
 !D1221736489625AE|Tek Ellik Balta
 !D1447426A42BFAC5|Çılgınlık Giysisi
+!D1558D981E0870BA|Başak
 !D15DD32ECC900194|İnanılmaz mahir
 !D16D353C57E6C204|Konuşma Balonu Ayarları
 !D1927BDB25D4BD28|Lider
+!D1AC58CE7FAB10A4|Katakomplar
+!D1BF95E54AA858B2|Hacı Mahfazası satışıyla birlikte etkinleşir ve sürekli çalışır
 !D1CF0E77D7F531E9|Uçuş yapmayı sağlar
 !D1DF86285B89A0A1|Seçkin Elf Ayakkabıları
+!D1E8C392D4B97CC9|Üstün Görünmezlik
+!D23475296429D4F3|Tüm mahlukları öldür, yoksa bos iyileşir.
 !D23BE631B134AC3F|Yanlış konum
 !D2638EBFDFA6F58B|Astral Acemi Er'in Migferi
 !D2B1FE5332B42CDA|Hedef bir oyuncu
 !D2D7DDD885BC76D3|Silah Görünümü: Ay Peçesi
 !D3102A6DC0115075|Ihanet Tırpanı
 !D320415C3C83E13A|Av Cübbesi
+!D33A3FEA53150969|Özel Operasyon Birimi
 !D3476EC10903318A|İnanılmaz tesirli
 !D37C0E848E3DF1A4|Özel Silah
 !D38374659ED97BDB|Yenilenme Saten Dizlikleri
 !D38B1C88DFC19EA8|Kükreyen Savasçı Çekici
+!D3A3A493F9F555EB|Sandıklar ve Anahtarlar
 !D3B57E2E58512E4C|Veba Yarı Maskesi
 !D3B86654C47F4935|Sıra dışı şanlı
 !D3C57B4141A72BFC|Sıra dışı güçlü
 !D3E8522129FBAC87|Arif
 !D4021950BF3281C5|Keser
 !D41D5DF1F09EBEA5|Mahir Dövüşçü Seti
+!D41DF3F5070E6141|Ulu Düşünür
 !D43CA8B7C7DBD4E1|Yenilenme Saten Kusagı
 !D44578EAFD4A39D7|Sil
 !D44ADE8B6A91B001|Enerji Mokasenleri
+!D46E156A2CA5FE62|Küçük Çürüme: Felç
 !D4B5EF473DC03E33|Yetenekler
 !D4C030025A998285|Vahset Baltası
 !D4D8646C906AAB64|Orta
@@ -2109,6 +2781,7 @@
 !D506D2BE89181364|Masanın üstüne gururla örtebilirsiniz.
 !D50F0FF26157D8AE|Orman Muhafızı
 !D511603425C9CE84|Silah Görünümü "Beyaz Gece"
+!D514A83218CEA8F8|Süreli zarar
 !D515BA51FB9C0807|Haziran
 !D55AE74E04201309|İblisler Şehri'nin kapılarına ışınlan
 !D55B04197B6E00B0|Şahin
@@ -2116,10 +2789,14 @@
 !D59945D3408B15D8|Gereken hedef:
 !D5A0D11C7FFFE630|Silah Görünümü "Kara Delik"
 !D5C32121E7DB6CE7|Tenet Güçlendirilmis Zırhı
+!D6298110EC6A75E4|Yaz Bosu etkinliğinin etkileri
+!D64BE997AEC991AF|Yükseklik dümeni kullanılıyor.
 !D661A1752B6AAB0D|Parlak Günes Is Gömlegi
+!D6724C68837E5C8F|Zihnini Bilinç etkisinden korur.
 !D677C11E2DEDAAA2|Barış Koruyucusu
 !D689414446F39864|Doğrusal
 !D68E4060E2C785A5|Zeki Başkeser Seti
+!D6A352DA31CB97E8|Ulu Okültist
 !D6EE009756563ECB|Hayalet Asası
 !D721B5D3BF4272D7|Silah Görünümü "Karanlık Hisar"
 !D725DFA826D8F3DA|Nazar Migferi
@@ -2132,23 +2809,30 @@
 !D81EBB8416A8314D| (sıyıran vuruş)
 !D8BB9CD71BE7F312|Makul Yandaş Seti
 !D8EBF6BBE23AEBDD|Kaos Tatar Yayı
+!D90BA34967760982|Asidik bir balgam birikintisi bırakır.
 !D9184B31C3B45E3D|Dirençler
 !D9351417684BFD50|Kanlı Nehir
 !D95487D238754843|Gizli Ajan
 !D9880549DAF6CB1F|Garanti Ölümsüzlük Kral Asası
 !D99232E15F42224F|Orman Sahibi Tozlukları
 !D99C0B24B43C5911|Eski Kuyu
+!D9A345D9F6E20990|Mevcut tüm görevleri tamamla
 !D9A7794490F03031|Gezgin
+!D9ACC0A5AEF0B142|Seçilmişin İşaretini ister misin?
 !D9C2D3758F099C94|Gören Dağ
 !D9CBA733529F54C8|İyi Kalite Kolluklar
+!D9DA8A1A5E834F73|Sandığı aç
 !D9E52B73FBE3AB6D|Acil İletişim Cihazı
+!D9E9CA5A83C0C302|Karakterin yerini değiştirme büyüleri
 !D9FFB7A27443462A|Çifte Zalim Topuzları
 !DA061E3576C1DA18|Gezgin
 !DA20626B651D1BE2|Bu beceriyi öğrenmediniz
 !DA240EF894A2724F|Arıcı Pençeleri
+!DA49F6A30C4C70B8|Hayalet dünyasında bulunuyor.
 !DA6F82EEB98FBF7E|Deneyci
 !DA83C9089C9EA8A2|Silah Görünümü "Kader Dokuyucu"
 !DABE0AA728C8AECD|Nazarın Keseri
+!DAC610E485CCE9DA|Deri Zırh
 !DAC97A83361CC0FF|Orman Sahibi Kısa Yakalı Gömleği
 !DAE6F8C6F57A14D7|Mahir Kahraman Seti
 !DB3FF50B8328196A|Tayfa
@@ -2160,22 +2844,28 @@
 !DB77FC8778D17EED|Canilik Yüzüğü
 !DB8791624AC074AC|Eski Masrapa
 !DB95CCEA37D4C143|İyi Kalite Kolluklar
+!DB9A21E4B8A775B3|Yönünü şaşırmış.
 !DB9F80753963679A|Sinyal Düdügü
 !DBA2C7FB48E76099|Astral Kabalacı'nın Pelerini
 !DBA63E18FCDC285F|Son derece vahşi
 !DBBBAA0F2D3A93D8|Astral Kurnazlık Tılsımı
 !DBDE9CFE354D386B|Insaatçı'nın Ayakkabısı
 !DBEA2317C2B8DEC7|Şaman'ın Başlığı
+!DC38493AA1DB4666|Yandaş hayattayken bos öldürülemez
 !DC7551326E19B8F0|Kaçakçı Postalları
 !DC78A2C9DED66EC3|Zeki Kurnaz Seti
 !DC898C7255CC7CF7|Yenilenme Gümüs Yüzügü
+!DC9A6A599C346A60|Yaz Bosu etkinliği
 !DCB3DC5A821A5A77|Kül Omuzlukları
+!DCB6F44A59AAFDA8|Bunu yapmamalıydın.
 !DCC9BE684063D9CB|Lanetli Şeytani Büyücü Seti
 !DCCC7C527534A7A0|Silah Görünümü "Yıldız Yolu"
 !DCF51F8744B8B522|Astral Acemi Er'in Çizmeleri
 !DCF68A35346A3298|Atamanın
 !DD03012511E178FE|İyi Kalite Omuzluklar
 !DD1D5CEAE0A26113|Avcı İşlemeli İpek Cübbe
+!DD30751CE5E6C979|İblis Prangaları
+!DD50A5E580CB047A|Fatih
 !DD5B858F1A5CAA3D|Çift Ellik Baltalar
 !DD69192255B7C539|Silah Görünümü: Korkutucu Delilik
 !DD7D9BB651C89F24|Çığ
@@ -2183,13 +2873,21 @@
 !DD9FCE4E7DA07109|Silah Görünümü "Boşluğun Sesi"
 !DDA8C060FA7A0707|Tesirli
 !DDB49B7FDE0E1E54|Yenilenme Degnegi
+!DDBF310BFBBD2BDF|Büyü yapamaz.
 !DDC0393116CB5AA1|Yenilenme Sepili Cengaver Atleti
 !DDE9238F78A27D53|Saldırı
 !DDF2982BA00B6016|Mahir Şair Seti
+!DDF2AC2EDA5750D8|Öfkelenme
+!DE0B788C1B8AE764|Gorluxor Kulesi Ziyareti
 !DE13D7CFE4C8D47C|Kaçakçı Postalları
 !DE542ECB5A98E257|Grafik Kalitesi
+!DE690039F7514D89|Deprem
+!DE6FCAA2D7CBC1C9|Zarar verir.
+!DEBAF730E85035BC|Süreli zarar verir.
 !DEBB0906881CC70F|Astral Intikam Efsunu
 !DECFDE2C91D502D2|Tenet Ulu Kılıcı
+!DEDB6DE12D732F3A|Ulu İblis Bilimci
+!DEDC170A44E420B5|Radyasyon
 !DEE056F3D459F23B|Mahkeme
 !DEEEAE77946E848A|Tecrübeli
 !DEFC051C1F7763A9|Kıyı Muhafızı'nın Deri Pantolonu
@@ -2202,37 +2900,52 @@
 !DF4CA28998F50DF6|Hiçbir gemiye kayıtlı değilsiniz
 !DF5AA18FB8F25E3B|İnanılmaz şanlı
 !DF6457F2EF54430D|Silah Görünümü: Kaosun Renkleri
+!DF77383872FACFEE|"Çöküş"
 !DF78B494B7F1B0B6|Zeki Kurnaz Seti
+!DF88E3C5DB4B327A|Savaş Hırsı
 !DF92119A707B5971|Olağanüstü azimli
 !DFA71DBFB92E3F32|Balo Eldivenleri
+!DFBD985B5EC6DA0A|Kendine kalkan yapar
 !DFD8983CEC23B3A9|Şeytani Büyücü'nün Başlığı
 !DFE2C67C33B1DB1C|Bataklık Hidrası Kanı
 !DFE55C019C98E0CB|Kuru meyve parçacıklı.
+!E04EDC27F0880191|Unvan: Hevesli Kahraman
 !E0726F814726ED75|Tenet Kalkanı
 !E07290CF26BC8821|Zalim'in Zırhlı Tekmelikleri
 !E0A463886A053597|Olaganüstü Kaba Atkı
 !E0BBF0AE7BBE759A|Astral Muhafızı'nın Kayısı
+!E0E7C999030942AF|Kayma
+!E0F1A56C38A11DC4|Sertleşmiş Deri
 !E0F453378C668C39|İpuçlarını açar/kapatır.
 !E0FB2EA2355B091C|Gerekli birlik haklarına sahipsiniz
 !E12F3934844AF598|Astral Arif Omuzlukları
 !E14EB0218C15C05D|Astral Bilgin'in Migferi
+!E17216DDE5DD9575|Alınan şifa azalır.
 !E18523032A2ED200|Saf Deri Cellat Yeleği
 !E1A6A7C465A2E8D4|Cüzzamlı
+!E1B36E5743744D87|Sağlığı yeniler.
+!E1C8BC8962178334|Karanlık Himaye
 !E1D84D10779DB282|Son derece güçlü
 !E207BD63530E2E3B|Flas Ayakkabıları
 !E21667AA25FBBEBB|Korkunç Dolu Fırtınası
 !E244DF7668E3D7B5|Silah Görünümü: Kaba Kuvvet
+!E24BBC0924913F9B|Kavurucu Öfke
+!E24F53BE5F25C489|Göz Yaralanması
+!E2968B11669C41C9|Büyü yapılıyor
 !E2B3A44CB4BDE647|Sıcaklık Mızragı
 !E2E020057318829C|Doğal bal yalnızca lezzetli değil, aynı zamanda şifalıdır.
+!E2E4C8A8AFB915BB|Mistik Toksin
 !E2FA2A8709731F39|Astral Savasçısı'nın Kayısı
 !E3045724E3FC4EB0|Hakimiyet Çifte Hançerleri
 !E346C8FC8515365E|Çamurlu Bataklık
+!E352B99594DD0CAE|Ele Geçirilmiş
 !E35DE08F2B830A60|Astral Barıs Çifte Topuzları
 !E387F9638AC55CBF|Amis'in Yüzüğü
 !E390C3A7594BE55C|Kendi geminizde değilsiniz
 !E3AD47E2570AC8C3|Prens Miğferi
 !E3C02862FBFD26B4|Olumlu
 !E3E0E212C9DF3838|Nazar Omuzlukları
+!E4013E43A5ACCDA5|On İkinci Adım
 !E40ADAB1C88EFBD2|Tanrılar
 !E428BFA13F06C5ED|Çifte Açlık Baltaları
 !E43FBB9A02A12E23|Av Değneği
@@ -2244,13 +2957,17 @@
 !E503AC788E6E1FDE|Balık Kılçığı
 !E5049BF23E92EF7C|İnfazcı
 !E515C958C22FE4EC|Top patladı!
+!E51E1401F443ADEE|Dördüncü Adım
 !E52F9CDC391F2013|Sahibi
 !E5E65768E1AE76B6|Nadir Masa Örtüsü
 !E5FBD7E2B37CA65D|Muhafız
 !E600FA1C17838FB5|klavye başında değil
+!E60C68E0B6983F6E|On Birinci Adım
+!E60E04A4C781FE1F|Işık Yutan
 !E61578320E357929|Omuzluk
 !E6256486828DCED9|Hakimiyet Maskesi
 !E62A46444C5EE77E|Silah Görünümü "Olay Ufku"
+!E65603443C7F4DB4|Normal
 !E65C03F2D95B5444|Mistik'in Taslasmıs Özü
 !E68381A13CEBB440|Kükreyen Gömlek
 !E6865EFA1273D8E3|Şöhret puanı seviyesi yeterli değil
@@ -2258,31 +2975,43 @@
 !E6A45780CCCAA9D3|Derviş
 !E6BB41DE69C4027C|Astral Kardeslik Asası
 !E6C7389F6D9424C4|Mahir Ozan Seti
+!E6CB5B960AAD142E|Dost bir hedefi iyileştirir.
+!E6D774921746BDBD|Gölge Patlaması
+!E6E5632DA5A8315B|Yanan Toprak
+!E6EE5F8803946BEA|Hedefin özelliklerini kopyala
 !E700757F4453ADB3|Komiser'in Deri Çizmeleri
 !E70C4EBC9D0A584F|İş Eldiveni
+!E72F608137114698|Görev Veren
 !E732CBCA3002B940|Geminin hazinesinde yer var
 !E74D2F400287CFA5|İyi Kalite Kolluklar
 !E74FC80690D6A54C|Mahir Komiser Seti
 !E7757A965319570F|Zırhlı Askı Kayışı
 !E775E4C5AE3B6D95|Sürat Apoletleri
+!E790A64740C5E56E|Altıncı Adım
+!E7A8BE2CABD8DDE1|{1}Astral Fatihi{2}
 !E7AD474973E0FC79|Olağanüstü şanlı
 !E7C2DA482A4A791C|Bu görev henüz alınamaz
+!E7C9F699D6339E05|İmparatorluk Eğitim Kampı Geçidi
 !E7F44479DEC61AD2|Sihirli Deriden
 !E809DAF7A78B430F|Zadagan Bayragı (kırmızı)
+!E811EF6CF912DD55|Başka Boyuta Geçiş
 !E815D51E922FF1C1|Uzaktaki Çöküs
 !E81DEABACA88D2DA|Hedefin sağlığı gerekenden yüksek
 !E830FCB09107D8EF|Su Baskını
 !E85592DD301A2519|Birinci gönder
+!E85CC5FB1FF35848|Dümeni kullanıyor.
 !E8605B1DC87FF1AC|Hedef görüş alanınızda
 !E8696D7362A9E5FA|Asalet Kandili
 !E87BC827B08DC411|Barbar Savunma Amblemi
 !E883C272F7EBEC32|Vahsilik Migferi
 !E8CBCB6537589275|Arıcı Rehberi
+!E8D08B9FC0FCD367|Gemiyi sola döndürür.
 !E8DABEEF89038DAE|Başka bir Astral Çatışmaya katılmıyorsunuz
 !E8E2A2BC145C29E9|Açılış fiyatı
 !E8EF7574F5F4183D|Zeki Yandaş Seti
 !E90B9356BF9A4810|Kolluk
 !E91062F803458432|Gayet kudretli
+!E9198D7F2ED636BE|Zihinsel Uyumsuzluk
 !E91AFDD5BF44D0AD|Talihsizlik Küpesi
 !E923669E24336A90|Kuvvetlilik Parmaksız Eldivenleri
 !E9495B700EC1F97C|Canavarlık Tırpanı
@@ -2298,9 +3027,11 @@
 !E9F3B6AA3BD557CA|İttifak Gazisi'nin Kumaş Kuşağı
 !EA65CDB01788E9B2|Yok Etme
 !EA72EC670E897FA1|Zeki Komiser Seti
+!EA7FB5E3D6A1832B|Yer dekorları koyma yeri
 !EA8089771B30411E|Kararlılık
 !EA85FAEDAA318624|Kıyı Güvenliği'nin Deri Paçalı Pantolonu
 !EA906F16C8CCAD56|Astral Dahi'nin Askı Kayısı
+!EAA8355984A1201E|Yadigar Kutular
 !EAABB877F45BE62C|Gemi Sandıgı
 !EAD339D6CC72582D|Siddetli Patlama
 !EADD0F7ECC74BEE7|Vampirlerin Prensi ile savaşa hazırlanın!
@@ -2308,19 +3039,23 @@
 !EB045B2196A08045|Yaklasan Kuraklık
 !EB18EADCFF61C921|Asilik Pantolonu
 !EB2330AD0EA2C60A|Korkunç Kuraklık
+!EB2ECDDC56D10483|Üstat
 !EB3668C42109147D|Talihsizlik Küpesi
 !EB379664AC6B4786|İyi Kalite Eldivenler
 !EB47589534992100|Çılgınlık Kancası
 !EB53C2E4D17EF28D|Astral Kardeşlik Kompozit Yayı
 !EB77A93F1449D4B0|Barbar İşgal Amblemi
+!EB89844DB2843273|Yukarı
 !EBA5FB0CC0FF19D4|Eser
 !EBBDDE57274D9493|ZEMHABÜMI AE, Tepa Piramidi
 !EC16976EA99743F2|Yeraltı Şapeli
 !EC196109FE203608|Gemi aşırı yüklü değil
 !EC21DB0D4677AB17|Hekim'in Başlığı
 !EC2C698BF0EAE4F4|Sonunda biraz eğlence... Dostlar, misafirlerimizle en sevdiğim dansı yapın.
+!EC2E7572DAC62A63|Grup güçlendirmeleri
 !EC30A2788787CDF3|İttifak Gazisi'nin Kumaş Kuşağı
 !EC328D91D804FD5D|Gözcü
+!EC6E7A5B45BD92A3|Ayin Alevi
 !EC8467747EA532F7|Silah Görünümü: Dipsiz Derinlik
 !EC897B7A4DA0E46C|Astral Kabalacı'nın Kollukları
 !EC915F57E675F341|Kalın Eldiven
@@ -2336,9 +3071,12 @@
 !ED37B4315C66B987|Sürat Yüzüğü
 !ED3CD612CE5E6FCC|Lider
 !ED427E1C2D740E6B|Yıkıcı
+!ED52007342B86E94|Şeytani Enerji
 !ED5381FD94847CA3|Davet edilen oyuncu bulunamadı
+!ED580C95CB042BC4|Ölüm Sisi
 !ED818A8BEC4A9C8E|Olağanüstü tesirli
 !EDA96D1BEEA2FB6D|Kıyı Güvenliği'nin Deri İş Eldivenleri
+!EDC682ED92A22AC5|Deri Ekipman
 !EDD9803B21329C1A|Yabanilik Mustaları
 !EDDD9F28A1FFDED6|Kahin'in Başlığı
 !EDE4B2D5C4B460F7|Biberli Tuzlu Biftek
@@ -2346,14 +3084,20 @@
 !EE29E5F07A5EECED|Astral Kardeslik Degnegi
 !EE2C4EB8E23D6491|Astral Devriyesi'nin Keseri
 !EE49A83C744999BB|Astral Acemi Er'in Pelerini
+!EE4D4EE9414366FF|Aşırı ısınma tehlikesi, yükseklik dümeni kapatıldı!
 !EE4DB6E31478E61D|Yeniden adlandırma
+!EE6AE7D5B7A48D82|Kanyalı Baş Melek
 !EE740E6D59CD1D5D|Bu nesne kullanımda
 !EE94B0B96F697D01|Reyting
+!EE9D9F4315B0D839|Kaya Parçası
+!EEBE604088E1413A|Kaya Matkabı
 !EEDB44DAAD832C6F|Yenilenme Sertlestirilmis Tekmeligi
 !EEF19A074803D7DE|Kabiliyet hazır
 !EF004882630D7C39|Heves Gögüs Destegi
 !EF1F6FE9D47B490A|Astral Devriyesi'nin Tılsımı
+!EF26994230392ADB|Geriye fırlatır
 !EF2CB70EAEFA3948|Silah Görünümü: Ejderha Fırtınası
+!EF419F5F8776F765|Öfkeye kapılır.
 !EF42059F30BE018B|Taslı Sıcaklık Yüzügü
 !EF7A4B8F825105B7|Zeki Üstat Seti
 !EF8111B8B5379CFC|Astral Kardeslik Yüzügü
@@ -2365,26 +3109,35 @@
 !F0140EC9F271C3E7|Nemli Karazem
 !F0164DC521B9A0AF|Acemi Baş Keşiş Seti
 !F02F6BDDEFE67083|Koba Platosu Savunucusu
+!F04F218976E97C52|Direnme
 !F061BF8F8DC9D716|Kaledeki top
 !F0737F5CE37CF7E2|Hakimiyet Migferi
 !F07C137A2606535F|Son derece mahir
 !F0A318DA846BD0CC|Sıra dışı güçlü
 !F0B957C9101214C2|İntikamcı
+!F0D579C80B0B317E|Hayaletimsi Asker
 !F124F1D05A6D5D3A|Tüccar
 !F136FB0789914212|Süvari Kılıçları
 !F1377AE15B3B9972|Kaçınılmaz İnfaz
+!F145B3137F207B0D|Tep'in gücünü hisset!
 !F1489A6506A226C8|İnanılmaz sarsılmaz
 !F16AC63B10B0DFAC|Hedefin ganimeti zaten toplanıyor
+!F179B54019E47C20|Hızlı dönüş modu: 
 !F19320F2A39A3210|Bilgin Gömleği
 !F19F43D81353B385|Kitap Kurdu
 !F1A1DF134CD7CC3D|Bu kabiliyeti şu anda kullanamazsınız
 !F1C073624469299B|Astral Bilgin'in Omuzlukları
+!F1C07F6B8ECAEF72|Deprem
+!F1C30BE439B78B8B|Yılan
 !F1D2E8F2364EECD3|Silah Görünümü: Kızıl Pus
+!F1FB479FD1027681|Göçmen Ekipmanı
+!F21192742A380868|Gümüş Ejder
 !F211B4FDF65CD79B|Hayalet Toz
 !F21B1818BCF007B1|Mahir Düşünür Seti
 !F226A2917B4A6481|Arama sürüyor. Lütfen bekleyin...
 !F23CA22FD6135A90|Enerji Kaynağı
 !F24A6E3335D72D2D|Saf Deri Çaylak Gömleği
+!F261FA56281D6EEB|Yandaş
 !F28FB93FDD549987|Haydut Kampı
 !F2A273DD6DF971B6|Tenet Çifte Kılıçları
 !F2A57FBB1354C8D9|Çılgınlık Asası
@@ -2393,6 +3146,7 @@
 !F3516A2A4A17E2CB|Öfke Taslı Yüzügü
 !F3781C7F51399EB8|Bir birliğin üyesi değilsiniz
 !F380F1F331EFE7EE|Eylem başarısız
+!F396ED805158C733|Bir Değişken Gökkuşağı Ejder Gözyaşı Parçası takası mevcut.
 !F3A5824829824395|Astral Kardeşlik Taşlı Yüzüğü
 !F3D53CD37074C6E3|Nazar Tılsımı
 !F3F8285E2F067726|Kırmızı Takım kazandı!
@@ -2402,9 +3156,15 @@
 !F41E1A4843E4ADED|Kana Susamıslık Postalları 
 !F4261E8FDD0F9B85|Gayet deneyimli
 !F439DECBC464828B|İyi Kalite Pantolon
+!F43B236ACB7755BA|Zem Nakliyatı
 !F453E40B7A6180A7|Yeniden adlandırma
+!F46DF7DDA7745DB1|Kıyafet Panayırı
+!F47D4EF301F95763|Kararsız Geçit
+!F4940CF9DC74B8AE|Sıcaklık
 !F4970C10AD41D163|Balo Elbisesi
 !F4BFF148FFF3E703|Mahir Dövüşçü Seti
+!F4DF3D63616FA71B|Manayı yeniler.
+!F4E14C0E1FBE808D|Zehirleme
 !F4FA81E76F13EFC7|Çift Elli Silah
 !F543C9A9636EDBA6|Arıcı Fanilası
 !F547B018BC7DBFCE|Vaşaklar
@@ -2426,12 +3186,17 @@
 !F6E3651B1D59B2E4|Silah Görünümü: Günahkâr Cazibe
 !F71F1C592F293008|Görünüm değiştirilebilir
 !F7452613AAEEC285|Ruh Görüşü
+!F763B38BE3126611|Görev Geçmişini Temizle
 !F790AC259EDD461C|Astral Savasçısı'nın Omuzlukları
 !F79AF372BE8E85AE|Tadı çocukluktan kalma.
 !F7B2AAEC9A40FEF6|Mahir Kahin Seti
+!F7B6A458575B58AF|İblisçik Çağırma
 !F7EAB6F5D765F58F|İnanılmaz vahşi
+!F7EEAC283A26207C|Özel Yetenekler
 !F82A016E5E0E3011|Kuvvetlilik Küpesi
 !F851606262B04A40|Silah Görünümü "Kuasar"
+!F8686D4C15CFE8AB|Şair
+!F8743D629EF4C81A|Zem Arazi Jeneratörü
 !F875A7C55F2E6E62|Sürat Baslıgı
 !F883CCDD55B5CD6C|Tufan
 !F8A10DE444016293|Öfke Palası
@@ -2439,32 +3204,47 @@
 !F8B60F0DFAC8FC0C|Taç
 !F8CCD86C0F47DB1B|Bu hedef dönüştürülemez
 !F91BB818E3816D01|Zalim Değneği
+!F92AD7989016D626|Beyin patlaması baş ağrısına yol açar
+!F93C1FEFBEE7DF35|Yakalandı
 !F948F1610C780042|İmparatorluk Elçisi
 !F94E954955E1D52C|Tüm müzayedeleri göster
 !F969EC19CA8309EF|{1}Yapılan şifa: {2}{3}Bariyerlerle: {4}{5}
 !F99EACE5F54AEE5F|Beceriklilik Postalları
+!F99F8959902A5515|Yanan Toprak
 !F9A0D5938E830902|Kraliyet İşgal Amblemi
 !F9A45434ACD63C3D|Silah Görünümü: Karanlık Öfke
 !F9B010270B5D80FC|Savaşçı'ya Has
 !F9C1C7313902CB7B|Kraliyet İşgal Amblemi
 !F9C27C0B2F919451|Bozkırlı Degnegi
+!F9FA4ED82AC42469|Rüzgârın Kutsaması
 !FA219657F2249BBF|Genç Cadı'nın Yüzügü
+!FA30B778B09CE11D|Asidik bir balgam birikintisi bırakır.
 !FA35FD73D18D288A|Astral Büyücü'nün Kollukları
 !FA4F3DA458FDEC14|Zeki Politikacı Seti
+!FA8BF22A17A8013F|İnşaat başladı
+!FA9ECD1A53494CA4|Rüzgârın Kutsaması
 !FA9FE4754FE769F8|Al Safak Gömlegi
 !FACC946DF41B46E0|Lanetli Üstat Seti
+!FAE524A4C82B33AA|Aşağılama
+!FB29832D6BED868A|Yiğit Koruyucu
 !FB332AFEA42F8ED0|Uzaklaştır
+!FB4487B79DCEEFD8|Enerji Yanması
+!FB6EB829F5445D00|Alınan zarar artar.
 !FB77756E862ABD1E|Av Postalları
 !FBA0F82A184EC151|Lanetli Şair Seti
 !FBAF92E382046BED|Paketlenmis Isyancının Gögüs Destegi
 !FBC53A2AAF564D43|Komutanın
 !FBDA88BBEA40793B|Zeki Şaman Seti
+!FBE09A1A23CB6654|Işık Huzmesi
+!FC16EF90227E2A5C|Gök Mavisi
 !FC36B3D8695F116A|Gayet deneyimli
 !FC3AD9A80B4C36A3|Kıyı Güvenligi'nin Cübbesi
 !FC4B10EC58F45534|Kıyı Güvenligi'nin Kumas Dizlikleri
 !FC543C8A17F8B2F5|Vahset Fanilası
 !FC5A55C9E4BA33C3|Gece Tuvaleti "Topluma Meydan Okuma"
 !FC5BFD93A13469B2|Silah Görünümü "Kara Delik"
+!FC69A798B13084C5|İksirler ve Yiyecekler
+!FC73277E4F3730E4|Acı Patlaması
 !FC7F7D3C284CDD70|Sıra dışı makul
 !FC98A1F1C9CA1911|Kaçınılmaz Ölüm
 !FCA1FFF3CFE57FBA|Kurbaga Kanı
@@ -2475,8 +3255,11 @@
 !FD07C669AEAB35D4|Karanlık Nesneleri Kutusu
 !FD13F1CEE768724D|Mahir Şaman Seti
 !FD1EF99449F6F1F2|Kale
+!FD9F2080C2F5875D|Bir yaban domuzusun.
 !FDAAC0B713F58A2F|Silah Görünümü "Uyuyan Dehşet"
+!FDB92B8F0716FA0F|Şiddetli Hücum
 !FDC5F070D6B18B80|Zeki Okçu Seti
+!FDC971F50C65F75B|Besili Kene
 !FDD5FB2E84487C88|Madenci
 !FDDDD83806D44E6E|Arayüz
 !FE05BCD092F37509|Mahir Şeytani Büyücü Seti
@@ -2484,22 +3267,28 @@
 !FE1C6AE8F968B77D|Astral Fırtına Çifte Hançerleri
 !FE1EEDBE14F02CBB|Son derece azimli
 !FE29CF30D58C0D2E|Hedef bağışık
+!FE54D5D8DD396043|Kemirme
 !FE92F8EDC191C1A1|Tek Ellik Topuzlar
 !FEBC3974785B0E54|Komutan
 !FECEDC877093D834|Agır Düsünceler Kemeri
+!FED9DE25360F264E|Zanaat Bileşenleri
 !FEF22AA509339914| (KRİTİK VURUŞ)
 !FEFDAFCAF48BEA4E|Vahşi Av
 !FEFDCDD072B6D9F9|Elf Avcı Gömlegi
+!FF2C9412CE4E4246|Birinci Adım
 !FF3A182B81F7E2DE|Kapılar
 !FF3F260AFEC2D4A8|Son derece ulu
 !FF48A91EE1065C12|Olağanüstü inatçı
 !FF5A0027A7656B02|Davet eden oyuncu ölü
+!FF73651AF27F7048|Uçan Platformlar
 !FF7DD01BF05ECD2E|Tesirli Asker Seti
 !FF8BCEC19F97001B|Sıra dışı şanlı
+!FF90468A8CAF65D8|Müttefiklerinizi, hatta kendinizi bile hor görürsünüz. Alınan şifa azalır.
 !FFA1440FD30CCD74|Dinlenme Omuzlukları
 !FFA4CC590B93C5F8|Silah Görünümü: Yaldızlı Odalar
 !FFB5DD1FDBAC2BF3|Agır Düsünceler Bilekligi
 !FFBFDD38D7B18977|Masanın üstüne gururla örtebilirsiniz.
+!FFD6619B05891EED|Omuz Süsü
 !FFDDE3142D4EA213|Elementler Çemberi
 001326B66701C45C|{1}{2}{3}\n{4}{5}{6} ve {7}{8}{9} kullanmak {10}{11} m{12} içindeki grup üyelerine {13}{14}{15} etkisini verir. {16}{17}{18} etkisinin süresi {19}%{20}{21} artar.{22}\n{23}{24}{25} kabiliyetinin öğrenilmiş olması gerekir. Etkinin gücü ilgili kabiliyetin öğrenilen kademesine bağlıdır.{26}
 00379F63D28B040A|Bu etki etkinken Derin Kesikten gelen yaralar yeniden uygulanamaz.
