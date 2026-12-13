@@ -15,10 +15,10 @@ GEREKENLER
  - Windows 10 veya 11
  - Astrum Play veya VK Play ile kurulmuş Rus Allods
    (Аллоды Онлайн)
- - Türk Allods istemcisi (Allods Online TR, MY.GAMES).
-   Türkçe yazılar senin bilgisayarındaki bu istemciden alınır.
-   İlk kurulum bitince Türk istemcisini silebilirsin.
  - İnternet bağlantısı
+
+ Türk Allods istemcisini kurman GEREKMEZ. Türkçe metin (7 MB)
+ ilk açılışta MY.GAMES'in sunucusundan indirilir.
 
 
 İLK KURULUM
@@ -28,7 +28,7 @@ GEREKENLER
  2. Oyunu Astrum Play'den (veya VK Play'den) bir kez
     normal aç, sonra kapat.
  3. "Turkce Oyna.bat" dosyasına çift tıkla.
-    İlk hazırlık yaklaşık 5 dakika sürer.
+    İlk hazırlık bir iki dakika sürer.
  4. Pencere kendiliğinden kapanana kadar bekle.
     Masaüstüne "Allods Turkce" kısayolu konur.
 
@@ -102,11 +102,14 @@ SORUN ÇIKARSA
  * "Turkce metin uygulanamadi"
    Oyunu kapat, kısayoldan yeniden aç.
 
- * Oyun veya Türk istemcisi bulunamadı
+ * "Turkce metin indirilemedi"
+   İnternet bağlantını denetle, pencereyi kapatıp yeniden aç.
+
+ * Oyun bulunamadı
    Pencere sorunca klasörün yolunu yapıştır. Örnek:
    C:\VK Play\Аллоды Онлайн
-   Yanlış yazdıysan "cikti" klasöründeki oyun_klasoru.txt veya
-   turk_istemcisi.txt dosyasını silip yeniden dene.
+   Yanlış yazdıysan "cikti" klasöründeki oyun_klasoru.txt
+   dosyasını silip yeniden dene.
 
  * Başka bir sorun
    "cikti\gunluk.txt" dosyasındaki yazıyla birlikte GitHub

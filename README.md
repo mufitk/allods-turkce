@@ -14,15 +14,16 @@ Allods Online'ın Rus istemcisini (Astrum Play veya VK Play) Türkçe oynamak i�
 
 1. Windows 10 veya 11
 2. **Astrum Play** veya **VK Play** ile kurulmuş Rus Allods istemcisi (Аллоды Онлайн)
-3. MY.GAMES'in Türk Allods istemcisi (Allods Online TR). Türkçe metinler senin bilgisayarındaki bu istemciden alınır;
-   burada oyuna ait metin dosyası paylaşılmaz. İlk kurulumdan sonra Türk istemcisini silebilirsin.
-4. İnternet bağlantısı (ilk kurulum ve güncellemeler için)
+3. İnternet bağlantısı (ilk kurulum ve güncellemeler için)
+
+**Türk Allods istemcisini kurman gerekmez.** Resmî Türkçe metin (7 MB) ilk açılışta MY.GAMES'in herkese açık dağıtım
+sunucusundan doğrudan bilgisayarına indirilir; burada oyuna ait metin dosyası paylaşılmaz.
 
 ## Kurulum
 
 1. [ZIP dosyasını indir](https://github.com/mufitk/allods-turkce/archive/refs/heads/main.zip) ve bir klasöre çıkar.
 2. Oyunu Astrum Play'den (veya VK Play'den) bir kez normal şekilde aç ve kapat.
-3. **`Turkce Oyna.bat`** dosyasını çalıştır. İlk açılış yaklaşık 5 dakika sürer; sonrakiler hızlıdır.
+3. **`Turkce Oyna.bat`** dosyasını çalıştır. İlk açılış bir iki dakika sürer; sonrakiler hızlıdır.
 4. Masaüstüne **Allods Turkce** kısayolu konur. Bundan sonra oyunu oradan aç ve pencere kendiliğinden kapanana kadar bekle.
 
 Rusça oynamak için oyunu doğrudan Astrum Play'den (veya VK Play'den) aç.
@@ -70,8 +71,8 @@ Her açılışta şunlar denetlenir:
 - **"Metin dosyası başka bir yamayla değiştirilmiş":** Astrum Play veya VK Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
 - **"Türkçe metin uygulanamadı":** Oyunu kapatıp kısayoldan yeniden aç.
 - **"Astrum Play veya VK Play bulunamadı":** Birini kur, oyunu oradan bir kez aç ve kapat, sonra yeniden dene.
-- **Oyun ya da Türk istemcisi bulunamadı:** Sorulduğunda klasörünü yapıştır. Değiştirmek için `cikti\oyun_klasoru.txt` veya
-  `cikti\turk_istemcisi.txt` dosyasını sil.
+- **Oyun bulunamadı:** Sorulduğunda klasörünü yapıştır. Değiştirmek için `cikti\oyun_klasoru.txt` dosyasını sil.
+- **Türkçe metin indirilemedi:** İnternet bağlantını denetleyip yeniden dene. Türk istemcisi kuruluysa klasörünü de yapıştırabilirsin.
 - Ayrıntılar `cikti\gunluk.txt` dosyasındadır. Paylaşmadan önce içinde kişisel klasör adı olup olmadığına bak.
 
 ## Çeviriye katkı
@@ -88,7 +89,7 @@ Yayımlayan için: `veri/depo.txt` dosyasına `kullanici/depo` yaz. Her değişi
   Kaynak metin çalışma sırasında oradan indirilir; burada kopyası yoktur.
 - Addonların yazarlarına.
 
-Türk istemcisinde hiç olmayan bazı yeni yazılar (sınıfların yetenek açıklamaları ve yetenek penceresi) `veri\ek_ceviriler.txt` ile
+Resmî Türkçede hiç olmayan bazı yeni yazılar (sınıfların yetenek açıklamaları ve yetenek penceresi) `veri\ek_ceviriler.txt` ile
 Türkçeye çevrilir. Yetenek ve etki adlarının bir kısmı bilerek İngilizcedir: addonlar onları adından tanır.
 
 Araç ve çeviriler [MIT lisansı](LICENSE) ile paylaşılır. `addonlar` klasöründeki addonların lisansı kendi zip dosyalarının içindedir. Oyun, metinleri ve adları sahiplerine aittir.

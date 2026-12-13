@@ -1,13 +1,13 @@
 {
-    "surum":  9,
+    "surum":  10,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "EA0404325AF4BE58E64D5D0B780561C6660EAEEE3780C3F6C5CA8C0127F74188"
+                         "sha256":  "CDEA060D6CDAA9A9A4DBFE40EE53B86B314A82044BBCF7759194DFCBA5CF7A47"
                      },
                      {
                          "yol":  "README.txt",
-                         "sha256":  "C80B112B3E77D703A4B0555703951454546DA2A206CE9D3A6DCA3BC2E5794A81"
+                         "sha256":  "14F2D152A20ADB6F13BDF672F01CFD4AF708BB430301CAC237FFA553ACF4EAEA"
                      },
                      {
                          "yol":  "Turkce Addonlari Geri Al.bat",
@@ -27,11 +27,11 @@
                      },
                      {
                          "yol":  "src/AllodsAlign.cs",
-                         "sha256":  "B5DEC617C37A44D693D982051A478C8DAC296F1769F211CD8E152E6B058A5492"
+                         "sha256":  "CDF612C874011D26B425C22BA46BC07E49202F240463129E382ACCC04568437B"
                      },
                      {
                          "yol":  "src/AllodsMap.cs",
-                         "sha256":  "11930B48E71D26DF0A6DEDB04E96ACCE69854FA9FEB34422F1392911E02FB4DF"
+                         "sha256":  "406184BA59039876FBADBF01D106FC9D8D6DAAD4C761BEEE2A9A65E484C736D1"
                      },
                      {
                          "yol":  "src/AllodsPack.cs",
@@ -39,7 +39,7 @@
                      },
                      {
                          "yol":  "src/Baslat.ps1",
-                         "sha256":  "F5E739308CDC7E8C7A92AE31E8BC960D7513047E6235CE95C9BB49BA4DE725E7"
+                         "sha256":  "7E3B9BFF145A8C67D5C6AFD8D6922B997F173C1C3387BB4CBE7CDB57CC396752"
                      },
                      {
                          "yol":  "src/Guncelle.ps1",
@@ -51,7 +51,7 @@
                      },
                      {
                          "yol":  "src/Paket-Uret.ps1",
-                         "sha256":  "5B03A47172B66056893C6D9AB0703B71EAB78A4CFEA916F32D2F4E4D20D223DC"
+                         "sha256":  "EBD4E48A299DF64156E6F461A332ABE2E47BB43B919115F3AE590A1792C3F75D"
                      },
                      {
                          "yol":  "src/Surum-Hazirla.ps1",
@@ -67,7 +67,11 @@
                      },
                      {
                          "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "62DFF75A4C923690B03C3138ED513D327DCC11C16928594092FCA488296C1C9E"
+                         "sha256":  "EF17447A17FE9D05F03EF92897064BA50781150CFD2BD55513D427A931CB3029"
+                     },
+                     {
+                         "yol":  "veri/esleme.txt",
+                         "sha256":  "5D4C118B905A5ABC7A98859141CBE19F1E34E970C9D3A286ABAD6D6378EBD0E0"
                      },
                      {
                          "yol":  "veri/korunan_adlar.txt",

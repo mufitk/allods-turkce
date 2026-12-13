@@ -2,36 +2,50 @@
 param([Parameter(Mandatory)][string]$Resmi)   # oyunun resmi (degistirilmemis) Texts.pak'i
 . (Join-Path $PSScriptRoot 'Ortak.ps1')
 $kaynak = Join-Path $Cikti 'ingilizce_kaynak.pak'; $korunan = Join-Path $Kok 'veri\korunan_adlar.txt'; $ek = Join-Path $Kok 'veri\ek_ceviriler.txt'
+$esleme = Join-Path $Kok 'veri\esleme.txt'; $trPak = Join-Path $Cikti 'tr_resmi.pak'
 $sonuc = Join-Path $Cikti 'turkce.pak'; $damga = Join-Path $Cikti 'turkce_damga.txt'
-$imza = (@($Resmi, $kaynak, $korunan, $ek) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) -join "`r`n"
-if ((Test-Path -LiteralPath $sonuc) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $imza) { return }
+
+# Resmi Turkce metin. Oyunun Turk surumu kurulu olmasa da olur: MY.GAMES'in herkese acik dagitim sunucusundan yalnizca metin
+# dosyasi (7 MB) indirilir. Sunucu https desteklemiyor; inen dosyadan yalnizca parmak izi esleme.txt'de olan satirlar kullanilir.
+function Get-TurkceMetin {
+    if (Test-Path -LiteralPath $trPak) { return }
+    $hata = ''; $gecici = "$trPak.indirilen"
+    try {
+        Soyle 'Resmi Turkce metin MY.GAMES sunucusundan indiriliyor (yaklasik 7 MB)...' Cyan
+        $liste = [string](Invoke-WebRequest -Uri 'https://static.gc.my.games/torrents/patches/allodstr0.xml' -UseBasicParsing -TimeoutSec 30).Content
+        $surumler = @([regex]::Matches($liste, 'allodstrdistrib(\d+)\.torrent') | ForEach-Object { [int]$_.Groups[1].Value } | Sort-Object -Descending -Unique)
+        if (-not $surumler) { throw 'surum listesi okunamadi' }
+        foreach ($s in $surumler) { foreach ($sunucu in 'master', 'source') {
+            try {
+                Invoke-WebRequest -Uri "http://$sunucu.pkg.gc.my.games/packages/allodstrdistrib$s/data/Packs/Texts_x86.pak" -OutFile $gecici -UseBasicParsing -TimeoutSec 600
+                [void][AllodsPack]::ReadLines($gecici, [AllodsPack]::Single, $false)   # bozuk inmisse hata verir
+                Move-Item -LiteralPath $gecici -Destination $trPak -Force
+                Yaz-Gunluk "resmi Turkce metin: surum $s, $sunucu"; return
+            } catch { $hata = $_.Exception.Message; Yaz-Gunluk "Turkce metin $s/${sunucu}: $hata" }
+        } }
+    } catch { $hata = $_.Exception.Message; Yaz-Gunluk "Turkce metin: $hata" }
+    finally { if (Test-Path -LiteralPath $gecici) { Remove-Item -LiteralPath $gecici -Force } }
+    # Yedek yol: onceki surumun kopyasi ya da kurulu Turk istemcisi
+    $eski = Join-Path $Cikti 'tr_x86.pak'
+    if (-not (Test-Path -LiteralPath $eski)) {
+        Soyle "Turkce metin indirilemedi: $hata" DarkYellow
+        $tr = Get-Klasor 'turk_istemcisi' ('Games\MyGames\Allods Online TR (TR)', 'MyGames\Allods Online TR (TR)', 'Games\Allods Online TR (TR)', 'Allods Online TR (TR)', 'Program Files (x86)\MyGames\Allods Online TR (TR)') `
+            'data\Packs\Texts_x86.pak' 'Internet baglantini denetleyip yeniden dene (Enter). Turk Allods istemcisi kuruluysa klasorunu yapistirabilirsin:' 'Allods Online TR'
+        $eski = Join-Path $tr 'data\Packs\Texts_x86.pak'
+    }
+    Copy-Item -LiteralPath $eski -Destination $trPak -Force
+}
+
 Import-Cekirdek
-
-# Turk istemcisinin metinleri bir kez kopyalanir; sonra o istemci silinebilir
-$tr32 = Join-Path $Cikti 'tr_x86.pak'; $tr64 = Join-Path $Cikti 'tr_x64.pak'
-if (-not (Test-Path -LiteralPath $tr32) -or -not (Test-Path -LiteralPath $tr64)) {
-    $tr = Get-Klasor 'turk_istemcisi' ('Games\MyGames\Allods Online TR (TR)', 'MyGames\Allods Online TR (TR)', 'Games\Allods Online TR (TR)', 'Allods Online TR (TR)', 'Program Files (x86)\MyGames\Allods Online TR (TR)') `
-        'data\Packs\Texts_x86.pak' 'Turk Allods istemcisi (MY.GAMES) bulunamadi. Turkce metinler oradan alinir. Klasorunu yapistir:' 'Allods Online TR'
-    Copy-Item -LiteralPath (Join-Path $tr 'data\Packs\Texts_x86.pak') -Destination $tr32 -Force
-    Copy-Item -LiteralPath (Join-Path $tr 'data\Packs\Texts_x64.pak') -Destination $tr64 -Force
-}
-
-$trEski = [AllodsPack]::ReadLines($tr32, [AllodsPack]::Single, $false)
-$trEn = [AllodsPack]::ReadLines($tr64, [AllodsPack]::En, $true)
-$trRu = [AllodsPack]::ReadLines($tr64, [AllodsPack]::Ru, $true)
-$bilgi = ''
-$harita = Join-Path $Cikti 'hizalama.txt'
-if (Test-Path -LiteralPath $harita) { [int[]]$esleme = [IO.File]::ReadAllText($harita) -split ',' }
-else {
-    Soyle 'Turkce satirlar hizalaniyor (yalnizca ilk sefer, birkac dakika surebilir)...' Cyan
-    $esleme = [AllodsAlign]::Align($trEski, $trEn, [ref]$bilgi); Yaz-Gunluk $bilgi
-    Write-Metin $harita ($esleme -join ',')
-}
-
+Get-TurkceMetin
+$imza = (@($Resmi, $kaynak, $trPak, $esleme, $korunan, $ek) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) -join "`r`n"
+if ((Test-Path -LiteralPath $sonuc) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $imza) { return }
 Soyle 'Turkce metin paketi uretiliyor (yaklasik 1 dakika)...' Cyan
 $ru = $null
 $en = [AllodsPack]::English($Resmi, $kaynak, [ref]$ru)
-$cikan = [AllodsMap]::Apply($trEski, $esleme, $trRu, $trEn, $ru, $en, [ref]$bilgi); Yaz-Gunluk $bilgi
+$bilgi = ''; $bulunan = 0.0
+$cikan = [AllodsMap]::Apply([IO.File]::ReadAllLines($esleme), [AllodsPack]::ReadLines($trPak, [AllodsPack]::Single, $false), $ru, $en, [ref]$bulunan, [ref]$bilgi); Yaz-Gunluk $bilgi
+if ($bulunan -lt 50) { Remove-Item -LiteralPath $trPak -Force; throw 'Inen Turkce metin dosyasi taninmadi. Yeniden dene; duzelmezse GitHub sayfasindan bildir.' }
 
 # Addonlarin adiyla tanidigi buff, pet, boss adlari ve SaveRaid'in okudugu sorular Ingilizce kalir
 $ad = New-Object 'System.Collections.Generic.HashSet[string]'

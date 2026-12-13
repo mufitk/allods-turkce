@@ -9,7 +9,7 @@ try {
   ALLODS TURKCE - surum $surum
 ==============================================================
   Desteklenen baslaticilar: Astrum Play ve VK Play
-  Ilk hazirlik yaklasik 5 dakika surer, sonraki acilislar hizlidir.
+  Ilk hazirlik bir iki dakika surer, sonraki acilislar hizlidir.
   Bu pencereyi kapatma, isi bitince kendisi kapanir.
   Kullanim ve sorun cozumleri: README.txt
 ==============================================================

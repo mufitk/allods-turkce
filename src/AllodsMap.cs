@@ -1,36 +1,37 @@
-﻿using System; using System.Collections.Generic; using System.Text; using System.Linq; using System.IO;
-// Hizalanmis Turkce satirlari RU istemcisinin satirlarina aktarir: once Rusca metinle, sonra Ingilizce metinle eslestirir.
+﻿using System; using System.Collections.Generic; using System.IO; using System.Linq; using System.Security.Cryptography; using System.Text;
+// Resmi Turkce satirlari oyunun satirlarina yerlestirir. Hangi Turkce satirin nereye gittigi veri\esleme.txt dosyasindadir;
+// orada oyun metni yoktur, yalnizca satirlarin parmak izleri (6 bayt) vardir. Metnin kendisi MY.GAMES'in resmi dosyasindan gelir.
+// 1. satir: Turkce parmak izleri. 2. satir: Rusca parmak izi + Turkce sira no (3 bayt). 3. satir: ayni sey Ingilizce ile.
 public static class AllodsMap {
-  static Dictionary<string, string> Build(string[] keys, string[] tr, int[] map) {
-    var votes = new Dictionary<string, Dictionary<string, int>>(StringComparer.Ordinal);
-    for (int i = 0; i < map.Length; i++) {
-      int j = map[i]; if (j < 0 || j >= keys.Length) continue;
-      string k = keys[j]; if (k.Length == 0) continue;
-      Dictionary<string, int> d; if (!votes.TryGetValue(k, out d)) votes[k] = d = new Dictionary<string, int>(StringComparer.Ordinal);
-      int c; d.TryGetValue(tr[i], out c); d[tr[i]] = c + 1;
-    }
-    var r = new Dictionary<string, string>(StringComparer.Ordinal);
-    foreach (var kv in votes) r[kv.Key] = kv.Value.OrderByDescending(x => x.Value).First().Key;
+  const int Size = 6;
+  static readonly SHA256 Sha = SHA256.Create();
+  public static long Id(string s) { return Read(Sha.ComputeHash(Encoding.UTF8.GetBytes(s)), 0, Size); }
+  static long Read(byte[] b, int at, int size) { long v = 0; for (int i = 0; i < size; i++) v = v << 8 | b[at + i]; return v; }
+
+  static readonly System.Text.RegularExpressions.Regex TagRe = new System.Text.RegularExpressions.Regex("<[^>]*>");
+  public static bool Real(string s) { return TagRe.Replace(s, "").Any(char.IsLetter); }
+
+  static Dictionary<long, string> Keys(byte[] data, string[] texts) {
+    var r = new Dictionary<long, string>();
+    for (int at = 0; at < data.Length; at += Size + 3) { string t = texts[(int)Read(data, at + Size, 3)]; if (t != null) r[Read(data, at, Size)] = t; }
     return r;
   }
-  static readonly System.Text.RegularExpressions.Regex TagRe = new System.Text.RegularExpressions.Regex("<[^>]*>");
-  static bool Real(string s) { return TagRe.Replace(s, "").Any(char.IsLetter); }
 
-  // Donus: RU istemcisi icin Turkce satirlar (bulunamayanlar null)
-  public static string[] Apply(string[] tr, int[] map, string[] trcRu, string[] trcEn, string[] ruRu, string[] ruEn, out string info) {
-    var byRu = Build(trcRu, tr, map); var byEn = Build(trcEn, tr, map);
-    var outp = new string[ruRu.Length]; int real = 0, viaRu = 0, viaEn = 0, words = 0, missWords = 0;
-    for (int k = 0; k < ruRu.Length; k++) {
-      string en = k < ruEn.Length ? ruEn[k] : "";
-      if (!Real(ruRu[k]) && !Real(en)) continue;
+  // Donus: oyunun her satiri icin Turkce (bulunamayanlar null). found: tablodaki Turkce satirlarin yuzde kaci tr icinde var
+  public static string[] Apply(string[] table, string[] tr, string[] russian, string[] english, out double found, out string info) {
+    var byId = new Dictionary<long, string>(); foreach (string t in tr) if (t.Length > 0) byId[Id(t)] = t;
+    byte[] ids = Convert.FromBase64String(table[0]); var texts = new string[ids.Length / Size]; int have = 0;
+    for (int i = 0; i < texts.Length; i++) if (byId.TryGetValue(Read(ids, i * Size, Size), out texts[i])) have++;
+    var byRu = Keys(Convert.FromBase64String(table[1]), texts); var byEn = Keys(Convert.FromBase64String(table[2]), texts);
+    var result = new string[russian.Length]; int real = 0, covered = 0;
+    for (int k = 0; k < russian.Length; k++) {
+      string en = k < english.Length ? english[k] : "", t;
+      if (!Real(russian[k]) && !Real(en)) continue;
       real++;
-      string t;
-      if (byRu.TryGetValue(ruRu[k], out t)) { outp[k] = t; viaRu++; }
-      else if (en.Length > 0 && byEn.TryGetValue(en, out t)) { outp[k] = t; viaEn++; }
-      else missWords += en.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries).Length;
-      words += en.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries).Length;
+      if (byRu.TryGetValue(Id(russian[k]), out t) || (en.Length > 0 && byEn.TryGetValue(Id(en), out t))) { result[k] = t; covered++; }
     }
-    info = "ruClientTextLines=" + real + " viaRu=" + viaRu + " viaEn=" + viaEn + " covered=" + (viaRu + viaEn) + " (" + (100.0 * (viaRu + viaEn) / real).ToString("0.0") + "%) words=" + words + " missingWords=" + missWords;
-    return outp;
+    found = 100.0 * have / Math.Max(1, texts.Length);
+    info = "esleme: Turkce satirlarin %" + found.ToString("0.0") + "'i bulundu, " + covered + " / " + real + " satir";
+    return result;
   }
 }
