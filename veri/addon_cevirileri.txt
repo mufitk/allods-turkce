@@ -1,0 +1,749 @@
+# Allods addon cevirileri. Bicim: anahtar|Turkce metin
+# [txt klasor]: klasordeki anahtar.txt dosyasinin tumu. [lua dosya]: tablodaki ["anahtar"] degeri. [degistir dosya]: dosya icinde bul|degistir.
+# Harfleri normal yaz (ğ ş İ ...); kurulumda oyunun gosterebildigi harflere cevrilir.
+
+[txt BuffAnnounce\Texts\Classes]
+Bard|Ozan
+Druid|Druid
+Engineer|Mühendis
+Mage|Büyücü
+Necromancer|Kara Büyücü
+Paladin|Paladin
+Priest|Rahip
+Psionic|Psiyonik
+Stalker|Casus
+Warlock|İblis Bilimci
+Warrior|Savaşçı
+
+[txt CoolBuffs\Texts\Classes]
+Bard|Ozan
+Druid|Druid
+Engineer|Mühendis
+Mage|Büyücü
+Necromancer|Kara Büyücü
+Paladin|Paladin
+Priest|Rahip
+Psionic|Psiyonik
+Stalker|Casus
+Warlock|İblis Bilimci
+Warrior|Savaşçı
+
+[txt BuffAnnounce\Texts\Misc]
+PressShift|Bu kutu yalnızca SHIFT basılıyken çalışır
+
+[txt BuffAnnounce\Texts\SelectMode]
+ModeEnemies|Düşman karakterler
+ModeFriends|Dost karakterler
+ModeMobs|Yaratıklar
+ModeSpectator|İzleyici
+
+[txt BuffAnnounce\Texts\Settings]
+AddBuff|Yeni buff
+Blink|Yanıp sönsün
+BuffIsAlreadyExist|Bu buff zaten var!
+BuffName|Buff adı
+BuffParamsHeader|Buff ayarları
+BuffPriorDesc|Değer ne kadar yüksekse buff o kadar önde gösterilir
+BuffPriorHeader|Öncelik
+ColorizePanel|Paneli seçili moda göre renklendir
+ColumnHeader|Sınıfların sütunlara dağılımı
+CommonHeader|Genel
+ExportDesc1|Sıfırlamada bu buff listesinin yüklenmesini istiyorsan aşağıdaki metni addon klasöründeki DataBaseDefault.txt dosyasına yapıştır
+ExportDesc2|Sonra oyunda addonu yeniden başlat ve addon ayarlarından buff listesini sıfırla.
+HideGreenMobs|Dost ve tarafsız yaratıkları gizle
+LastSecondMiliseconds|Son saniyede milisaniyeleri göster (FPS belirgin düşebilir)
+MaxRows|Panel başına en fazla satır
+MaxRowsMobs|Yaratık modunda panel başına en fazla satır
+MultiColumnHeader|Çok sütunlu modda göster
+NewBuffName|Yeni buff
+PageBuffs|Buff'lar
+PageMark|İşaret
+PageOptions|Ayarlar
+PanelFontSize|Yazı boyutu
+PanelHeader|Paneldeki görünüm
+PanelHeight|Panel yüksekliği
+PanelHeightMobs|Yaratık modunda panel yüksekliği
+PanelIconSize|Buff simgelerinin boyutu
+PanelLeftAlign|Bu buff'ı panelin solundan başlayarak göster
+PanelOutline|Yazı çerçevesi
+PanelShadow|Yazı gölgesi
+PanelWidth|Panel genişliği
+PanelWidthMobs|Yaratık modunda panel genişliği
+Pets|Yoldaşlar
+PetsHeader|Yoldaşlar
+PowerFieldAlly|Dost Güç Kalkanını göster (kalan süre)
+PowerFieldEnemy|Düşman Güç Kalkanını göster (kalan süre)
+PowerFieldHeader|Güç kalkanı
+PriorityHeader|Sınıf önceliği
+RemoveBuff|Buff'ı sil
+ShowAboveUnit|Birimlerin başı üstünde göster
+ShowAbsorb|Hasar emmeyi göster
+ShowAllOwnBuffs|Kendi uyguladığım tüm buff'ları göster
+ShowAntiHeal|İyileştirme engeli havuzunu göster
+ShowAnyPets|Tüm yoldaşları göster
+ShowClassIcons|Sınıf simgelerini göster
+ShowDistanceArrow|Mesafeli ok göster
+ShowDruidPets|Druid yoldaşlarını göster
+ShowGear|Hedefin ekipman puanını ve rünlerini göster
+ShowMark|Seçili hedefte işaret göster
+ShowMobsBuffsAlways|Yaratıkların buff'larını her modda göster
+ShowNecromancerPets|Kara Büyücü yoldaşlarını göster
+ShowOnPanel|Buff'ı panelde göster
+SingleColumnHeader|Tek sütunlu modda göster
+StackOnPanel|Panelde buff birikimini göster
+TimeOnPanel|Panelde buff süresini göster
+TrackOnlyOwnBuff|Yalnızca BENİM buff'ımı izle (karakterim veya yoldaşım)
+TrackOnMobs|Yaratıklarda izle
+TrackOnPlayers|Karakterlerde izle
+
+[txt CoolBuffs\Texts\Common]
+ImportedAvatarPanelName|Karakterim
+ImportedMagicsBuff|Kaldırılabilir buff'lar
+ImportedMagicsDebuff|Temizlenebilir debuff'lar
+ImportedScreenName|İçe aktarılan kategori
+ImportedTargetPanelName|Hedef
+NewItemName|Yeni buff
+NewPanelName|Yeni panel
+NewScreenName|Yeni kategori
+
+[txt CoolBuffs\Texts\ConfirmRemove]
+Cancel|İptal
+Message|Seçili öğeyi silmek istediğinden emin misin?
+Ok|Sil
+
+[txt CoolBuffs\Texts\ContextMenu]
+Close|Kapat
+CreateItem|İzleyici oluştur
+CreatePanel|Panel oluştur
+CreateScreen|Kategori oluştur
+ExportScreen|Kategoriyi dışa aktar
+ImportScreen|Kategori içe aktar
+Remove|Sil
+TreeContextButton|Menü
+
+[txt CoolBuffs\Texts\ImportExport]
+Close|Kapat
+ExportText|CTRL+A ile tüm metni seç, CTRL+C ile kopyala ve arkadaşına gönder
+Import|İçe aktar
+ImportError|İçe aktarırken hata oluştu!
+ImportText|Boş alana tıkla, metni CTRL+V ile yapıştır ve İçe aktar'a bas
+
+[txt CoolBuffs\Texts\Settings]
+Blue|Mavi
+BuffBuzz|Önemli buff (yanıp söner)
+BuffBuzzColor|<html>Yanıp sönme rengi <CBAccentColor>(0, 0, 0 olursa görünmez)</CBAccentColor></html>
+BuffBuzzDesc|Simgeye sol tık: buff'ı vereni hedefle. Sağ tık: buff'a tıkla.
+BuffByAvatar|Buff'ı veren - Ben
+BuffByEnemy|Buff'ı veren - Düşman
+BuffByEnemyDesc1|Verenin düşman olup olmadığı yalnızca buff belirdiğinde denetlenir
+BuffByEnemyDesc2|Buff'ı veren bilinmiyorsa düşman sayılır
+BuffByFriend|Buff'ı veren - Dost
+BuffCooldown|Bekleme süresi (saniye)
+BuffCooldownDesc1|Bekleme süresi buff belirdiği andan itibaren sayılır
+BuffCooldownDesc2|Filtrelerden geçen yeni buff öncekinin yerini alır ve süreyi sıfırlar
+BuffCooldownHeader|Buff bekleme süresi
+BuffDurationDesc|Süre - buff'ın saniye cinsinden başlangıç süresi
+BuffDurLessThan|Süre şundan kısa
+BuffDurMoreThan|Süre şundan uzun
+BuffIsInfinite|Buff süresiz
+BuffIsMagics|Buff kaldırılabilir
+BuffIsNegative|Olumsuz buff (debuff)
+BuffIsPositive|Olumlu buff
+BuffNameEdit|Buff adı
+BuffNotByAvatar|Buff'ı veren BEN DEĞİLİM
+BuffNotPlayer|Buff'ı taşıyan oyuncu DEĞİL (yaratık, NPC, yoldaş).
+BuffOnAvatar|Buff'ı taşıyan - Ben
+BuffOnEnemy|Buff'ı taşıyan - Düşman
+BuffOnEnemyDesc|Taşıyanın düşman olup olmadığı yalnızca buff belirdiğinde denetlenir
+BuffOnFriend|Buff'ı taşıyan - Dost
+BuffOnTarget|Buff'ı taşıyan - Hedefim
+BuffOwnerHasClass|Buff'ı taşıyan - Seçili sınıflardan bir oyuncu
+BuffPriority|Öncelik
+BuffPriorityCDDesc|Bekleme sırasındaki öncelik. Yüksek olan önce gösterilir.
+BuffPriorityDesc|Değer ne kadar yüksekse buff o kadar önde gösterilir
+BuffViewHeader|Görünüm
+ConfigHeader|Ayarlar
+Down|Aşağı
+Green|Yeşil
+ItemCommonHeader|İzleyici ayarları
+ItemFilterDesc|Algılanması için buff'ın açık olan tüm filtrelerden geçmesi gerekir
+ItemFilterDesc2|Yalnızca gerçekten gerekli olanları işaretle ve dikkatli ol
+ItemFilterHeader|Buff filtreleri
+ItemName|İzleyicinin listedeki adı
+ItemNameDesc|Buff adına göre filtre kapalıysa listede bu ad görünür
+Left|Sol
+MobActionProgress|Yaratıkların büyü okuma ilerlemesini göster
+MobBuffProgress|Yaratıklardaki özel buff'ların ilerlemesini göster (uzun kontrol vb.)
+PageOptions|Ayarlar
+PageTree|Buff'lar
+PanelCommonHeader|Panel ayarları
+PanelDirection|Dolum yönü
+PanelFade|Saydamlık
+PanelIconSize|Simge boyutu
+PanelMaxRowSize|Satır/sütun başına en fazla öğe
+PanelMaxRowSizeDesc|Aşılırsa yeni öğeler sonraki satıra/sütuna geçer
+PanelName|Panelin listedeki adı
+PanelPosX|Panel konumu X
+PanelPosY|Panel konumu Y
+PreciseBuffNames|<html>Buff adlarını daha kesin denetle <CBAccentColor>(Performansı ciddi etkiler!!!)</CBAccentColor></html>
+PreciseBuffNamesDesc|İçinde HTML etiketi olan çok nadir buff adları için gerekir, örneğin "Anathema (Interdict)"
+Red|Kırmızı
+Right|Sağ
+ScreenCommonHeader|Kategori ayarları
+ScreenName|Kategorinin listedeki adı
+ShowLayout|Panelleri göster
+ShowMs|<html>Buff sürelerinde saniyenin kesirlerini göster <CBAccentColor>(Performansı ciddi etkiler!!!)</CBAccentColor></html>
+ShowMsLastSecond|<html>Saniyenin kesirlerini yalnızca son saniyede göster <CBAccentColor>(Önceki seçenek açık olmalı)</CBAccentColor></html>
+SomethingName|Yakında biri var
+SomethingSpell|Bir şeyler oluyor
+Up|Yukarı
+
+[txt Universe\Locales\eng]
+aboveHeadFriendMobsButton|Dost yaratıklar:
+aboveHeadFriendPlayersButton|Dost oyuncular:
+aboveHeadNotFriendMobsButton|Dost olmayan yaratıklar:
+aboveHeadNotFriendPlayersButton|Dost olmayan oyuncular:
+aboveHeadTxt|Baş üstü
+addBuffsButton|Ekle:
+addControlButton|Ekle:
+addDebuffButton|Ekle:
+addGroupBuffsButton|Grup ekle
+addIgnoreCastsButton|Ekle
+addLeaderHelperMenuButton|Yardımcı yap
+addMasterLootMenuButton|Ganimet sorumlusu yap
+addMobsButton|Ekle:
+addRaidBuffButton|Ekle
+addTargetButton|Ekle
+addTargeterBuffButton|Ekle
+ALL_TARGETS|Hepsi
+alpha|Saydam.
+AUTOCAST_CLICK|Yok
+autoDebuffModeButton|Dostlardaki debuff'ları otomatik bul:
+autoDebuffModeButtonUnk|Dostlarda kaldırılabilir (–) buff'lar:
+barsButton|Paneller
+bindButton|Makro ayarları
+bindCastNotify|*Büyü okuma ayarlarında "Paneller tıklamaya tepki versin" seçeneğini açmayı unutma
+bindForCastHeader|Büyü paneli tuşları
+bindForRaidHeader|Takım tuşları
+bindForTargetHeader|Hedef paneli tuşları
+bindSettingsFormHeader|Tuş atamaları
+blinkHighlightCheckBox|Yanıp sönen vurgu
+blue|Mavi
+buffOnMe|Üzerimdeki buff'lar:
+buffOnTarget|Hedefteki buff'lar:
+buffsButton|Buff ayarları
+buffsFixButton|Panel taşıma modu:
+buffsFixInsidePanelButton|Buff yerlerini panel içinde kilitle:
+buffSizeText|Buff simge boyutu
+buffsOpacityText|Buff saydamlığı (0.1-1.0)
+build1Name|Yapı 1
+build2Name|Yapı 2
+castByMe|Benim
+castSettingsFormHeader|Büyü okuma ayarları
+changeGroupBuffName|Adı değiştir:
+checkControlsButton|Kontrol etkilerini göster:
+checkEnemyCleanable|Kaldırılabilir (+) buff'lar:
+checkEnemyCleanableDebuffUnk|Düşmanda kaldırılabilir (–) buff'lar:
+checkEnemyCleanableUnk|Düşmanda kaldırılabilir (+) buff'lar:
+checkFriendCleanableButton|Dostlarda kaldırılabilir (–) buff'lar:
+checkFriendCleanableUnk|Dostlarda kaldırılabilir (+) buff'lar:
+checkMovementsButton|Hareket kısıtlamalarını göster:
+classColorModeButton|Sınıf rengi modu
+closeButtonOK|Tamam
+closeDistanceFormButton|Tamam
+closeExprotBtn|Tamam
+closeMenuButton|Kapat
+colorDebuffButton| • Temizlenebilir oyuncuları vurgula:
+commonLootMenuButton|Sıradan
+configBarsHeader|Panel ayarları
+configBuffsHeader|Buff grubu (paneli) seçimi:
+configBuffsHeader2|Karakterimde algılanan buff'lar
+configControlsHeader|Algılanan kontrol etkileri
+configDebuffsHeader|Algılanan debuff'lar
+configGroupBuffsBuff|Buff
+configGroupBuffsCD|Bekl.
+configGroupBuffsHeader|Grup ayarlarını değiştir:
+configGroupBuffsName|Ad
+configGroupBuffsTime|Bekleme süresi
+configHeader|Ayarlar
+configMobsHeader|Algılanan birimler
+configProfilesHeader|Profiller:
+controlsButton|Kontrol
+createRaidMenuButton|Takım kur
+createSmallRaidMenuButton|Küçük takım kur
+debuffsButton|Debuff'lar
+deleteGroupBuffsButton|Grubu sil
+deleteLeaderHelperMenuButton|Yardımcılığı al
+deleteMasterLootMenuButton|Ganimet sorumluluğunu al
+DISABLE_CLICK|Kapalı
+disbandMenuButton|Dağıt
+distanceButton|Menzil dışı
+distanceSettingsFormHeader|Menzil dışı görünümü
+distanceText|Büyü menzili
+editGroupBuffsButton|Grubu değiştir:
+enemyButton|Düşman
+enemyColorHeader|Düşman birimlerin panel rengi
+ENEMY_MOBS_TARGETS|Düşman yaratıklar
+ENEMY_PETS_TARGETS|Düşman yoldaşlar
+ENEMY_PLAYERS_TARGETS|Düşman oyuncular
+ENEMY_TARGETS|Düşman
+ENEMY_WITHOUT_PETS_TARGETS|Düşman (yoldaşsız)
+enterName|Adı gir
+ENUM_CreatureRace_ABERRATION|Sapkın
+ENUM_CreatureRace_BEAST|Hayvan
+ENUM_CreatureRace_DEMON|İblis
+ENUM_CreatureRace_DIVINE|İlahi
+ENUM_CreatureRace_DRAGON|Ejderha
+ENUM_CreatureRace_ELEMENTAL|Elemental
+ENUM_CreatureRace_GIANT|Dev
+ENUM_CreatureRace_GOBLIN|Goblin
+ENUM_CreatureRace_HUMANOID|İnsansı
+ENUM_CreatureRace_KOBOLD|Kobold
+ENUM_CreatureRace_MECHANICAL|Mekanik
+ENUM_CreatureRace_SPIRIT|Ruh
+ENUM_CreatureRace_UNDEAD|Yaşayan ölü
+epicLootMenuButton|Epik
+exportProfilesHeader|İçe aktarmak için aşağıdaki metni kopyalayıp gönder
+farColorHeader|Menzil dışı rengi
+firstShowButton|Karakterim hep ilk sırada
+fixedPanel|Panel taşıma modu:
+flipBuffsButton|Buff'lar sağdan sola:
+followMenuButton|Takip et
+freeLootMenuButton|Serbest ganimet
+friendColorHeader|Dost birimlerin panel rengi
+FRIEND_MOBS_TARGETS|Dost yaratıklar
+FRIEND_PETS_TARGETS|Dost yoldaşlar
+FRIEND_PLAYERS_TARGETS|Dost oyuncular
+FRIEND_TARGETS|Dostlar
+goodsLootMenuButton|Mallar
+gorisontalModeButton|Yatay mod
+green|Yeşil
+groupLootMenuButton|Grup ganimeti
+groupSavedMessage|Grup kaydedildi.
+headerColor|Buff vurgu rengini seç:
+heightBuffCntText|Buff satırı sayısı
+heightGroupText|Grup yüksekliği
+helpButton|Yardım
+helpHeader|Sık sorulanlar
+hideUnselectableButton|Seçilemeyen yaratıkları gizle:
+highlightSelectedButton|Hedefi vurgula
+ignoreListExceptionsHeader|Yaratık istisnaları
+ignoreListTxt|Yok sayma listesi:
+importBtn|İçe aktar
+importErrorTxt|İçe aktarma hatası, metni denetle
+importProfileButton|Profil içe aktar
+importProfilesHeader|İçe aktarılacak profil metnini yapıştır
+inspectButton|İncele
+inviteMenuButton|Davet et
+invulnerableColorHeader|Hedef yenilmezken renk
+isSpell|Büyü
+junkLootMenuButton|Döküntü
+kickMenuButton|Gruptan at
+lastTargetButton|Son hedefi göster
+leaderMenuButton|Lider yap
+leaveMenuButton|Gruptan ayrıl
+leftClick|Sol tık
+LEFT_CLICK|Sol
+legendaryLootMenuButton|Efsanevi
+loadedMessage|Profil yüklendi:
+makeAllLeaderHelperMenuButton|Herkesi yardımcı yap
+masterLootMenuButton|Sorumlu dağıtır
+MENU_CLICK|Menü
+mobsButton|Birimler
+moveMenuButton|Taşı
+myTargetsButton|Adı belirtilen hedefler:
+MY_SETTINGS_TARGETS|Hedeflerim
+needClearColorHeader|Kaldırılabilir buff gösterge rengi
+neitralColorHeader|Tarafsız birimlerin panel rengi
+NEITRAL_MOBS_TARGETS|Tarafsız yaratıklar
+NEITRAL_PLAYERS_TARGETS|Tarafsız oyuncular
+nextHelpBtn|İleri
+normalFrameColorHeader|Çerçeve rengi
+NOT_FRIENDS_PLAYERS_TARGETS|Düşman+Tarafsız oyuncular
+NOT_FRIENDS_TARGETS|Düşman+Tarafsız
+okButton|Tamam
+panelHeightText|Panel yüksekliği
+panelWidthText|Panel genişliği
+petOwner|Sahibi:
+prevHelpBtn|Geri
+priorButton|Öncelik modu
+priorityMainForm|Addon arayüz önceliği:
+profilesButton|Profiller
+progressActionPanelName|Önemli büyüler
+progressBuffPanelName|Önemli buff'lar
+progressCastButton|Büyü okuma ayarları
+progressPanelName|Önemli büyüler/buff'lar
+raidBindAltButton|Alt+tık
+raidBindCtrlButton|Ctrl+tık
+raidBindShiftButton|Shift+tık
+raidBindSimpleButton|Normal tık
+raidBuffsButton|Gösterilen buff'lar
+raidBuffSettingsFormHeader|Takım buff'ları
+raidBuffsList|Belirtilen buff'lar:
+raidButton|Takım ayarları
+raidHeightText|Panel yüksekliği
+raidLeaveMenuButton|Takımdan ayrıl
+raidSettingsFormHeader|Takım ayarları
+raidWidthText|Panel genişliği
+rareLootMenuButton|Nadir
+readyCheckMenuButton|Hazır mısınız?
+red|Kırmızı
+relicLootMenuButton|Kadim
+resetPanelBuffPosButton|Panel konumunu sıfırla
+resetPanelCastPosButton|Panel konumunu sıfırla
+ressurectNameText|Diriltme büyüsü
+RESSURECT_CLICK|Dirilt
+rightClick|Sağ tık
+RIGHT_CLICK|Sağ
+saveAsProfileButton|Profili şu adla kaydet:
+saveButton|Kaydet
+savedMessage|Profil kaydedildi:
+saveGroupBuffsButton|Kaydet
+selectablePanel|Paneller tıklamaya tepki versin:
+selectionColorHeader|Hedef vurgu rengi
+selectModeButton|Her zaman seç
+SELECT_CLICK|Seç
+separateBuffDebuff|Buff/debuff ayrı
+setColorButton|Tamam
+setHighlightColorButtonconfigGroupBuffsForm|Renk
+setHighlightColorButtonraidSettingsForm|Renk
+setHighlightColorButtontargeterSettingsForm|Renk
+showArrowButton|Ok göster
+showBuffTimeButton|Buff süresini göster:
+showClassIconButton|Sınıf simgesini göster
+showDistanceButton|Mesafeyi göster
+showFrameStripOnDistanceButton|Çerçeve şeridi göster:
+showGrayOnDistanceButton|Griye dönsün:
+showImportantBuffs|Önemli buff'ları göster:
+showImportantButton|Özelleri göster:
+showImportantCasts|Önemli büyüleri göster:
+showManaButton|Mana/enerjiyi göster
+showOnlyMyTarget|Yalnızca hedefim için:
+showProcentButton|Yüzdeyi göster
+showProcentShieldButton|Kalkan yüzdesini göster
+showRollOverInfoButton|Hedef bilgi balonu
+showServerNameButton|Sunucuyu göster
+showShieldButton|Kalkanı göster
+showStandartRaidButton|Oyunun takım/grup arayüzünü göster
+sizeBuffGroupText|Buff boyutu
+sortByClass|Sınıfa göre sırala
+sortByDead|Ölülere göre sırala
+sortByHP|Cana göre sırala
+sortByName|Ada göre sırala
+spellHeader|Büyü
+systemBuffButton|Gizli buff'larda ara:
+targetBindAltButton|Alt+tık
+targetBindCtrlButton|Ctrl+tık
+targetBindShiftButton|Shift+tık
+targetBindSimpleButton|Normal tık
+targetButton|Hedefi göster
+targeterBuffsButton|Gösterilen buff'lar
+targeterButton|Hedef paneli ayarları
+targeterInfoTxt|Açıp kapatmak için sağ tıkla
+targeterSettingsFormHeader|Hedef paneli ayarları
+targetLimitText|Hedef sayısı (1-30)
+TARGETS_DISABLE|KAPALI
+TARGET_CLICK|Hedefle
+testSpellNameText|Deneme büyüsü
+tradeMenuButton|Takas
+twoColumnMode|İki sütun modu
+twoxtwoModeButton|2x2 modu:
+uncommonLootMenuButton|Sıra dışı
+updateTimeBuffsButton|Güncelleme süresi
+useBindSubSystem|Makro sistemini aç
+useBuffMngSubSystem|Buff panelleri sistemini aç
+useCastSubSystem|Önemli büyüler sistemini aç
+useHighlightBuffCheckBox|Buff vurgusunu aç
+useRaidSubSystem|Takım sistemini aç
+useTargeterSubSystem|Hedef paneli sistemini aç
+whisperHelp|Fısıltı yazmak için Enter'a bas
+whisperMenuButton|Fısılda
+widthBuffCntText|Satırdaki buff sayısı
+widthGroupText|Grup sayısı
+woundsShowButton|Rün lanetini göster:
+
+[txt DemoShowCustomDD\UI\SettingsFrame\Buttons]
+ButtonAccept|Uygula
+ButtonRestore|Sıfırla
+
+[lua DemoShowCustomDD\demo_src\locale.lua]
+DMG_FALL|Düşme
+DMG_BARRIER|Bariyerden
+ButtonAccept|Uygula
+ButtonRestore|Sıfırla
+ButtonAdd|Ekle
+ButtonDelete|Sil
+TAB_Common|Genel
+TAB_Visual|Renkler
+TAB_Ignored|Yok say
+GROUP_PanelSettings|Panel ayarları
+SETTING_MaxBars|En fazla panel sayısı
+SETTING_IconSize|Simge boyutu
+SETTING_IconPadding|Simge kenar boşluğu
+SETTING_TextPadding|Yazı kenar boşluğu
+SETTING_ShowTime|Ekranda kalma süresi (ms)
+SETTING_ReplacePlaceholder|Soru işareti yerine otomatik saldırı simgesi göster
+SETTING_ShowUnnamed|Adsız hasar/iyileştirmeyi göster
+SETTING_EnableCustomIcons|Özel simgeleri aç (CustomIcons)
+SETTING_HideLabels|Yazıyı gizle (yalnızca simge ve sayı)
+SETTING_SwapPanels|Panellerin yerini değiştir
+GROUP_Formatting|Biçim
+SETTING_ShortNum|Hasar sayılarını kısalt
+SETTING_ShortenToMill|Milyona kısalt
+SETTING_FloatFormat|Virgülden sonraki basamak sayısı
+SETTING_ReplaceByName|Yerine birim adını göster
+SETTING_IgnoreBloodlust|Kana susama ve rünsüz iyileştirmeleri yok say
+SETTING_HideOutMisses|Verdiğim ıskaları gizle
+SETTING_HideIncMisses|Aldığım ıskaları gizle
+GROUP_NumColors|Sayı renkleri
+SETTING_DMG_NUM|Normal hasar
+SETTING_CRIT_DMG_NUM|Kritik hasar
+SETTING_HEAL_NUM|Normal iyileştirme
+SETTING_CRIT_HEAL_NUM|Kritik iyileştirme
+SETTING_MISS_NUM|Iska
+SETTING_LETHAL_NUM|Ölümcül
+GROUP_LabelColors|Yazı renkleri
+SETTING_DMG_NAME|Normal hasar
+SETTING_CRIT_DMG_NAME|Kritik hasar
+SETTING_HEAL_NAME|Normal iyileştirme
+SETTING_CRIT_HEAL_NAME|Kritik iyileştirme
+SETTING_MISS_NAME|Iska
+SETTING_LETHAL_NAME|Ölümcül
+GROUP_DamageFilteringP|Filtre [Oyuncular]
+SETTING_MinOutPlayerDmg|En az verilen hasar
+SETTING_MinOutPlayerHeal|En az verilen iyileştirme
+SETTING_MinIncPlayerDmg|En az alınan hasar
+SETTING_MinIncPlayerHeal|En az alınan iyileştirme
+GROUP_DamageFilteringU|Filtre [Yaratıklar]
+SETTING_MinOutUnitDmg|En az verilen hasar
+SETTING_MinOutUnitHeal|En az verilen iyileştirme
+SETTING_MinIncUnitDmg|En az alınan hasar
+SETTING_MinIncUnitHeal|En az alınan iyileştirme
+GROUP_PanelBackground|Arka plan
+SETTING_ShowBg|Arka planı göster
+SETTING_UseBgCustomWidth|Özel genişlik kullan
+SETTING_BgCustomWidth|Genişlik
+SETTING_r|Kırmızı
+SETTING_g|Yeşil
+SETTING_b|Mavi
+SETTING_a|Saydamlık
+GROUP_IgnoredNames|Ada göre yok say
+SETTING_EnableIgnore|Filtreyi aç
+SETTING_AddIgnore|Yeni filtre
+GROUP_ShowOnlyNames|Şunlar dışında hepsini gizle
+SETTING_ShowOnly|Filtreyi aç (diğer filtreleri geçersiz kılar)
+SETTING_ShowOnlyInc|Alınan hasar/iyileştirmeyi gizleme
+SETTING_AddShow|Yeni filtre
+CB_outP|Ver. O
+CB_incP|Al. O
+CB_outU|Ver. Y
+CB_incU|Al. Y
+
+[lua Cartographer\Scripts\Locales.lua]
+User Objects|İşaretlerim
+Settings|Ayarlar
+Add place|Bulunduğum yeri ekle
+Add target|Hedefin yerini ekle
+Import objects|İşaretleri içe aktar
+Import|İçe aktar
+Export objects|İşaretleri dışa aktar
+Object list:|İçe aktarılacak işaretler:
+Send object|İşareti sohbete gönder
+Move to object|İşarete git
+Remove object|Seçili işareti sil
+Unload database|İşaretleri mods.txt'ye yaz
+Cancel changed|Değişiklikleri geri al
+Reset to default|Varsayılana dön
+Save|Kaydet
+Close|Kapat
+Press <Enter>|İşaret hazır. Şimdi <Enter> tuşuna bas.
+Name:|Ad:
+Desc:|Açıklama:
+Type:|Tür:
+Map:|Harita:
+Zone:|Bölge:
+Subzone:|Alan:
+Announcement|Duyuru
+Marks|Baş üstü işaretleri
+Collecting|Yeni koordinat topla:
+Objects|İşaretler
+Maps|Haritalar
+Tooltip|İpucu
+AddonEnabled|Addon açık
+AddonUseAvatarConfigSection|Genel yerine karakter ayarını kullan
+AddonMapToolsPanelEnabled|Harita araç paneli açık
+AnnounceCrowns|Taçlı boss uyarısı
+AnnounceCrowns5LevelsLess|5+ seviye düşük taçlılarda da uyar
+AnnounceCrowns5LevelsLessKdagan|5+ seviye düşük taçlılarda da uyar (Kadagan)
+AnnounceCrowns5LevelsLessJigran|5+ seviye düşük taçlılarda da uyar (Jigran)
+AnnounceCrystals|Astral taş uyarısı
+AnnounceTravellers|Zaman yolcusu uyarısı
+AttachMarkCrowns|Taçlıların üstüne işaret koy
+AttachMarkTravellers|Yolcuların üstüne işaret koy
+CollectByScreenShot|Ekran görüntüsüyle topla
+CollectCrystals|Astral taş koordinatlarını topla
+CollectHerb|Bitki koordinatlarını topla
+CollectOre|Maden koordinatlarını topla
+CollectToUserObjects|Koordinatları işaretlerime kaydet
+MarkUserObjectsHerb|Bitkileri göster
+MarkUserObjectsOre|Madenleri göster
+MarkCrystal01|Astral Lazurit göster
+MarkCrystal02|Astral Krizolit göster
+MarkCrystal03|Astral Topaz göster
+MarkTreasure|Hazineleri göster
+MarkMilestone|Sınır taşlarını göster
+MarkMyrrh|Mür satıcılarını göster
+MarkArena|Arenaları göster
+MarkBoss|Boss'ları göster (kırmızı taç)
+MarkTime01|1. zaman yolcusu Yasskul Nasakhma
+MarkTime02|2. zaman yolcusu Monique de Pluie
+MarkTime03|Zamanda kaybolan Sarbaz Meryre
+MarkTimeServant|Kirah'taki Zaman Hizmetkarları
+MarkPortal|Gemi portallarını göster
+MarkSoliskar|Ejder Yüzüğü'nde Soliskar'ı göster
+MarkTeleporter|ZIT Merkezi ışınlayıcılarını göster
+MarkTkaRik|Tka-Rik mağarası girişini göster
+MarkGurluhsorTower|Gurluhsor kulesi girişini göster
+MarkUserObjects|Kendi işaretlerimi göster
+ShowOnAstralMap|Seçilenleri Astral Haritada göster
+ShowOnMap|Seçilenleri Dünya Haritasında göster
+ShowOnMinimapCircle|Seçilenleri yuvarlak mini haritada göster
+ShowOnMinimapSquare|Seçilenleri kare mini haritada göster
+ShowTooltips|İpuçlarını göster
+WarningCrystal01|Astral taş
+WarningCrystal02|Astral taş
+WarningCrystal03|Astral taş
+
+[degistir Cartographer\Widgets\Worm\ArrowDistance\Text\Default.txt]
+даль:|uzak:
+высь:|yüks:
+
+[degistir Cartographer\Widgets\Worm\ArrowDistanceSingle\Text\Default.txt]
+даль:|uzak:
+высь:|yüks:
+
+[degistir PetsSearch2\Widgets\WindowCristallinList\WindowMain\Tab1\SortPanel\TitleText\TitleText.txt]
+character:|karakter:
+found today:|bugün bulunan:
+>of<|>/<
+in bag:|çantada:
+
+[degistir PetsSearch2\Widgets\WindowCristallinList\WindowMain\Tab1\SortPanelL\TitleText\TitleText.txt]
+character:|karakter:
+found today:|bugün bulunan:
+>of<|>/<
+in bag:|çantada:
+
+[degistir PetsSearch2\Widgets\WindowTeleportList\WindowMain\Tab1\SortPanel\TitleText\TitleText.txt]
+localiz:|dil:
+local:|yerel:
+global:|genel:
+
+[lua SaveRaid\Scripts\Localization.lua]
+Invite All|Hepsini davet et
+LABIRINT|Labirent
+ASTRAL|Astral
+FRIENDS|Arkadaşlara tepki
+GUILD|Birliğe tepki
+ALL|Diğerlerine tepki
+SCHEMEQUALITY|Ganimet düzenini otomatik ayarla
+Light mode |Basit mod
+INVITATIONS|Otomatik davet
+OFF| Kapalı
+ON| Açık
+LootFree|İsteyen alsın
+LootGroup|Şanslı olan alsın
+LootMaster|Ganimet sorumlusu
+ITEM_QUALITY_JUNK|Döküntü
+ITEM_QUALITY_GOODS|Mallar
+ITEM_QUALITY_COMMON|Sıradan
+ITEM_QUALITY_UNCOMMON|Sıra dışı
+ITEM_QUALITY_RARE|Nadir
+ITEM_QUALITY_EPIC|Epik
+ITEM_QUALITY_LEGENDARY|Efsanevi
+ITEM_QUALITY_RELIC|Kadim
+
+[lua LabMap\Scripts\Localization.lua]
+Load|Yükle
+Delete|Sil
+Load Map|Harita yükle
+Marker List|İşaret listesi
+List of Map Markers|Haritadaki işaretler
+Save|Kaydet
+Save Map|Haritayı kaydet
+Map Size|Harita boyutu
+Size|Boyut
+Width|Genişlik
+Height|Yükseklik
+Marker|İşaret
+Color|Renk
+Map|Harita
+
+[lua FavoriteTeleports\Localization\Localization.lua]
+AvailableLocations|Gidilebilir yerler
+
+[lua BardDrive\Locales\locales.lua]
+Options header|BardDrive ayarları
+Disable system addon|Oyunun destek buff simgesini kapat
+Show attack|Saldırı destek buff'larını göster
+Show defense|Savunma destek buff'larını göster
+Show gain|Requiem ve Solo birikimini göster
+IconSize|Buff simge boyutu
+PanelSize|Nota paneli boyutu
+Show timer|Süreleri sayıyla göster
+Panel drive alpha|Nota paneli saydamlığı
+Panel alpha|Panel saydamlığı
+DefaultsButton|Varsayılan
+
+[txt BardDrive\Widgets\Options]
+ButtonText|Varsayılan
+
+[txt SaveRaid\Widgets\EditPanel]
+Button|ekle
+
+[txt Chests\Widgets]
+MapButtonText|Sandıklar
+
+[degistir RuSearch\UI\HeaderText.txt]
+Did you mean:|Bunu mu demek istedin:
+
+[lua AddonsTools\Locales\Locales.lua]
+ON|AÇIK
+OFF|KAPALI
+SELF|KENDİ
+Global Lock DnD|Taşımayı tümden kilitle
+Double click on o'clock open a Addons Menu. Click for see FastButtons Panel|Addon menüsü için saate çift tıkla. Hızlı düğmeler için tek tıkla
+Help|Yardım
+saved|kaydedildi
+loaded|yüklendi
+global|genel
+Addons List|Addon listesi
+Support and Tools for others addons (DnD, Emotes, Menu, ...)|Diğer addonlar için destek ve araçlar (taşıma, ifadeler, menü...)
+Save Settings|Ayarları kaydet
+Load Settings|Ayarları yükle
+Save Settings to GLOBAL|Ayarları GENEL'e kaydet
+Load Settings from GLOBAL|Ayarları GENEL'den yükle
+Clear Settings|Ayarları temizle
+ReLoad User's Addons|Addonları yeniden yükle
+Set Localization|Dil seç
+Parameters|Seçenekler
+Click on menu item for show MainPanel or Settings of addon. Shift-Right-Mouse - for load/unload it|Addonun panelini ya da ayarlarını açmak için tıkla. Yüklemek/kaldırmak için Shift+sağ tık
+COMMANDS|KOMUTLAR
+Select other localization. All addons will be reloaded.|Başka dil seç. Tüm addonlar yeniden yüklenir.
+ADDONS|ADDONLAR
+Used memory:|Kullanılan bellek:
+Time Zone Offset|Saat dilimi farkı
+DnD ID number start|DnD ID başlangıç numarası
+A Start ID number for auto numbering of DnD system|Taşıma sisteminin otomatik numaralandırma başlangıcı
+Click - toggle ON/OFF/AUTO the system-Addon. AUTO mode - not do anything with system-Addon. Right-Mouse - for temporarily load/unload addon.|Tıkla: sistem addonunu AÇIK/KAPALI/OTO yap. OTO: addona dokunulmaz. Sağ tık: addonu geçici yükle/kaldır.
+I use addons: |Kullandığım addonlar:
+Log used Addons in chat|Addon listesini sohbete yaz
+Press {Enter} for send data|Göndermek için {Enter}'a bas
+Press {Enter}|{Enter}'a bas
+Lock Addon DnD mode|Addon taşımayı kilitle
+Lock DnD in World|Oyun içinde taşımayı kilitle
+Show Fast Button|Hızlı düğmeyi göster
+Show single Addon Button|Tek addon düğmesini göster
+Select Frame for Fast Buttons Panel|Hızlı düğme paneli çerçevesi
+Addons Blocked:|Engellenen addonlar:
+

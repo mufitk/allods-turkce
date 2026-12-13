@@ -1,0 +1,73 @@
+{
+    "surum":  3,
+    "dosyalar":  [
+                     {
+                         "yol":  "README.md",
+                         "sha256":  "52952F9C8CE335CCEBC9C84DFD51682D2F2D0107E547DF9D70F86AF11391FB30"
+                     },
+                     {
+                         "yol":  "README.txt",
+                         "sha256":  "3B8ED95BCE47A837EE1137835F38064AEE35D34027D2355DBD66DD5113F7A8AF"
+                     },
+                     {
+                         "yol":  "Turkce Addonlari Geri Al.bat",
+                         "sha256":  "9F82D7676B7F3EE104285BB84ED8449600475F87A312EB3F44B3E67FF976EAC5"
+                     },
+                     {
+                         "yol":  "Turkce Addonlari Kur.bat",
+                         "sha256":  "9D46616637BEE37FADCC1B9B24652EAC87EC1CEAC576C3A982900EA57696D395"
+                     },
+                     {
+                         "yol":  "Turkce Oyna.bat",
+                         "sha256":  "186FE3FEE70A6CBF4FD618F3D53DF7ED440804EA9CBBEA26F0BE492685237FB3"
+                     },
+                     {
+                         "yol":  "src/Addon-Kur.ps1",
+                         "sha256":  "B61FFB5F9C7A4AD5245B4041161F768EB4FC030C5A3A6242DA1EC59901FC682C"
+                     },
+                     {
+                         "yol":  "src/AllodsAlign.cs",
+                         "sha256":  "B5DEC617C37A44D693D982051A478C8DAC296F1769F211CD8E152E6B058A5492"
+                     },
+                     {
+                         "yol":  "src/AllodsMap.cs",
+                         "sha256":  "11930B48E71D26DF0A6DEDB04E96ACCE69854FA9FEB34422F1392911E02FB4DF"
+                     },
+                     {
+                         "yol":  "src/AllodsPack.cs",
+                         "sha256":  "A3CA70457DEC528613075A5491C2A37E7AB40AE1AF02821FD1686D4210E389B6"
+                     },
+                     {
+                         "yol":  "src/Baslat.ps1",
+                         "sha256":  "3992BC35F153A64AA2073F79225DC45E8125C20DD5BCAFC84C224EAF3444ADAE"
+                     },
+                     {
+                         "yol":  "src/Guncelle.ps1",
+                         "sha256":  "D36051A7BD3F33ED591FA4F902F70B25597209DD2EEBF3E9AAEF3F78F19657B4"
+                     },
+                     {
+                         "yol":  "src/Ortak.ps1",
+                         "sha256":  "A0D55B32AEB65C42C06B709FB052E44C8F121925A52D2D14259F7FC96AB1A90E"
+                     },
+                     {
+                         "yol":  "src/Paket-Uret.ps1",
+                         "sha256":  "B58C577ABE23218BF1BC844D79E0FA89B2F3D2FF563851BAEAA9DB1BFE469CA9"
+                     },
+                     {
+                         "yol":  "src/Surum-Hazirla.ps1",
+                         "sha256":  "432DF2EE740CBDEC4B16823D146743A3582A430224C693F6B3BE756DAE4C4D96"
+                     },
+                     {
+                         "yol":  "veri/addon_cevirileri.txt",
+                         "sha256":  "A6C63346293236508B191F15294158B432D4E6B0C8E539E3851B47D4CDDF31AC"
+                     },
+                     {
+                         "yol":  "veri/depo.txt",
+                         "sha256":  "37FD0092A8A585CA8823CDB202508D1A240C6271298D5CF04651F80E0ECEC034"
+                     },
+                     {
+                         "yol":  "veri/korunan_adlar.txt",
+                         "sha256":  "76EC0D18358EFFDC399D444B9122CC951B58B25730A7EE5932CD85C9D49F1F99"
+                     }
+                 ]
+}
