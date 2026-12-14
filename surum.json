@@ -1,9 +1,9 @@
 {
-    "surum":  16,
+    "surum":  17,
     "dosyalar":  [
                      {
                          "yol":  "README.md",
-                         "sha256":  "802B4363A2C67252AB08F6581B0573469E85E7A39927BC9CDD144DBFA7352CF8"
+                         "sha256":  "2B0777A1C9EC655DB061EEE7005EC9BF9D75F8849B872040A58E63CD87409063"
                      },
                      {
                          "yol":  "README.txt",

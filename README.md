@@ -63,10 +63,7 @@ Her açılışta şunlar denetlenir:
 
 ## Çeviriye katkı
 
-Yanlış veya eksik bir çeviri görürsen GitHub sayfasındaki "Issues" bölümüne ekran görüntüsüyle yaz. İngilizce kalması gereken oyun adları `veri/korunan_adlar.txt` dosyasındadır.
-
-Yayımlayan için: `veri/depo.txt` dosyasına `kullanici/depo` yaz. Her değişiklikten sonra `src/Surum-Hazirla.ps1` dosyasını
-çalıştır ve `surum.json` ile birlikte `main` dalına yükle. Kullanıcılar yeni sürümü bu dosyadan anlar.
+Yanlış veya eksik bir çeviri görürsen ekran görüntüsüyle birlikte [buradan bildir](https://github.com/mufitk/allods-turkce/issues/new) (ücretsiz GitHub hesabı gerekir). Bazı oyun adları, addonlar bozulmasın diye bilerek İngilizce bırakılmıştır.
 
 ## Teşekkür
 
