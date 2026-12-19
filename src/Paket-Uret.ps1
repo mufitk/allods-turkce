@@ -27,11 +27,11 @@ function Get-TurkceMetin {
         } }
     } catch { $hata = $_.Exception.Message; Yaz-Gunluk "Turkce metin: $hata" }
     finally { if (Test-Path -LiteralPath $gecici) { Remove-Item -LiteralPath $gecici -Force } }
-    if ($var) { Soyle 'Turkce metin yenilenemedi, eldeki kullaniliyor.' DarkYellow; return }
+    if ($var) { Soyle 'Resmi Turkce metin yenilenemedi, eldeki kullaniliyor.' DarkYellow; return }
     # Yedek yol: onceki surumun kopyasi ya da kurulu Turk istemcisi
     $eski = Join-Path $Cikti 'tr_x86.pak'
     if (-not (Test-Path -LiteralPath $eski)) {
-        Soyle "Turkce metin indirilemedi: $hata" DarkYellow
+        Soyle "Resmi Turkce metin indirilemedi: $hata" DarkYellow
         $tr = Get-Klasor 'turk_istemcisi' ('Games\MyGames\Allods Online TR (TR)', 'MyGames\Allods Online TR (TR)', 'Games\Allods Online TR (TR)', 'Allods Online TR (TR)', 'Program Files (x86)\MyGames\Allods Online TR (TR)') `
             'data\Packs\Texts_x86.pak' 'Internet baglantini denetleyip yeniden dene (Enter). Turk Allods istemcisi kuruluysa klasorunu yapistirabilirsin:' 'Allods Online TR'
         $eski = Join-Path $tr 'data\Packs\Texts_x86.pak'
@@ -48,7 +48,7 @@ $ru = $null
 $en = [AllodsPack]::English($Resmi, $kaynak, [ref]$ru)
 $bilgi = ''; $bulunan = 0.0
 $cikan = [AllodsMap]::Apply([IO.File]::ReadAllLines($esleme), [AllodsPack]::ReadLines($trPak, [AllodsPack]::Single, $false), $ru, $en, [ref]$bulunan, [ref]$bilgi); Yaz-Gunluk $bilgi
-if ($bulunan -lt 50) { Remove-Item -LiteralPath $trPak -Force; throw 'Inen Turkce metin dosyasi taninmadi. Yeniden dene; duzelmezse GitHub sayfasindan bildir.' }
+if ($bulunan -lt 50) { Remove-Item -LiteralPath $trPak -Force; throw 'Inen resmi Turkce metin taninmadi. Yeniden dene; duzelmezse GitHub sayfasindan bildir.' }
 
 # Addonlarin adiyla tanidigi buff, pet, boss adlari ve SaveRaid'in okudugu sorular Ingilizce kalir
 $ad = New-Object 'System.Collections.Generic.HashSet[string]'

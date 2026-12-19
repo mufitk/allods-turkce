@@ -15,7 +15,7 @@ try {
 ==============================================================
 
 "@ -ForegroundColor Cyan
-    if (Test-OyunAcik) { throw 'Oyun zaten acik. Kapatip yeniden calistir.' }
+    if (Test-OyunAcik) { throw 'Allods (AOgame) zaten acik. Oyunu kapatip yeniden calistir.' }
     if ($args -notcontains 'guncellendi' -and (Update-Proje)) { & $PSCommandPath guncellendi; exit }
 
     $oyun = Get-OyunKlasoru
@@ -44,16 +44,16 @@ try {
 
     # Resmi dosya: oyun guncellendiyse oyundaki yeni dosya yedegin yerini alir
     if ([AllodsPack]::IsOfficial($metin)) {
-        if (-not (Test-Path -LiteralPath $resmi) -or (Get-Ozet $resmi) -ne (Get-Ozet $metin)) { Copy-Item -LiteralPath $metin -Destination $resmi -Force; Soyle 'Resmi metin dosyasi yedeklendi.' }
+        if (-not (Test-Path -LiteralPath $resmi) -or (Get-Ozet $resmi) -ne (Get-Ozet $metin)) { Copy-Item -LiteralPath $metin -Destination $resmi -Force; Soyle 'Oyunun asil metin dosyasi (Texts.pak) yedeklendi.' }
     } elseif (-not (Test-Path -LiteralPath $resmi)) {
         throw 'Oyundaki metin dosyasi baska bir yamayla degistirilmis. Astrum Play / VK Play''de oyunun dosyalarini denetlet, sonra tekrar dene.'
     }
 
     Update-Ingilizce
     & (Join-Path $PSScriptRoot 'Paket-Uret.ps1') -Resmi $resmi
-    if ($args -contains 'hazirla') { Soyle 'Hazir. Oyun baslatilmadi.' Green; exit }
+    if ($args -contains 'hazirla') { Soyle 'Turkce metin paketi hazir. Oyun baslatilmadi.' Green; exit }
     $icerik = [IO.File]::ReadAllBytes((Join-Path $Cikti 'turkce.pak'))
-    if ((Get-Ozet $metin) -ne (Get-Ozet $resmi)) { Copy-Item -LiteralPath $resmi -Destination $metin -Force; Soyle 'Resmi metin dosyasi geri konuldu.' }
+    if ((Get-Ozet $metin) -ne (Get-Ozet $resmi)) { Copy-Item -LiteralPath $resmi -Destination $metin -Force; Soyle 'Oyunun asil metin dosyasi (Texts.pak) geri konuldu.' }
 
     Soyle "Oyun $($baslatici.Ad) ile baslatiliyor..."
     Start-Process $baslatici.Adres

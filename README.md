@@ -38,12 +38,25 @@ Her açılışta şunlar denetlenir:
 
 | Ne değişti | Ne olur |
 |---|---|
-| Bu araç veya çeviriler | Yeni dosyalar buradan indirilir |
+| Allods Turkce (bu araç ve çeviriler) | Yeni dosyalar buradan indirilir |
 | Resmî Türkçe metin | Araç yeni metne göre hazırlanınca MY.GAMES sunucusundan yeniden indirilir |
-| Kaynak metin | HerasX'in sayfasından indirilir, Türkçe paket yeniden üretilir |
-| Oyunun kendisi | Yeni resmi dosya yedeklenir, Türkçe paket yeni sürüme göre yeniden üretilir. Yeni eklenen satırlar, çevirisi yayımlanana kadar Rusça kalabilir |
+| İngilizce kaynak metin (HerasX) | HerasX'in sayfasından indirilir, Türkçe metin paketi yeniden üretilir |
+| Oyunun kendisi | Oyunun asıl metin dosyası (Texts.pak) yedeklenir, Türkçe metin paketi yeni sürüme göre yeniden üretilir. Yeni eklenen satırlar, çevirisi yayımlanana kadar Rusça kalabilir |
 
 İnternet yoksa eldeki sürümle devam edilir.
+
+### Açılış penceresindeki adlar
+
+Pencere Türkçe harf kullanmaz (ğ yerine g, ş yerine s gibi). Gördüğün adlar şunları anlatır:
+
+| Pencerede | Anlamı |
+|---|---|
+| Allods Turkce | Bu araç; masaüstü kısayolunun adı da budur |
+| Oyunun asil metin dosyasi (Texts.pak) | Oyunun kendi Rusça metin dosyası; araç bunun yedeğini alır ve oyun kapanınca geri koyar |
+| Resmi Turkce metin | MY.GAMES'in Türk sunucusundaki resmî Türkçe çeviri |
+| Ingilizce kaynak metin (HerasX) | Türkçesi olmayan satırlar için kullanılan İngilizce metin |
+| Turkce metin paketi | Bu üçünden üretilen ve giriş ekranında oyuna verilen dosya |
+| Allods (AOgame) | Oyunun kendisi; Görev Yöneticisi'nde AOgame adıyla görünür |
 
 ## Bilinen sınırlar
 
@@ -54,11 +67,12 @@ Her açılışta şunlar denetlenir:
 
 ## Sorun giderme
 
-- **"Metin dosyası başka bir yamayla değiştirilmiş":** Astrum Play veya VK Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
-- **"Türkçe metin uygulanamadı":** Oyunu kapatıp kısayoldan yeniden aç.
-- **"Astrum Play veya VK Play bulunamadı":** Birini kur, oyunu oradan bir kez aç ve kapat, sonra yeniden dene.
-- **Oyun bulunamadı:** Sorulduğunda klasörünü yapıştır. Değiştirmek için `cikti\oyun_klasoru.txt` dosyasını sil.
-- **Türkçe metin indirilemedi:** İnternet bağlantını denetleyip yeniden dene. Türk istemcisi kuruluysa klasörünü de yapıştırabilirsin.
+- **"Oyundaki metin dosyasi baska bir yamayla degistirilmis":** Astrum Play veya VK Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
+- **"Turkce metin uygulanamadi":** Oyunu kapatıp kısayoldan yeniden aç.
+- **"Astrum Play veya VK Play bulunamadi":** Birini kur, oyunu oradan bir kez aç ve kapat, sonra yeniden dene.
+- **"Rus Allods (Astrum Play / VK Play) bulunamadi":** Sorulduğunda klasörünü yapıştır. Değiştirmek için `cikti\oyun_klasoru.txt` dosyasını sil.
+- **"Resmi Turkce metin indirilemedi":** İnternet bağlantını denetleyip yeniden dene. Türk istemcisi kuruluysa klasörünü de yapıştırabilirsin.
+- **"Allods (AOgame) zaten acik":** Oyunu kapat; açık kalmışsa Görev Yöneticisi'nde AOgame'i kapat, sonra kısayoldan yeniden aç.
 - Ayrıntılar `cikti\gunluk.txt` dosyasındadır. Paylaşmadan önce içinde kişisel klasör adı olup olmadığına bak.
 
 ## Çeviriye katkı

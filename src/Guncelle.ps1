@@ -11,8 +11,8 @@ function Update-Proje {
         $adres = "https://raw.githubusercontent.com/$depo/main/"
         $yeni  = Invoke-RestMethod -Uri ($adres + 'surum.json') -UseBasicParsing -TimeoutSec 10
         $eldeki = [IO.File]::ReadAllText((Join-Path $Kok 'surum.json')) | ConvertFrom-Json
-        if ([int]$yeni.surum -le [int]$eldeki.surum) { Soyle "Ceviri araci guncel (surum $($eldeki.surum))."; return $false }
-        Soyle "Yeni surum $($yeni.surum) indiriliyor..." Cyan
+        if ([int]$yeni.surum -le [int]$eldeki.surum) { Soyle "Allods Turkce guncel (surum $($eldeki.surum))."; return $false }
+        Soyle "Allods Turkce surum $($yeni.surum) indiriliyor..." Cyan
         if (Test-Path -LiteralPath $gecici) { Remove-Item -LiteralPath $gecici -Recurse -Force }
         $degisen = @(foreach ($d in $yeni.dosyalar) {
             # yalnizca bu klasorun bilinen dosya turleri; ust klasore cikilamaz
@@ -27,9 +27,9 @@ function Update-Proje {
         # hepsi eksiksiz indikten sonra yerlestir
         foreach ($y in $degisen) { Copy-Item -LiteralPath (Join-Path $gecici $y) -Destination (Join-Path $Kok $y) -Force }
         Write-Metin (Join-Path $Kok 'surum.json') ($yeni | ConvertTo-Json -Depth 4)
-        Soyle "Surum $($yeni.surum) kuruldu ($($degisen.Count) dosya)." Green
+        Soyle "Allods Turkce surum $($yeni.surum) kuruldu ($($degisen.Count) dosya)." Green
         return $true
-    } catch { Soyle "Arac guncellenemedi: $($_.Exception.Message)" DarkYellow; return $false }
+    } catch { Soyle "Allods Turkce guncellenemedi, eldeki surumle devam ediliyor: $($_.Exception.Message)" DarkYellow; return $false }
     finally { if (Test-Path -LiteralPath $gecici) { Remove-Item -LiteralPath $gecici -Recurse -Force } }
 }
 
@@ -38,13 +38,13 @@ function Update-Ingilizce {
     $pak = Join-Path $Cikti 'ingilizce_kaynak.pak'; $damga = Join-Path $Cikti 'ingilizce_surum.txt'
     try {
         $bilgi = Invoke-RestMethod -Uri $IngilizceSurum -UseBasicParsing -TimeoutSec 10
-        if ((Test-Path -LiteralPath $pak) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $bilgi.pak_sha256) { Soyle "Kaynak metin guncel (surum $($bilgi.version))."; return }
+        if ((Test-Path -LiteralPath $pak) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $bilgi.pak_sha256) { Soyle "Ingilizce kaynak metin (HerasX) guncel (surum $($bilgi.version))."; return }
         if ($bilgi.pak_url -notmatch '^https://github\.com/HerasX/Allods-English/') { throw "beklenmeyen adres: $($bilgi.pak_url)" }
-        Soyle "Kaynak metin surum $($bilgi.version) indiriliyor (yaklasik 18 MB)..." Cyan
+        Soyle "Ingilizce kaynak metin (HerasX) surum $($bilgi.version) indiriliyor (yaklasik 18 MB)..." Cyan
         Get-Dosya $bilgi.pak_url $bilgi.pak_sha256 $pak
         Write-Metin $damga $bilgi.pak_sha256
     } catch {
-        if (-not (Test-Path -LiteralPath $pak)) { throw "Kaynak metin indirilemedi: $($_.Exception.Message)" }
-        Soyle "Kaynak metin guncellenemedi, eldeki kullaniliyor: $($_.Exception.Message)" DarkYellow
+        if (-not (Test-Path -LiteralPath $pak)) { throw "Ingilizce kaynak metin (HerasX) indirilemedi: $($_.Exception.Message)" }
+        Soyle "Ingilizce kaynak metin (HerasX) guncellenemedi, eldeki kullaniliyor: $($_.Exception.Message)" DarkYellow
     }
 }

@@ -83,14 +83,18 @@ SORUN ÇIKARSA
  * "Turkce metin uygulanamadi"
    Oyunu kapat, kısayoldan yeniden aç.
 
- * "Turkce metin indirilemedi"
+ * "Resmi Turkce metin indirilemedi"
    İnternet bağlantını denetle, pencereyi kapatıp yeniden aç.
 
- * Oyun bulunamadı
+ * "Rus Allods (Astrum Play / VK Play) bulunamadi"
    Pencere sorunca klasörün yolunu yapıştır. Örnek:
    C:\VK Play\Аллоды Онлайн
    Yanlış yazdıysan "cikti" klasöründeki oyun_klasoru.txt
    dosyasını silip yeniden dene.
+
+ * "Allods (AOgame) zaten acik"
+   Oyunu kapat. Açık kalmışsa Görev Yöneticisi'nde AOgame'i
+   kapat, sonra kısayoldan yeniden aç.
 
  * Başka bir sorun
    "cikti\gunluk.txt" dosyasındaki yazıyla birlikte GitHub
