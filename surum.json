@@ -1,65 +1,77 @@
 {
-    "surum":  17,
-    "dosyalar":  [
-                     {
-                         "yol":  "README.md",
-                         "sha256":  "2B0777A1C9EC655DB061EEE7005EC9BF9D75F8849B872040A58E63CD87409063"
-                     },
-                     {
-                         "yol":  "README.txt",
-                         "sha256":  "15875C574CC748B3D02E99E056E3E494BB467D888466505016061182FA71ED12"
-                     },
-                     {
-                         "yol":  "Turkce Oyna.bat",
-                         "sha256":  "186FE3FEE70A6CBF4FD618F3D53DF7ED440804EA9CBBEA26F0BE492685237FB3"
-                     },
-                     {
-                         "yol":  "src/AllodsAlign.cs",
-                         "sha256":  "CDF612C874011D26B425C22BA46BC07E49202F240463129E382ACCC04568437B"
-                     },
-                     {
-                         "yol":  "src/AllodsMap.cs",
-                         "sha256":  "406184BA59039876FBADBF01D106FC9D8D6DAAD4C761BEEE2A9A65E484C736D1"
-                     },
-                     {
-                         "yol":  "src/AllodsPack.cs",
-                         "sha256":  "CAF4288FF1A91BFB08F2E1C377A97AB9AC336A0A495653EF086569F5561A99F6"
-                     },
-                     {
-                         "yol":  "src/Baslat.ps1",
-                         "sha256":  "A8523E7621F9164788121D4575E69CFD25C0C75F1B0929CB8DD3B12EF802D44C"
-                     },
-                     {
-                         "yol":  "src/Guncelle.ps1",
-                         "sha256":  "D36051A7BD3F33ED591FA4F902F70B25597209DD2EEBF3E9AAEF3F78F19657B4"
-                     },
-                     {
-                         "yol":  "src/Ortak.ps1",
-                         "sha256":  "9AC89F164C354CF2CF6631E9BDB95691CF38F41C58F198E288D47BFE48777043"
-                     },
-                     {
-                         "yol":  "src/Paket-Uret.ps1",
-                         "sha256":  "5F67B4364BEAA67B1050222BF8AA0CF5B08532CA9EB3C0DF81182CE8F4E5740A"
-                     },
-                     {
-                         "yol":  "src/Surum-Hazirla.ps1",
-                         "sha256":  "432DF2EE740CBDEC4B16823D146743A3582A430224C693F6B3BE756DAE4C4D96"
-                     },
-                     {
-                         "yol":  "veri/depo.txt",
-                         "sha256":  "37FD0092A8A585CA8823CDB202508D1A240C6271298D5CF04651F80E0ECEC034"
-                     },
-                     {
-                         "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "98CE48EB276484ABC317050846C38FE10EFE44BEF707F3E05C5F9282CE1376A3"
-                     },
-                     {
-                         "yol":  "veri/esleme.txt",
-                         "sha256":  "5D4C118B905A5ABC7A98859141CBE19F1E34E970C9D3A286ABAD6D6378EBD0E0"
-                     },
-                     {
-                         "yol":  "veri/korunan_adlar.txt",
-                         "sha256":  "76EC0D18358EFFDC399D444B9122CC951B58B25730A7EE5932CD85C9D49F1F99"
-                     }
-                 ]
+  "surum": 18,
+  "dosyalar": [
+    {
+      "yol": "multilang.bat",
+      "sha256": "81E976BEBBEE31658A1EA764B37C6035AB8DD3BF53983B7F53A07B759F5B7F95"
+    },
+    {
+      "yol": "README.md",
+      "sha256": "B19F301B890D950055A2212E867D747783C6651D04276A000D4E17DA7F6CB346"
+    },
+    {
+      "yol": "README.txt",
+      "sha256": "EE5615AE8A2F91DBDF91311A59DBC965DD4E12FAE5DDE9082AB096AB75A306EA"
+    },
+    {
+      "yol": "Turkce Oyna.bat",
+      "sha256": "351F3C71FD6B4F2C8D4CFDB4EADD26B1F0C4BE24CF2DCAADCFA02AFE583B6672"
+    },
+    {
+      "yol": "src/Addonlar.ps1",
+      "sha256": "7E3146315C9D2ED6CD07F2C35AB3E6AF88645C306E75FDDE1E16F52199515285"
+    },
+    {
+      "yol": "src/AllodsAlign.cs",
+      "sha256": "CDF612C874011D26B425C22BA46BC07E49202F240463129E382ACCC04568437B"
+    },
+    {
+      "yol": "src/AllodsMap.cs",
+      "sha256": "BD959D23B824B407980BF624523453CB32331648CA80E1EB5735A292530BE9CE"
+    },
+    {
+      "yol": "src/AllodsPack.cs",
+      "sha256": "7A59D5BB7185EA7083ABCE74BB6C68492F1A65110D7B0E7D3490C12C749F6DDF"
+    },
+    {
+      "yol": "src/Arayuz.ps1",
+      "sha256": "064CFD71C9CC65A0B2A0851925A35C47F6FC51FDBEB1F2855085B62A2BE64CFF"
+    },
+    {
+      "yol": "src/Baslat.ps1",
+      "sha256": "ED391FD565C9A0BE8AFABF9857D94E4A0878B9F8246D8131F63CC5345EC17049"
+    },
+    {
+      "yol": "src/Guncelle.ps1",
+      "sha256": "B7E86B7D7C064DC32378E10439818174667C6E47AE0DD65E8FD7695754E87D31"
+    },
+    {
+      "yol": "src/Ortak.ps1",
+      "sha256": "6F4ACB67C0848D4A185EB6CCC2339659F5C83A1C4428B80C8E74AF28CE652BEE"
+    },
+    {
+      "yol": "src/Paket-Uret.ps1",
+      "sha256": "8CE087BC07B58987641C2198020F7677DC273390B1308FAF3B2A2771F9E4C551"
+    },
+    {
+      "yol": "src/Surum-Hazirla.ps1",
+      "sha256": "432DF2EE740CBDEC4B16823D146743A3582A430224C693F6B3BE756DAE4C4D96"
+    },
+    {
+      "yol": "veri/depo.txt",
+      "sha256": "37FD0092A8A585CA8823CDB202508D1A240C6271298D5CF04651F80E0ECEC034"
+    },
+    {
+      "yol": "veri/ek_ceviriler.txt",
+      "sha256": "303245A8D8AD4CA7BB57F2FC07AFE3D56B3BCC88A5C055C902E2725675830FEB"
+    },
+    {
+      "yol": "veri/esleme.txt",
+      "sha256": "5D4C118B905A5ABC7A98859141CBE19F1E34E970C9D3A286ABAD6D6378EBD0E0"
+    },
+    {
+      "yol": "veri/korunan_adlar.txt",
+      "sha256": "76EC0D18358EFFDC399D444B9122CC951B58B25730A7EE5932CD85C9D49F1F99"
+    }
+  ]
 }

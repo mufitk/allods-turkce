@@ -5305,3 +5305,1196 @@ FE4096C475083323|{1}{2}{3}\nKritik vuruş şansı {4}%{5}{6} artar, ancak kritik
 FE7F71BC1CD4D06D|{1}{2}{3}{4} etkisinin emdiği hasar miktarı {5}%{6}{7} artar.{8}
 FED0901BECBB800D|{1}Düşmanı {2}{3} sn{4} boyunca dondurarak herhangi bir eylemde bulunmasını engeller.{5}\nHedefin sağlığı {6}%{7}{8} değerinin altına düşerse aldığı herhangi bir hasar etkiyi sona erdirir.{9}\nBüyücü aynı anda yalnızca bir düşmanı dondurabilir.{10}
 FF7479A0A0F25ED2|{1}{2}Irk kabiliyeti (Kavgacı){3}{4}\nHareket hızını {7}5 saniye{8} boyunca {5}%20{6} artırır. Bu etki etkinken yavaşlatma etkilerine karşı bağışıksın.{9}\n{10}Bu etki etkinken yavaşlatma etkilerine karşı bağışıksın.{11}{12}
+D608FFA4B77F9149|Aoido Gözcüsü
+EB5B06A35D53DEF9|Kuş Avcısı
+81CB4A4157485D0C|Kulüp Yöneticisi
+9FB5612396C31595|Maden Yöneticisi
+87BF6A15CCE864F6|Terzi Cadı
+B53BBCE92F26CAA1|Küçük Cadı
+5EC6680C284123DA|Mor Cadı
+BF959BFE70A65C14|Ayı Terbiyecisi
+5C3F734988CC7E5B|Kütük Avcısı
+EDBE3ADC97EB0B13|Ork Sabotajcı
+4E4B92A6EE656BBD|Ork Tutsak
+388D3CC815D4B6BE|Kertenkele Terbiyecisi
+5BC295390D6F87A4|Urun Savaşçısı
+4D428A0F622D3FBF|Lonca Arama
+CB1B0341B341F8D9|Dağötesi Ayısı
+21FB43B52DB543E9|Dağötesi Yaban Domuzu
+E600C41D89FDC050|Dağötesi Vaşağı
+4539B1AC46683CC0|Dağötesi Ördeği
+FB644CFAEDB75948|Kara Goblin
+BBE014B966C1550B|Bozkır Harpiası
+9FF565BB3D3542A5|Bozkır Sırtlanı
+5234CE6C266B175D|Dev Kertenkele
+44C125FE86988E69|Göl Deniz Kızı
+9DE74504149F4DEE|Kumar Makinesi
+0DBC4BC50726625B|Yağmacı Trol
+96DFA97AFA2BDBBB|Gergedan Ruhu
+120BC22F71914175|Dağötesi Kurdu
+A994B6FCD0DE6B29|Dirilmiş Zombi
+DBB5D16B8E35FA55|Kasaya
+88062CCA6F6AED88|Lonca arama
+E354FC6101EBB4DE|Sekme satın alma
+9DC7E90E56B2F263|İnşaat
+6ACB35A11157F202|Vahşi Bozkırlar
+4E27AAE2F9B2A5A4|Ekim 2026
+22AA1E16E19DA385|Kanya Güneşi
+144311B67547549C|Kanya Muskası
+9FC5CA0348D4C67C|Böceközü'nün Şapkası
+4167DAD3A5B1BE43|Çuhaçiçeği Şapkası
+37697F748B70F5AD|Altın Lotus
+7FCCF437260D85A3|Ruh Görüsü
+262EFA465B4346E4|göktaşından
+3C42A848968EF026|Fildişi Uzun Çizme
+28FD6EFA25F7F8F2|Fildişi Çehre
+5183C7916B9D770F|Birinci Höyük
+C5257DBCDBDB6439|Üçüncü Höyük
+C276496A8EDF3781|Kanlı Bıçak
+48EBAD3A155F53BF|Eski Tencere
+2C69E5563CC3566E|İçeri Giriyoruz
+78C235E27A8E1EB5|Derin Bira Kupası
+F7F55C3AED752BED|Haydut Suyu
+40B409A6514F73F2|Deri Ceket
+5ADEA1DC09A42C36|Asker Botları
+D666C3C1966E1423|Erin
+732A8FD03C02224A|Ayarcının
+1340137AEC5A889A|Üçüncü Tılsım
+819042B4B7046D9A|Beşinci Tılsım
+7AD7EE96D313EA8F|Altıncı Tılsım
+F5B8FA44DCEF6547|Hayvan Kanı
+AA094407C011B4F9|Kan Örneği
+422FC7DA3D3ACF0E|Taptaze!
+B38FC6269E6E66FC|Kütüphane Kartı
+8A6F352B220CC663|Ev Yemeği
+E7397A691118B3BC|Unvan: Kabadayı
+4E64274E317B1290|Unvan: Zorba
+74A59E4A9F0432AA|Göller Diyarı
+E278A0A72A8373C7|On Üçüncü Laboratuvar
+26EC13E76EEB660D|Cun Zindanı
+C16009BB25C6E350|Kraliyet Şapeli
+4C523F446995E75C|Boş Kovanlar
+3194AF0825ED6F5D|Hoş Geldin Hediyesi
+41557836B99EC5E8|"Vahşi Topraklar"
+46A8CADB412C53C3|Kayan Yıldız
+9C0C42C667B8DC72|"Takla"
+179BC1C659E1A3CC|Güzel! Başla!
+CF9B92BE0A2BB178|Bir dilek tut.
+A8789423BDF6CD0E|Işınlanılıyor…
+F0995B3B835611DD|Cun Aletleri
+63EFABF387AD86EA|Şaşırtıcı Evcil Hayvanlar
+D94C246B15541FBC|Satın Alma Hakkı
+659D91FD5F89ABD8|Üs Savunması
+E3F0E69F2C7B2C70|Sönen Kıvılcım
+17E3C78940C27213|"Ok" İşareti
+80561E104381A4F9|"Çarpı" İşareti
+D684904D42673D83|Ev Rahatlığı
+C58C1F20CC3825B2|Ruh Azabı
+AD28D0E3D7AC919B|Huzura Erdirilmiş
+713BF862CDE50D84|Golem Avcısı
+76EA49F8D9298454|Veba Kuyrukları
+6E8E3DCA7FFB6AEA|Sağlam Kabuk
+A18626BE58BE6035|Bayram Kurdu
+34D038DED78B2070|"Poyraz"
+118576C6693A0C63|"Prokurator"
+5CFE257393BE5C35|"Danışman"
+189B92B35B638D64|"Nehir Kralı"
+88AD7347FDC3FE2D|Kertenkele Lokması
+1C380887F897DF36|Çürümüş Ağ
+5EA3602E8CE08016|Sık Koza
+52F0AE695D14306C|Ağ Yumağı
+4C737A0AB3EFBE54|Hayalet Yanığı
+063352AA335DF577|Aç Darbeler
+619C0420133BE764|Küçük Yaylım
+AB5385B1DC6B1AB5|Cenaze Haracı
+AE497356FBCF88A3|Tutsak Ruh
+7D59A56EC9F17D38|Kanlı Gözyaşları
+C6C1AD6A10AC72F0|Babacığım! Baba!
+947CDD810ED5FB1F|Alan İyileştirme
+8129BCAC52307E51|Bombardıman Çağır
+89E4EBBA378B4A97|Tatula Dumanı
+5D27F906EF9ED804|Alçiçek
+5653C69B155B5CD4|Baş Gözde
+4933788029706C9A|Kabile Avcısı
+3522BC7CB06555B5|Devrildi
+C81BC8EEAB25D97B|Kıvılcım Hedefi
+5388645389A5A816|Su Darbesi
+488802A4066920D5|İncelmiş Kader
+E086FAB68EB8E71D|Pis Koku
+C3E6AF90BF9FB4BD|Veba Ateşi
+9D0B89E00B27D394|At Hamlesi
+781FD2956D4BCD22|Yer Sarsıntısı
+6A4BD56BF8060FAC|Kuş Çığlığı
+E7C3DF11003352FE|Kıvranan Engerek
+636DBC369D2C7ABD|Ölüm Hırıltısı
+764C3496D32FA03B|Köpeğin Hedefi
+1CCC0B70CE3CD512|Gizli Güç
+0DC8129FFF14209B|Ağır Kule
+52A7C231F2B44149|Astral Bağlar
+4A1F9A863D3EF122|Nazarcı İblis
+EB8A100E87B3176F|Artan Öfke
+A092F076E750BD7E|Ruh İşkencesi
+9DE3DA1391BA116E|Ne mektubu?
+1F3FAE84730A1BA7|Yumurtayı sakinleştir
+833E74D40F0C2C64|Eşya Torbası
+6AB0CE1B2B0BEEC3|Özel Menü
+3F561C7B49962292|Maya ile konuş
+8F560570EFF2CE2B|Oraya ateş et!
+178732DE9331BAC7|Kafatasları için!
+829A351E9FE0193F|Şeker'in Kulübü
+4FBD6EA6CE69ED3A|Medavey'i bul
+E1A813FB9B44FB8A|Royanir'i bul
+CFC79E0E970D9C02|Dönüş Yolu
+57E08E502952FF81|Groza'nın Sırtında
+1DED67C352771835|Irma ile konuş
+42E41B1FA9D3A9A6|Asya ile konuş
+253A3C64857205A5|Babasının Kızı
+4851AA892E0BA28D|Ateş ver
+DFC5211835C1C8C0|Gidip bakacağım
+2025F0D7B0B4C3C7|Polisin Canı
+D61FC9BA0E5B66ED|Kurtlarla yaşayan kurt gibi ulur
+EF59D4A0A1787CDE|Gidelim mi?
+C05563FE25F7504A|Mayın Kontrolü
+C6DF1403344A812D|Y-yardım et! Kardeşim!
+749AEE47DB18F631|Alet Deposu
+AA7D102A4785EDEA|Hapishane Kuralları
+AC2331B8825DAE2F|Hareket Yasağı
+4A597806125374D2|Kvas Fıçısı
+C9A460599D7CD92C|Kamyon Şoförü
+1192CCEF3B67780F|Banka Soygunu
+B6594D3DDA91AC67|Pusulayı ele geçir
+E981A22F0506E838|Sinek Ası
+AEABCE120F5F364C|Hadi ama!
+84A4172F8664222D|Sinek Altılısı
+BCA1B36AD53D2A12|Sinek Onlusu
+8E0BAAC07EE70A6D|Şaşır
+090CB80EBE426C1C|Runik Mektup
+9A8084F9066ADA64|Eski Bir Düşman
+D9BDC3660DB10D59|Birinci Kayıt
+68BC683DFE4213D6|Onuncu Kayıt
+EF027517483AB097|Üçüncü Kayıt
+C262BA1823C988EB|Beşinci Kayıt
+R18AF353722DA700E|Bana hazineden bahset
+R9255B7E48A15316C|Büyük hazinenin hikayesi
+RE564348CB3C52E33|Muazzam hazinenin hikayesi
+R31B25FBA9BAB47EA|Reaktörü 500 birim soğut
+R6B415B7AD1380528|Bana büyük hazineden bahset
+R19B1DCFB81E829B5|Bana muazzam hazineden bahset
+RAD0958DC6188B0B4|Fitil yanıp bitince patlayacak!
+R961428490A2F5BE7|Harika, hazineyi bulmayı başardın!
+R7A9996B2C9C4821B|Askeri spor kompleksi 3. kademe rozeti.
+R7199A883AEE13752|Askeri spor kompleksi 2. kademe rozeti.
+R459DD221F148EB3E|Harika, büyük hazineyi bulmayı başardın!
+R64022D14BEA31274|Harika, muazzam hazineyi bulmayı başardın!
+RB81AD9AAC88B400B|Kudret Sınavı'na katıldığın için kazanıldı.
+RE9ED6DF1DA685878|Ben buradayım, yan dükkânda ise "Nezeb'in 12 Kahramanlığı" takımını indirime koymuşlar! Ah!
+R5C114772F2D913C2|{1}Ganimet{2}
+R30EBF336948EE7A2|{1} ve onun {2}{3}
+RE95A5D2F025E43B0|{1}3x3 Kapışma lider tablosu{2}
+RCB4FD9B5E293C803|{1}Doluluk{2}
+R8370BF05D84399CA|{1}Rakibi biraz yavaşlatır{2}
+R03A5AB67E8B64CB1|{1}Görev vereni görmeni sağlar{2}
+R48FAB555201F41CE|{1}yenilen yaratık sayısı{2}
+RC05B88053A1572DC|{1}10 Kudret İksiri al{2}
+RCAF4332BA9BEF601|{1}Hazine Avı: Blanche'ın Sırrı{2}
+RE2905D2309F359EB|{1}Zadaganlı Seyyar Satıcının Zulası{2}
+RC06578337F5CFBF6|{1} ve onun {2}{3}
+R893C1AEE926437A7|{1}{2}Şanslı Bilet{3}{4}
+R5BDD0942D17CCE21|{1}{2}Büyüklüğe Erişim{3}{4}
+R42EE0119CC058FC6|{1}Hazine Avı: Cunların Sırları{2}
+R61A442AF8C5A408A|{1}Hazine Avı: Akke'nin Buluntusu{2}
+R137BA167F598F80B|{1}Hazır!{2}\nKeseni kontrol et!{3}
+R0C3D97645A673F5D|{1}Kasa - {2}{3}
+R5A1E9A9029CFAEFC|{1}"Adonis" Locası{2}\nMonsalvat{3}
+RD6D6B491D4FFBC3B|{1}Firocious yenildi!{2}
+R12E86B070DCB42A3|{1}Hazine Avı: Dafne'nin Buluntusu{2}
+R72D051672F8D6BB0|{1}Hazine Avı: Buzlardaki Define{2}
+R1B3BC45B831C1329|{1}Hazine Avı: Parlayan Küre{2}
+RB94F9A22034F909B|{1}Verileri Max'ten aldın mı?{2}{3}{4}
+R4D75C332074CF82F|{1}Hazine Avı: Çe-Go'nun Dileği{2}
+R71545CCB10750F53|Görev Verici Planı
+R332AAC5690E3AADE|Sarhoşluk Seviyesi
+R96B841C0220D9272|On İkinci Basamak
+R46D8A4ED43431DCB|On Üçüncü Basamak
+R2BD149F5F3E98A51|Görevin özü ne?
+R8D1333E7E7232C02|Sarhoşluk Seviyesi 1
+R1151842E276E1DC5|Sarhoşluk Seviyesi 2
+R2E1A3DA9C31F28FF|Sarhoşluk Seviyesi 3
+RD321215D80EC86E4|Haftalık Görevler
+RADB2DA8DD15206C4|On Birinci Basamak
+R05B75ECE9725D090|Maceralar ve Görevler
+R7EFCA112D3D2561F|Kale Kuşatması İlerlemesi
+R2974DE77AE678A87|İlerleme Düzeni Lideri
+R65459AE1C9E65D6D|«Yılan Kanatları» Yeteneği
+R002A43D155F82AA2|«Canavar Kanatları» Yeteneği
+R5C93F9C0CD2946B4|Gizli Görev Ödülü
+RCE72E3C3FD2AE8F7|«Ez ve Parçala» Yeteneğinin Kurbanı
+R6B21EEF95E775B71|Sarhoşluk Seviyesi 2 (etki)
+R0F6B90BFE5FDC6C6|«Celladın Yılansı İtirafı» Yeteneği
+R4671F466D00C542F|Görev Nayan'da tamamlanabilir
+R280C7228BD16977F|«Yutma» Yeteneğine sahip
+R8CA28D130AB0CADB|Druidlerin görevlerinden birini tamamla
+RB1FD9EB9D96D1C04|Görev İlerlemesi: Astral Miço
+RB7C581BA01CAB4E0|Görev Vericinin Kopyasını görmeni sağlar
+RE0C944F27DF1ED1C|Ormancıların görevlerinden birini tamamla
+RF38A3BDF4235072D|Köy görevlerinden birini tamamla
+R9D56751347E0716B|«Hazırlık %99» görevini tamamla.
+RA0FABF3E5ABF95B5|«Celladın Uçurum İtirafı» Yeteneği
+RC5F76158DCCA4F54|Öfke yandaşlarının görevini tamamla
+R4A93EEFEAD021FB9|«Hava Geçidi» görevini tamamla
+R731B9162149BD428|Dağötesi Tekrarlanabilir Görevleri Tamamlandı
+RB4B7C7194BC20D40|Mahkumların görevlerinden birini tamamla
+RFFE8E4EFD2B6B418|Milis görevlilerinin görevlerinden birini tamamla
+R834A4796833F67AF|Kozyr'ın haydutlarının görevlerinden birini tamamla
+RA0D2E89075375546|Karakoldaki hizmetkârların görevlerinden birini tamamla
+R73FD9681DC3E704C|5. gelişim seviyesi için tahmin iste
+R811CC0ED1474C05C|Sıradan saldırı dışında yetenek kullanmaz.
+RD266FF928850C03E|Görevi tamamla: Düşman orklara yardım et
+RC2D1644885AEE38D|Görevi tamamla: Tarafsız orklara yardım et
+R859C9F85CE91E514|Görevi tamamla: Dost orklara yardım et
+R073192502F560203|Smeyana'yı, İlerleme Düzeni'nin liderini sor
+REE48FCB3D24C5D5F|Çevre sakinlerinin görevlerinden birini tamamla
+RCF308B541FCC10A2|«Hava Geçidi» görevine sahip olman gerekir
+RA96B8D436ED08D80|Dağötesi'nin herhangi bir hizbi için görevler sayılır
+RC17530CCDED66204|Yetenekleri bara yeniden dizmesini iste
+RE6D0FE8983546A6A|Babah'ın hırsız dostlarının görevlerinden birini tamamla
+RA347477B6B40E55C|Dağötesi'nin herhangi bir hizbi için görevler sayılır.
+R2CD1616F512ED83F|Zindanlardaki savaşçıların görevlerinden birini tamamla
+R29384F95029E6C30|Goblingrad'daki milisin görevlerinden birini tamamla
+R8DA22F9F9D5B7A97|Terk edilmiş köydeki görevlerden birini tamamla
+RBB8BA13725C932F6|Yetenekleri ve Gelişim Aşamalarını yeniden öğrenmesini iste
+RBC5D2AA97E62F738|Smeyana'ya İlerleme Düzeni'nin sınavını sor
+R4B40712533CF3870|Goblin hükümetinin görevlerinden birini tamamla
+R47AC17F65E6F3163|Sarang Kido ile konuş ve görevlerini tamamla.
+R753E9F67265DAB86|Smeyana'ya İlerleme Düzeni'nin sınavını sor.
+R6FD2DCD2DA93E60E|Etki üç seviyeye çıkarsa görev başarısız olur!
+R5A8499E474D32E4E|40. gelişim seviyesi için ikinci bir tahmin iste
+R09CDC9FA7C77CE87|Yengeç yarışlarının görev büyüleri (tropik atol)
+RC5BE1A9EAA5397F7|110. gelişim seviyesi için tahmin al
+RAF1C8A00F3337117|Dağötesi'nde 3 tekrarlanabilir günlük görev tamamla.
+R81EFA46519590453|Dağötesi'nde 15 tekrarlanabilir günlük görev tamamla.
+RB31E3D1519FC9080|«Gök Gürültüsü» operasyonunun görev zincirini tamamlayınca alındı.
+RD9303CD8FE81327A|115. gelişim seviyesi için tahmin al
+RF1B22694569094F8|Kalıntı ustasından günlük görevleri vermeye başlamasını iste
+R6E0661203D0FD180|{1}İlerleyen Kalkan {2}{3}
+R217FB191A2A41D22|{1}Seviye: {2}{3}
+R8125C502FA834215|{1}«{2}» görevini tamamla{3}
+R8472D0A5DDF354E8|{1}Görevden Vazgeç{2}
+R7409CBB97E303512|Yetenek, «Ufukta Sürü» görevi tamamlanınca alındı.
+R4E9D7D0B4F20B607|{1}Görevi Paylaş{2}
+R1AA1EC49C5C4D2EC|Güç, kuvvet değildir; başkalarını ona inandırabilme becerisidir.
+RC8486AC77B408828|Klan görevlerindeki ilerlemeyi izlemek için sarmalayıcı görev.
+R03D9455532BB4E23|{1}{2} görevi başarısız oldu.{3}
+RF121D7668184A443|{1}{2}Yetenekler: {3}{4}{5}
+RD5FCCDC5AAD119CA|{1}Tüm günlük görevleri günde 1 kez daha tamamla{2}
+RB3C046A2DE92B6CD|Sadakatlerini kazanmak için Öfke yandaşlarının görevlerini tamamla.
+RD6776E1220543AAE|Sadakatlerini kazanmak için Öfke karşıtlarının görevlerini tamamla.
+R22FBA7B84CEFCE0D|{1}Görevden vazgeçersen şunu kaybedersin: {2}.{3}
+R0B12478A5413E2FA|Yetenekleri, Saldırı Veçhesi'nde oynamak için bara dizelim mi?
+R2BDC630AC343FBF7|{1}{2} görevi sunucu tarafından silindi.{3}
+R50D2F79C637A5491|Sadakatlerini kazanmak için tarafsız grupların görevlerini tamamla.
+R8EB7FDDF58332752|{1}Seviye: {2}{3}
+RBA9E4B37EEE62F9C|{1}{2}Seviye: {3}{4}{5}
+R3E99F7DBB2F4A6BB|{1}Yeni bir görev aldın: {2}.{3}
+RE310C7CAA49DD200|Yetenek, «Karanlık Portalın Ötesinde» görevi tamamlanınca alındı.
+R79B60E682FE455DB|Nayan: Veronica Yaratım gücünü, yani hayat yaratıp koruma yeteneğini sınıyor.
+R2115F9966F34B13D|Negus Rik ve yardımcılarıyla konuş, onların görevlerini tamamla.
+RABDCCE72F1CBF06E|«Hava Geçidi» görevini 7 kez tamamla ve bir Ödül Madalyası edin.
+RE4916D3FEBA7D218|Negus Rik ile konuş ve bir dizi deney yaparak görevlerini tamamla.
+R141A58149CDF237D|Nayan: Smeyana, olanaksızın sınırlarını silen teknoloji İlerlemesi için çabalıyor.
+RDD66D86E8F8B4061|Selamlar yoldaş! Pekâlâ, «Orbifold» operasyonunun ilk aşaması başarıyla geçti!
+R19DED90686D77CE8|{1}Hata! Görevden vazgeçtiğin için şunu alıyorsun: {2}.{3}
+REABA6F95956757BA|Nomarkh Bassel ve çalışanlarıyla konuş, onların görevlerini tamamla.
+R4462C29DB4CF2677|«Dion Oyunları: Engelli Koşu» görevini ek koşullarla tamamla
+RD89C2A42FCED6FA1|{1}Tebrikler! Şu görevi tamamladın: {2}.{3}
+RD0F40EC6FF8C7FC5|{1}{2}Tehlike Seviyesi: {3}{4}{5}
+R05CF7818F086504C|{1}Şu görevden vazgeçtin: {2}.{3}
+RBEBB055716FD23F5|{1}Bu görev atlanamaz.{2}
+R49232485B5F4BFCF|Saldırı Veçhesi'nde tam anlamıyla oynamak için Yetenekleri ve Gelişim Aşamalarını öğrenelim mi?
+R677DC71F80D001C9|Günlük görevleri yaparak Rodogor Kirah Alayı ile 10000 itibar kazan
+RA27A959C600B7470|{1}{2}Seviye: {3}{4}{5}
+R038F6CD27FB0904A|{1}Seviye:{2}
+R17DDFA9013F93D77|{1}Yetenek, «{2}» görevi tamamlanınca alındı.{3}
+RD4A33D5CE23A78BE|{1}Yetenek, «{2}» görevi tamamlanınca alındı.{3}
+RD784C9AE8920375F|{1}Hata! {2}, görevden vazgeçtiği için şunu alıyor: {3}.{4}
+R2611F3DD7386A623|{1}{2}Seviye: {3}{4}{5}{6}
+RFCAA5B929BC75E0B|{1}{2}Seviye: {3}{4}{5}
+RA7D9D178022F6437|{1}{2}Gelişim Aşaması Bonusu: {3}{4}{5}
+R5024A36451DA4720|Sarang Kido ve yoldaşlarıyla mevcut durumu konuş, ardından görevlerini tamamla.
+R56BCC500B829E704|Buradan Hızlandırılmış Gelişim Bölgesi'ne gidip hızla yüksek seviyeye ulaşabilirsin!
+R2162DDA653AB0B8A|{1}{2} sana {3} görevini öneriyor.{4}
+R623379561F43EB97|{1}{2}Basamak: {3}{4}{5}
+R8B3D46E820CFEB22|{1}{2}Seviye yükselme ilerlemesi: %{3}{4}{5}
+R4BA5D5620EDD9725|% ilerleme kazan (ayrıntılı koşullar için görevi takip et ya da üzerine gel)
+R31DF2F451013F633|{1}{2}, {3} yeteneğinden{4}.{5}
+RF2B947B79B389A31|{1}{2}, {3} görevini kabul edemiyor.{4}
+R913A59985761E6E8|{1}Ekranın sağ tarafında {2}kısa görev listesi{3} var.{4}
+RF7F95349D7597F44|{1}{2}Eşyanın seviyesi yükseltilebilir{3}{4}
+R23579949A3544C27|{1}{2}Beceri seviyesi: {3}{4}{5}
+RCC66FA9448A2B040|{1}{2}Görev alındı: "{3}"{4}{5}
+RCECC6514FE7B5B35|{1}Güçlendirici {2} - {3}: Görev Atlama{4}
+RDB13E64C34E68371|{1}Güçlendirici {2} - {3}: Görev Atlama{4}
+R42905689A7901C2C|{1}Güçlendirici {2} - {3}: Görev Atlama{4}
+R6C7B330E278472E8|{1}Güçlendirici {2} - {3}: Görev Atlama{4}
+R097897F6E7361CEE|{1}Güçlendirici {2} - {3}: Görev Atlama{4}
+RDEC126BEE660449C|{1}«{2}» ya da «{3}» görevini tamamla{4}
+R393283E6CAB56297|{1}«{2}» ya da «{3}» görevini tamamla{4}
+R92E73C02A58D29E8|{1}«{2}» ya da «{3}» görevini tamamla{4}
+R5BB49DEF3A7BB036|{1}{2}"{3}" görevi başarısız oldu{4}{5}
+R3A87C34ED3F59F11|{1}{2}"{3}" görevi güncellendi{4}{5}
+R24CF0C418530B7DB|{1}{2}«{3}»{4} yeteneği yeniden kullanılabilir.{5}
+R3FD156C2E280D7B6|{1}{2}, boşa kullanılan {3} yeteneğinden.{4}
+R8F1FE9217F555808|{1}{2}Otorite Seviyesi:{3} {4}{5}
+R53FC495DA0FD4C3E|{1}{2} yeteneğini kullanırken ıskaladın, {3}.{4}
+R5B8FB53885188487|{1}{2} görevini ya da {3} görevini tamamlaman gerekiyor{4}
+R33ABAB325B3A3651|{1}{2} görevini ya da {3} görevini tamamlaman gerekiyor.{4}
+R1DC0AFF31A68C52F|{1}{2} görevini ya da {3} görevini tamamlaman gerekiyor.{4}
+R29E2FDA97C653E16|{1}{2} görevini ya da {3} görevini tamamlaman gerekiyor.{4}
+RBA47B7F9C42CA0DC|{1}{2} görevini ya da {3} görevini tamamlaman gerekiyor.{4}
+R78957159433F36F5|{1}{2} görevini ya da {3} görevini tamamlaman gerekiyor.{4}
+R27889BCDCA5F834D|Eylem çubuğundaki yeteneklerde kısayol tuşu yazılarının gösterilmesini kapatmanı sağlar.
+R2A82112BA01387A3|Etki bitmeden finişe ulaşırsan sen ve eşin görev için artırılmış ödül alırsınız.
+R8148B0733CFEC879|{1}{2}"{3}" görevi sunucu tarafından silindi{4}{5}
+RA5F68251FF702DF2|{1}{2}"{3}" görevinden vazgeçtin{4}{5}
+RF9B7E0AB8E2299DF|{1}{2}"{3}" görevi başarıyla tamamlandı{4}{5}
+RB2BA5B6059B89CFE|11. gelişim seviyesi için tahmin iste
+R07EE7840D4048A13|14. gelişim seviyesi için tahmin iste
+R9C6A90CD891A5501|16. gelişim seviyesi için tahmin iste
+RB6249B1232D7DAC9|19. gelişim seviyesi için tahmin iste
+R963ED71BC53DC496|21. gelişim seviyesi için tahmin iste
+RBD539DDD037FAD9B|23. gelişim seviyesi için tahmin iste
+RE91752CEFF79C41A|26. gelişim seviyesi için tahmin iste
+RB9A5B3BB7ED61F44|27. gelişim seviyesi için tahmin iste
+RFA7BF6B19A39FF08|31. gelişim seviyesi için tahmin iste
+RA938461B226C747A|34. gelişim seviyesi için tahmin iste
+RF2249D62CAE466DC|35. gelişim seviyesi için tahmin iste
+R3B537D3DDDD6157E|36. gelişim seviyesi için tahmin iste
+RD9E76EFC9A2DEE02|37. gelişim seviyesi için tahmin iste
+R7AC6274D31D979EE|38. gelişim seviyesi için tahmin iste
+RED0A39C717C57E28|39. gelişim seviyesi için tahmin iste
+R934A4518966B3668|40. gelişim seviyesi için tahmin iste
+R1E0DAEFC7D7EC0FF|42. gelişim seviyesi için tahmin iste
+R5DE0A0F2E9141C9B|45. gelişim seviyesi için tahmin iste
+R091A6EB3809562AA|51. gelişim seviyesi için tahmin iste
+R643FB5E1AD1D5DF9|{1}«{2}» görevini tamamla{3}
+R83C0F4B14C1680A4|{1}«{2}» görevini tamamla{3}
+R8519C1B0E68B0DA3|{1}«{2}» görevini tamamla{3}
+R8E3ECA95CBFB2A7F|{1}«{2}» görevini tamamla{3}
+R49EF17BE560C930B|{1}«{2}» görevini tamamla{3}
+RB0031E318CD36CEF|{1}«{2}» görevini tamamla{3}
+R3BF9EE222079330C|{1}«{2}» görevini tamamla{3}
+R878519E712A2879D|{1}«{2}» görevini tamamla{3}
+RFE0F29FE712CE55B|{1}«{2}» görevini tamamla{3}
+RCCF5330BB8F30EEA|{1}«{2}» görevini tamamla{3}
+R80182F8E05FBADD7|{1}«{2}» görevini tamamla{3}
+R4264C2EBA1CF11F9|{1}«{2}» görevini tamamla{3}
+R6DEB14EB8F4A9A51|{1}«{2}» görevini tamamla{3}
+R6BA4A9494899B102|{1}«{2}» görevini tamamla{3}
+RAA43162939A0861A|{1}«{2}» görevini tamamla{3}
+R2AFEC66DB20275C8|{1}«{2}» görevini tamamla{3}
+R48456E3B98DA7A3A|{1}«{2}» görevini tamamla{3}
+R70D8C5DD3F7D4013|Sarang Kido ile konuş, ardından melez çiftliğinin sırrını çözmek için görevlerini onunla birlikte yap.
+R8345A16F6B06D013|Tuzlalarda 4 goblin tuz toplayıcıyı öldür. Görevi tamamlayınca sanatoryumdaki Aleksey Zenitsin'e haber ver.
+R7B458FEFB2A98B8E|Bu aşama, Kvator'daki Dağötesi'nde, Karakol'da 120. seviyede Skrakan'la başlar ve yine onunla orada biter.
+RDCB0FC534266C5D6|{1}Kıyıya 2 işaret feneri yerleştir ve görevi tamamlayınca izci Rodion Zorgin'e bildir.{2}
+R8D19D01B574E1756|{1}Kıyıya 2 işaret feneri yerleştir ve görevi tamamlayınca casus Nikola Kuznetsov'a bildir.{2}
+R20073B8DB383BC3E|{1}İVO'nun üç sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimci Şram Lesnıh'a bildir.{2}
+R6D051DC25A668748|Bu aşama, Zadagan'da 114. seviyede Nomarh Hacı'yla başlar ve yine onunla, aynı yerde ve aynı seviyede biter.
+R8120B84DCE259A7F|Bu aşama, Zadagan'da 115. seviyede Naguş Şed'le başlar ve Sarang Kido'yla, aynı yerde ve aynı seviyede biter.
+R64B250307BEB97DC|{1}İlerleme Düzeni'nin tarifiyle yapılmış bir içecek.{2}\nHerhangi bir kahveden daha iyi canlandırır. Gerçek bir enerji yüklemesi.{3}
+R1A7525870E6953FF|{1}{2}, süre dolduğu için {3} görevini öneremiyor.{4}
+R70258BC3076C46C6|Ejder Yüzüğü'nün dört sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimci Klık Mednolobıh'a bildir.
+R1E4E9377EE443749|{1}Poligona kurulan üç totemin okumalarını al. Görevi tamamlayınca Zmeyelovlar'dan Şip'e haber ver.{2}
+R50438682FD039A3F|Bu aşama, en yüksek seviyede Kişisel Allod'unuzdaki çalışma odasında Yumurta'yla başlar ve yine orada Vienna'yla biter.
+R94539345236412BF|{1}{2}«{3}»{4} yeteneği etkiyi emer ve ek hasar verir.{5}
+RB937C5EE44782085|Arındırma tomarını paniğe kapılmış işçilere kullanıp üçünü paniğten kurtar. Görevi tamamlayınca Topallar'a haber ver.
+RC031022AAB3B5961|{1}{2} - {3} görevlerinden birini anında tamamlamanı sağlar.{4}
+RFE6D03B37A32385F|{1}{2} - {3} görevlerinden birini anında tamamlamanı sağlar.{4}
+R18603B6837DD5123|{1}{2} - {3} görevlerinden birini anında tamamlamanı sağlar.{4}
+R1C675768B5C8BAFC|{1}{2} - {3} görevlerinden birini anında tamamlamanı sağlar.{4}
+R2141AEB2D3F78250|{1}{2} - {3} görevlerinden birini anında tamamlamanı sağlar.{4}
+RC98731364F5F7600|Bu aşama, İzun'da kampında 122. seviyede Çılgınların Öfkesi'yle başlar ve yine onunla, aynı yerde ve aynı seviyede biter.
+R770FB9086B76F83A|Bu desteğin her yığını, yeteneklere (Gelişim Aşamalarına değil, tam olarak yeteneklere) harcanabilecek 1 ek yetenek puanı verir
+R60C15D0B1CB38F69|Yazes Kesimi'nde 6 can alıcı iblisi ya da sert iblisi öldür ve görevi tamamlayınca gazi Eldar Bıvalin'e haber ver.
+RCE8D0A6F57F6BD48|{1}{2}Bu görev birden çok kez yapılabilir.{3}{4}{5}{6}{7}
+R24AC9DFE0E16022E|{1}NİİMANANZEM'in üç sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimci Semer Makha'ya bildir.{2}
+R5C4FEEADBE98B3A3|Dünya Gizemleri'nin bu aşaması, Zadagan'da 115. seviyede Sarang Kido'yla başlar ve yine onunla, aynı yerde ve aynı seviyede biter.
+R36CD66E25FF4E389|{1}Yetenek, «{2}» ya da «{3}» görevi tamamlanınca alındı.{4}
+RC08F7E425928C636|{1}Yetenek, «{2}» ya da «{3}» görevi tamamlanınca alındı.{4}
+R9E6235E531310A70|{1}Tenebra'nın üç sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimci Harold di Arder'e bildir.{2}
+RAFFA87E0DFB48F55|{1}Siveriya'nın üç sınır taşını bul ve onlara dokun. Görevi tamamlayınca yerbilimci Mitrofan Gomonov'a bildir.{2}
+R91560639316D9B4F|Bu aşama, Kvator'daki Dağötesi'nde 117. seviyede Prens Finist'le başlar ve yine onunla, aynı yerde ve aynı seviyede biter.
+RB5DA89306937BD73|{1}Çok gizli bir görev için acilen Aydenus'un yanına gelmen emredildi.\n{2}{3}
+RA12494DB6E46EDC2|{1}Görevleri tamamlayınca alınan {2} para birimi miktarını {3}%30{4} artırır.{5}
+RDE7B1834D25A7E1E|{1}Yetenek, «{2}» ya da «{3}» görevi tamamlanınca alındı.{4}
+RC4E68FEBAC1FA331|{1}Yazes Kesimi'nin dört sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimci Sarang Hey'e bildir.{2}
+RAFCC3A63A7A34A91|{1}Diğer önemli görevler: {2}{3}/{4}{5}{6}
+R07BC582158FD61D2|{1}Verilen süre içinde 116 puana ulaşırsan {2} görevi tamamlanır.{3}
+RE92E0B350621B296|{1}Yeni Toprak'ın üç sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimciler Sürünenler ailesine bildir.{2}
+R67BCD64F1B5590EE|Bu aşama, İzun'da kampında 122. seviyede Çılgınların Öfkesi'yle başlar ve Goblingrad'da 123. seviyede Maks'la biter.
+RF3998FE4E7AF9FFC|Dünya Gizemleri'nin bu aşaması, Zadagan'da 115. seviyede Naguş Şed'le başlar ve Sarang Kido'yla, aynı yerde ve aynı seviyede biter.
+RDDD2C0D3634029B3|Dünya Gizemleri'nin bu aşaması, Zadagan'da 115. seviyede Sarang Kido'yla başlar ve Nezebgrad'da aynı seviyede Yasker'le biter.
+RD2942D1EE158DBC7|{1}Tamamlanan önemli görevler: {2}{3}/{4}{5}{6}
+RE55C5CD8A03C3BE6|Şu an yetenek yönünü değiştiremez, yetenek ve özellik puanlarını yeniden dağıtamaz ya da ekipmandaki özellikleri değiştiremezsin.
+R54899CDE89125E7A|Dünya Gizemleri'nin bu aşaması, Zadagan'da 115. seviyede Sarang Kido'yla başlar ve Novograd'da aynı seviyede Aydenus'la biter.
+R6603E940BE3823CE|6 dağ cücesini ve onların reisi Kısabacak Barlas'ı öldür. Görevi tamamlayınca Prohindeyevka'daki paralı asker başı Surovotur'a haber ver.
+RB1AACB31EF3F90DD|{1}Yazes Kesimi'nin dört sınır taşını bul, onlara dokun ve görevi tamamlayınca yerbilimci Pierre di Grander'a bildir.{2}
+RAE37BB54673A54C8|{1}Ölü Deniz'in dört sınır taşını bul ve onlara dokun. Görevi tamamlayınca yerbilimci Vladimir Lıçkin'e bildir.{2}
+RAE32ED18A3247955|6 Birlik milisini ya da gazisini ve 1 Birlik onbaşısını yok et. Görevi tamamlayınca Örümcek Yamacı'ndaki Eğrielli Kıskaç'a haber ver.
+RABB258DB96150FFF|6 İmparatorluk erini ya da onbaşısını ve 1 çavuşunu yok et. Görevi tamamlayınca Örümcek Yamacı'ndaki Kavgacılar ailesine haber ver.
+R5EF6A4A5908119F5|Savaşçılar Adası'na 4 Muhafız propaganda afişi as ve görevi tamamlayınca Muhafız albayı Salihlerin Gözü'ne haber ver.
+R2CCE8A53454D339F|Bu aşama, Kvator'daki Likhobori'de Kel Dağ'da 120. seviyede Rada'yla başlar ve Nezebgrad'da 120. seviyede Nezeb'le biter.
+R5F575764000DC916|Bu aşama, Kvator'daki Likhobori'de Kel Dağ'da 120. seviyede Rada'yla başlar ve Novograd'da 120. seviyede Skrakan'la biter.
+R61E206538BA5B436|Bu aşama, Cigran'da Sadrok yakınındaki kazı alanında 110. seviyede Nomarh Jezerith'le başlar ve yine onunla, aynı yerde ve aynı seviyede biter.
+R8CBBB4CC6CC49BFD|{1}Görev, herhangi bir postacıdaki Erfar Süslüdil'in «{2}» mektubundaki eşyayla başlatılabilir{3}
+RD69A2069E0E64809|{1}Astral Çukur'un diriliş noktalarının yanına 2 işaret feneri kur. Görevi tamamlayınca Sarbaz Nar-Şetan'a haber ver.{2}
+R801DCAD7F5A8ABB7|{1}{2}"{3}" görevi alınamıyor. Eşya için yer yok.{4}{5}
+R8A6956AAFEF83591|{1}«Soğukkanlılık ve beklemeyi bilmek, yeni bir düelloya kazanma kararlılığıyla giren herkesin vazgeçilmez parçasıdır».{2}
+RA15AFA32DDD0E04F|{1}{2}Regata{3} {4}\n"Regata" görevinin ödülünü iki kat alırsın.{5}\n{6}{7}
+R4BC59B4BE7766E8B|{1}Gelişim seviyesine göre inanılmaz sadık bir yaratık.{2}\n{3}{4}\n{5}{6}
+RDBCF79575CABD22D|{1}{2}«{3}»{4} ve {5}«{6}»{7} yeteneklerinin hasarı arttı.{8}
+R847FFB6044201FB2|Birlik'in kaçaklarını etkisiz hale getir: 4 asker ya da rahip ve Feofan Balandov. Görevi tamamlayınca askeri hapishanedeki Larisa Nevolina'ya haber ver.
+RBC978CAFD0262910|Bu aşama, İzun'daki Goblingrad'da 123. seviyede Maks'la başlar ve yine Goblingrad'daki kulübünde aynı seviyede Iris di Delis'le biter.
+RDBB6BAC9AE6A0388|Bu aşama, Nezebgrad'da 115. seviyede Yasker'le başlar ve Kvator'daki Şlegerlogt Şatosu'nda aynı seviyede Svetlana Valirskaya'yla biter.
+R545C82C27AA7664E|{1}Sen{2} {3}{4} yeteneğini kullandın, {5}{6}.{7}
+RDD3FB3DF094378EC|Bu aşama, Novograd'da 115. seviyede Aydenus'la başlar ve Kvator'daki Şlegerlogt Şatosu'nda aynı seviyede Svetlana Valirskaya'yla biter.
+R325DCBBC04F5D805|{1}Zor bir görev için grup bulmak, {2}ilan panosunu{3} kullanırsan çok daha kolay olur.{4}
+RCB8BAA67F2A9B003|Bu aşama, İzun'da Skulnar Kolezyumu yakınında 124. seviyede Step Kafatası'yla başlar ve İzun'daki Katorjansk'ta 125. seviyede Yasker'le biter.
+R6A9C7B571B32D866|{1}{2}Paralı askerlerin hizmetinden{3} yararlanmak için yetenek kitabını aç ve «Paralı Asker Sözleşmesi» yeteneğini kullan.{4}
+RED9BF7DF83B09FE7|{1}«{2}» görevini tamamla: geminin ekibinin neyle karşılaştığını anlamak için bilim insanı Zem'e sor.{3}
+RD90CD717CAE09487|Bu aşama, Kvator'daki Dağötesi'nde Karakol'da 119. seviyede Rada'yla başlar ve Şlegerlogt Şatosu'nda 119. seviyede Svetlana Valirskaya'yla biter.
+R09203C280F177B11|{1}Sadrok Sarayı'ndaki Cinli Arabayı yüksek zorlukta, «{2}» yeteneğinden hasar almadan yok et.{3}
+RC662B28951FF1B92|{1}Doğu Ormanı'ndaki dört hasta oduncuya druid iksiri dağıt. Görevi tamamlayınca druid Blagolyub Pimenov'a haber ver.{2}
+R2AA881ECD334FDF4|Bu aşama, Kvator'daki Likhobori'de cadı köyünde 120. seviyede Olga'yla başlar ve Likhobori'deki Kel Dağ'da 120. seviyede Rada'yla biter.
+R06B9F5653D4703E0|{1}{2}{3}{4} seninle bir görev paylaşmak istiyor. {5}{6}{7} görevi kabul edilsin mi?{8}
+R61DDB6C5C8C519BF|{1}{2}«{3}»{4} yeteneğinin bedeli {5}{6}{7} damla kana düşürüldü.{8}
+R7A69A29AD4B37403|{1}Düşmanı zihin gücüyle ezer ve büyük hasar verir.{2}\n{3}\nYeteneği kullanmak için {4} etkisinin 3 seviyesini harcar.{5}
+RB0DE757BB19312FD|Sarang Kido ve Naguş Hay'ı yanına al, Naguş Rik'in yanına git, ondan durumu öğren ve onun ile yardımcılarının bir dizi görevini yap.
+R26A453C74B8DD270|{1}Daha önce tamamlanmış {2}«Romantik Koşu»{3} görevini teslim etmeden koşuya katılamazsın.{4}
+RF646ACE6CE8DA0B0|{1}Bu şapkaları Sarnaut'un en iyi binicileri takar!{2}\n\n{3}Gizemli telepatogramdaki görevi tamamlayınca alındı.{4}{5}
+RAD4F520F6EEA5F71|{1}Üç Zadaganlıyı, orku ve Dirilen Zem'i Arınma Diyarı'na gönder. Görevi tamamlayınca Birlik Savunucuları voyvodası Rogneda Boykova'ya haber ver.{2}
+RF43F6D50FC025332|{1}Şeytan Şehri Kapısı ile yanındaki iblis geçidinin yanına 2 dedektör yerleştir. Görevi tamamlayınca Rogneda Boykova'ya haber ver.{2}
+RA79A9B7933160084|Bu aşama, Kvator'daki Dağötesi'nde Şlegerlogt Şatosu'nda 119. seviyede Svetlana Valirskaya'yla başlar ve Karakol'da 120. seviyede Skrakan'la biter.
+R645498D16F85CF46|Bu aşama, Isa'da portal yakınındaki Urun Vadisi'nde 120. seviyede Mrak'la başlar ve İzun'daki Katorjansk'ta 121. seviyede Stepan Lyamkin'le biter.
+RD4EC0B2570317CB9|{1}Görevdeki tüm ilerleme kaybolacak. {2}{3}{4} görevinden gerçekten vazgeçmek istiyor musun?{5}
+RFD2A0B7037DBFB45|{1}Birlik ile İmparatorluk arasında 910 yılının 4 Mart'ına planlanan ölümcül savaşı engelle. Görevi tamamlayınca Kavşak'taki Gorislav'a haber ver.{2}
+R742EEE7811474AD2|{1}15. gelişim seviyesine ulaş, ışınlanma tomarıyla NİİMANANZEM takımadasına git ve bilim insanı Sarang Lue'yle buluş.{2}
+R57D1235B69A3AAD8|{1}Görev ödülü olarak ek olarak {2} alacaksın! {3}\n{4}Etki, görevden vazgeçersen kaybolur.{5}{6}
+R2DD8429A1ECEB5E2|{1}Görev ödülü olarak ek olarak {2} alacaksın! {3}\n{4}Etki, görevden vazgeçersen kaybolur.{5}{6}
+RE36CF6800BBCD756|{1}{2}Otomatik hareket{3}, dünyada kolayca dolaşmanı ve görev yerlerini hızla bulmanı sağlar.{4}
+R79A629C6729EFBCF|{1}Mevcut yetenekleri geliştiren ve yenilerini kazandıran {2}Gelişim Aşamalarını{3} nasıl alacağını öğretmeninden öğrenebilirsin.{4}
+R1F4A1BA9C36F3416|{1}Seçilen eş, daha önce tamamlanmış {2}«Romantik Koşu»{3} görevini teslim etmeden koşuya katılamaz.{4}
+R4F86EB0FB65A2C93|{1}{2}Dost oyuncular{3}, hizbinden olan; onlarla sohbet edebileceğin, eşya takas edebileceğin ve birlikte görev yapabileceğin oyunculardır. {4}
+RA53520012C046D09|{1}«{2}» görevi için ek ödül alacaksın! {3}\n{4}Etki yalnızca Tropik Atol'de görünür.{5}{6}
+R4FAED16CB0BC79CF|{1}{2}{3}{4} görevinin tamamlanması için verilen süre içinde 116 puana ulaş.{5}{6}{7}
+R8C18BCDC389748E2|{1}{2}«{3}»{4} yeteneğinin emdiği hasar miktarı {5}{6}%{7} artar.{8}
+RA3847044313E9A03|{1}{2}{3}\n{4}{5}\n{6}«{7}»{8} yeteneği artık hazırlık gerektirmiyor.{9}
+RDE176A37C18ACD1B|{1}{2}İnci Avcısı{3} {4}\n«İnci Avcısı» görevinden 3 kat daha fazla deniz kabuğu ve kabuk hediyesi alırsın.{5}\n{6}{7}
+RFB8ED7F6EC8903D8|{1}Sadrok Sarayı'ndaki Cinli Arabayı yüksek zorlukta, ekipten hiç kimse «{2}» yeteneğinden hasar almadan yok et.{3}
+R61214E9B909A922C|{1}{2}Karakterin gelişimini hızlandırmaya{3} özel eşyalar yardım eder: {4}Bilgi Kitabı{5} ve {6}Etki Cildi{7}.{8}
+RA7865497E8687B62|{1}{2} yeteneğini kullanmak bir {3} etki seviyesi verir.{4}\n{5}\nÜç etki seviyesine ulaşınca {6} yeteneği kullanılabilir.{7}
+R28094640678C40A6|{1}{2}"{3}" görevi alınamıyor. "{4}" cebinde eşya için yer yok.{5}{6}
+RDD7A7A587340FDFF|{1}{2}"{3}" görevi tamamlanamıyor. "{4}" cebinde eşya için yer yok.{5}{6}
+RD2A22D4A0CA42DB8|{1}Yetenek, Mayıs bayramları sırasında «{3}» görevinin ödülü olarak alınan {2} eşyası sayesinde kullanılabilir.{4}
+R67574C8923CB6EF2|{1}Aldığın tüm görevler, {4}«L»{5} tuşuna basarak açabileceğin {2}Görev Kitapçığı{3}'na kaydedilir. Görevlerin farklı türleri vardır.{6}
+R57A82A0A7D9119CE|{1}Yetenek, «{2}» eşyası sayesinde kullanılabilir.{3}\n{4}Warface ortak etkinliğindeki «Gök Gürültüsü» operasyonu görevi tamamlanınca alındı.{5}{6}
+R912720C5A27FADE5|{1}{2}Yazes Kesimi'nde yapılan görevlerden birinin ödülü artırıldı. Yeni ödülün tamamını gönderiyoruz. İyi oyunlar!{3}{4}
+R3F8160BB0A2B5AC3|{1}Pagan artık kanallı yetenekleri ve {2}«{3}»{4} ile {5}«{6}»{7} yeteneklerini kullanırken hareket edebilir.{8}
+R04853434A1DE6D81|Cesur Prayden Murk seni yardıma çağırıyor: Kharyskhan geri döndü. Isa ve Gibberlinglerle eski düşmanlığını bırakıp barış yapmaya hazır olan Urun halkı yeniden tehdit altında. Ancak Kharyskhan ve çağırdığı kadim buz tanrısı Helad'ın güçleri Murk'un planlarını bozabilir.
+R3203B2301DDB7DE0|Kharyskhan adıyla da bilinen Skulnar the Northwind, kendisine sadık birkaç Urun ile Isa'dan ayrılıp orkların anavatanı İzun'a gitti. Onun peşine düştün, ama eski ve dengesiz portal yüzünden yolda birkaç ay mahsur kaldın. Bu sürede Skulnar the Northwind İzun'da güçlendi ve ork klanlarını kendi yönetimi altında toplamaya başladı.
+R75EAEBE22F5E5DBA|Eski tanıdığımız, Çöp Sahası orklarının lideri Acımasız Öfke, Skulnar the Northwind'e katılmayan ork klanlarını topluyor ve onların saygısını kazanmaya çalışıyor. Görünüşe göre iki reisin anlaşmazlığını savaşsız çözmenin tek yolu, bütün klan liderlerinin katıldığı kurultay. Ama kurultay toplamak da kolay değil: farklı ork gruplarının desteğini almak ve en önemlisi, böyle bir toplantı için tarafsız bir yer bulmak gerek.
+R459F1DDE5695E8F5|Orkların kavgası yalnızca orkları ve İmparatorluk'u ilgilendirir gibi görünüyordu, ama hayır! Kendi amaçları peşindeki elf istihbaratı da oyuna giriyor. En yeni silahların alımını elflerin finanse ettiği ortaya çıktı, ama nedeni henüz belli değil. Kesin olan tek şey, eski tanıdığımız Iris de Delis için çalışan Max adlı küçük bir kumar hilebazının bu işe karıştığı. Max'in yardımı olmadan Iris'e ulaşılamaz...
+RA24766DCFB2D6CA6|Elflerin amaçları hakkında biraz daha bilgi edindin: Orklar olmadan İmparatorluk'un kimse için tehdit olmayacağını düşünüyorlar. Nezeb'in Rodogor ile ittifak kurduktan sonra ilk iş olarak elflerin Grokh adasına saldırdığı düşünülürse, bunda haklılık payı var. Sıradaki hedefin de belli oldu: Kurultay için yer vermeye hazır olan goblin suç patronu Uzkur Bugatay ile görüşmek... Peki Uzkur'a güvenmek doğru mu?
+RF7E35E2E0E3FAB7B|Iris ve Uzkur sana ihanet etti! Kurultay düzenlemeye hiç niyetleri yokmuş; Vahşi Çepir'i ve Acımasız Öfke'yi, Orda'nın reisi Skulnar the Northwind'e satmışlar! Her şey bitti derken... Iris yine taraf değiştirdi, bu kez yeniden senin tarafına geçti. Anlaşılan hain elf tehlikeli bir oyun oynuyor: Hem Uzkur Bugatay'dan hem de Skulnar the Northwind'den kurtulmak istiyor... Ama dostlarını kurtarmak kolay olmayacak! Neyse ki yardım isteyebileceğin birileri var!
+RAD541DDC931FE4FE|Zafer! İşgalci zorba düştü: Vahşi Çepir, kolezyumda yüzlerce orkun gözü önünde yaptığı düelloda Skulnar the Northwind'i yendi. Vahşi Çepir artık bütün orkların reisi olarak görevini kabul ediyor. Ulu Büyücü olarak İzun adasını İmparatorluk'tan bağımsız ayakta tutabilecek, sevgilisi Öfke de orkları onunla birlikte yönetecek. Orklar özgür mü? Peki İmparatorluk ve Yasker bu yenilgiyi kabullenecek mi, orklar içlerindeki yıkıcı doğadan vazgeçebilecek mi?
+RB3D07E9EB86BFDBF|Bu aşama 120. seviyede Ebedi Liman'da Unn ile başlar ve Isa'daki Urun Vadisi'nde Murk ile biter.
+RAD43F019322A84F9|Bu aşama 123. seviyede İzun'daki Goblingrad'da, kulübündeki Iris de Delis ile başlar ve 124. seviyede İzun'da Çepir'in kolezyumu yakınındaki İstipan Elamkan ile biter.
+R9C50DC3568CD4C1B|Orklar özgür olabilecek mi? Hem bu özgürlük ne anlama geliyor?
+R9D026975AD842F3D|Orkların bir kısmı uzun zamandır özgürlük hayali kuruyor ve İmparatorluk'taki konumundan rahatsız. Ancak bağımsızlık girişimleri acı gerçeğe çarpıyor: Bir Ulu Büyücü'nün desteği olmadan bütün adaları astralde yok olmaya mahkûm. Orklar artık kendi Ulu Büyücülerini, Vahşi Çepir'i bulduğuna göre bu hayal gerçekleşebilir. Peki bu özgürlüğün bedeli ne olacak?
+R738EC04D547C173B|Orkların İsyanı
+RE64F3DD46F97A838|"Orkların İsyanı" gizemini çözdün
+RB8CE32E4C2D418FF|Tepa herkesi kandırmayı başardı! Yıldızlar Tarikatı'ndan Alyoşa adlı sıradan bir keşiş kılığına girip başkalarının kaderini yeniden yazan gücü aramak için seninle yola çıktı. Bu gücü, yani Aisa'yı bulmayı başardın. Tepa bir şekilde onunla anlaştı ve böylece iki genç tanrıça Alice ile Hirkalla'nın ilahi güçlerinin bir kısmını ele geçirdi. Artık Tepa yüce Ölüm tanrısı oldu; bütün dünyalar dehşet içinde onun sonraki adımını bekliyor.
+RAA0459FCA95B8536|Cigran'da yaşanan sonraki olaylar, Tepa'nın Sadrok Sarayı'na neden ilgi duyduğunu ortaya çıkardı. Tepa, bir zamanlar bu adaya hükmeden ve yeniden dirilen Ulu Büyücü, ölü çağıran Firez ile ittifak kurdu. Firez de Tufan'dan önce Kanya'nın son hükümdarı olan Çar Nikolay'ın yakını Yaşlı Grigory'yi kendi tarafına çekti. Grigory'ye Valuras soyunu yok etme görevi verildi; o da işe dirilen çar ve kızı Anastasia ile başladı. Bunun nedeni de anlaşıldı: Belirsiz bir kehanete göre Sarnaut'un en korkunç tehdidine son verecek kişi Valuras soyundan gelecek ve Valuraslar yaşadıkça Kanya da ayakta kalacak. Tepa büyük ihtimalle mutlak hâkimiyetinin önündeki engelin Valuras soyu olduğunu düşünüyor.
+R9585053350C50341|Nefer Ur'un Tepa'ya karşı savaşmasını sağlayacak bir planı var. Planın ne olduğu henüz belli değil, ama Tepa, Nefer Ur'un engellenmesi ve «Şema» projesinin durdurulması gerektiğini düşünüyor.
+R5F963BED9202E618|Tepa'nın Xadagan'da yaptıkları biraz daha anlaşılır oldu. Ölüm tanrısı olarak daha da büyük bir güce, Kader'in ta kendisine, yani Ananke'ye hizmet ediyor. Nefer Ur, Nihaz'ın Eidos'u yardımıyla Kader'in yaşayanları etkilemediği yeni bir gerçeklik yaratmaya karar verdi; ama bu yeni gerçekliğin malzemesi Sarnaut'un kendisi olacaktı. Nefer Ur'u durdurmayı başardın, fakat yaptıkları dünyanı geri dönülmez biçimde değiştirdi; neyse ki ölümcül sonuçlar doğmadı. Böylece bazen Tepa ile bile aynı tarafta olabileceğin ortaya çıktı.
+R5C9D4D1D21DE717C|Tepa güçlenirken Kanya'da bütün Sarnaut'taki güç dengesini değiştiren bir olay yaşandı. Dağötesi prensinin kızı Rada, kadim Yaşam tanrıçasının reenkarnasyonu çıktı; yani çıldırmış tanrı Rod'un diğer yarısının. Rada, dünyayı yaşayan ölülerden kurtarmak ve Rod'u yatıştırmak için Kel Dağ'daki taş çembere kendi isteğiyle girdi ve Yüce Ana'nın avatarı, yani yaşamın, büyümenin ve yeniden doğuşun canlı bedeni oldu. Böylece kendini yüce Ölüm tanrısı ilan eden Tepa güçlü bir düşman kazandı.
+R448D324E387292BA|Bu aşama azami seviyede Cigran'daki Dar Ulgorn'da Julia Lemkova ile başlar ve aynı seviyede Cigran'daki Buzlu Dağ'da Anastasia ile biter.
+R533A499561613611|Eglena, Kanya soylularının desteğini almak için uğraşıyor gibi görünüyor. Yıkılmış olsa da atalarının kalesine döndüğünden beri birçok göz büyük hanedanın son vârisine çevrildi. İttifak yöneticileri olanlardan endişeli, İmparatorluk yöneticileri ise bunu ezelî rakiplerini zayıflatma fırsatı olarak görüyor…
+R067CDBA51ACDF2F5|Kanya'nın dirilen soyluları Valurasları desteklese de bu soyun gücünü gösteren somut kanıtlara ihtiyaçları var. Örneğin kadim yadigârlara ya da büyülü müttefiklere… Bir zamanlar Valurasları Gamayun gibi divler desteklerdi, ama bugün ulaşılabilecek güçler arasında onun ezelî düşmanları basiliskler de var. Valuraslara zaferi hangisi getirecek? Şimdilik belirsiz…
+R0860E702429A12A2|Eglena'nın olası müttefiklerinden biri, Dağötesi prensi Finist ve kızı Rada. Finist sadık bir dost da tehlikeli bir düşman da olabilir. Topraklarını savunmasına yardım ederek onunla anlaşmayı denemeye değer.
+RE057606E74028534|Finist divlerle yapılan kadim anlaşmayı canlandırmak istediği için Gamayun'a gittin ve yeni bir ittifak üzerinde anlaşmayı başardın. Ne yazık ki herkes bu çabanın değerini bilmedi. Eglena'nın inatçı kızı Julia, uyandırdığı son derece tehlikeli yaratıklara, basilisklere güveniyor. Kardeşi Anton ile Finist'in kızı Rada ise onun yolunu reddediyor ve Gamayun'un kutsamasını korumanın yolunu arıyor.
+RECDC30BBE2AFCC6D|Sonunda Finist ile Eglena'nın ittifakı kuruldu; çocukları Anton ile Rada'nın düğünü de bunun güvencesi oldu. Julia bu gelişmeden memnun olmasa da anlaşmazlık barışla çözülecek gibi görünüyor. Aydanus bile dost soyların çocuklarının düğününe gelmeye hazır. Kanya'yı artık uzun yıllar sürecek huzur ve refah bekliyor…
+RAE623963DB64CC9C|Tam bir felaket! Aydanus düğünde öldürüldü, Finist esir alındı, Kanya'da kardeş kavgası başladı. Görünüşe göre çatışmayı durdurmak isteyen tek kişi Skrakan. İki taraf da biraz soluklanıyor, ama yeni bir çarpışma yakın gibi…
+RF794701193861BA3|Düğündeki katliamdan sonra Prens Finist'in, büyülü kristallerin çıkarıldığı astral sürgün yerine, yani Uçan Madenler'e gönderildiği ortaya çıktı. Öldü sanılan Aydanus da sağ kalmış ve oraya sürülmüş. Finist'in kızı Rada, Sarnaut Kahramanı ile birlikte madenlere sızma planı yaptı; mahkûm kılığına girip tutsakları buldular. Tutsaklar kurtarılıp adadan çıkarıldı. Finist direnişin başına geçmek için Dağötesi'ne döndü. Konklav'ın hatalarını anlayan Aydanus ise Ulu Büyücü makamını Skrakan'a bırakıp gönüllü sürgüne çekildi.
+RD5A8F18974979994|Tepa'nın etkisiyle çıldıran kadim ölüm tanrısı Rod'un uyanışı, bütün Kvatoh'ta ölülerin topluca ortaya çıkmasına yol açtı. Yaşayan ölüler kurganlardan çıkıyor, Julia'nın bile sözünü dinlemeyen yabani basiliskler kargaşa yaratıyordu. Sarnaut Kahramanı; Anton, Rada ve cadı Olga ile birlikte kadim mezarlara gitti. Büyülü menhirleri onardılar, yaşayan ölülerin kralı Guayota'yı yendiler ve Likhoborye'nin druidleriyle cadılarının desteğini kazandılar. Sonunda saldırı durduruldu, ama felaketin gerçek nedeninin Rod'un çılgınlığı olduğu ve onu yalnızca diğer yarısının, yaşam tanrıçasının yatıştırabileceği anlaşıldı.
+R58FDD7515348F9CE|Soruşturma, Eglena Valuras'ın acımasızlığının ve pervasızlığının kadim bir eserin, Nihaz'ın Karanlığın Mührü'nden kopan bir parça olan Sihirli Ayna'nın etkisinden kaynaklandığını gösterdi. Aynanın ona Yorgun Orman'dan geldiğini öğrenen Anton, Rada, Julia ve Sarnaut Kahramanı gizlice Schlegerlogt Kalesi'nin zindanlarına girdi, aynayı bulup yanlarına aldı. Gece rüyalarında yanılsamalar ve ayartmalar dünyası olan Aynanın Ötesi'ne geçtiler. Orada her biri kendi karanlık arzusuyla yüzleşti: Anton kolay bir dünyanın çekiciliğiyle, Julia iktidar hırsıyla, Rada kendini kaybetme korkusuyla. Bu yanılsamaları aşıp Ayna'yı cadılara götürdüler. Sonunda Eglena yabancı iradeden kurtuldu, yaptıklarından pişman oldu ve tahttan oğlu için vazgeçti.
+R372A4718D7B5BC2B|Bu aşama 116. seviyede Kvatoh'taki Schlegerlogt Kalesi'nde Eglena Valuras ile başlar ve aynı seviyede köprünün yakınında Anton Valuras ile biter.
+RF303DBB8BB61146C|Bu aşama 116. seviyede Kvatoh'taki Dağötesi'nde, köprünün yakınındaki Anton Valuras ile başlar ve 117. seviyede Sınır Karakolu yakınındaki mağaranın orada Prens Finist ile biter.
+RF9B49E9CC9A1F2D3|Bu aşama 117. seviyede Kvatoh'taki Dağötesi'nin Sınır Karakolu'nda Prens Finist ile başlar ve 119. seviyede Korovino köyünde Eglena Valuras ile biter.
+R181F1AC4C38BF917|Bu aşama 119. seviyede Kvatoh'taki Dağötesi'nin Korovino köyünde Eglena Valuras ile başlar ve 119. seviyede Schlegerlogt Kalesi'nde yine Eglena Valuras ile biter.
+R25F396814DAF7DD3|Bu aşama 119. seviyede Kvatoh'taki Schlegerlogt Kalesi'nde Eglena Valuras ile başlar ve 120. seviyede Likhoborye'deki cadılar köyünde Olga ile biter.
+R0387230EB94BDD3C|Bu aşama 120. seviyede Kvatoh'ta, Likhoborye'deki cadılar köyünde Olga ile başlar ve 120. seviyede Dağötesi'nin Sınır Karakolu'nda Anton Valuras ile biter.
+R355FC1A453DD37C7|Valuraslar Kanya'nın yönetimini geri alabilecek mi? Bunun için ne yapmaları gerekecek?
+RDC949DF6FD18968D|Valuraslar, bir zamanlar birçok krallığı ve çarlığı birleştiren dev bir imparatorluğa hükmetmiş Kanya hanedanıdır. Ama hiçbir şey sonsuza dek sürmez: Büyük Bölünme ve ardından gelen savaş bu soyun gücünü sarstı. Valuraslar zamanla iktidarı Ulu Büyücülere bıraktı. Soyun son prensi Adrian ile kızı Eglena atalarının kalesinde lanetlenince her şey bitmiş gibi göründü. Ancak Sarnaut Kahramanı ve Prens Dakkar, Eglena'nın lanetini kaldırmayı başardı. Dakkar onunla evlendi ve iki çocukları oldu: Prens Anton ve Prenses Julia. Eglena bugün Valurasların iktidarını geri getirmeyi hayal ediyor, ama bu hiç kolay olmayacak…
+R87190D1CC31BF107|Valuraslar
+RB69AAA2E77444E4C|"Valuraslar" gizemini çözdün
+R5C997B89C7477445|Bu aşama 116. seviyede Kvatoh'taki Dağötesi'nde, köprünün yakınındaki Anton Valuras ile başlar ve aynı seviyede Sınır Karakolu yakınındaki mağaranın orada Prens Finist ile biter.
+RB99785FD6B794D69|Karakterin başının üstünde özel bir etki yaratır ve bayram havası verir!
+R791BF787AACC9A3B|{1}Karakterin başının üstünde özel bir etki yaratır ve bayram havası verir!{2}\n{3}Yeniden kullanınca etki kalkar.{4}{5}
+RA44C520C822D7FA6|En yakındaki düşmana kendiliğinden saldırır. Onu yavaşlatır ve süreli hasar verir.
+RF962809868FEDA59|En yakındaki düşmana kendiliğinden saldırır. Alan hasarı verir. Darbenin isabet ettiği bütün düşmanları 3 saniye sersemletir.
+R72EE901EFF5B744E|Golem en yakın hedefe kendiliğinden saldırır. Ateşinden en iyi şekilde yararlanmak ve hayatta kalmak için onu akıllıca hareket ettir. Tehlikeli düşmanları yen; onlardan özel küreler düşer. Golem bu küreleri toplayarak elindeki silahı geliştirebilir, yeni silah alabilir ve kaybettiği sağlığı yenileyebilir.
+R0BD81517B98683A1|Golemi hızlandırır ve yavaşlatma etkilerini kaldırır
+R880ADF6849D3768A|Hedefini tutuşturabilen bir ateş okuyla hasar verir
+RA674A16B2CACBF4B|Hareket hızı iki katına çıktı.
+R40B75B0D10515E7F|{1}{2} etkisini verir.{3}\n{4}Yeniden kullanınca etki kalkar.{5}{6}\n{7}{8}
+R93FA1391AB9BC9AD|{1}{2} etkisini verir.{3}\n{4}Yeniden kullanınca etki kalkar.{5}{6}\n{7}{8}
+RAD6A492337F3E2CB|{1}{2} etkisini verir.{3}\n{4}Yeniden kullanınca etki kalkar.{5}{6}\n{7}{8}
+R000EF25AC683EB9E|{1}Her loncanın geçtiği gelişim aşamaları, Kahramanlıklar Kitabı denen özel bir kitaba yazılır. Kahramanlıklar Kitabı'ndaki kayıtları değiştirmek ve loncanın gelişim aşamalarını yeniden dağıtmak için boş sayfalar gerekir; lonca ne kadar ünlüyse o kadar çok sayfa istenir.{2}\n{3}Loncadan ayrılınca kaybolur.{4}{5}
+R4D9E6DA82C9CA122|{1}{2}Komutanın Sancağı{3}{4}\nDüşman hakkında ölüm hükmü verir.{5}\nSeçilen hedef {6}8 sn{7} boyunca bütün kaynaklardan {8}%8{9} daha fazla hasar alır.{10}\nHedef oyuncu değilse bonus {11}%20{12} olur, ama hedef {13}4 dk{14} boyunca {15} etkisi altında kalır.{16}
+RB5132CD93FFEC1EA|{1}{2} etkisine karşı bağışıklık.{3}
+RE141505DF7AF7971|Komutanın Hükmü: Sancaktar, düşman hakkında ölüm hükmü verir. Seçilen hedef 8 sn boyunca bütün kaynaklardan %8 daha fazla hasar alır. Hedef oyuncu değilse bonus %20 olur, ama hedef 4 dk boyunca Hükmün Reddi etkisi altında kalır.
+R3E394893B664EF09|Bu alandaki düşmanlar %20 daha fazla hasar alır
+R7B582F7A38802171|Golemi seçilen noktaya sıçratır ve bütün kontrol etkilerini kaldırır.
+R01C4657F4CC65352|{1}Seçilen alandaki bütün düşmanlara büyük hasar verir ve onları {2}2 sn sersemletir.{3}{4}
+RED7058833F995AF8|{1}Yakında düşman basiliski varsa ona vurur. {2}\nDüşmanın Basilisk Kalbi'nin sağlığını {3}%1{4} azaltır ve {5}Yakıp Kül Etme{6} hazırlığını böler. {7}\n{8} bölünürse {9} {10}1 sn{11} daha hızlı yenilenir.{12}
+R7FC4B6F3A0078B32|{1}Verilen hasarı ve iyileştirmeyi artırır. Alınan hasarı azaltır.{2}\n{3}Etki yalnızca muharebelerde ve düellolarda geçerlidir.{4}{5}
+R591A6C3A77DE97E8|{1}{2}Sonraki tura 10 saniye kaldı!{3}{4}
+R9781F510E9C0EEDD|{1}{2}Sonraki tura 30 saniye kaldı!{3}{4}
+RC859C95612599E54|Asma Bahçeleri'nde Muhafız'ı, hiçbir oyuncu «Yer Sarsıntısı» yeteneğinden hasar almadan yen.
+RA55EE1CA9C69A28C|Asma Bahçeleri'nde Snow White ve Alçiçek'i, «Sıkı Bağlar» yeteneğinden hasar alınmasına izin vermeden yen.
+RA041AB5C2916214C|Sıcak hava balonuyla tek uçuşta 120 seviye "Kahramanlık Kanıtı" etkisi kazan.
+R87A7134341465DA2|{1}{2} yüksek zorlukta, «Kayıtsızlık Tülü» etkisini 4 seferin hepsinde, uygulandıktan sonra 10 saniye içinde kaldırarak.{3}
+RFB87E2CD1B425C53|{1}{2} yüksek zorlukta, savaş sırasında takımdan hiç kimse «Ağdaki Sinek» etkisini almadan.{3}
+RB36AF0ACE3E38E6F|Sadrok Sarayı'nda yüksek zorlukta Grigory the Restless ve Relic of Firez ile savaşırken üç tutsak ruhun hepsini aynı anda kafeslerden kurtar (ilki ile sonuncusu arasında en fazla 3 saniye).
+R40B32EF629C3C1F9|Royal Tomb'daki freski normal ya da yüksek zorlukta, mezarın ilk salonundan çıktıktan sonra 30 saniye içinde onar.
+R96E280A4002A5786|Sadrok Sarayı'nda normal ya da yüksek zorlukta Grigory the Restless ile savaşırken Hayaletler Balosu'nu, çarpışmalardan hasar almadan ve kuyuya düşmeden atlat.
+RF40BA937ABD66E0D|{1}Bu düşmana uygulanan uzun süreli kontrol etkilerinin süresi {2}%{3}{4} azalır.{5}
+RFE5F34EC9FAD237D|{1}Kedi bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nBu hayvanın cazibesine en katı savaşçı bile dayanamaz: Kedi, her düşmana dünyadaki her şeyi unutturup birkaç saniye boyunca kendisini okşatabilir.{6}\n{7}{8}\n{9}{10}\n{11}{12}
+R3D652BA73860FF89|{1}Kedi bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nBu hayvanın cazibesine en katı savaşçı bile dayanamaz: Kedi, her düşmana dünyadaki her şeyi unutturup birkaç saniye boyunca kendisini okşatabilir.{6}\n{7}{8}\n{9}{10}\n{11}{12}
+RE6BAD18D63CC2CA5|{1}Balık bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nDüşmanı girdaba hapsedip 30 sn boyunca hiçbir eylem yapamaz hâle getirebilir.{6}\n{7}{8}\n{9}{10}\n{11}{12}
+REA827EFB62630BD7|{1}Aygır bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nHareket hızını artıran «{6}» yeteneğine sahiptir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+RF2992D5DC14CBF18|{1}Sırtlan bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nSırtlanın hareket hızını geçici olarak artıran «{6}» yeteneğine sahiptir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+R5DE6F51B099C5F86|{1}Sihirli Halı bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nHareket hızını artıran ve saldırılardan koruyan «{6}» yeteneğine sahiptir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+R17957D88517E8A8C|{1}Ünisiklet bineği edinmeni sağlar. Renk düzeni: {2}.{3}\n{4}{5}\nKüçük engelleri aşmak için ileri ve yukarı atılabilir, ayrıca hızını azamiye çıkarıp 5 saniye boyunca durmadan ilerleyebilir.{6}\n{7}{8}\n{9}{10}\n{11}{12}
+R5AC0FC3FF3038B7A|{1}Eşsiz bir binek olan Manamobil'i edinmeni sağlar. Renk düzeni: {2}. {3}\n{4}{5}\nHızını azamiye çıkarıp 7 saniye boyunca durmadan ilerleyebilir ve yoluna çıkan bütün düşmanları kısa süreliğine yere serebilir.{6}\n{7}{8}\n{9}{10}
+RF36685329EDC90F4|{1}Kedi bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nBu hayvanın cazibesine en katı savaşçı bile dayanamaz: Kedi, her düşmana dünyadaki her şeyi unutturup birkaç saniye boyunca kendisini okşatabilir.{6}\n{7}{8}\n{9}{10}
+RB0C300A5F89FF0E7|{1}Kedi bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nBu hayvanın cazibesine en katı savaşçı bile dayanamaz: Kedi, her düşmana dünyadaki her şeyi unutturup birkaç saniye boyunca kendisini okşatabilir.{6}\n{7}{8}\n{9}{10}
+RC5DA59600537D2F6|{1}Silahları sökülmüş bir Zırhlı Karmola edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nSavaş mermilerinin yerine tören havai fişekleri konmuştur. {6}\nBu makinenin gücü, düşmanların kontrol etkilerine karşı koymaya hâlâ yeter: Onları tamamen engeller ya da süresini kısaltır.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+R5616882133B07C37|{1}Eşsiz bir binek olan Kirpi'yi edinmeni sağlar. Rengi: {2}. {3}\n{4}{5}\nBaşka bir dünyaya geçip 3 saniye boyunca hızlanabilir.{6}\n{7}{8}\n{9}{10}
+R2CE89826E749EC3D|{1}Eşsiz bir binek olan Mantikor'u edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği Mantikor'un ileriye uzun bir sıçrayış yapmasını sağlar. Sıçrayışın mesafesi {7} etkisinin miktarına bağlıdır.{8}\n{9}{10}\n{11}{12}\n{13}{14}
+R26CDF66D8D805620|{1}Eşsiz bir binek olan Mantikor'u edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği Mantikor'un ileriye uzun bir sıçrayış yapmasını sağlar. Sıçrayışın mesafesi {7} etkisinin miktarına bağlıdır.{8}\n{9}{10}\n{11}{12}\n{13}{14}
+R08285F4EBAFA985E|{1}Eşsiz bir binek olan Maymun'u edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği, üzerinde «{7}» etkisi varken Maymun'un ileriye uzun bir sıçrayış yapmasını sağlar. «{8}» etkisi en fazla iki tane olabilir.{9}\n{10}{11}\n{12}{13}
+R4D594432AB16F749|{1}Eşsiz bir binek olan Kanatlı At'ı edinmeni sağlar. Rengi: {2}!{3}\n{4}{5}\nKısa süreliğine havalanıp uzun mesafeleri hızla aşabilir (yenilenme süresi ilk seviyede 50 sn). Kanatlı At ayrıca sahibinin yaralarını iyileştirebilir. Kanatlı At'a binen kişi düşmekten hasar almaz.{6}\n{7}{8}\n{9}{10}\n{11}{12}
+REFCF9C3ED8072541|{1}Eşsiz bir binek olan Sürüngen'i edinmeni sağlar. Rengi: {2}. {3}\nSürüngenin, sudaki hareket hızı bonusunu pasif olarak artıran eşsiz bir yeteneği vardır.{4}\n{5}{6}\n{7}{8}\n{9}{10}
+R3C2D18A33CEACCBB|{1}Eşsiz bir binek olan Sürüngen'i edinmeni sağlar. Rengi: {2}. {3}\nSürüngenin, sudaki hareket hızı bonusunu pasif olarak artıran eşsiz bir yeteneği vardır.{4}\n{5}{6}\n{7}{8}\n{9}{10}
+R3823DA30D4C38EDB|{1}Eşsiz bir binek olan Salyangoz'u edinmeni sağlar. Rengi: {2}. {3}\n{4}{5}\nSalyangoz ileriye kısa bir sıçrayış yapıp indiği yerdeki düşmanı 3 sn yere serebilir. Binekten inince sahibi, azami sağlığının %30 kadarına eşit bir kalkan kazanır.{6}\n{7}{8}\n{9}{10}
+R22EE0CC38F22DED4|{1}Eşsiz bir binek olan Sincap'ı edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği, üzerinde «Çeviklik» etkisi varken sincabın ileriye uzun bir sıçrayış yapmasını sağlar. «Çeviklik» etkisi en fazla iki tane olabilir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+R84C362C3D22E460D|{1}Eşsiz bir binek olan Sincap'ı edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği, üzerinde «Çeviklik» etkisi varken sincabın ileriye uzun bir sıçrayış yapmasını sağlar. «Çeviklik» etkisi en fazla iki tane olabilir.{7}\n{8}{9}\n{10}{11}
+RDE1DC0173B401E1A|{1}Eşsiz bir binek olan Sincap'ı edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği, üzerinde «Çeviklik» etkisi varken sincabın ileriye uzun bir sıçrayış yapmasını sağlar. «Çeviklik» etkisi en fazla iki tane olabilir.{7}\n{8}{9}\n{10}{11}
+R81C18B7292D62963|{1}Eşsiz bir binek olan Sincap'ı edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\n«{6}» yeteneği, üzerinde «Çeviklik» etkisi varken sincabın ileriye uzun bir sıçrayış yapmasını sağlar. «Çeviklik» etkisi en fazla iki tane olabilir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+R87FBF75A2293233C|{1}Aygır bineği edinmeni sağlar. Rengi: {2}.{3}\n{4}{5}\nHareket hızını artıran «{6}» yeteneğine sahiptir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+R780C280A6E5E295A|{1}Hizmet dışı bırakılmış bir Manasiklet edinmeni sağlar. Renk düzeni: {2}. Ana silahı kendi motorları olan bu çevik makine, egzozundan püskürttüğü enerji sayesinde bir anda muazzam hıza ulaşır.{3}\n{4}{5}\n{6} {7}.{8}\n{9}{10}\n{11}{12}
+R277DB2C404398871|{1}Hizmet dışı bırakılmış bir Manasiklet edinmeni sağlar. Renk düzeni: {2}. Ana silahı kendi motorları olan bu çevik makine, egzozundan püskürttüğü enerji sayesinde bir anda muazzam hıza ulaşır.{3}\n{4}{5}\n{6} {7}.{8}\n{9}{10}\n{11}{12}
+R3378D98B754856EC|Bineğin sağlığı, binicinin ekipman seviyesine bağlıdır. Binekten inince sahibi, azami sağlığının %30 kadarına eşit bir kalkan kazanır.
+R965FB19EAC98E926|{1}Sahibinin konumunu vurgulayan özel bir kraliyet aurasını etkinleştirir.{2}\n{3}Yeniden kullanınca etki kalkar.{4}{5}
+R35667C821D4D1338|{1}«Koruyucunun Kraliyet Halesi» etkisini verir.{2}\n{3}Yeniden kullanınca etki kalkar.{4}{5}
+R26F6A5F7401AE7D9|{1}Büyüyü yapan, seçilen noktaya sıçrar ve bütün grup üyelerine 3 sn boyunca alınan hasarı %15 azaltan bir bariyer uygular. {2}\n{3}{4}\n{5} {6}(ek özellikle){7}{8}\n{9}Kalkan görsel etkisi kazanır ve ileri atılırsın, ayrıca grup üyelerine hasar emen bir bariyer uygularsın.{10}{11}\n{12}Elde etme yolu: «{13}{17}{15}» macerasının zor modunda «{16}{14}{18}» adlı düşmanı öldürmek.{19}{20}
+RFC56BA177A3BD98E|{1}Erkek karakterlere verilen hasar {2}%1 artar.{3}{4}
+R560369A8AB0DDA4E|{1}Her saldırısında hedefe «{2}» etkisini uygular.{3}\n«{4}» etkisi ancak Mor Dul yeterince sağlık kaybettiğinde kalkar.{5}
+R9ECF51FFE5A3B660|{1}Mor Dul «{2}» etkisi altında kaldığı sürece her saldırısında daha yavaş hareket eder ve daha fazla hasar alırsın.{3}
+R1C7CABC7A8AAFB3D|Asılı olduğun Tuzakçı Düğümü'ne belirli bir olasılıkla hasar verir.
+RC17DBCC1F3D2BBE0|{1}Süreli hasar verir.{2}\nEtki 100. seviyeye ulaşınca hızla ölüme götüren "Ağır Polen Zehirlenmesi" başlar. {3}\nSeranın üst katında yavaş yavaş azalır.{4}
+RD82C56DA851614C9|{1}Polen yüzünden hedefe odaklanamazsın, ayrıca «Polen Zehirlenmesi» etkisi biriktirir ve ondan daha fazla hasar alırsın.{2}\nBulut, Mor Dul'a ve müttefiklerine engel olmaz, ama onlara saldırılmasını önler.{3}
+RDB2442780B4A058F|{1}Hareket hızı {2}%90 azaldı.{3}{4}
+R85664E5AE59DF9E5|{1}Neredeyse hiç hasar almaz. {2}\nBu tülü, hanımının başına düşürülen Çiçek Örümceği kaldırabilir.{3}
+R1FBE2D435A8C018B|Sana ve yakındaki herkese ciddi hasar verir.
+R1A0F8757C0107610|{1}Bu etki varken örümcek ölünce ya da herhangi bir düşmana yaklaşınca patlar. {2}\nPatlarken kendisi ölür, en yakındaki düşmanları öldürür, çevresindeki geniş alanda bulunan herkese büyük hasar verir ve {3}«Polen Zehirlenmesi»{4} etkisinin seviyesini artırır.{5}\nEtki kaldırılabilir.{6}
+RF7003FAECA698B71|{1}Çok sağlık kaybedince «{2}» etkisini alır ve aşağı düşürülebilir.{3}
+R66483AA7FD7C6175|Kozanın tutsağı hareket edemez ve koza yok edilene kadar büyük süreli hasar alır.
+R61495CB0E9BE46B4|{1}Alınan hasar {2}2{3} kat azaldı.{4}
+R34F4D9A7CDC98E04|{1}Keskin ağ iplikleri yüzünden ciddi ölçüde yavaşlar ve süreli hasar alırsın. {2}\nKurtulmak için yapıştığın iki düğümü de yok et.{3}
+RB20859ACC5B810D1|{1}Üst ağa çıkmanı ya da oradan güvenle inmeni sağlayan «Ağ Atışı» yeteneğini verir. {2}\nEtki ölünce ve oyundan çıkınca kaybolmaz, ama Mor Dul savaştan çıkarsa kalkar.{3}
+R2FA575E19363771F|Üzerinde zaten «Ağ Yumağı» etkisi var
+R8858AAFD98B55C02|Gölge Ateşi'nden alınan hasarı etki seviyesi başına %5 artırır.
+RE11AFD8596AC0042|Büyük süreli hasar verir ve her tetiklendiğinde «Kıvılcım Seyrelmesi» etkisini uygular.
+R297E59CC6367877E|Verilen hasar ve alınan iyileştirme etki seviyesi başına %8 azalır.
+R162733859135FF4B|Hasar arttı. Saldırılar Kıvılcım'ı daha çok seyreltir.
+R20CB8F4432493286|Etki seviyesi ne kadar yüksekse ruh o kadar güçlüdür
+R22AD6116E202BA1F|Ieziphael'in aldığı hasar etki seviyesi başına %6 artar.
+RAB94D905705E5F03|Kalkan artık drakonidin gücünü tutamıyor; bu güç alan hasarı veriyor.
+RD7CFE55D47E8BC07|{1}{2}{3} Etki kaldırılırsa hedef savunmasız kalır, ama alan saldırıları yapmaya başlar.{4}
+RB80F971D28B66990|Etkiyi taşıyan daha az hasar alır ve kontrole karşı bağışıktır.
+R554459A7D4E82C8F|Etkiyi taşıyan hasar almaz ve kontrole karşı bağışıktır.
+R4C6D7C1F73C34901|Süreli hasar verir. Kaldırılabilir
+R3FB37938095FACE0|{1}Süreli hasar verir. {2}\nRuhun Sökülmesi sırasında çekilen acının yankısı.{3}
+R4A2843C53C138231|Tutsak ruhun, Ruhun Sökülmesi'nden aldığı hasarın küçük bir kısmını üstlenmeni sağlar.
+R24B6CFB43167C69F|Vinci kullanmak sana hasar verir.
+RD734DD3EC540578D|{1}Sen Grigory'yi oyalarken kafeslerin yeri değiştirildi. {2}\nSana öfkelenen Grigory birkaç kat daha güçlü vuruyor.{3}
+R272C33864AA44200|{1}Yaşadığı Kutsal Dehşet yüzünden çıldıran tutsak ruh süreli hasar alır ve kendi müttefiklerini uzağa iter. {2}\nEtki kaldırılabilir.{3}
+R682F6D36C36CD0AD|Hayalet Kıvılcım'ın enerjisini harcayarak tutsak ruhun sağlığını biraz yeniler.
+R8A6911FFF0F292BC|Ayakların seni ölüm dansında gittikçe daha hızlı sürüklüyor, yakınındaki müttefikler ise hasar alıyor.
+RB6707F217332508B|{1}{2}Katledilme{3} karşısında durabilecek ve {4}Mukadder Ölüm{5}'den kurtarabilecek tek güç budur.{6}\nAyrıca taşıyanı her türlü hasardan korur.{7}
+R220C49FA6961A442|Sinner'ın hasarı sürekli artıyor.
+R5AE1715D3751C241|{1}Sufferer'lar Grigory ile aynı hedefin peşinde. {2}\nAlınan iyileştirmeyi etki seviyesi başına {3}%10{4} azaltır (seviye, maiyetteki Sufferer sayısına eşittir).{5}
+R7A23A2EB0CB044EB|{1}Alınan hasarın bir kısmını, hasarı verene geri yansıtır. {2}\nDüşmanlar arasında ondan etkilenen en az bir {3} bulunduğu sürece geçerlidir.{4}
+R9F27FEC0058715EE|{1}En az bir {2} bulunduğu sürece Ağlayan, aldığı hasarın bir kısmını geri yansıtır.{3}
+R24E39065C7CAAAE1|Ateş hasarı verir. Etki bitince başka bir oyuncuya sıçrar
+R85BCD1F8A43026D2|{1}«Rüzgârlar özgürce ve öfkeyle eser, sınır tanımaz. Ufka doğru sonsuz bir yarış, eşi olmayan bir hız».{2}
+R57F54DB58905AE36|{1}Karakter savaşa girince {2}{3} sn{4} boyunca {5}{6}{7} seviye {8} etkisi kazanır, {9}yapılan her saldırı{10} ise bu sayıyı {11}1{12} {13} artırır. Etki seviyesi {14}{15}{16} olunca karakter {17}{18} sn{19} boyunca {20} etkisini alır.{21}
+R3EAD6754DF7D4FE7|{1}Karakter savaşa girince ve ardından her {2}{3} sn{4} bir, {5}{6} sn{7} boyunca şu özelliklerden birini {20}{21} birim{22} artıran rastgele bir etki alır: {8}«{9}»{10} / {11}«{12}»{13} / {14}«{15}»{16} / {17}«{18}»{19}. Aynı etki art arda iki kez gelmez.{23}
+REFFD0C2427552632|{1}Karakter savaşa girince {2}{3} sn{4} boyunca {5}{6}{7} seviye {8} etkisi kazanır, {9}yapılan her iyileştirme{10} ise bu sayıyı {11}1{12} {13} artırır. Etki seviyesi {14}{15}{16} olunca karakter {17}{18} sn{19} boyunca, yapılan iyileştirmeyi ve kalkanların miktarını {21}%{22}{23} artıran {20} etkisini alır.{24}
+R1DC435716DF24914|{1}Karakter savaşa girince ve ardından her {2}{3} sn{4} bir {5} etkisini alır. Bu etki, sonraki {6}{7} sn{8} içinde büyülü etkileri kaldıran bir yetenek kullanılırsa {9}{10} m{11} içindeki bütün grup veya takım üyelerinin sağlığını {12}{13} birim{14} yeniler. {15}{16}
+R9B829CBDBCCC46AB|{1}Karakter savaşa girince {2}{3} sn{4} boyunca {5}{6}{7} seviye {8} etkisi kazanır, {9}yapılan her saldırı{10} ise bu sayıyı {11}1{12} {13} artırır. Etki seviyesi {14}{15}{16} olunca, olumsuz büyülü etki altındaki bir müttefike yapılan {17}sonraki ilk iyileştirme{18} bu tür etkilerin hepsini ondan kaldırır.{19}
+RDFE5B1479D8EC377|{1}Hiçbir sete {2}ait olmayan{3}, {4}bağlanmış{5} bir ejderha ekipmanında kullanılırsa bu eşyaya ilgili setin özelliğini verir.{6}\nEjderha ekipmanı lanetten arındırılmış olmalı ve seviyesi {7}{8}{9} üzerinde olmalıdır.{10}\n{11}Set bonuslarının gücü{12}, mührün uygulandığı eşyanın {13}seviyesine{14} bağlıdır.{15}
+R881F6EC837CB4126|{1}Etki yalnızca yakında sağlığı tam olmayan grup veya takım üyeleri varsa tetiklenir.{2}
+R6740225675DA566B|Azami hızın 1/3'ünü aşmayan hızla hareket
+R5543FC4C0F8F470C|Azami hızın 2/3'ünü aşmayan hızla hareket
+R8B978A59BCA8202C|Geminin çevresindeki astralle eşzamanını bozar ve onu astral iblislere görünmez kılar; ancak bu sırada usturlap kullanılamaz ve iblislere saldırılamaz. Astral Emanasyon gerektirir, 45 sn sürer. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+R204F17645E573B09|Vizörde seçilen hedefi, enerji kaynağını bastırarak durdurur (astral iblisleri 10 saniye felç eder, gemi reaktörünü 3 saniye kapatır). Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+RA9610F22C3DD4A8C|Geminin 400 metre çevresindeki 5 astral iblise ciddi hasar verir (vizörün nesliyle artar), 30 astral emanasyon harcar. Bu şekilde yok edilen iblisler emanasyon stokunu da yeniler. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+RED6E0BD9570BE014|Astral iblis mevcut sağlığının %30 kadarını kaybeder, 25 astral emanasyon harcanır. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+RC8664E9C50692FEB|Gemiyi seçilen hedeften 300 metre uzağa taşır, 37 astral emanasyon harcanır. Hedef gemiye en az 400 metre uzakta olmalıdır. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+R73D98405F0F4ED3B|Reaktörü, olası yükün yarısı kadar anında soğutmayı sağlar. 15 astral emanasyon harcar. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+R1D970B4F0AD40876|Gemideki en hasarlı kalkanı, enerji ve yenilenme süresi harcamadan onarmayı sağlar. 13 astral emanasyon harcar. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+R439BD088E5A51207|Çevredeki uzayı tarar ve 2000 metre içindeki görünmez yaratıkların ve nesnelerin yerini 15 saniye boyunca astral haritada gösterir
+R8B96C61F94E0E3D0|Gemiyi anında 180 derece döndürür, 15 astral emanasyon harcar. Yenilenme süresi ve emanasyon harcaması normal sürümün yarısı kadardır.
+RB212BC42A17DCFFD|{1}Kaybolan her fantom için verilen Astral hasarını {2}%{3}{4} artırır.{5}
+R27FACE9B893F5D22|{1}14 saniye boyunca her 2 saniyede bir 12 hasar verir{2}
+R80EF41AACA43BC2E|{1}14 saniye boyunca her 2 saniyede bir 65 hasar verir{2}
+R63A24E2A864D0BA5|{1}14 saniye boyunca her 2 saniyede bir 620 hasar verir{2}
+R0BEB8993D7A04B88|{1}14 saniye boyunca her 2 saniyede bir 2350 hasar verir{2}
+RAF8494229F719120|Fiziksel hasarı emer.
+R2B07EEC8805288A4|{1}Meraklı simyacılara her elementten 5000 hasar verir.{2}
+R974D580408FF1448|{1}Meraklı simyacılara her elementten 20000 hasar verir.{2}
+RA469C326309857CE|{1}Meraklı simyacılara her elementten 50000 hasar verir.{2}
+R365BA22162848DDF|{1}Keskin Dişli Sincap'ın verdiği hasar {2}%50{3} arttı. Etkiler her ısırıkta birikir. Sağlam bir tekme bütün «Hırçınlık» etkilerini kaldırır.{4}
+R053CD82581FF0853|{1}Yıldırım seni çarpıyor ve hareket hızını {2}%30{3} düşürüyor. Ayrıca iyileştirme etkisini {4}%60{5}, Kana Susamışlık'ı {6}250{7} birim azaltır.{8}\n{9}{10}
+RF5E6AC1E69DD6521|{1}Kasırga'nın etki alanına girdin ve her {2}2 saniyede{3} bir süreli hasar alıyorsun.{4}
+R52C5204D81F8F801|{1}Ruhsuz Rahibe'nin koruma büyüsü. Her etki, Artyom Ostankin'in sağlığına gelen hasarı {2}%24{3} azaltır.{4}
+R16F990416E1341AE|{1}Üzerine yapışan bir bomba! Süresi dolunca patlar. {2}10 metre{3} içinde büyük hasar verir ve herkesi {4}3 metre{5} uzağa savurur. Elinde Mana Bataryası olan onu kaybeder. Patlama yerinde «Ateş Birikintisi» oluşur.{6}
+RF6559AAC7B3492FC|{1}Ellerin tehlikeli bir yükle dolu. Hareket hızın {2}%30{3} azaldı.{4}
+R9587406BC26E1081|{1}Yandın! Her {2}2 saniyede{3} bir süreli hasar verir.{4}\n{5}{6}
+R2492A1406CC1F9EA|Altında alevler yükseliyor! Her saniye süreli hasar verir.
+R652861741B2FC5F9|{1}{2}5 metre{3} içinde muazzam hasar verir ve herkesi {4}2 metre{5} uzağa savurur. Patlama alanında Mana Bataryası taşıyan biri varsa o da patlar.{6}
+RA62EEE0289988A14|{1}Verilen hasarı ve yapılan iyileştirmeyi {2}%75{3} azaltır.{4}\n{5}{6}
+R74BAFCD5C69E3AE2|{1}Verilen hasarı etki başına {2}%2,5{3} artırır.{4}
+R25A17B9257A6353D|{1}Her {2}2 saniyede{3} bir sağlığın {4}%5{5} kadarı hasar verir. Raznos'taki «Işınım» ne kadar çoksa «Radyasyon» süreli hasarı o kadar güçlü olur.{6}
+R7661CD71F1AFE48F|Reaktörün Dayanıklılığı. Dayanıklılık tükenirse bütün kahramanların sağlığına ciddi hasar veren «Sızıntı» gerçekleşir.
+RE0F67E3C0663DD79|{1}İblis, «Dayanıklılığı» tükenene kadar reaktöre saldırır.{2}\nBu durumda iblis kontrol etkilerine karşı bağışıktır.{3}
+R3DB33ECE2A31914C|{1}Alınan bütün hasar {2}%90{3} azaldı. Kalkan yalnızca «Ruhların Öfkesi» etkisiyle kırılabilir.{4}
+RD61AC57BDBFC9096|Megalit'in «Ruhlar Kalkanı»nı kırmayı sağlar. Bu etki sürerken yeniden alınabilir.
+R93CA225578E12E49|{1}Senin üzerinden müttefiklerinin Kıvılcımları çekiliyor ve {2}3 metre{3} içinde sağlığa art arda üç darbe vuruluyor: küçük, orta ve büyük hasar.{4}
+R41C1C109C60CAFC1|{1}Her etki, "{2}" büyüsünün yenilenme süresini {3}%25{4} azaltır.{5}
+R1E9889CB5970B711|{1}Verilen hasarı {2}%35{3}, hareket hızını {4}%50{5} azaltır.{6}
+R3A058E1798E4E4D0|{1}{2}10 metre{3} içinde sağlığa büyük hasar verir.{4}
+R430FFE1521DBB10F|{1}Her {2}2 saniyede{3} bir sağlığa süreli hasar verir.{4}\n{5}{6}
+RFDE7875E69F19570|{1}{2}7 saniye{3} boyunca hareket hızını {4}%30{5} azaltır. Süre dolunca Mana Bataryası patlar, {6}5 metre{7} içindeki herkesin sağlığına orta düzeyde hasar verir ve "{8}" etkisini uygular.{9}
+R0D967CC33EE8771F|{1}Her {2}4 saniyede{3} bir {4}3 metre{5} içinde sağlığa orta düzeyde hasar verir. İsabet alan herkes de bu etkiyi kapar.{6}\nAstral Ezici ölünce etki kalkar.{7}\n{8}{9}
+RCAEC68CF357750BE|{1}{2}6 metre{3} içindeki herkese alan hasarı verir. «Değirmen» her {4}2 saniyede{5} bir, etki yarıçapını {6}1 metre{7} genişleten ve ilk hasarı artıran yeni bir etki kazanır.{8}
+RC7E080C444F6A351|{1}Her saniye süreli hasar veren astral ile zehirlendin!{2}\n{3}{4}
+RC512BB5BB7E0A2BC|{1}Büyülerin yenilenme süresi {2}%25{3} azaldı.{4}
+R1A406E7FCE3A7E53|{1}Ölü Subay hayatta olduğu sürece {2}20 metre{3} içindeki bütün müttefiklerin büyü yenilenme süresini {4}%25{5} azaltır.{6}
+R1DFE52E224BCF169|{1}Buz seni sardı! Her {2}2 saniyede{3} bir süreli hasar verir ve hareket hızını {4}%30{5} düşürür.{6}\nKontrol etkisiyle bölünebilir.{7}
+R19204259A16E8B6F|{1}Buz derini kapladı! Her saniye süreli hasar verir.{2}\n{3}{4}
+RD83A013BE7E05062|{1}Süre dolunca {2}5 metre{3} içindeki herkese büyük hasar verir ve «{4}» etkisini uygular.{5}
+R9C0BE7F650C3C85D|{1}Halatlara takıldın! Hareket ve büyü yapma hızın {2}%50{3} azaldı.{4}\n{5}{6}
+RCAE2D4E00370DCA7|{1}Her 2 sn sağlığının {2}%20{3} kadarı süreli hasar alır.{4}
+R708C146A3C32FBA6|{1}Güçlü bir elektrik boşalması seni {2}4 saniye{3} yere serer.{4}\n{5}{6}
+REF19162CCAE72317|{1}Zinciri koparmaya çalıştın! Koşma hızını {2}%80{3} düşürür.{4}\n{5}{6}
+RDA85E6E45C857AEE|{1}Alınan hasarı etki başına {2}%20{3} artırır.{4}
+RB3DBC2A7A354E91E|{1}Alınan hasarı {2}10 sn{3} boyunca {4}%20{5} artırır.{6}\n{7}{8}
+R24DA1F40E1EA7A49|{1}Georgiy Podpalin sağlığı {2}%75{3}, {4}%50{5} ve {6}%25{7} olunca «Rom Şişesi» içer. Georgiy Podpalin ve müttefiklerinin verdiği hasar {8}%20{9} artar, aldığı hasar {10}%15{11} azalır. Etki ne kadar çoksa güçlenme o kadar büyüktür. {12}\nBüyü yapması kontrol etkisiyle durdurulabilir.{13}
+R821CF5A46800D8BF|{1}{2}7 saniye{3} yere serer. Georgiy Podpalin'in en çok nefret ettiği kahramanda bu etki bulunduğu sürece en savunmasız hedeflere saldırır.{4}\n{5}{6}
+RAF1C318057C01B68|{1}Çağrılan her çıkarma askeri için Georgiy Podpalin ve müttefiklerinin hareket ve saldırı hızı {2}%10{3} artar.{4}
+R1049D22851898015|{1}Kurban değişti! Georgiy Podpalin'in en çok nefret ettiği kahramanda {2} etkisi bulunduğu sürece en savunmasız hedeflere saldırır.{3}
+R6F07C0E2100450C5|Karnın tok, güç dolusun. Verilen hasar %25 arttı, alınan hasar %25 azaldı.
+R68B080BA84E4CCCC|Buz okunun hasarını 2 kat azaltır.
+RD4E2BA4FBC72E397|Her 2 sn süreli kanama hasarı verir.
+RCC64239F762B4AB5|Her 2 sn süreli hasar verir. Hareket ederken hasar artar.
+R66F792A803040D37|Etki 10. seviyeye ulaşınca ölümcül zehre dönüşür.
+RB2E4C1434635C447|Verilen hasar iki katına çıktı.
+R4446BF7DCE1A6066|Süre dolunca patlar, düşmanlara hasar verir ve onları hareketsiz bırakır.
+RC3FADC09A753B6D0|Alevin menzili dışında alınan bütün hasar %99 azalır.
+R83C0C3CDCD62FD8C|{1}«Yer Sarsıntısı»nın verdiği hasar her darbede {2}%40{3} artar.{4}
+RA3D10C3A54500F21|Ciddi hasar verir, ama 2 saniyeliğine taşıyanı ve bütün müttefikleri «Yer Sarsıntısı»ndan koruyan bir kalkan kaldırır.
+RB16E177633478661|Dengesiz yıldırım enerjisiyle dolusun. Etkinin kaldırılması enerjiyi boşaltır ve ortamda yıldırım oluşturur.
+R6862843297D65603|Dengesiz yıldırım enerjisi birikintisinin içinde durmak hasar verir.
+RFDD2C8DAE6670FDE|{1}Kızıl Bahçe'de bulunuyorsun.{2}\nEtkiyi taşıyan savaş sırasında bahçelerden ayrılırsa ceza alır: Verdiği hasar azalır, aldığı hasar artar.{3}
+R09A29D58B117582A|{1}Beyaz Bahçe'de bulunuyorsun.{2}\nEtkiyi taşıyan savaş sırasında bahçelerden ayrılırsa ceza alır: Verdiği hasar azalır, aldığı hasar artar.{3}
+RC187917B28BE4E3E|Tam dokunulmazlık. Kız kardeşler karşı bahçeye geçince etki kalkar ve bütün düşmanlara hasar verir.
+RE0099095E59C6CA3|{1}Kız kardeşler her şeyi eşit paylaşmaya alışkındır, bu yüzden her bahçede eşit sayıda kahraman bulunmalıdır. Bu kural bozulursa kız kardeşler hasarlarını {2}%80{3} artırır.{4}
+RDBE29B6227067C32|{1}Kız kardeşler her şeyi eşit paylaşmaya alışkındır, bu yüzden her bahçede eşit sayıda kahraman bulunmalıdır. Bu kurala yeniden uyulmazsa kız kardeşler hasarlarını {2}%100{3} artırır.{4}
+R88C9EDB936AC1778|{1}Kız kardeşler aynı bahçede. Verilen hasar {2}%80{3} arttı.{4}
+RB9CE19AE02548D1E|{1}Kız kardeşler aynı bahçede. Ayrı bahçelere götürülmezlerse verilen hasar {2}%100{3} artar.{4}
+REE1F320210E9E828|{1}Hareket hızı {2}%75{3} azaldı.{4}
+RCD5640456A25A586|En çok hasar verene saldırır.
+RFA73F88D9E11FC56|Ortak bahçeden ayrıldığın için ceza aldın. Verdiğin hasar azaldı, aldığın hasar arttı.
+R5AAA28D17E59D658|{1}Aldığın hasar {2}%50{3} arttı. Aldığın iyileştirme {4}%40{5} azaldı.{6}
+R6EB72DADC237C655|{1}Alınan hasar {2}%80{3} azaldı.{4}
+RB6340B0226C4B5D1|Çiçek patlamalarından aldığın hasar arttı.
+RE0A9E1CC851E1A56|Hasar, hedefin yanındaki bütün kahramanlar arasında paylaşılır.
+R888FF4E83F5FD7DF|{1}Sağlığı azaltılmıştır. Arenada beliren her Trosyanka için Ölüm Çiçeği Sarracenia'nın verdiği hasar {2}%25{3} artar.{4}
+RF7B83C664798A1AC|{1}Savaş alanında beliren her Trosyanka için verilen hasar {2}%25{3} artar.{4}
+R98A04262D4F562A6|{1}Güçlü düşmanlarla savaşırken çevrelerinde sulanması gereken özel çiçekler belirir. Her başarılı sulama verdiğin hasarı, her başarısızlık ise düşmanını güçlendirir; özellikle de en büyük düşmanla yapılan son savaşta.{2}
+R66E43996777FE16B|{1}Çiçek zamanında sulandı. Verdiğin hasar {2}%15{3} arttı.{4}
+RC07FEE680B6F73EB|{1}Çiçek sulanmadı. Verilen hasarı {2}%15{3} artırır.{4}
+R874588B498A4CCEA|{1}Alınan hasar etki başına {2}%5{3} azaldı.{4}
+R9C2E7CC5172A92FC|{1}Alınan hasar etki başına {2}%5{3} arttı.{4}
+RD994E9D5144252AA|{1}Hareket hızı {2}%50{3} azaldı.{4}
+R420B05333377164F|Dalboynuz hedefe atılır. Yolunda kalan herkes ciddi hasar alır, hedefi ise yere serilir.
+RCDF08982F303E5AA|Kanın zehirlendi. Zehrin kana yayılmaması için ani hareketlerden kaçın. Aksi hâlde etki yenilenir.
+R287FFD2BA9185330|Rüzgârkanat'ın görüş hattında ne kadar çok hedef varsa o kadar az hasar alırlar!
+R79CF079B870ED040|Süreli hasar verir ve etki bitince öldürür.
+R67FCED4297B5977F|Süreli hasar verir ve etki bitince öldürür. Bölünebilir.
+RA6681CC261BB5ED5|Gerasim Pustynin daha fazla hasar verir, yeteneklerinin yenilenme süresi ise kısalmıştır.
+R5FCB30E933A32D21|Neredeyse hiç hasar almaz. Kitin zehre karşı savunmasızdır.
+RB882D77A98D2CE3E|Sürekli hasar alır. Habitus'un verdiği hasar arttı.
+R8008F74910712C6C|Süreli hasar verir. Alınan bütün hasar %20 arttı.
+RE77685E6F59E4D87|Hasarla yok edilebilir ya da kaldırılabilir
+R2CDC4AF9EF369CD6|Oyuncu hasar alır
+RC510D596EC6FBE3F|{1}Öfkenin bedeli, her grup üyesinin azami sağlığının ve verdiği hasarın {2}%10{3} kadarıdır.{4}
+R6A85059198FAC225|Yaratık daha fazla hasar verir, yeteneklerinin yenilenme süresi ise kısalmıştır.
+R87187A253F5FC944|Alınan hasarı etki seviyesi başına %2.5 artırır.
+R3EF7FB466807F417|Yaratık öfkeli ve %50 daha fazla hasar veriyor.
+R7B6D70113A199C4E|{1}Süreli hasar verir. Alınan bütün hasar {2}%50{3} arttı.{4}
+R4FE91EEF34657AEB|Verilen hasarı etki seviyesi başına %20 artırır.
+RB282FF947556501B|{1}Kapıyı «Adonis» Locası'nın en iyi mühendisleri yaptı. {2}\nSıradan saldırılardan hasar almaz.{3}\nBelki daha ciddi bir şey denemek gerekir.{4}
+RC06B5FEE45D44D24|Fıçı birazdan patlayıp hasar verecek.
+RFC2CB5ADB20FBBED|{1}Alınan hasar {2}%50{3} arttı.{4}\nAlınan iyileştirme {5}%50{6} azaldı.{7}\n{8}{9}
+RE19285446BEB12DB|Karanlık alanındasın; süreli hasar veriyor.
+RE7023AAE2089533F|{1}Hareket hızı azaldı.{2}\n{3}{4}
+R0FE392DFEDC69CC6|{1}Verilen hasar {2}%80{3} arttı.{4}
+RD1CC7A24A5054C64|{1}Verilen hasar {2}%50{3} arttı.{4}
+REE03FA26E2BE95F4|{1}Ölümün kendisi sana dokundu!{2}\nAzami etki seviyesine, yani {3}5 seviyeye{4} ulaşırsan ölüm seni bulur.{5}
+RCD76DB920776AFA0|Ölümün izinin içindesin ve süreli hasar alıyorsun.
+R6F8B278C50A6687E|{1}Azami etkiye ulaşılınca Nona'nın sonraki saldırısı güçlenir.{2}\nAzami etki sayısı: {3}2{4}.{5}
+R601FC73ABDE57920|{1}«Maaş» yeteneğinin verdiği hasar {2}%20{3} arttı.{4}
+RA06D0B2B0CF22AFD|{1}Belgeleri taşıyorsun!{2}\nHareket hızı biraz azaldı.{3}
+R4F4DFE8FC0680A6C|{1}Alınan hasar {2}%10{3} arttı.{4}
+RA0D9A3F67CF51ACE|{1}Alınan hasar {2}%30{3} arttı.{4}
+RDC42BF115312AD86|Vergi kasırgasının içindesin; süreli hasar veriyor.
+R6E95D1ADD2707B41|{1}Vergi kasırgasından alınan hasar {2}%50{3} arttı.{4}
+RE0544CD679F42246|{1}Morta dönerek çevresine hasar veriyor.{2}\nAlınan hasar mesafeye bağlıdır.{3}
+R3332F4C9EB075410|Nona'nın her darbesi olumsuz «Kader Yarası» etkisini uygular.
+RD25B3385E4D48724|Kader parçasına bağlı oyuncuya süreli hasar verir.
+R71DA37C162692FCC|Kader parçasıyla olan bağdan süreli hasar alır.
+R48ECB87B18F27905|{1}Süreli hasar verir. {2}\n{3}{4}\nBu etki kaldırılınca onu kaldıran oyuncu hasar alır.{5}
+R0BDDF4D604960426|{1}Süreli hasar verir. {2}\n{3}{4}\nBu etki kaldırılınca {5} etkisinin kopyaları da kalkar.{6}
+RC26CE6B82A2B4810|{1}Alınan bütün hasarı emer.{2}\nÜç kız kardeşin, yani kader tanrıçalarının hepsi yenilince tılsım kalkar.{3}
+R5868F4400728104F|{1}Törenbaşı, sihirli taşın gücünü taşıyor.{2}\nVerilen bütün hasar {3}%100{4} arttı.{5}\nGüçlenmeyi kaldırmak için doğru sihirli taşı bulup yok et.{6}
+R7772522CBAA85526|{1}Başkemancı, müttefikini kalkanla korudu.{2}\nAlınan bütün hasar {3}%50{4} azaldı.{5}
+R1677DE783A7A293C|Gargoyle, aldığı bütün hasarı yansıtır.
+R7D31C8264F3A7262|{1}Kurbanının peşinden gider. {2}\nÇevresinde, içinde bulunanlara süreli hasar veren zehirli bir bulut oluşturur.{3}
+RDEACCF5CD295D080|{1}Gulyabaninin yarattığı pis kokulu buluttasın. {2}\nEtki seviyesi başına %10 artan süreli zehir hasarı verir.{3}
+R011819500E19042D|{1}Usta sana bilgilerini aktardı. {2}\nVerilen hasar {3}%5{4} arttı.{5}
+R76F7AF884120391A|{1}Sıçan vebasına yakalandın.{2}\nSüreli hasar verir.{3}
+RA2553CD641B0FCF5|Ateşin yükseliyor ve süreli hasar alıyorsun.
+R5F793C4238D1B09D|{1}Kozaya hapsedildin! {2}\nİçerideki kurban hareket edemez ve koza yok edilene kadar süreli hasar alır.{3}
+R0672C7FBD3713D25|{1}Çırağın kötü etkisi altındasın. {2}\nVerilen hasar {3}%80{4} azaldı, alınan hasar {5}%60{6} arttı.{7}
+RBB7FEBECBD9BB20F|{1}Güvenli bölgedesin.{2}\nAlınan bütün hasarı emer.{3}
+R1AB862314A14B52C|{1}Hidra'nın astral izlerinin alanındasın.{2}\nSüreli hasar verir.{3}
+R5300B26BA1D25238|{1}Alınan bütün hasarı engeller.{2}\nKalkanı kaldırmak için daha ağır bir şeyle vurmak gerekir.{3}
+R58AC3FE29EB97DEC|{1}Alınan hasarın {2}%100{3} kadarını emer.{4}\nKalkanı kaldırmak için Mezarcı'nın kalkanını ayakta tutan yaratıkları öldürmek gerekir.{5}
+R0DC9FB9E9F3E22DA|{1}Sör Rodrick'i coşturur ve verdiği hasarı {2}%50{3} artırır.{4}\nDüşmanlara süreli hasar verir..{5}
+RF002E167FABEFD61|{1}Llamrei, bard denen at zırhını kuşanmış.{2}\nAlınan bütün hasarı emer.{3}
+R6E70CE88C6DB2DBA|{1}Üzerinden at geçti ve başın döndü. {2}\nEtki sayısı {3}5 olunca{4} sersemlersin.{5}
+RF294D9D90755082F|{1}Sör Rodrick eyerden düşürüldü.{2}\nArtık "Atılma" ve "Şaha Kalkma" yeteneklerini kullanamaz.{3}\nYaya hareket eder. Hareket hızı normale döndü.{4}
+R6619DC7B38149138|{1}Sör Rodrick, atı Llamrei'nin sırtında.{2}\nHareket hızı {3}%30{4} arttı.{5}
+RA9C19259627FEB1D|Büyük alan hasarı verir.
+R6F23B5C7AA3F7AEB|{1}Llamrei şaha kalkıyor.{2}\nAyaklarının altındaki yer sarsılıp kırılıyor ve büyük hasar veriyor.{3}
+R42E715BDAFED4FE9|{1}Dizinden ağır yaralandın.{2}\nHer harekette etkinin süresi yenilenir.{3}\nHareket hızı azaldı.{4}
+R0CAADB20A2C3E7CE|{1}Zincirleme yıldırım seni sarıyor! Süreli hasar verir.{2}\nFazla yaklaşırsan zincirleme yıldırım başkasına sıçrar.{3}
+R5D8387E55E099EAD|Yıldırım seni çarpıyor ve ayaklarının altında hasar veren bir elektrik yükü bırakıyor.
+R4736C137B7C92B2B|{1}Süreli hasar alıyorsun.{2}\nEtki 5 kademeye ulaşınca büyük hasar alırsın.{3}\n{4}{5}
+RDD70A27A08220BF8|{1}Engerek seni sarıyor. {2}\nSüreli hasar verir.{3}
+RE2479C63BE5D9028|{1}Büyücünün yakınında bir müttefiki ölürse büyücü onun yaşam gücünü emer ve verdiği hasarı {2}%25{3} artırır.{4}
+R67DEDBFB2E1FEBC5|{1}Yaratık büyücünün etkisi altında.{2}\nYaratık büyücünün yakınında ölürse büyücü onun yaşam gücünü emer ve verdiği hasarı {3}%25{4} artırır.{5}
+RF29B75993F4B1C7E|Hasar alanında bulunmaktan süreli hasar verir
+R1EB9B4EEF9AE61A6|Süre bitince etkiyi taşıyanın altında süreli hasar veren bir alan oluşur.
+R05369CDE766397FA|Taşıyan öldükten sonra can çekişme hırıltısı, etki alanındaki bütün düşmanlara ciddi Hastalık hasarı verir.
+RD4EBDA343035CCDD|{1}Seni kendine yürüten Harpi'nin büyüsüne kapıldın.{2}\nHarpi'ye yaklaşınca hedefe büyük hasar verir.{3}
+R3CEA800EBA02B5EB|{1}Hareket hızı {2}%40{3} azaldı.{4}\n{5}{6}
+R18F4DC77551B33F1|{1}Aslan öfkeli!{2}\nVerilen hasar {3}%50{4} arttı.{5}
+R079C0D82048A75AA|Ateş küresinin yakınında bulunmak süreli hasar verir.
+RDBDD765D7E9C109F|{1}Mimik kurbanını yutabilir.{2}\nİçinde kurban varken Mimik öldürülürse kurban hasar alır.{3}
+R018819E8ACEDA618|{1}Mimik seni yuttu! Artık iki çıkış yolun var...{2}\nİçinde kurban varken Mimik öldürülürse kurban hasar alır.{3}
+REDB39B7169244950|{1}Savaşçı, müttefiklerini kalkanla korudu.{2}\nAlınan bütün hasar {3}%100{4} azaldı.{5}
+R148A3D832FE0AD1D|Trol çevresini, içinde bulunanlara süreli hasar veren astral tozla kapladı.
+RBCCFE6E23498BF9E|{1}Astral tozun içinde bulunmak süreli hasar verir.{2}\nAstral kalkanın ardına saklanarak tozdan korunabilirsin.{3}
+R173B3D11D3040ECE|Alınan bütün hasarı engeller
+R83B3BC8088739011|{1}Hareket ederken hasar verir.{2}\nBastığı şeyi kırabilir.{3}
+RB9A2A4F8AEACFEE6|{1}{2}{3}\n{4}«{5}»{6} gelişim aşamasıyla geri döndürülen hasar {7}%100{8} artar.{9}
+R29573C2393DFC236|{1}{2}«{3}»{4} ve {5}«{6}»{7} tempoyu ek olarak {8}1{9} artırır.{10}\nEtki en fazla {11}{12} saniyede{13} bir tetiklenir.{14}
+RAA330E31865B2001|{1}Alınan {2}«{3}»{4} etkisi seviyelerinin sayısını {5}{6}{7} artırır.{8}\nTempo harcaması {9}{10} birim{11} azalır.{12}
+RF85C8FBC7A3D70A3|{1}{2}{3}\n{4}«{5}»{6} ve {7}«{8}»{9} yetenekleri, düşmandan kaldırılan her olumlu destek etkisini {10}%{11}{12} olasılıkla {14}{15} sn{16} süren {13} etkisine dönüştürür.{17}
+RCABCB62F207F068E|{1}{2}{3}\n{4}«{5}»{6} etkisi altındaki Ozan ve müttefikleri, aldıkları hasarın {7}%15{8} kadarını düşmanlara geri döndürür.{9}\n{10}Gelişim aşamasının etkisi canavarlara karşı çalışmaz{11}{12}
+R1E101EF3D4F1AD96|{1}{2}{3}\n{4}«{5}»{6} yeteneğinin yenilenme süresi {7}4,5{8} katına çıkar, ama etkinin süresi de {9}{10} sn{11} uzar.{12}\n{13}{14}\n{15}«{16}»{17} yeteneğinin hazırlık süresi {18}%{19}{20} azalır.{21}
+REF8FE0E2A52A448F|{1}{2}«{3}»{4} etkisi yeniden tetiklenemez.{5}
+R70C4AFD687B6E141|{1}{2}{3}\n{4}{5}\nOzan bir melodi çalar ve {9}4 sn{10} süren olumlu {6}«{7}»{8} etkisini uygular. Bu etki bir grup üyesini ya da ozanın kendisini {13}4{14} kez {15}{16} sn boyunca {11}korur{12}.{17}{18}\nOlumlu {19}«{20}»{21} etkisi bitince ozana {25}6 sn{26} süren ve azami sağlığının {27}%{28}{29} kadarına eşit {22}«{23}»{24} uygulanır.{30}
+R175042DB112E9938|{1}{2}{3}\n{4}{5}\nSağır edici büyülü ses, hedefe {6}{7}{8} hasar, çevresindeki {9}8 m{10} içinde bulunan düşmanlara {11}{12}{13} hasar verir.{14}
+RB31D4F398A54F566|{1}Ozan coşturucu bir melodi çalar ve {2}{11} sn boyunca, verilen bütün hasarı etki seviyesi başına {7}%{8}{3} artıran {4}«{5}»{6} etkisinden {10}10{9} seviye kazanır.{12}{13}
+RFCE46ACB26C769C4|{1}Verilen hasar etki seviyesi başına {2}%{3}{4} arttı.{5}
+RDFC88282A723E2AE|Büyücü 10 saniye görünmez olur. Büyücü hasar alırsa, saldırırsa ya da herhangi bir büyü yapmaya çalışırsa görünmezlik kaybolur. Mana: temel mananın %8 kadarı.
+RF6BBFCAB960DB3EB|Avatarın gemisinin hasardan yok olmasını önler, 1 sağlıkla bırakır. Yeniden kullanınca bu etki kalkar
+R8E253E13F1792B6E|{1}{2}Grup Aurası{3}{4}\nYaptığın iyileştirmenin gücünü %50 azaltan, ama grubun verdiği büyü hasarını %5 artıran bir etki uygular.{5}\nEtki varken büyüyü yeniden kullanmak etkiyi anında kaldırır.{6}\nKarakter aynı anda yalnızca bir grup aurası sürdürebilir.{7}
+R1D7C29C200EA2456|{1}{2}Grup Aurası{3}{4}\nYaptığın iyileştirmenin gücünü %50 azaltan, ama grubun verdiği büyü hasarını %10 artıran bir etki uygular.{5}\nEtki varken büyüyü yeniden kullanmak etkiyi anında kaldırır.{6}\nKarakter aynı anda yalnızca bir grup aurası sürdürebilir.{7}
+R5CF8F5E4B6FD580F|{1}{2}Grup Aurası{3}{4}\nYaptığın iyileştirmenin gücünü %50 azaltan, ama grubun verdiği büyü hasarını %15 artıran bir etki uygular.{5}\nEtki varken büyüyü yeniden kullanmak etkiyi anında kaldırır.{6}\nKarakter aynı anda yalnızca bir grup aurası sürdürebilir.{7}
+RD4285BADC1DB8307|{1}5 saniye boyunca yere serilemez ve itilemez.{2}
+REE11467DB690DE91|{1}Verilen hasarı %0 artırır{2}
+R4DE8E12987D9B20C|{1}Karakterin hareket hızı %20, saldırı hızı %20 azaldı.{2}
+R6BBAB6A0EC45D57C|Astralin zararlı etkisi iz bırakmadan geçmedi. Zihnine giren yabancı bir varlık hissediyorsun. Kritik hasar olasılığını artırır, ama zırhı temel değerin 0.8 katına düşürür.
+R402687D009D403E3|Taşıyanı belirli aralıklarla 1 saniye felç eder.
+RDFDD44595EEB629A|Kurbanın hareket hızını düşürür ve kurbanın sağlığı düşükken hasar verir
+RC2B4BD3FFF889040|{1}Bu kadar pis kokuda savaşmak imkânsız! Saldırı hızı temel hızın %50 kadarı azaldı, kritik saldırı olasılığı ise 0.{2}
+RC223142AF9F9A766|{1}Düşmana hasar verir, sağlığı yeniler.\n{2}
+RA1E83E2E5D367CA8|10 saniye boyunca yere serilmeye ve savrulmaya karşı bağışıklık.
+RA0E1A4F77DFA2A75|Bu etkinin her birimi hasarı 0,2 artırır
+R06DE5A9691C24EB5|{1}Yakın dövüş mesafesindeki bütün karakterlere 16 hasar verir {2}
+R0B19E8BB0E24E13B|{1}Seçilen müttefike, alınan hasarı {5}6 sn boyunca {8}%{6}{7} azaltan {2}«{3}»{4} etkisini uygular.{9}{10}
+R5E4674A1502E0F12|{1}{2}{3}\n{4}«{5}»{6} ve {7}«{8}»{9} yeteneklerini kullanmak, {10}{11} m{12} içindeki grup üyelerine {13}«{14}»{15} etkisini verir. {16}«{17}»{18} etkisinin süresi {19}%{20}{21} uzar.{22}\n{23}«{24}»{25} yeteneğinin öğrenilmiş olması gerekir. Etkinin gücü, bu yeteneğin öğrenilen kademesine bağlıdır.{26}
+R2A6A174C433C24C6|{1}{2}{3}{4}{5}\n{6}«{7}»{8} yeteneği artık hedefi {11}{12} sn boyunca {9}yaralar{10}.{13}{14}
+R9495F525A98C04BC|{1}{2}{3}\n{4}«{5}»{6} artık anında kullanılabilir. Yetenek {7}%{8}{9} daha fazla hasar verir, ama yenilenme süresi {10}{11} saniyeye çıkar.{12}{13}\n{14}{15}\n{16}«{17}»{18} yeteneği artık düşmanı {21}{22} sn boyunca {19}zayıflatır{20}.{23}{24}
+R187413926C6F33F6|{1}{2}«{3}»{4} ve {5}«{6}»{7} yeteneklerinin ve evcil hayvan saldırılarının zehirlenmiş hedeflere verdiği hasar {8}%{9}{10} artar.{11}\n{12}«{13}»{14} ve {15}«{16}»{17} yeteneklerinin kritik hasar olasılığı {18}%{19}{20} artar.{21}
+RC2A59B5FAED306C0|{1}{2}{3}\n{4}«{5}»{6} yeteneğinin hasarı {7}%{8}{9} artar, {10}«{11}»{12} etkisi altındaki hedefler ise Pagan'dan {13}%{14}{15} daha fazla hasar alır.{16}
+R7B928AA7DD8952A7|{1}{2}«{3}»{4} yeteneğinin yenilenme süresi {5}%{6}{7} kısalır.{8}\n{9}{10}\nKontrol etkisi altına girmek Pagan'a {13}{14} sn{15} boyunca {11}cesaret verir{12} (ama en fazla {16}{17} saniyede{18} bir).{19}\n{20}{21}\n{22}{23}\n{24}«{25}»{26} yeteneği artık hazırlık gerektirmez.{27}
+RB4A4691BEB777D3D|{1}{2}{3}\n{4}«{5}»{6} ve {7}«{8}»{9} yeteneklerinin düşmanlardan kaldırdığı büyülü etki sayısı {10}{11}{12} artar.{13}
+R57F032AB46400D4F|{1}{2}«{3}»{4} her {5}{9} saniyede bir Pagan'ın sağlığını {8}{6} birim{7} yeniler.{10}{11}\n{12}{13}\nBu yeteneği sürdürürken Pagan'ın aldığı hasar {14}%{15}{16} azalır.{17}\n{18}{19}\nYeteneğin etki yarıçapı {20}%{21}{22} artar. Pagan yeteneği kullanınca çevresindeki etki alanında bulunan grup üyelerini {23}{24} sn boyunca {25}{26}korur{27}.{28}
+RA4CDB5C7871A6D59|{1}{2}«{3}»{4} ek olarak etki alanındaki en düşük sağlıklı iki grup veya takım üyesini iyileştirir. Yeteneğin iyileştirme gücü {5}%{6}{7} artar.{8}\n{9}{10}\nYeteneğin yenilenme süresi {11}%{12}{13} azalır.{14}
+RFFAE0B5CA284E73C|{1}{2}{3}\nPagan'ın verdiği Zehir hasarı {4}%{5}{6} artar.{7}\n{8}«{9}»{10} ve {11}«{12}»{13} yeteneklerinin süreli hasarı {14}%{15}{16} artar.{17}
+RA911EE12ACAC1600|{1}{2}«{3}»{4} etki alanındaki bütün hedefleri zehirler ve {5}{9} sn boyunca her saniye {8}{6} birim{7} hasar verir.{10}{11}
+R6C9DADBF936B7837|{1}{2}«{6}»{4} gelişim aşamasından gelen {5}«{3}»{7} etkisi alınamaz.{8}
+R3F3FF1AC8C0D3589|{1}{2}«{3}»{4} artık hasar vermez, bunun yerine etki alanındaki grup veya takım üyelerinin aldığı iyileştirmeyi {5}%{6}{7} artırır.{8}\nYeteneğin mana bedeli {9}%{10}{11} azalır.{12}
+RE90E4E0EE14B3146|{1}{2}«{3}»{4} ve {5}«{6}»{7} yeteneklerinin hasarı {8}%{9}{10} artar. {11}\n{12}«{13}»{14} yeteneğinin mana bedeli {15}%{16}{17} azalır.{18}
+RBDEF403F7F8B1E92|{1}{2}«{3}»{4} etkisi altındaki düşmanlar ek olarak {5}yavaşlar{6}.{7}
+R640805BE23FEE595|{1}{2}«{3}»{4} filizlenirken {5}«{6}»{7} yeteneğini de kullanır.{8}\n{9}«{10}»{11} yeteneğinin öğrenilmiş olması gerekir. Yetenek, yenilenirken ya da kullanmak için mana yetmediğinde kullanılamaz.{12}
+RFEF264776955BA0B|{1}{2}«{3}»{4} ve {5}«{6}»{7} yeteneklerinin kritik iyileştirme olasılığı {8}%{9}{10} artar.{11}\n{12}«{13}»{14} ve {15}«{16}»{17} etki alanındaki müttefikler {18}%{19}{20} daha fazla iyileştirme alır. Bu yeteneklerin ve benzer etkilerin iyileştirme bonusları aynı anda geçerli olabilir.{21}
+R53987AC750CD7AFE|{1}{2}{3}\n{4}«{5}»{6} ve {7}«{8}»{9} yeteneklerinin iyileştirme etkisi {10}%{11}{12}, kritik iyileştirme olasılığı ise {13}%{14}{15} artar.{16}
+R272921DE7CEB19AF|{1}{2}{3}\n{4}«{5}»{6} etkisi uygulanırken bir anda iki seviye uygulanır.{7}
+RE03BC9FE1B443064|{1}Evcil hayvanın her saldırısı hedefi {2}{3} sn{4} boyunca zehirler ve bu sürede iki kez {5}{6} birim{7} Zehir hasarı verir. Etki {8}6{9} kez birikir.{10}\nEtki seviyesi azami olan hedefe {11}«{12}»{13} yeteneğini kullanmak onu {16}{17} sn{18} boyunca {14}şaşkına çevirir{15} ve bütün etki seviyelerini tüketir.{19}\n{20}{21}\n{22}«{23}»{24} artık Zehir hasarı verir.{25}
+R750800BDA096E14F|{1}{2}«{3}»{4} hasarının {5}%{6}{7} kadarını, ana hedefin {8}{9} m{10} çevresindeki bütün düşmanlara verir.{11}\n{12}«{13}»{14}, {15}«{16}»{17} ve {18}«{19}»{20} yeteneklerinin verdiği hasar, hedefteki {21}«{22}»{23} etkisini {24}{25} sn uzatır.{26}{27}\n{28}{29}\n{30}«{31}»{32} yeteneğinin ek hedeflerine verilen hasar payı {33}%{34}{35} olur.{36}
+R225B49CCD9F380F1|{1}{2}{3}\nPagan doğanın su elementini çağırır ve {4}{5} m{6} içindeki bütün grup veya takım üyelerinden rastgele bir olumsuz büyülü etkiyi kaldırır.{7}\nAyrıca sonraki {11}{15} sn boyunca her {14}{12} saniyede{13} bir rastgele bir olumsuz büyülü etkiyi daha kaldıran {8}«{9}»{10} etkisini uygular.{16}{17}
+R2B3F1E69374CDA3A|{1}{2}«{3}»{4} yeteneği kullanıldıktan sonra Pagan'ın verdiği hasar {5}{9} sn boyunca {8}%{6}{7} artar.{10}{11}\n{12}{13}\nEtkinin süresi {14}{15} saniyeye çıkar.{16}{17}\n{18}{19}\nHasar artışı {20}%{21}{22} olur.{23}
+R697522302E4AC584|{1}{2}{3}\n{4}{5}\n{6}{7}\nPagan, dengenin kudretli güçlerini çağırır.{8}\nYetenek sürdürülürken Pagan'ın {9}{10} m{11} çevresindeki bütün grup veya takım üyelerinin sağlığı {12}6{14} kez {15}{13} birim{17} yenilenir, bütün düşmanlar ise {18}{16} birim{19} hasar alır.{20}
+R333AFBDD4A1E1558|{1}{2}{3}\nPagan'ın {4}{8} m{6} çevresindeki en düşük sağlıklı grup veya takım üyesinin sağlığını etki süresince {7}8{9} kez {10}{5} birim{11} yeniler.{12}\nYetenek sürdürülürken en düşük sağlıklı başka bir hedefe geçebilir.{13}
+R386976BC08D492E2|{1}{2}{3}\nAşağıdaki yetenekler kullanılırken etki alanında {4}«{5}»{6} etkisi altında bir düşman varsa yetenek ana hedefin yanı sıra onu da etkiler:{7}\n{8}1. kademe:{9} {10}«{11}»{12};{13}\n{14}2. kademe:{15} {16}«{17}»{18};{19}\n{20}3. kademe:{21} {22}«{23}»{24}.{25}\n(Yeteneğin her kademesi, önceki kademelerin etkilerini de verir.){26}
+R69B1422CCC6CE6F3|{1}{2}{3}\n{4}{5}\nPagan, evcil hayvanına hızlanıp hedefe saldırmasını emreder ve {6}{7} birim{8} hasar verir.{9}
+RC6FF818C81122A31|{1}{2}{3}\n{4}{5}\nPagan, düşmana zehirli bir diken saplar ve anında {6}{7} birim{8} hasar verir. {9}\nHedef ek olarak {10}{14} sn boyunca her saniye {13}{11} birim{12} Zehir hasarı alır.{15}{16}\n{17}«{18}»{19} yeteneğiyle ortak yenilenme süresi vardır.{20}
+R9B251D8FB6C57CA8|{1}{2}{3}\nPagan, çevresine keskin yapraklar fırlatır ve etki alanındaki bütün düşmanlara {4}{5} birim{6} hasar verir.{7}
+R4795919A30E594FB|{1}{2}{3}\n{4}{5}\nSeçilen alanda dikenli kökler filizlenir ve {6}{7} sn{8} boyunca her saniye etki alanındaki bütün düşmanlara {9}{10} birim{11} hasar verir.{12}\n{13}«{14}»{15} yeteneğiyle ortak yenilenme süresi vardır.{16}
+RCCB835760D78AF40|{1}{2}{3}\n{4}{5}\nDüşmana öfkeli bir eşek arısı sürüsü gönderir ve anında {6}{7} birim{8} hasar verir.{9}\nArılar {10}{16} sn boyunca her {13}2 saniyede{12} bir hedefi sokmaya devam eder ve {15}{11} birim{14} hasar verir.{17}{18}\n{19}{20}\n{21}{22}\nYeteneğin artık yenilenme süresi yoktur.{23}
+R68129593FE190004|{1}{2}{3}\nDoğa güçlerinin kutsaması, takım üyesine {4}{5} sn{6} boyunca her saniye Pagan'ın azami sağlığının {7}%10{8} kadarını yenileyen bir etki verir.{9}
+RF4AF1495A18379E3|{1}Mühendis'in aldığı {2}«{3}»{4} etkisinin süresi {5}%50{6} uzar.{7}\n{8}{9}\n{10}«{11}»{12} yeteneği kullanıldıktan sonraki ilk yaylım ateşi, hedefi {15}6 sn boyunca {13}savunmasız{14} bırakır.{16}{17}
+RF70E7D1F93675E1F|{1}{2}{3}\nHer {4}{5} saniyede{6} bir hafif taret yerine, hasarı {10}%{11}{12} artırılmış ve saldırı yarıçapı {13}50 m olan {7}«{8}»{9} çağrılır.{14}{15}\nSavaş bitince {16}«Ağır Taret»{17} çağırma süresi sıfırlanır. Aynı anda yalnızca bir {18}«{19}»{20} bulunabilir.{21}
+R955A83753A63B112|{1}{2}{3}\nMühendis, menzildeki en yakın düşmanı hedef alan bir taret kurar. Taret her {4}2.5 saniyede bir asit atar ve {7}8 m{6} yarıçaplı alanda {9}{5} birim{8} hasar verir.{10}{11}\nMakine {12}{13} sn çalışır.{14}{15}
+R4FDB4BBE82C20664|{1}{2}«{3}»{4} veya {5}«{6}»{7} yeteneğinin hedefi, {11}60 sn{12} boyunca {8}«{9}»{10} etkisini alır ve Mühendis'in saldıran bütün makineleri için öncelikli hedef olur.{13}\nİşaret aynı anda yalnızca bir hedefte bulunabilir ve hedef ile Mühendis arasındaki mesafe {14}85 metreyi aşarsa kalkar.{15}{16}
+R3B2CCA2145B881A5|{1}{2}{3}\nMühendis {4}{5} sn{6} boyunca {7}«{8}»{9} etkisini alır. Etki varken her yaylım ateşi, hedefin {10}8 m{12} çevresindeki bütün düşmanlara {13}{11} birim{14} hasar verir, {15}«{16}»{17} ve {18}«{19}»{20} ise {21}{22} birim{23} hasar verir.{24}
+RE7746B20EF973C3C|{1}Her yaylım ateşi, {2}«{3}»{4} ve {5}«{6}»{7} hedefin {8}8 m{9} çevresindeki bütün düşmanlara ek hasar verir.{10}
+R902465E12863EA33|{1}{2}{3}\nMühendis {4}6 sn{5} boyunca azami sağlığının {6}%100{7} kadarı bir bariyer kazanır.{8}
+R04FD544D56C50389|{1}{2}{3}\nMühendis, {4}40 m içindeki en yakın düşmana her {7}2.5 saniyede{6} bir {9}{5} birim{8} hasar veren bir taret kurar.{10}{11}\nMakine {12}{13} sn çalışır.{14}{15}
+RC02FDC54D6D2C9AC|{1}Berrak sesiyle gerçek mucizeler yaratabilen büyülü bir boynuz!{2}\nAzami seviyeye ulaşmamış karakter, bu boynuzla günde bir kez verilen hasarı artıran büyülü bir içecek alabilir.{3}\nAzami seviyeye ulaşmış karakterler boynuzu kullanıp 1000 Işıldayan Ejderha Gözyaşı alabilir; ardından Bereket Boynuzu toza dönüşür.{4}
+R5FECC49C1B55800B|{1}Serap anında 70 m ileri taşınır. Yolda karşılaşılan her engel bu hareketi durdurur. {2}\n\n1 «Uzaysal Bükülme» etkisi yükü verir. {3}\n\n5 enerji şarjı tüketir.{4}
+R2D50F5ADA2631FFD|{1}Ardında şekerden bir iz bırak{2}\n{3}{4}\n{5}Şeker izi etkisi alırsın.{6}{7}\n{8}Elde etme yolu: «{9}{10}{11}» adlı satıcıdan satın almak.{12}{13}
+RF244D13612ACE2F7|{1}{2}«{3}» etkisini verir.{4} {5}\n{6}Kış Tatil Köyü'nde Rüzgar Esiren Ollie'den satın alınabilir.{7}{8}\n{9}Yeniden kullanınca etki kalkar.{10}{11}
+R558B6EDC1FC58CE2|{1}Himaye alındıktan sonra kullanılır. Kutsal koruyucuya dua etmeyi sağlar ve himaye süresince azami sağlığı ve manayı artırır. Himayenin her dakikası 1 lütuf birimi harcar. 30 lütuf içerir{2}
+RBE356D72445FB5A7|Sınıf yeteneklerinin aynı hedefe yeniden kullanılmasını kısıtlayan etkiler.
+RBE2EA58DF0E15CF6|Yetenek yüzünün değiştirilmesini, yapının ve özelliklerin sıfırlanmasını ve ekipman özelliklerinin değiştirilmesini yasaklayan etkiler.
+R81C9E58F5E8AA585|(teknik metin) Kaçınma durumuna yol açmayan etkiler
+R99EFFB33BD67DAC7|Her 20 sn verilen hasar artar.
+R9B0108A227E48099|Astral kuyruklu yıldızın hedefisin ve herkesten uzaklaşmak için yalnızca 20 saniyen var. Bu süre dolunca 8 saniye yerinde donup kalırsın.
+RBE742133AC1AFA66|Sekiz saniye boyunca iki saniyede bir ateş hasarı verir
+R4CA82AB6BCEF21CA|Üç ölüm işareti, onları alan karaktere muazzam hasar verir.
+R13981C23EF2460D8|{1}İki Kemik Muhafız çağırır. «Öfke» etkisi varken üç Kemik Muhafız çağırır.{2}
+R86D4D76A01CA8B1D|4 sn sonra felç eder.
+RA589C0A58AA86E79|4 sn sonra süreli hasar uygular.
+R010CF390C1F459BA|4 sn sonra güçlü vurur.
+RE731D1C613119115|{1}Hasar verir ve hareketi yavaşlatır{2}
+RF71A189F81F544BB|Hasar veremez ve iyileştiremezsin.
+R63769E972610699A|Zamanla hasar verir ve %50 olasılıkla Sersemletme durumuna sokabilir
+RF88A7BBDC46D6BB0|{1}Hedefi dokunarak iyileştirir. Paladin'in bütün enerjisini harcar ve hedefin sağlığını bununla orantılı yeniler.{2}
+RFA90CD84AA38390C|{1}Beş kez birikebilen, 16 saniye süren ve Savaşçı'nın verdiği bütün hasarı etki başına %10 artıran olumlu etki.{2}
+RA9AEC87138B97894|Derin, parçalanmış yara. Bu etki boyunca iki saniyede bir kan kaybediyorsun.
+RD18A031AB1E8FFE6|{1}Derin, parçalanmış yara. Bu etki boyunca iki saniyede bir kan kaybedip hasar alıyorsun.{2}
+RE4D0C2791D18CE09|Hareket hızını %75, büyü hazırlama ve enerji yenilenme hızını %50 düşürür
+RCAF257B93B559F04|Her 2 sn hasar verir.
+R20F58494B464B99B|Her 10 saniyede bir korkuya kapılma olasılığı vardır
+RC4F7605027D0A3EC|Karakterin aldığı hasar %50 azaldı, ama her iyileştirme hasara dönüşür ve onu zayıflatır.
+R6DA5FA2CB4B33209|Alınan bütün hasar 1.6 birim arttı.
+R7FA78B109E036910|{1}Mistik, dünyadan koptuğu bir hâle girer ve manasını savaş dışında 0 saniyede, savaşta 20 saniyede tamamen yeniler. Mistik, Trans sırasında Trans'ı bölen her saldırıdan iki kat hasar alır{2}
+RF4ECF65FFD5561B1|Herhangi bir yetenek ya da büyü kullandığında bir çılgınlık seviyesi azalır, hasar alır ve 3 saniye paniğe kapılırsın.
+RF96FB63FC1ED87ED|{1}Mistik, zihin gücüyle zamanın akışını yavaşlatır ve böylece kendisi 6 saniye hızlanır. Hareket hızı ve silahla saldırı hızı %20, büyü yapma hızı %33, yeteneklerin yenilenme hızı %50 artar{2}
+R890C14491321AF6E|Bölüm sonu düşmanında kırmızı etki varsa hasar vermeyi sağlar
+R4108546299F69803|Olumsuz etkiyi taşıyan, her saniye birikinti oluşturmaya başlar
+R50C7D85C1AFCC68C|Yaratıktaki kontrol etkileri iki kat etkilidir.
+RE354C16B032A8671|Çevredeki bütün düşmanlara hasar verir.
+RBD9729F99463FEBA|{1}Manayı 10 saniyede tamamen yeniler, ama dinlenirken iki kat hasar alır{2}
+RF882BE8F0E5B5BB7|İki saniyede bir hasar alıyorsun. Beş saniyede bir altında, içinde kalan herkese hasar veren siyah bir daire belirir.
+RD0E984AF0A3542BD|Kasırga hedefin peşine düşer ve bir müttefik onu durdurmazsa hedefe ezici hasar verir.
+R1766E5DBC0A97D05|Alınan hasar -%30, verilen hasar +%30, bütün bonusları ve lanetleri yok sayarak her saniye azami sağlığın %5 kadarını yeniler,
+R88EEB146647BC0C0|Müttefik bir oyuncu ölünce hayattaki bütün oyuncular 10 sn süren bir etki alır. Alınan hasar -%30, verilen hasar +%30, bütün bonusları ve lanetleri yok sayarak her saniye azami sağlığın %5 kadarını yeniler,
+RF38E92FFB9A14422|{1}Azami sağlık, verilen hasar ve yapılan iyileştirme etki seviyesi başına {2}%{3}{4} azalır.{5}
+R897509A2789D2FDE|Çevredeki bütün düşmanlara büyük Astral hasarı verir.
+RA67BBC92C6607AD2|Süre dolunca etki en yakındaki müttefike sıçrar ve ona Elektrik hasarı verir.
+R518A55E063997F03|{1}Her {2} Şaman'ı güçlendirir ve verilen bütün hasarı etki seviyesi başına {3}%{4}{5} artırır.{6}
+RBE5B25CB22B822DF|{1}Etki seviyesi başına artan süreli Karanlık hasarı verir.{2}\n{3}Etki 10. seviyeye ulaşınca ölürsün.{4}{5}
+RAEF2E558C1BCBEB0|{1}Yakında duran düşmanlara hasar verir.{2}\nSu elementallerini buharlaştırır.{3}\nHava elementallerine {4} etkisini uygular.{5}
+R4FD644DCF33BB0F1|Çevredeki herkese süreli Elektrik hasarı verir.
+R993ED9C7E71F6252|{1}Alınan hasar ve azami sağlık {2}%{3}{4} arttı. Arkhan'ın lanetine karşı bağışıklık verir.{5}
+R0B73550D94AD3AB8|{1}{2} ek olarak taşıyanlara süreli hasar verir.{3}
+R51F83EB948631504|Hedefi hareketsiz bırakır. Etki kaldırılabilir.
+R03F0145B72193C7F|Hareket hızı %80 azalır.
+R83A6BA189A7F0B4B|Sürekli %50 yavaşlarsın ve hasar alırsın
+R811D24E40DEFA389|Alınan hasar +%100
+R0A95EC6293C09F0D|Yanında duran herkese hasar verir. Ayrıca her türlü iyileştirmeyi engelleyen bir lanet uygular
+RED5AA1B661988EE7|Süreli Zehir hasarı verir, etki kaldırılınca zehirli bir birikinti oluşur
+R2EED11C267CDD1FA|10 metre içindeki dost avatarlara hasar verir ve bombaları etkisiz hâle getirir
+R10CC202E33BC16BF|Düşmanlara hasar verir ve aldıkları hasarı artırır
+R477946308610A52A|{1}Alınan hasar etki seviyesi başına {2}%{3}{4} artar.{5}
+R338E161EB7B8E911|Süreli Astral hasarı verir ve yavaşlatır. Kaldırılabilir.
+REDC45559F26E6932|Süreli hasar verir ve küçük iblisleri öldürür
+R2A49BB03AA96FCB1|Küçük süreli hasar verir. Etki kaldırılırsa taşıyan ölümcül hasar alır.
+RBE2318F4EE2E8B15|Giderek artan süreli hasar verir. Kaldırılınca taşıyanın çevresine, hasarı alan herkes arasında paylaşılan bir hasar verir.
+R5058B8F706AD1F7C|Kobold, müttefiklerinden uzaktayken çok daha az hasar alır.
+RB37BFAFF98CF1268|{1}Taşıyanın aldığı hasar {2}%{3}{4} azaldı.{5}
+R4E089581D8941B84|{1}Belirli aralıklarla taşıyanın sağlığını, etki seviyesi başına azami sağlığın {2}%{3}{4} kadarı yeniler.{5}
+R2529C8BA007E98D5|Verilen hasar ve hareket hızı büyük ölçüde arttı.
+R0E14158E7068B49E|Kontrol etkilerine, olumsuz destek etkilerine ve kışkırtmaya karşı bağışıklık. Etki kaldırılabilir.
+R83948BB3CB9236A5|{1}Verilen Elektrik hasarı etki seviyesi başına {2}%{3}{4} arttı.{5}
+RC1A0C672F789B6AA|Süre bitince hüküm infaz edilir; taşıyana ve çevresindeki bütün müttefiklere Astral hasarı verir.
+RF61AAF15EB3B74D7|Hareket hızı arttı. Sonraki yakın dövüş saldırısı ek hasar verir.
+R7DA1245B0B382919|10 sn içinde 4000 mana yeniler.
+R9D7CF96D072568CE|10 sn içinde 1000 mana yeniler.
+RB87BFAC2C1C518C6|{1}Coşku ve Dayanıklılık değerlerini 3 birim artırır; savaş dışında mana, enerji ve sağlık yenilenme süresini %{2} kısaltır.{3}
+R014F8B508BFEB3E8|{1}Bir dakika boyunca saniye başına hasarı 6.13, büyü gücünü 43 artırır{2}
+RBAFA0329A6889F72|{1}Bir dakika boyunca saniye başına hasarı 3.18, büyü gücünü 22 artırır{2}
+R2F90C3088651347F|{1}Bir dakika boyunca saniye başına hasarı 2.67, büyü gücünü 18 artırır{2}
+RDFF870C063F0E22B|{1}Bir dakika boyunca saniye başına hasarı 3.9, büyü gücünü 27 artırır{2}
+R712E9E6350728F82|{1}Bir dakika boyunca saniye başına hasarı 7.5, büyü gücünü 50 artırır{2}
+R5EB2142CC2FA80B0|{1}Bir dakika boyunca saniye başına hasarı 8.63, büyü gücünü 61 artırır{2}
+RE9A438893861FF85|{1}Bir dakika boyunca saniye başına hasarı 2.2, büyü gücünü 15 artırır{2}
+R011545ABD7C79BAF|{1}Bir dakika boyunca saniye başına hasarı 1.66, büyü gücünü 12 artırır{2}
+RA2DEB2D94F69B28E|{1}Bir dakika boyunca saniye başına hasarı 14, büyü gücünü 100 artırır{2}
+R15953A53CB9F1D63|{1}Bir dakika boyunca saniye başına hasarı 21, büyü gücünü 150 artırır{2}
+R5306B9A73D0E863E|{1}İlahi elementlerden (Astral, Gölge, Işık) gelen 22000 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+RB3B64ED7E15A7926|{1}İlahi elementlerden (Astral, Gölge, Işık) gelen 34 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R7CAD11038D2E8D17|{1}İlahi elementlerden (Astral, Gölge, Işık) gelen 138 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R81432DBFACE68C10|{1}İlahi elementlerden (Astral, Gölge, Işık) gelen 598 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+RBA0C26A1CAE33F4F|{1}İlahi elementlerden (Astral, Gölge, Işık) gelen 3600 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R667AB85E3769E1FC|{1}Doğa elementlerinden (Zehir, Hastalık, Asit) gelen 34 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R88D1A66F67917988|{1}Doğa elementlerinden (Zehir, Hastalık, Asit) gelen 138 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R1E8823A35042676B|{1}Doğa elementlerinden (Zehir, Hastalık, Asit) gelen 598 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R68BBDA5A1FAD0A2B|{1}Doğa elementlerinden (Zehir, Hastalık, Asit) gelen 3600 hasarı emer. Toplam bu değeri aşınca etki kaybolur{2}
+R832B77F819134A01|{1}5 sn boyunca her 2 sn 14 sağlık yeniler.{2}
+RB836DDF9796795C8|{1}5 sn boyunca her 2 sn 36 sağlık yeniler.{2}
+RD1DA000A502AF092|{1}5 sn boyunca her 2 sn 70 sağlık yeniler.{2}
+R8F32E33BA7E9DCF9|{1}100 sağlık ve 100 mana yeniler.{2}
+R9018DBF2D0CF56E5|{1}300 sağlık ve 300 mana yeniler.{2}
+RC89EF1D776FA9418|{1}{2}«{3}»{4} büyüsünü kullanmak {5}«{6}»{7} yeteneğinin yenilenme süresini sıfırlar.{8}\nKontrol etkisi altına girmek Büyücü'ye {11}6 sn{12} boyunca {9}cesaret verir{10}.{13}\nBu yetenek {14}30 saniyede{15} en fazla {16}1{17} kez tetiklenir.{18}
+RB7A658507D2B2179|{1}{2}«{3}»{4} etkisi altındaki Büyücü yavaşlatma ve hareketsiz bırakma etkilerine karşı bağışık olur, hareket hızı ise {5}%{6}{7} artar.{8}
+R2EC7F27E26B57664|{1}{2}«{3}»{4} ve {5}«{6}»{7} her tetiklendiğinde hedefe ek olarak {8}{9} birim{10} Buz hasarı verir.{11}
+R3E3889FD97BBB0F8|{1}{2}«{3}»{4} etkisi altındayken {5}«{6}»{7}, {8}«{9}»{10} ve {11}«{12}»{13} yetenekleri ana hedefin {14}{15} m{16} çevresindeki düşmanları da vurur ve onlara hasarının {17}%{18}{19} kadarını verir.{20}
+RF339D3C0E078961C|{1}{2}{3}\n{4}{5} birim{6} hasar veren güçlü bir elektrik darbesi.{7}\nBu büyüyü kullanmak Büyücü'ye {8}1{9} yıldırım elementi verir.{10}
+RB4F18B0617FD4A63|Alınan hasarı %80 azaltır, alınan iyileştirmeyi %50 artırır
+RD643CCAF2FDC481C|Araçta bulunurken iki saniyede bir temel sağlık değerinin %2 kadarı yenilenir.
+RD84F5D82DB220123|Taksa, önündeki en yakın iki düşman hedefi 2 sn boyunca şaşkına çeviren ürkütücü bir uluma çıkarır. Yetenek aynı hedefe dakikada birden fazla kullanılamaz.
+R066AD4B2C0176C6B|{1}Gromoboy'un uzun süreli zararlı etkisinden kurtulmayı sağlar.{2}Gromoboy mermisi isabet edince "Eyerden Düşürüldü" etkisi yerine 5 dakika "Zırhta Gedik" etkisi alır ve bineğinden indirilirsin.{3}"Zırhta Gedik" etkisi varken Gromoboy yeniden isabet ederse 10 dakika eyerden düşürülürsün.{4}
+RA20C44689B88E813|{1}İşgal Kabuğu'nun sahibi, düşman hedefi {2}3 sn{3} boyunca çaresizce kendisine yürütür, aynı anda kendi sağlığını ve kabuğun dayanıklılığını yeniler.{4}\nYeteneğin yenilenme süresi seviyeye göre {5}10{6} ile {7}6 dk{8} arasındadır.{9}\nAynı hedef {10}60 saniyede{11} birden fazla İşgal Kabuğu kontrol etkisi altına giremez.{12}\n{13}{14}\n{15}{16}
+R57B70382DD2ACAD2|{1}Mistik Kabuk'un sahibi, azami sağlığının {2}%15{3} kadarına eşit bir bariyer kazanır. Bariyer {4}10 sn{5} sürer.{6}\nBariyer etkinleşince {7}8 m{8} içindeki bütün müttefiklerden de rastgele bir olumsuz büyülü etki kaldırılır.{9}\n{10}{11}\n{12}{13}
+R87DFFBF1E17F418B|{1}Mistik Kabuk'un sahibi etçil bir bitki tohumu atar ve düşmanları önce havaya fırlatan, sonra yavaşlatıp süreli hasar veren bir alan oluşturur.{2}\nAlan {3}5 sn{4} kalır, düşmanları {5}%{6}{7} yavaşlatır ve onlara saniyede {8}{9} birim{10} hasar verir.{11}\n{12}{13}\n{14}{15}
+RBA8A921B00AD44CE|{1}Kabuk kırılınca sahibi ve müttefikleri {2}1.5 sn{4} boyunca {5}%{3}{6} hızlanır, düşmanlar ise dehşet içinde kaçışır.{7}\n{8}{9}\n{10}{11}
+R9F84DADD261A2323|Hayalet Ok ile süreli hasar verir.
+R77F5F8053B73DC7C|{1}Kabuğun sahibi bir nokta seçip oraya güçlü bir darbeyle iner, çevredeki herkesi savurur ve {2}{3} birim{4} hasar verir. Sıçrama sırasında kontrol etkilerine karşı bağışıktır. En az {5}1{6} düşman yaratık yere serilirse sahibi azami sağlığının {7}%15{8} kadarı bir kalkan kazanır.{9}\n{10}{11}\n{12}{13}\n{14}{15}
+RD2451D3151FE857A|{1}Kabuğun sahibi yüreğindeki karanlığa odaklanır ve onu 40 m ileriye salarak önündeki bütün düşmanlara en fazla {2}{3} birim{4} hasar verir. Verilen hasar, hedefin kabuğun sahibine uzaklığına bağlıdır: Hedef ne kadar uzaksa hasar o kadar büyüktür. Ardından güçlü bir olumsuz enerji akımı kabuğun sahibini vuruşun ters yönünde 5 m geriye savurur.{5}\n{6}{7}\n{8}{9}\n{10}{11}
+RF32E531DAE2EFA68|{1}Kabuğun sahibi hazırlanır ve hedefi lanetler. Hedef düşmansa {2}{3} birim{4} hasar alır. 3 sn boyunca her saniye hedefin çevresinde 5/10/15 metre yarıçaplı alanlar oluşur; kabuk sahibinin bu alanlardaki düşmanları giderek artan hasar alır ve giderek daha çok yavaşlar.{5}\n{6}{7}\n{8}{9}\n{10}{11}
+RB73F9F6B9A7A95B2|{1}Kabuk kırılınca 10 metre içindeki en yakın 3 düşman {2}{3}{4} birim hasar alır ve {5}3 saniye boyunca ciddi ölçüde yavaşlar.{6}{7}\nAynı karakterde {8}30 saniyede bir tetiklenebilir.{9}{10}\n{11}{12}\n{13}{14}
+RADAA769F0E33F0BA|{1}Mistik Kabuk'un sahibi hızlanır, kontrole ve yavaşlatmaya karşı bağışık olur ve {2}3 sn boyunca durmadan ilerler.{3}{4}\nHızlanırken bir düşmana çarparsa {8}3 m içindeki bütün düşmanlara {10}15 sn{9} süren {5}«{6}»{7} etkisini uygular.{11}{12}\n{13}{14}\n{15}{16}\n{17}{18}
+R3906A490E8803D7D|{1}Saldırı yeteneklerini kullanmak kabuğun sahibine {2}«{3}»{4} etkisini verir. Etki {5}10{6} seviyeye ulaşınca sonraki saldırı yeteneği hedefe güçlü bir yıldırım da gönderir. Yıldırım hedefe {10}2 sn{11} süren {7}«{8}»{9} etkisini ve {15}10 sn{16} süren, saniyede {17}{18}{19} hasar veren {12}«{13}»{14} etkisini uygular. {20}\nYıldırım en fazla {21}60 saniyede bir gönderilebilir.{22}{23}\n{24}{25}\n{26}{27}\n{28}{29}
+RAAB3153F9B4EF4F0|Etki 10 seviyeye ulaşınca düşmanını yıldırım çarpar.
+RCCAD9B7DA62B697F|{1}40 metre içinde {2} kabuğunu kuşanmış bir grup üyesi belirince birikir.{3}\nHer etki, verilen hasar veya iyileştirme gücü bonuslarını %2 artırır.{4}
+RD46F1B3E812F2E36|{1}Sahibinin verdiği her hasar, %25 olasılıkla verilen hasarı 10 sn boyunca %5 artıran «{2}» etkisini kazandırır.{3}\n{4} saniyede bir tetiklenebilir.{5}\n40 metre içinde {6} kabuğunu kuşanmış her grup üyesi için etki %2 artar.{7}\n{8}{9}
+R2DA3D2C1D0416168|{1}Sahibinin verdiği her hasar, %25 olasılıkla verilen hasarı 10 sn boyunca %5 artıran «{2}» etkisini kazandırır.{3}\n{4} saniyede bir tetiklenebilir.{5}\n40 metre içinde {6} kabuğunu kuşanmış her grup üyesi için etki %2 artar.{7}\n{8}{9}
+R19186AFDBDDA7DF3|{1}Sahibinin yaptığı her iyileştirme, %25 olasılıkla yapılan iyileştirmeyi 10 sn boyunca %5 artıran «{2}» etkisini kazandırır.{3}\n{4} saniyede bir tetiklenebilir.{5}\n40 metre içinde {6} kabuğunu kuşanmış her grup üyesi için etki %2 artar.{7}\n{8}{9}
+R6FA9E47593209DFE|{1}Sahibinin yaptığı her iyileştirme, %25 olasılıkla yapılan iyileştirmeyi 10 sn boyunca %5 artıran «{2}» etkisini kazandırır.{3}\n{4} saniyede bir tetiklenebilir.{5}\n40 metre içinde {6} kabuğunu kuşanmış her grup üyesi için etki %2 artar.{7}\n{8}{9}
+RD71C6F095DDD59BD|{1}Kabuğun sahibi seçilen yöne yelpaze biçiminde 3 kart fırlatır. Her kart {2}20 m{3} uçar ve isabet ettiği her hedefe {4}{5} birim{6} hasar verir.{7}\n{8}{9}\n{10}{11}\n{12}{13}
+RAABC5075CC2B1930|{1}40 m içinde {2} kabuğunu kuşanmış bir grup üyesi belirince birikir.{3}\nHer etki, verilen hasar veya iyileştirme gücü bonuslarını %2 artırır.{4}
+R50C07C2F75838C78|{1}40 m içinde {2} kabuğunu kuşanmış bir grup üyesi belirince birikir.{3}\nHer etki, verilen hasar veya iyileştirme gücü bonuslarını %2 artırır.{4}
+R95711A9A9D697C4C|{1}Kabuğun sahibi her ikinci iyileştirme büyüsünde {2} etkisini alır. {3} etkisi 3 seviyeye ulaşınca sonraki her iyileştirme büyüsü hedefe {4} etkisini verir. Bu etki, alınan sonraki doğrudan saldırıda saldırana {5}{6} birim{7} hasar verir. Kabuğun sahibi 60 sn boyunca yeniden Yasak Bilgi alamaz.{8}\n{9}{10}\n{11}{12}\n{13}{14}
+R0AEA095DAC8C789A|{1}Kabuğun sahibi {3} yeteneğinden birikmiş bütün {2} etkilerini tüketir ve çevresindeki bütün gruba bariyer verir. Bariyerin dayanıklılığı, tüketilen her Yasak Bilgi seviyesi için hedefin azami sağlığının {4}%15{5} kadarıdır.{6}\n{7}{8}\n{9}{10}
+R0BE3132CF4BFA56A|{1}Grimuar sana yasak bilgi verdi ve bunu müttefiklerinle paylaşabilirsin. Etkiyi {2} yeteneğiyle erken bitirmek Yasak Bilgi kazanmayı da durdurur.{3}
+R5C58B7C2A2909A50|Alınan sonraki hasara karşılık düşmana hasar verir.
+RBFBB505E480C8F4F|{1}Kabuk kırılınca sahibi, aldığı hasarı {2}4{3} saniye boyunca {4}%60{5} azaltan bir etki kazanır. {6}40 m{7} içinde İşgal Kabuğu, Mistik Kabuk veya Uyarlanabilir Kabuk kuşanmış grup üyelerinin verdiği hasar {8}6 sn{9} boyunca {10}%10{11} artar. {12}\n5 enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{13}\n{14}{15}\n{16}{17}\n{18}{19}\n{20}{21}\n{22}{23}
+R1F90C041BDD6697C|{1}Kabuk kırılınca sahibi, aldığı hasarı {2}4{3} saniye boyunca {4}%60{5} azaltan bir etki kazanır. {6}40 m{7} içinde İşgal Kabuğu, Mistik Kabuk veya Uyarlanabilir Kabuk kuşanmış grup üyelerinin verdiği hasar {8}6{9} sn boyunca {10}%10{11} artar.{12}\n{13}{14}\n{15}{16}
+RC46D7733CD16EB32|{1}O anda Uyarlanabilir Kabuk kuşanmış müttefikleri kontrol etkilerinden kurtarır.{2}\n{3}Uyarlanabilir Kabuk'un seviyesi yükseldikçe yenilenme süresi kısalır ve {4}11.{5} seviyede {6}6 dk{7} olur.{8}{9}\nKontrol etkileri sürerken kullanılabilir.{10}\n{11}{12}
+RBF87B91A6DA56CF5|{1}İşgal Kabuğu'nun sahibi {2}20 m{3} geriye sıçrar ve {4}2{5} saniye boyunca yarı saydam olur.{6}\n{7}Kontrol etkileri altındayken kullanılabilir.{8}{9}\n{10}{11}\n{12}{13}\n{14}{15}\n{16}{17}\n{18}{19}\n{20}{21}
+RF05F624854BE60FC|{1}İşgal Kabuğu'nun sahibi {2}20 m{3} geriye sıçrar, {4}2{5} saniye boyunca yarı saydam olur ve düşmanın hedefinden çıkar.{6}\n{7}Kontrol etkileri altındayken kullanılabilir.{8}{9}\n{10}{11}\n{12}{13}
+R32FAB89876274C88|{1}İşgal Kabuğu'nun sahibi {2}20 m{3} geriye sıçrar ve {4}2{5} saniye boyunca yarı saydam olur.{6}\n{7}Kontrol etkileri altındayken kullanılabilir.{8}{9}\n{10}{11}\n{12}{13}
+RE740F324BE590391|{1}Kabuğun sahibi, müttefiklerini hızlandıran ve düşmanlarını yavaşlatan bir alan oluşturur.{2}\nMüttefikler {3}{7} {5} saniye boyunca {6}%{4}{8} hızlanır.{9}\nDüşmanlar {10}{14}{12} saniye boyunca {13}%{11}{15} yavaşlar.{16}\n{17}{18}\n{19}{20}\n{21}{22}\n{23}{24}\n{25}{26}\n{27}{28}
+R463013623AC381BE|{1}Kabuğun sahibi bir büyü hazırlar ve müttefiklerini hızlandıran, düşmanlarını yavaşlatan bir alan oluşturur.{2}\nMüttefikler {3}{7}{5} saniye boyunca {6}%{4}{8} hızlanır.{9}\nDüşmanlar {10}{14}{12} saniye boyunca {13}%{11}{15} yavaşlar.{16}\n{17}{18}\n{19}{20}
+R38149E68F75F2D7D|{1}Kabuğun sahibi bir büyü hazırlar ve {2}15 m{3} içindeki bütün düşmanlara hasar verir.{4}\nAynı anda bir süreliğine azami sağlığının {5}%15{6} kadarına eşit bir bariyer kazanır (yetenekten hasar alan her hedef için {7}+%5{8}).{9}\nBariyerin toplam gücü sahibinin azami sağlığının {10}%40{11} kadarını aşamaz.{12}\n{13}{14}\n{15}{16}
+RC45671E8AA01727F|{1}Savaş kabuğunun sahibi bir yön seçip büyü hazırlar, ardından o yönde {2}3{3} kristal parçasından oluşan bir dalga yaratır.{4}\nParçalar {5}5 / 15 / 30 m{6} uzaklıkta oluşur, yarıçapları {7}3 / 4 / 5 m{8} olur; etki alanındaki bütün düşmanlara hasar verir ve onları iter.{9}\nKristal parçaları savaş alanında {10}2 sn{11} kalır.{12}\n{13}{14}\n{15}{16}
+R19A79E353B09F1F1|{1}Mistik Kabuk'un sahibi etçil bir bitki tohumu atar ve düşmanları önce havaya fırlatan, sonra yavaşlatıp süreli hasar veren bir alan oluşturur.{2}\nAlan {3}5{4} saniye kalır ve her {5}0,5{6} saniyede bir hasar verir.{7}\n{8}{9}\n{10}{11}
+R4DC81B7917317E1A|{1}Verilen hasar, karakterin verdiği hasarı azaltan ya da artıran etkilerden etkilenmez.{2}\n15 enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{3}\n{4}{5}\n{6}{7}
+RB0BF16AC024DD768|{1}Kabuk kırılınca {2}10 m{3} içindeki bütün düşmanlar {7}5 sn{8} süren {4}«{5}»{6} etkisini alır (alınan hasar {9}+%25{10}), bütün müttefikler ise alınan iyileştirmeyi {14}5 sn{15} boyunca {16}%40{17} artıran {11}«{12}»{13} etkisini alır. Kabuğun sahibi de hareket hızını {21}5 sn{22} boyunca {23}%20{24} artıran {18}«{19}»{20} etkisini kazanır.{25}\n{26}{27}\n{28}{29}
+RA4F57E804B7844C3|{1}{2}10 m{3} içindeki bütün düşmanları yere seren bir şok dalgası yaratır.{4}\nAynı hedef {5}60 saniyede{6} birden fazla İşgal Kabuğu kontrol etkisi altına giremez.{7}\n{8}{9}\n{10}{11}\n{12}{13}\n{14}{15}\n{16}{17}Yücelik'e ulaşınca elde edilebilir{18}{19}{20}
+R7A060F5B47214B8B|{1}{2}{3}\n{4}10 m{5} içindeki bütün düşmanları yere seren bir şok dalgası yaratır.{6}\nAynı hedef {7}60 saniyede{8} birden fazla İşgal Kabuğu kontrol etkisi altına giremez.{9}\n{10}{11}Yücelik'e ulaşınca elde edilebilir{12}{13}{14}
+RC6C7C00BCD855709|{1}10 m içindeki bütün düşmanları yere seren bir şok dalgası yaratır.{2}\nAynı hedef 60 saniyede birden fazla İşgal Kabuğu kontrol etkisi altına giremez.{3}\n{4}{5}\n{6}{7}Yücelik'e ulaşınca elde edilebilir{8}{9}{10}
+R2401A0526ACFD865|{1}Kabuğu taşıyan kendisini bir müttefike bağlar. Müttefikin aldığı hasarın %30 kadarı kabuğu taşıyana aktarılır.{2}\n{3}{4}\n{5}{6}
+REE64D5EB2CCDA461|{1}{2}8 sn{3} boyunca yavaşlatmalara karşı bağışıklık verir, hareket hızını {4}%25{5} ve verilen hasarı {6}%{7}{8} artırır.{9}\nEtkinin süresi: {10}8 sn{11}.{12}\n{13}{14}\n{15}{16}\n{17}{18}\n{19}{20}\n{21}{22}
+R6CACF89280D5FBD7|{1}{2}{3}\n{4}8 sn{5} boyunca yavaşlatmalara karşı bağışıklık verir, hareket hızını {6}%25{7} ve verilen hasarı {8}%{9}{10} artırır.{11}\n{12}İşgal Kabuğu'nun seviyesi yükseldikçe yenilenme süresi kısalır ve {13}11.{14} seviyede {15}5 dk{16} olur.{17} {18}\n{19}10{20} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{21}\n{22}{23}
+R41DAF414B16A32EC|{1}Hareket hızı ve verilen hasar arttı.{2}\nYavaşlatma etkilerine karşı bağışık.{3}\nEtkinin süresi: 8 sn.{4}\n{5}{6}\n{7}{8}
+RF101CDA32DCEAC0C|{1}{2}15 m{3} ileri sıçrar.{4}\n{5}İşgal Kabuğu'nun seviyesi yükseldikçe yenilenme süresi kısalır ve {6}11.{7} seviyede {8}1 dk{9} olur.{10}{11}\n{12}10{13} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{14}\n{15}{16}
+R2F10E9612E2AB3E9|{1}15 m ileri sıçrar.{2}\n{3}İşgal Kabuğu'nun seviyesi yükseldikçe yenilenme süresi kısalır ve 11. seviyede 1 dk olur.{4}{5}\n{6}{7}
+RAE61331CAE639952|{1}{2}15 m{3} ileri sıçrar.{4}\n{5}İşgal Kabuğu'nun seviyesi yükseldikçe yenilenme süresi kısalır ve {6}11. seviyede{7} {8}1 dk{9} olur.{10}{11}\n{12}10{13} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{14}\n{15}{16}\n{17}{18}\n{19}{20}\n{21}{22}
+R61B96BB1EDE4723E|{1}Dost hedef {2}«{3}{4}» etkisini alır. Hedefin sağlığı {5}%30{6} altına düşerse alınan bütün hasarı {10}{13} sn{11} boyunca {12}%90{14} azaltan {7}«{8}»{9} etkisini kazanır.{15}\n{16}10{17} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{18}\n{19}{20}\n{21}{22}\n{23}{24}\n{25}{26}\n{27}{28}
+R61312A6A6B3CB41B|{1}Hedefin sağlığı %30 altına düşerse aldığı hasar %90 azalır.{2}\n{3}{4}\n{5}{6}
+R21393814994D51B0|{1}Büyüyü yapana 60 sn süren ve sonraki 4 hedefli saldırıdan alınan hasarı %50 azaltan «{2}» etkisini uygular.{3}\n{4}{5}\n{6}{7}
+RF92F132EFFBAAD28|{1}{2}{3}\nSahibinin verdiği her hasar, {4}%25{5} olasılıkla verilen hasarı {6}10 sn{8} boyunca {9}%{7}{10} artıran bir etki kazandırır. {11}{12} saniyede{13} bir tetiklenebilir. {14}\n{15}1{16} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{17}\n{18}{19}\n{20}{21}
+R6AB62AF6C5AC0125|{1}Sahibinin verdiği her hasar, {2}%25{3} olasılıkla verilen hasarı {4}10 sn{6} boyunca {7}%{5}{8} artıran bir etki kazandırır. {9}\n{10}{11}\n{12}{13} saniyede{14} bir tetiklenebilir.{15}\n{16}{17}\n{18}{19}\n{20}{21}\n{22}{23}\n{24}{25}
+R9279A77C24E17FC9|{1}Sahibinin verdiği her hasar, %25 olasılıkla verilen hasarı 10 sn boyunca artıran bir etki kazandırır.{2}\n{3}{4}\n{5}{6}\n{7}{8}
+RA8DAF57E7C4B74E9|{1}{2}{3}\nSahibinin aldığı her hasar, {4}%25{5} olasılıkla alınan hasarı {6}10 sn{8} boyunca {9}%{7}{10} azaltan bir etki kazandırır. {11}{12} saniyede{13} bir tetiklenebilir. {14}\n{15}1{16} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{17}\n{18}{19}\n{20}{21}
+R24E0F8A6583C390F|{1}Sahibinin aldığı her hasar, {2}%25{3} olasılıkla alınan hasarı {4}10 sn{6} boyunca {7}%{5}{8} azaltan bir etki kazandırır. {9}\n{10}{11}\n{12}{13} saniyede{14} bir tetiklenebilir.{15}\n{16}{17}\n{18}{19}\n{20}{21}\n{22}{23}\n{24}{25}
+R6024C677BD90B552|{1}Sahibinin aldığı her hasar, %25 olasılıkla alınan hasarı 10 sn boyunca azaltan bir etki kazandırır.{2}\n{3}{4}\n{5}{6}\n{7}{8}
+RAD9B4F000447CE57|{1}Büyüyü yapana 60 sn süren «{2}» etkisini uygular. Bu etki, taşıyan sağlığının %50 kadarını kaybedince onu %5 iyileştirir (en fazla 3 kez).{3}\n{4}{5}\n{6}{7}
+RF8C293BD1AAAE453|{1}Kabuk kırılınca sahibi ve müttefikleri 1.5 sn boyunca %15 hızlanır, düşmanlar ise dehşet içinde kaçışır.{2}\n{3}{4}«Uyarlanabilir Kabuk Takviyesi» eşyasıyla ya da {5} Mistik Kabuk'un dönüştürülmesiyle elde edilebilir.{6}{7}{8}\n{9}{10}
+R5538EB0B4BF09EF6|{1}Kabuk kırılınca 10 metre içindeki en yakın 3 düşman ciddi hasar alır ve {2}3 saniye boyunca ciddi ölçüde yavaşlar.{3}{4}\n{5}5{6} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{7}\n{8}{9}\n{10}{11}
+RD04D2A5350E17CBA|{1}{2}{3}\nSahibinin yaptığı her iyileştirme, {4}%25{5} olasılıkla yapılan iyileştirmeyi {6}10 sn{8} boyunca {9}%{7}{10} artıran bir etki kazandırır. {11}{12} saniyede{13} bir tetiklenebilir. {14}\n{15}1{16} enerji şarjı tüketir. Şarj yetmezse Mana Bataryalarını kendiliğinden kullanır.{17}\n{18}{19}\n{20}{21}
+R39F10D21E8E38D19|{1}Sahibinin yaptığı her iyileştirme, {2}%25{3} olasılıkla yapılan iyileştirmeyi {4}10 sn{6} boyunca {7}%{5}{8} artıran bir etki kazandırır. {9}\n{10}{11}\n{12}{13} saniyede{14} bir tetiklenebilir.{15}\n{16}{17}\n{18}{19}\n{20}{21}\n{22}{23}\n{24}{25}
+R534DB12F77BA386B|{1}Sahibinin yaptığı her iyileştirme, %25 olasılıkla yapılan iyileştirmeyi 10 sn boyunca artıran bir etki kazandırır.{2}\n{3}{4}\n{5}{6}\n{7}{8}
+R43C813EB4FDC35F2|{1}Uyarlanabilir Kabuk'un tam sağlığını {2}%{3}{4} artırır. {5}\n{6} etkisinin bonusları bu bonusu etkilemez.{7}\n{8}{9}\n{10}{11}
+R21086D71C0509F63|{1}Uyarlanabilir Kabuk'un azami dayanıklılığını artırır.{2}\n{3} etkileri bu bonusu etkilemez.{4}\n{5}{6}\n{7}{8}
+R4A4EFA0F5926A125|{1}{2}{3}\n{4}40 m{5} içinde Uyarlanabilir Kabuk kuşanmış grup üyeleri, Uyarlanabilir Kabuk takviyelerinin bonuslarını {8}%{9}{10} artıran {6}«Komutan»{7} etkisini alır. {11}\nBonuslar toplanmaz. {12}\n{13} bu bonusu etkilemez.{14}\n{15}{16}\n{17}{18}
+RED1858EBE03BD732|{1}{2}40 m{3} içinde Uyarlanabilir Kabuk kuşanmış grup üyeleri, Uyarlanabilir Kabuk takviyelerinin bonuslarını {6}%{7}{8} artıran {4}«Komutan»{5} etkisini alır. {9}\nBonuslar toplanmaz. {10}\n{11} bu bonusu etkilemez.{12}\n{13}{14}\n{15}{16}\n{17}{18}\n{19}{20}\n{21}{22}\n{23}{24}
+R2AFEDA6336B325F1|{1}40 m içinde Uyarlanabilir Kabuk kuşanmış grup üyeleri, Uyarlanabilir Kabuk takviyelerinin bonuslarını artıran "Komutan" etkisini alır.{2}\nBonuslar toplanmaz. {3}\n{4} bu bonusu etkilemez.{5}\n{6}{7}\n{8}{9}\n{10}{11}
+R81EC72AB21D7DFAD|{1}Aslan {2}0,75 saniyede{3} {4}30{5} metre ileri sıçrar. Her kullanım bir seviye {6}«{7}»{8} etkisi harcar. Aslan her {9}10 saniyede{10} bir bu etkiden bir seviye kazanır. {11}Aslanın seviyesi yükseldikçe {12}«{13}»{14} etkisinin birikme hızı artar ve en fazla {15}7 saniyede{16} bir seviyeye ulaşır.{17}{18}
+RD03BD0E6DCCB4DFD|{1}Kurdun hızını ilk seviyede {2}4 sn{3} boyunca {4}19,5 m/sn{5} değerine çıkarır. Kurdun seviyesi yükseldikçe süre {6}6 saniyeye{7} kadar uzar.{8}
+R13A7A92B4AA6AB74|{1}Grifon havalanır ve 2 saniyede 60 m ileri uçar.{2} Grifonun seviyesi yükseldikçe bu yeteneğin yenilenme süresi kısalır ve 11. seviyede 30 sn olur.{3}{4}
+R71B1F7A75544F584|{1}Grifon havalanır ve 2 saniyede 60 m ileri uçar.{2} Grifonun seviyesi yükseldikçe bu yeteneğin yenilenme süresi kısalır ve 11. seviyede 30 sn olur.{3}{4}
+RB877D86114FAAB5F|{1}{2}{3}\nYavaşlatma {4}4 sn{5} sürer ve Manasiklet'in seviyesi yükseldikçe {6}6 saniyeye{7} kadar uzar. Yavaşlatılan düşman karakterler giderek bağışıklık biriktirir; bu bağışıklık onları {8}{9} sn boyunca yeniden yavaşlatılmaktan korur.{10}{11}\n«Yeniden Doğmuş» etkisi altındayken kullanılamaz.{12}
+RF434AAF47EE48C22|{1}{2}{3}\nYavaşlatma {4}6 sn{5} sürer. Yavaşlatılan düşman karakterler yer değiştirme yeteneklerini kullanamaz ve giderek bağışıklık biriktirir; bu bağışıklık onları {6}{7} sn boyunca yeniden yavaşlatılmaktan korur.{8}{9}\n«Yeniden Doğmuş» etkisi altındayken kullanılamaz.{10}
+RAB426E694072ED6C|{1}{2}{3}\nYavaşlatma {4}4 sn{5} sürer ve Manasiklet'in seviyesi yükseldikçe {6}6 saniyeye{7} kadar uzar. Yavaşlatılan düşman karakterler yer değiştirme yeteneklerini kullanamaz ve giderek bağışıklık biriktirir; bu bağışıklık onları {8}{9} sn boyunca yeniden yavaşlatılmaktan korur.{10}{11}\n«Yeniden Doğmuş» etkisi altındayken kullanılamaz.{12}
+R3AB4C1CEE9C60976|{1}Manasiklet {2}{3} sn{4} boyunca ardında ateşten bir iz bırakır. Bu iz, içine giren bütün düşmanların hareket hızını düşürür ({5}%{6}{7} {8}) ve onlara süreli Ateş hasarı verir. Alevler yerde {9}{10} sn kalır.{11}{12}
+R00507002315B4A1E|{1}Mantikor'un ileriye uzun bir sıçrayış yapmasını sağlar. Mesafe, {2} etkisinin seviyesine bağlıdır. Mantikor bu etkinin seviyelerini üzerinde yol alınırken kazanır.{3}
+RD2E217C8C859CF6F|{1}Her etki hareket hızını artırır.{2}\nAzami etki seviyesi: {3}5{4}.{5}\n{6} yeteneğini kullanmayı sağlar.{7}
+R55773241DC5BBF5C|{1}Üzerinde {2}«{3}»{4} etkisi varken ileriye uzun bir sıçrayış yapmasını sağlar. {5}«{6}»{7} etkisi en fazla iki tane olabilir.{8}\n{9}Maymun'un seviyesi yükseldikçe yükler daha hızlı birikir.{10}{11}
+R70DFE4BE2F1BE4AD|{1}Kanatlı At havalanır ve 2 saniyede 60 m ileri uçar.{2} Kanatlı At'ın seviyesi yükseldikçe bu yeteneğin yenilenme süresi kısalır ve 11. seviyede 1 dk olur.{3}{4}
+R73738CC000857CB5|{1}Üzerinde {2}«{3}»{4} etkisi varken sincabın ileriye uzun bir sıçrayış yapmasını sağlar. {5}«{6}»{7} etkisi en fazla iki tane olabilir.{8}
+R852A42ECB2DF4518|Sürüngenin sudaki hızı giderek artar
+RF57844886EC90DC0|{1}Gergedan seçilen hedefe atılır ve onu {2}3 sn{3}{4}2 sn sersemletir. Gergedanın seviyesi yükseldikçe sersemletme süresi 4 saniyeye çıkabilir, bu yeteneğin yenilenme süresi ise 30 saniyeye inebilir.{5}{6}
+R84D14A7ADAF58933|{1}Sfenks yeraltı dünyasına yolculuğa çıkar, ardından 20 metre ileride maddi dünyada yeniden belirir. Sfenksin üzerinde yol alırken kazanılan {2} etkisi gerekir.{3}
+RA4882E5E8B5FD867|{1}{2}{3}\n{4}Muhafız'ın{5} hasarı, hedefteki her {9}«{10}»{11} etkisi yükü için {6}%{7}{8} artar.{12}\nKara Büyücü'nün yeteneklerinden gelen her süreli hasar etkisi, düşman karakterin verdiği bütün hasarı {13}%{14}{15} azaltır; ama bu azalma en fazla {16}%{17} olur.{18}{19}
+RB967ABD6A13C362A|{1}{2}{3}\n{4}{5}\nKara Büyücü'nün yeteneklerinden gelen hedefteki her süreli hasar etkisi, hedefli saldırıların ve {6}«{7}»{8} yeteneğinin bu hedefe verdiği hasarı {9}%{10} artırır.{11}{12}\n{13}«{14}»{15} yeteneği hareket ederken kullanılabilir.{16}
+R02E8C4BC13217118|{1}{2}{3}\n{4}{5}\n{6}«{7}»{8} yeteneğinin hasarı {9}%{10}{11} artar. Ayrıca her hedefli saldırı ve {12}«{13}»{14} ile {15}«{16}»{17} yeteneklerinin her kullanımı, hedefteki {18}«{19}»{20} etkisini {21}{22} sn{23} uzatır (azami süre {24}20 sn{25}){26}
+RE0579A30B13C5ED1|{1}{2}{3}{4}{5}\nHedefte {6}«Hemotoksin»{7} yoksa {8}Muhafız'ın{9} saldırıları onu {10}6 saniyeliğine{11} uygular. Etki her saniye {12}{13} birim{14} hasar verir ve hedefin aldığı iyileştirmeyi {15}%{16} azaltır.{17}{18}
+R59758F6392489AC6|{1}{2}{3}\nDüşmanı zehirler ve {4}10 sn{6} içinde {7}20{8} kez {9}{5} birim{10} hasar verir. Etki {11}50{12} kez birikir. {13}\nHasar etki seviyesi başına {14}%{15}{16} artar.{17}\n{18}«{19}»{20} etkisinin hasarı, her tetiklendiğinde Kara Büyücü'nün o anki özelliklerine ve üzerindeki etkilere göre yeniden hesaplanır.{21}
+R1FA89D1E0A67B031|{1}{2}{3}\nKara Büyücü, bedeni yavaş yavaş terk eden ruhu mengeneye alır ve yetenek sürdürülürken hedefe {4}5{6} kez {7}{5} birim{8} hasar verir. Bu yeteneğin hasarı, hedefin eksik sağlığının her yüzdesi için {9}%{10}{11} artar.{12}
+RE26952E05A4A9B20|{1}Tapınak Şövalyesi savaşta olduğu sürece her 10 saniyede bir Işık ve Arılık kanonu kazanır. {2}\nKanonlar özel yetenekleri kullanmaya yarar.{3}\nTapınak Şövalyesi savaştan çıktıktan 5 sn sonra birikmiş bütün kanonları kaybeder ve birer Işık ve Arılık kanonu kazanır.{4}
+RF9ADD1D959BC4CC5|Her 2 saniyede bir fiziksel hasar verir.
+RC868F649D5DE9F45|{1}{2}{3}{4}{5}\n{6}«{7}»{8} ve {9}«{10}»{11} yetenekleriyle yapılan saldırılar artık {12}1 birim {13}{14}bağnazlık{15} harcar ve hedefe {16}«{17}»{18} etkisini uygular. Bu etki, Şifacı'nın hedefe verdiği hasarı {19}{23} sn{21} boyunca {22}%{20}{24} artırır ve {25}3 kez birikir.{26}{27}
+R4D52BC404EC8B996|Şifacı'dan alınan hasar arttı.
+RF39029C54FC72B37|{1}Aynı Şifacı'nın {2}«{3}»{4} gelişim aşaması şu an olumsuz bir büyülü etkiyi yeniden kaldıramaz.{5}
+RC3E1326125B0C2A3|{1}Düşmanlar {2}«{6}»{4} yeteneğinin kullanılmasından {5}«{3}»{7} etkisi alamaz.{8}
+RA4E5DC97C4786DD8|{1}{2}{3}{4}{5}\nŞifacı'nın her hedefli saldırısı, en düşük sağlıklı grup veya takım üyesini Şifacı'nın hasarının {6}%{7}{8} kadarı iyileştirir. {9}\n{10}{11} m{12} içinde çalışır; Şifacı bu gelişim aşamasıyla kendini iyileştiremez.{13}
+RC9B408823966FE94|{1}{2}{3}{4}{5}\n{6}«{7}»{8} gelişim aşamasından gelen iyileştirme, {9}%{10}{11} olasılıkla iyileştirilen hedeften olumsuz bir etkiyi kaldırır, ama en fazla {12}15 saniyede bir.{13}{14}
+R3025F367F8F3294A|{1}Aynı Şifacı'nın {2}«{3}»{4} gelişim aşaması yeniden tetiklenemez.{5}
+RD7BF722DD8E05A98|{1}Sonraki Işık saldırısı {2}%{3}{4} daha fazla hasar verir ve bir etki yükü harcar.{5}{6}«{7}»{8} yeteneği bu etkiyle güçlenmez ve yüklerini harcamaz.{9}
+R1AE3B72AB122CD5B|{1}{2}{3}\n{4}{5} birim{6} hasar veren ve hedefe {7}{8}{9} yük {10}«{11}»{12} etkisi uygulayan öfkeli bir silah saldırısı. Bu etki, hedefe yapılan sonraki Işık saldırısının hasarını {13}%{14} artırır.{15}{16}{17}«{18}»{19} yeteneği bu etkiyle güçlenmez ve yüklerini harcamaz.{20}
+R65FF9B02F58F47A1|{1}{2}{3}\n{4}«{5}»{6} yeteneği sürerken Mistik'in aldığı hasar {7}%{8}{9}, kontrol etkilerinin süresi ise {10}%{11} azalır.{12}{13}
+RF842DA4C2AE3E094|{1}{2}«{3}»{4} yeteneğinin yenilenme süresi {5}%{6}{7} azaldı.{8}\n{9}{10}\nKontrol etkisi altına girmek Mistik'e {13}6 sn{14} boyunca {11}cesaret verir{12} (en fazla {15}30 saniyede{16} bir).{17}
+R3F94AD4B8C1CF0E0|{1}{2}{3}\n{4}«{11}»{6} etkisi altındaki hedefe {7}«{5}»{9} veya {10}«{8}»{12} yeteneğini kullanmak, hedefe {15}{16} sn{17} boyunca {13}Zayıflık{14} uygular. En fazla {18}{19} saniyede bir tetiklenir.{20}{21}
+R9CC20FEC2342FC1B|{1}{2}Zayıflık{3} etkisi, bu etki varken {4}«{5}»{6} gelişim aşamasıyla uygulanamaz.{7}
+R5A95BD7B367FD702|Alınan bütün hasar arttı.
+RE915B7736058A9D0|Verilen bütün hasar azaldı.
+R2640FE71F529F220|{1}{2}{3}{4}{5}\n{6}«{7}»{8} yeteneğinin hedefi {11}6 sn{12} boyunca {9}savunmasız{10} kalır.{13}\nGelişim aşamasının etkisi {14}30{15} saniyede en fazla {16}1{17} kez tetiklenir.{18}
+RA7D805AB30413208|{1}{2}{3}\nMistik, savaşın başında ve savaşta saldırı yeteneklerini kullanınca {7}{8} sn{9} boyunca {4}«{5}»{6} etkisini alır.{10}\nEtki {11}5.{12} seviyeye ulaşınca Mistik {16}{17} sn{18} boyunca {13}«{14}»{15} etkisini alır.{19}\nBu etki varken Mistik'in {20}{21}{22} ve {23}{24}{25} değerleri {26}100 birim{27} artar, stres ise saniyede {28}{29} birim{30} daha hızlı düşer.{31}
+R7F16FDD6D41C9ADF|{1}Çağrılan fantomların kalan ömrü {2}{3} saniyenin{4} altına inince {5}«{6}»{7} ve {8}«{9}»{10} yetenekleri {11}%{12}{13} daha fazla hasar verir.{14}
+R3D1698AA652B6689|{1}{2}{3}\n{4}«{5}»{6} yeteneğinin hasarı, hedefteki her {10}«{11}»{12}, {13}«{14}»{15} ve {16}«{17}»{18} etkisi için {7}%{8}{9} artar.{19}\n{20}«{21}»{22}, {23}«{24}»{25} ve {26}«{27}»{28} yeteneklerinin hasarı {29}%{30} artar.{31}{32}
+R271FB38DB72F7175|{1}{2}{3}\nMistik {4}«{5}»{6} etkisi altındayken {7}«{8}»{9} veya {10}«{11}»{12} yeteneği hedefi {15}{16} sn boyunca {13}savunmasız{14} bırakır.{17}{18}\nEtki, {19}«{20}»{21} süresince bir kez tetiklenir.{22}
+RB94F3BE96FCB2908|{1}{2}{3}\nHedefin arkasında, kurbanına saldıran dokunulmaz bir hayalet kopyasını yaratır.{4}\nHer {5}1,7 saniyede{7} bir {8}{6} birim{9} hasar verir. {10}\nKatilin ömrü: {11}{12} sn{13}. {14}\nKopyayı yalnızca yeteneğin hedefi görebilir.{15}
+RA1514A60D7E008BF|{1}{2}{3}\nMistik, hedefe {4}{5} birim{6} hasar veren yıkıcı bir astral alev çağırır.{7}
+R3169B36E23955C44|{1}{2}{3}\nHedef {4}{5} sn{6} boyunca hipnotik transa girer ve hiçbir eylem yapamaz.{7}\nHedefin sağlığı {8}%{9}{10} altındaysa aldığı her hasar etkiyi bitirir.{11}\nMistik aynı anda yalnızca bir hedefi hipnozda tutabilir.{12}
+RB88D9E099EF46D71|{1}:{2}{3}\n{4}{5}\nMistik, hedefte dayanılmaz acı yanılsaması yaratır ve {6}{10} sn{8} boyunca her saniye {9}{7} birim{11} hasar verir.{12}
+RD6FF6D0CB11B414A|{1}{2}{3} (Şifacı){4}{5}\nSeçilen noktaya anında geçiş. Varış noktasının etki alanındaki en yakın düşman {8}{9} sn boyunca {6}hareketsiz{7} kalır.{10}{11}
+R5A651C4CD9703741|{1}{2}{3}\n{4}«{5}»{6} yeteneği kullanıldıktan sonra, yenilenme süresi başlamadan önce {7}{8} sn{9} içinde yeniden kullanılabilir.{10}
+R57E8208C5EEDBC6E|{1}{2}{3}\n{4}{5}\n{6}«{7}»{8} artık Zehir hasarı verir ve yenilenme süresi {9}%{10}{11} azalır. Zehirli büyü etkisi altında kullanılınca yetenek düşmanlara ek olarak {12}{13}{14} seviye {15}«{16}»{17} etkisi uygular.{18}
+R98B0D7B21C89713B|{1}{2}{3}\nZehirli büyü etkisi altında yapılan {4}«{5}»{6} ve {7}«{8}»{9} yeteneklerinin son darbesi, hedefe ek olarak {10}{11}{12} seviye {13}«{14}»{15} etkisi uygular.{16}
+R3C0A3593BD500EFB|{1}{2}«{3}»{4} {5}zayıflatma{6} etkisini düşmana {7}{8} sn{9} boyunca uygular ve yenilenme süresi {10}%{11}{12} azalır.{13}\n{14}{15}\n{16}«{17}»{18} yeteneğinin hasarı {19}%{20}{21} artar.{22}\n{23}{24}\n{25}«{26}»{27} yeteneğinin hasarı {28}%{29}{30} artar.{31}
+RA6FE48DE702BF7C7|{1}{2}{3}\n{4}{5}\n{6}«{7}»{8} ve {9}«{10}»{11} yeteneklerinin hasarı {12}%{13}{14} artar.{15}\n{16}«{17}»{18} yeteneğinin hasarı {19}%{20}{21} artar.{22}
+R1DCA4613BC00823F|Casus, etkiyi taşıyana yeniden zehirli büyü kullanırsa taşıyan güçlü Zehir hasarı alır.
+RCD914442BD8F7646|Ejderha iradesinin varlığı, odadaki bütün savunucuları kontrol etkilerine karşı bağışık kılar.
+R674E32761F9C9496|Her 2 saniyede bir Zehir hasarı verir
+R31B28478D2CBD592|Sana 4. seviye «Hız Patlaması» etkisini uygular. Bu etki hareket hızını seviye başına %25 artırır. Her 3 saniyede bir etki seviyesi 1 azalır.
+R949C411C16BE78D0|Hasar alınca taşıyanın 11000 sağlığını yeniler ve zayıflar.
+R48C0B2D2B201CB2C|{1}Hedefe 7 seviye «Astral Bölüğün Kutsaması» etkisi uygular. Hedef her hasar aldığında etki 13000 sağlık yeniler, ama 1 seviye zayıflar. Etkinin süresi 15 sn. Yenilenme süresi 10 dk. Kullanım etkisi {2}.{3}
+RCE31DC04EAC17F69|{1}Hedefe 7 seviye «Astral Bölüğün Kutsaması» etkisi uygular. Hedef her hasar aldığında etki 17000 sağlık yeniler, ama 1 seviye zayıflar. Etkinin süresi 15 sn. Yenilenme süresi 10 dk. Kullanım etkisi {2}.{3}
+R85D085BF8F2ED8BB|Her 2 saniyede bir hasar verir, bu hasar daha fazla tehdit oluşturur.
+RA351C19A5B00A6BE|Hedef karaktere çekilir ve 10 sn boyunca her 2 saniyede bir 3000 hasar veren boğulma etkisini alır. Yenilenme süresi 10 dk. Etki yarıçapı 25 m. Çekme, kontrol etkilerine karşı bağışık düşmanlarda çalışmaz. Hasarı hedefin zırhı ile senin Vahşet ve Kana Susamışlık değerlerin etkiler.
+R371DA65322AE1E31|Hedef karaktere çekilir ve 10 saniye boyunca her 2 saniyede bir 4000 hasar veren boğulma etkisini alır. Yenilenme süresi 10 dakika. Etki yarıçapı 30 metre. Çekme, kontrol etkilerine karşı bağışık düşmanlarda çalışmaz.
+RDD4F747F5AC77E74|{1}Karakter 10 saniye boyunca hareket edemez ve hiçbir şey yapamaz, ama her darbeden 200000 daha az hasar alır. Yenilenme süresi 5 dakikadır ve öteki muskalardan ayrıdır.{2}
+R3426E8D127745A16|6 sn boyunca her 2 saniyede bir 11000 Karanlık hasarı verir.
+R7402B891024B22FE|{1}{2}{3}{4}{5}\nSavaşçı hedefe {6}«{7}»{8} etkisini uyguladığında onu {11}4 sn{12} boyunca {9}yaralar{10} da.{13}\nEn fazla {14}13 saniyede bir tetiklenir.{15}{16}
+RF897218F31F70645|Ciddi hasar verir.
+R14578E43B77D4F49|{1}{2}{3}\n{4}«{5}»{6} hedefte kanamaya yol açar ve {7}{8} sn{9} boyunca saniyede {13}{14} birim{15} hasar veren {10}«{11}»{12} etkisini uygular.{16}
+RD1F04875306D2FAE|{1}{2}{3}\nSavaşçı'nın her yakın dövüş saldırısı, kendisine hareket hızını {7}%{8}{9} artıran bir {4}«{5}»{6} etkisi yükü verir ({10}{11}{12} kez birikir).{13}\nSavaşçı {14}{15} saniyeden{16} uzun süre yakın dövüş saldırısı yapmazsa yükler birer birer tükenmeye başlar.{17}
+RD8569C1492A7E08E|{1}{2}«{3}»{4} etkisinden verdiğin hasar arttı.{5}
+R4F881FA0FCF9D87E|{1}Tek atış, hedefe {2}{3}{4} birim hasar verir.{5}\nDövüş avantajını {6}10 birim artırır.{7}{8}\n{9}{10}\n{11}Sersemletme{12} etkisini hedefe {13}{14} sn boyunca uygular.{15}{16}
+R2E08F0909C538146|{1}{2}{3}\n{4}{5}\nSavaşçı soluklanmak için fırsatı değerlendirir ve sakatlıklarda ertelenen hasarı {6}{7} birim azaltır.{8}{9}\n{10}{11}\n{12}{13}\n{14}{15} birim{16} enerji yeniler ve dövüş avantajını {17}{18} birim artırır.{19}{20}
+R8CA03BE4274C3235|{1}Savaşçı düşmana kafa atar, onu {2}25 m{3} geriye savurur ve {4}{5} birim{6} hasar verir.{7}\nDüşman karakterler ayrıca {10}{11} sn{12} boyunca {8}silahsız{9} kalır.{13}\n{14}Havadaki hedefe kullanılamaz.{15}{16}
+R991C5B86FAF0731A|{1}{2}{3}\nVerilen fiziksel hasar {4}%{5}{6} artar.{7}
+R3546E7F69462D6C7|{1}{2}{3}\nVerilen Astral ve Karanlık hasarı {4}%{5}{6} artar.{7}
+R377B65A527DD1E44|{1}{2}{3}{4}{5}\n{6}«{7}»{8} {9}yaralama{10} etkisini kurbana {11}{12} sn boyunca uygular.{13}{14}
+RF0D919F76F598571|{1}{2}{3}\n{4}«{5}»{6} ve {7}«{8}»{9} takıntıyı ek olarak {10}5{11} artırır.{12}\nİblis Bilimci'nin aldığı hasar {13}%{14}{15} azalır.{16}\nKontrol etkisi altına girmek İblis Bilimci'ye {19}6 sn{20} boyunca {17}cesaret verir{18} (ama en fazla {21}30 saniyede{22} bir).{23}
+RE23B9EB547C3E3EE|{1}{2}«Hâkimiyet»{3} sayesinde oluşan ek takıntı {4}%{5}{6} artar, ama {7}«{8}»{9} ve {10}«{11}»{12} yetenekleri {13}{14} sn yenilenme süresi kazanır.{15}{16}\n{17}{18}\n{19}«{20}»{21} ve {22}«{23}»{24} {25}%{26}{27} daha fazla hasar verir ve takıntıyı ek olarak {28}{29}{30} artırır.{31}
+R4280640C979134FF|{1}{2}{3}\nİblis Bilimci düşmanı {4}«{5}»{6} yeteneğiyle vurunca {7}{8} sn{9} boyunca {10}«{11}»{12} etkisini alır ({13}5{14} kez birikir). Bu etki verilen hasarı etki seviyesi başına {15}%{16}{17} artırır.{18}
+R26E999B26DC2EC65|{1}{2}{3}\nİblis Bilimci doğrudan fiziksel hasar veya Karanlık hasarı verince {4}%{5}{6} olasılıkla {7}«{8}»{9} etkisini alır. Alan saldırılarında bu olasılık {10}%{11}{12} olur.{13}\nEtki {14}3.{15} seviyeye ulaşınca İblis Bilimci, bütün etki seviyelerini harcayarak {16}«{17}»{18} ve {19}«{20}»{21} yeteneklerini takıntı harcamadan kullanabilir.{22}
+R9251CAE59E2D29FC|{1}{2}{3}\nİblis Bilimci, düşman karakterlerin verdiği hasarın {4}%{5}{6} kadarını onlara geri döndürür.{7}\nİblis Bilimci {8}«{9}»{10} etkisi altındaysa geri döndürülen hasar {11}%{12}{13} artar ve bu etkinin alınan hasarı azaltması hesaba katılmaz.{14}\n{15}«{16}»{17} yeteneğini sürdürmek, {18}«{19}»{20} etkisinin süresini her saniye yeniler.{21}
+RAF7DC34EEFA5129A|{1}{2}{3}\n{4}«{5}»{6} yeteneğinin süreli hasar etkisi, ek olarak {7}{8} birim{9} Astral hasarı veren güçlü bir patlamayla biter, ama artık kaldırılabilir.{10}\n{11}«{12}»{13} etkisi altındaki düşmanlar, üzerlerinde {14}«{15}»{16} yeteneği kullanılınca ek olarak {17}{18} birim{19} Astral hasarı alır.{20}
+R905D9BC483F1CC0A|{1}{2}{3}\n{4}«{5}»{6} alınan hasarın ek olarak {7}%{8}{9} kadarını emer ve sürdürülürken her saniye {10}«{11}»{12} ve {13}«{14}»{15} yeteneklerinin kalan yenilenme süresini {16}%{17}{18} azaltır.{19}
+R6DDE40240684DC5D|{1}{2}{3}\nKritik hasar verme olasılığı {4}%{5}{6} artar, ama kritik hasarın miktarı {7}%{8}{9} azalır.{10}\nAyrıca {11}«{12}»{13} ve {14}«{15}»{16} yeteneklerinin etkilerinin tetiklenme olasılığı mevcut değerin {17}%{18}{19} kadarı artar.{20}
+R8421FCDB9A5DC7A6|{1}İblis Bilimci, {2}«{3}»{4} yeteneğini kullandıktan sonra {5}%{6}{7} olasılıkla {8}{9} sn{10} içinde onu yeniden kullanabilir. {11}\nYeteneğin yenilenme süresi ilk kullanımdan itibaren sayılır. Yeniden kullanımda {12}«{13}»{14} ve {15}«{16}»{17} yeteneklerinin etkileri tetiklenmez.{18}
+RB7A4DBDF229CF2AB|{1}{2}{3}\n{4}«{5}»{6} ve {7}«{8}»{9} yeteneklerinin hasarı {10}%{11}{12} artar.{13}
+R2ADD29AEA71B8BAB|{1}{2}«{3}»{4} yeteneğinin yenilenme süresi {5}%{6}{7} azalır, ayrıca yetenek {11}«{12}»{13} etkisi altındaki düşmanlara {8}%{9}{10} daha fazla hasar verir.{14}
+R4BEEABC55DE58207|{1}{2}{3}\n{4}«{5}»{6} yeteneğinin hasarı {7}%{8}{9} arttı. Ayrıca {10}«{11}»{12}, yeteneğin ana hedefinde {13}{14} sn{15} boyunca {16}karşı konulmaz korku{17} yaratır.{18}
+RDA75FA2722C63F02|{1}{2}{3}\n{4}{5}\nİblis Bilimci, düşman hedefi başka bir boyuta sürer ve {6}{7} sn boyunca hiçbir eylem yapamaz hâle getirir.{8}{9}\nHedefin sağlığı {10}%{11}{12} altındaysa aldığı her hasar etkiyi bitirir.{13}\nİblis Bilimci bu etkiyi aynı anda yalnızca bir hedefte sürdürebilir.{14}
+R753AB1A9FED62EE8|{1}{2}{3}\n{4}{5}\n{6}{7}\n{8}{9}\nDüşmana {10}{11} birim{12} hasar veren büyülü bir diken çağırır.{13}\nTakıntıyı {14}{15}{16} artırır.{17}
+R42F1A3B704621630|{1}{2}{3}\n{4}{5}\nHedefin ve {6}{7} m{8} içindeki bütün düşmanların üzerine {9}{10} birim{11} hasar veren büyülü bıçaklar yağdırır.{12}\nTakıntıyı {13}{14}{15} artırır.{16}
+R086B899F8443CCEF|Süreli Astral hasarı verir ve yavaşlatır.
+RA94E4CC0B027A510|{1}{2}{3}\n{4}{5}\nİblis Bilimci karanlık bir astral enerji akımı salar; hedefe ve çevresindeki etki alanında bulunan bütün düşmanlara her saniye {6}{7} birim{8} hasar verir ve onları {9}yavaşlatır{10}.{11}
+R98A95C87C1F99EBB|{1}{2}{3}\n{4}{5}\nİblis Bilimci, hedefinin canını alması için ölümün ta kendisini çağırır ve ona {6}{7} birim{8} hasar verir.{9}\nBu yetenek yalnızca mevcut sağlığı {10}%{11}{12} değerini aşmayan düşmanlara kullanılabilir.{13}
+R60F035B8AC467D56|{1}Alınan hasar {2}%{3}{4} azaldı. İblis Bilimci {5}%{6}{7} daha yavaş hareket eder.{8}
+R1E0F978D884761D1|{1}{2}{3}\n{4}{5}\nİblis Bilimci, aldığı bütün hasarı {6}%{7}{8} azaltan bir koruma ayini sürdürür.{9}\nİblis Bilimci ayini sürdürürken {10}%{11}{12} daha yavaş hareket eder.{13}
+R922E1772C86D8301|{1}{2}{3}\nKritik hasar verme olasılığı {4}%{5}{6} artar.{7}
+RBAC73D57086245DC|{1}{2}{3}\nDüşman hedefi büyüler, yeteneklerini kullanmasını engeller ve çaresizce İblis Bilimci'ye yürümeye zorlar. Ayrıca hedefe her saniye {4}{5} birim{6} hasar verir. {7}\nYetenek hareket ederken kullanılabilir.{8}
+R79D5ACDEDA678FED|{1}Ejderha iradesinin varlığı, odadaki bütün savunucuları kontrol etkilerine karşı bağışık kılar. {2}\nLabirente yalnızca bir Ulu Ejderha yumurtası yerleştirilebilir.{3}\nBir kez etkinleşir ve soygun bitene kadar çalışır, etkinleştirmek {4} erzak tutar.{5}\n{6}{7}
+R52F031DAE2B822A4|{1}Goblinler arasında bile dışlanmış biridir. Ayrım yapmadan herkesten nefret eder. Dikkatini çekmemek en iyisi!{2}\n{3}Özellikleri:{4}\nRastgele bir düşmanın oluşturduğu tehdidi bir süreliğine 10 kat artırır.{5}\nHedef değiştirince verdiği hasarı büyük ölçüde artırır. Etki birikebilir.{6}\nKontrol etkilerine karşı bağışıktır.{7}{8}\n{9}{10}\n{11}{12}\n{13}{14}\n{15}{16}Irene'de di Wevre Hanesi satıcısından Ecu ile satın alınabilir.{17}{18}{19}
+REFD01267F3B35148|30 seviye «Kıvılcım Enerjisi» etkisi biriktir.
+R926319A420741810|30 seviye Kıvılcım Enerjisi etkisi biriktir
+RA7653C24B649EAE9|Element hasarı iksirinin etkisini al
+RC206D043C9FF6840|{1}{2}{3}\nElement hasarı iksirinin etkisini alıyorsun!{4}
+R3BD135773CDD4BAD|Kutsal hasar iksirinin etkisini al
+RB9AD794AA4C1F671|{1}{2}{3}\nKutsal hasar iksirinin etkisini alıyorsun!{4}
+RD401B772716B5A1D|Doğal hasar iksirinin etkisini al
+R6340AF15B0807649|{1}{2}{3}\nDoğal hasar iksirinin etkisini alıyorsun!{4}
+R64B7EB402E165C6D|Fiziksel hasar iksirinin etkisini al
+RC46A5BB3A17BB849|{1}{2}{3}\nFiziksel hasar iksirinin etkisini alıyorsun!{4}
+RB8850866ED2E711B|Kazana 4 element hasarı iksiri ekle
+R06C0A30A0866F604|{1}{2} element hasarı iksiri!{3}
+R4C4F697542E7DBB2|Kazana 4 kutsal hasar iksiri ekle
+RB28BBE1904308675|{1}{2} kutsal hasar iksiri!{3}
+R43ED4B0646C077B0|Kazana 4 doğal hasar iksiri ekle
+R023BC1E203AE379C|{1}{2} doğal hasar iksiri!{3}
+RC96B2826A5418A46|Kazana 4 fiziksel hasar iksiri ekle
+RCF1116DA6730CBFE|{1}{2} fiziksel hasar iksiri!{3}
+R2C1B7BDB5523B89B|Vahşet iksirinin etkisini al
+R5677D1F963C45622|Meleke iksirinin etkisini al
+R857636751E8A387D|Kararlılık iksirinin etkisini al
+R817D8D6675DB15F0|{1}Bütün grup veya takım üyelerini anında bu yeteneği kullananın yanına taşır.{2}\nYalnızca hayatta olan ve azami seviyedeki takım veya grup üyelerinde çalışır.{3}\nHedefler savaşta olmamalı, Muharebelere ve grup maceralarına katılmıyor olmalıdır.{4}\nYetenek loncanın {5}Lideri{6}, {7}Hazine Görevlisi{8}, {9}Kıdemli Memurları{10}, {11}Çavuşları{12} ve {13}Gazileri{14} tarafından kullanılabilir.{15}
+RC72DFB083C4A9CBE|{1}Savaş dışında {2}40 m içindeki bütün grup veya takım üyelerini diriltmeyi sağlayan özel bir yetenek verir.{3}{4}\nYenilenme süresi: {5}2 dk{6}{7}\nYetenek loncanın {8}Lideri{9}, {10}Hazine Görevlisi{11}, {12}Kıdemli Memurları{13}, {14}Çavuşları{15} ve {16}Gazileri{17} tarafından kullanılabilir.{18}
+R72F048FB7061662A|{1}Karakter öldürünce tetiklenen yeni «{2}» yeteneği öğrenildi. {3}\nTetiklenmeler arasında ölmeden art arda üç karakter öldürürsen «Mukadderat» etkilerinin yanında Kana Susamışlık değerin ek olarak +50 birim artar; bu bonus öldürülen 6 oyuncuda +100, 12 oyuncuda +200 birime çıkar.{4}\nBu olanak {5} eşyası sayesinde elde edildi.{6}
+RAFDEBA56C84F2BDC|{1}Karakter öldürünce tetiklenen yeni «{2}» yeteneği öğrenildi. {3}\nTetiklenmeler arasında ölmeden art arda üç karakter öldürürsen «Mukadderat» etkilerinin yanında Kana Susamışlık değerin ek olarak +50 birim artar; bu bonus öldürülen 6 oyuncuda +100, 12 oyuncuda +200 birime çıkar.{4}\nBu olanak {5} eşyası sayesinde elde edildi.{6}
+RACA2C4E6713C6BA0|{1}Karakter öldürünce tetiklenen yeni «{2}» yeteneği öğrenildi. {3}\nTetiklenmeler arasında ölmeden art arda üç karakter öldürürsen «Mukadderat» etkilerinin yanında Kana Susamışlık değerin ek olarak +50 birim artar; bu bonus öldürülen 6 oyuncuda +100, 12 oyuncuda +200 birime çıkar.{4}\nBu olanak {5} eşyası sayesinde elde edildi.{6}
+RC4D65D7EB0B406B5|{1}Karakter öldürünce tetiklenen yeni «{2}» yeteneği öğrenildi. {3}\nTetiklenmeler arasında ölmeden art arda üç karakter öldürürsen «Mukadderat» etkilerinin yanında Kana Susamışlık değerin ek olarak +50 birim artar; bu bonus öldürülen 6 oyuncuda +100, 12 oyuncuda +200 birime çıkar.{4}\nBu olanak {5} eşyası sayesinde elde edildi.{6}
+RE178BC9F2B951179|{1}{2}«{3}» etkisini verir.{4}{5}\nRengi günün saatine göre değişir.{6}\nKaçakçılar Açık Artırması'ndan kazanıldı.{7}
+RE4D46F1625D31C8D|{1}Rengi günün saatine göre değişen özel bir etki verir.{2}\nKaçakçılar Açık Artırması'ndan kazanıldı.{3}\n{4}Yeniden kullanınca etki kalkar.{5}{6}
+RB513D7F5F4F2997E|{1}Karakterin başının üstünde özel bir etki yaratır.{2}\n{3}Kaçakçılar Açık Artırması'ndan kazanıldı.{4}{5}
+RCA59F836F98B4CC6|{1}Karakterin başının üstünde, rengi günün saatine göre değişen özel bir etki yaratır.{2}\n{3}Kapalı Açık Artırma'yı kazanma ödülü olarak alındı.{4}{5}
+R499F573CF1756435|{1}Karakterin başının üstünde, rengi günün saatine göre değişen özel bir etki yaratır.{2}\nKapalı Açık Artırma'yı kazanma ödülü olarak alındı.{3}\n{4}Yeniden kullanınca etki kalkar.{5}{6}

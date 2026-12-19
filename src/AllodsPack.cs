@@ -12,7 +12,7 @@ using Microsoft.Win32.SafeHandles;
 // .pak bir zip dosyasidir; icindeki .loc girdileri zlib ile sikistirilmis metin tablolaridir.
 public static class AllodsPack
 {
-    public const string En = "Bin/pack.eng_eu.loc", Ru = "Bin/pack.rus.loc", Single = "Bin/pack.loc";
+    public const string En = "Bin/pack.eng_eu.loc", Ru = "Bin/pack.rus.loc", Single = "Bin/pack.loc", Tr = "Bin/pack.tr.loc";
 
     // ---------------------------------------------------------------- okuma
     static Dictionary<string, byte[]> Load(string pak)
@@ -75,6 +75,11 @@ public static class AllodsPack
             }
             return result.ToArray();
         }
+    }
+
+    public static bool Has(string pak, string entry)
+    {
+        using (var zip = ZipFile.OpenRead(pak)) return zip.GetEntry(entry) != null;
     }
 
     public static string[] ReadLines(string pak, string entry, bool wide)
@@ -141,6 +146,9 @@ public static class AllodsPack
 
     // Oyunun yazi tipinde ğ ş İ yok
     public static string GameLetters(string s) { return s.Replace('ğ', 'g').Replace('Ğ', 'G').Replace('ş', 's').Replace('Ş', 'S').Replace('İ', 'I'); }
+    // true: ğ ş İ oldugu gibi yazilir (oyunun yazi tipi gosteriyorsa). false: eskisi gibi g s I. Anahtarlar her zaman GameLetters ile.
+    public static bool KeepLetters = false;
+    public static string Letters(string s) { return KeepLetters ? s : GameLetters(s); }
 
     // official: oyunun resmi paketi. source: tam Ingilizce metni iceren paket. Donus: official ile ayni sirada Ingilizce satirlar.
     // Iki paketin Ruscasi ayniysa satirlar dogrudan alinir; oyun guncellenmisse degismeyen Rusca satirlar eslestirilir.
@@ -190,7 +198,7 @@ public static class AllodsPack
             if (n < 1 || n > tags.Count || !seen.Add(n)) { bad = true; return ""; }
             return tags[n - 1].Value;
         });
-        return bad || seen.Count != tags.Count ? null : GameLetters(text);
+        return bad || seen.Count != tags.Count ? null : Letters(text);
     }
 
     // Resmi Turkcesi olmayan satirlara ek ceviriyi koyar. Etiketler Ingilizce satirdan geldigi icin sonuc dogrudan english'e yazilir.
@@ -203,6 +211,22 @@ public static class AllodsPack
             string template; if (english[i].Length == 0 || (i < turkish.Length && !string.IsNullOrEmpty(turkish[i]))) continue;
             if (!map.TryGetValue(Fingerprint(english[i]), out template)) continue;
             string text = Fill(template, english[i]); if (text != null) { english[i] = text; used++; }
+        }
+        return used;
+    }
+
+    // Rusca satira bagli ek ceviriler (HerasX'in yontemi gibi: Rusca metin degismedikce ceviri kalir, oyun guncellense de).
+    // Satir: "R" + Rusca metnin parmak izi | Turkce. {1} {2}.. Rusca satirdaki etiketlerin sirasi. Ingilizceye bagli ceviriden once gelir.
+    public static int AddOwnRussian(string[] english, string[] russian, string[] turkish, string[] own)
+    {
+        var map = new Dictionary<string, string>(StringComparer.Ordinal); int used = 0;
+        foreach (string line in own) if (line.Length > 18 && line[0] == 'R' && line[17] == '|') map[line.Substring(1, 16)] = line.Substring(18);
+        if (map.Count == 0) return 0;
+        for (int i = 0; i < english.Length && i < russian.Length; i++)
+        {
+            string template; if (russian[i].Length == 0 || (i < turkish.Length && !string.IsNullOrEmpty(turkish[i]))) continue;
+            if (!map.TryGetValue(Fingerprint(russian[i]), out template)) continue;
+            string text = Fill(template, russian[i]); if (text != null) { english[i] = text; used++; }
         }
         return used;
     }
@@ -237,7 +261,7 @@ public static class AllodsPack
             if (string.IsNullOrEmpty(t)) return line;
             var links = new Queue<string>(LinkRe.Matches(line).Cast<Match>().Select(m => m.Value));
             if (LinkRe.Matches(t).Count != links.Count) return line;
-            used++; return GameLetters(LinkRe.Replace(t, m => links.Dequeue()));
+            used++; return Letters(LinkRe.Replace(t, m => links.Dequeue()));
         }).ToArray();
         files[En] = files[Ru]; files[Ru] = Pack(table.Save(lines));
         SaveStored(outPak, files);

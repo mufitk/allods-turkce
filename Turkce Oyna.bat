@@ -1,2 +1,2 @@
 @echo off
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0src\Baslat.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Minimized -File "%~dp0src\Baslat.ps1" %*

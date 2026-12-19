@@ -1,4 +1,6 @@
 # uretilen/indirilen dosyalar: oyuna ait metin icerir, yukleme
 cikti/
 yedek/
+# kullanicinin kendi Turkce addonlari (addon dosyalari depoya konmaz)
+addonlar/
 *.pak

@@ -13,7 +13,13 @@ New-Item -ItemType Directory -Force $Cikti, $Yedek | Out-Null
 if ($env:TEMP -match '[^\x00-\x7F]') { $env:TEMP = $env:TMP = (New-Item -ItemType Directory -Force (Join-Path $env:PUBLIC 'AllodsTurkce')).FullName }
 
 function Yaz-Gunluk($m) { try { Add-Content -LiteralPath $Gunluk -Encoding UTF8 -Value ('{0:HH:mm:ss.fff} {1}' -f (Get-Date), $m) } catch {} }
-function Soyle($m, $renk = 'Gray') { Write-Host "- $m" -ForegroundColor $renk; Yaz-Gunluk $m }
+# $Arayuz: Baslat.ps1'deki dil secim penceresi (yoksa $null). Varsa yazilar orada da gorunur, sorular pencereyle sorulur.
+function Soyle($m, $renk = 'Gray') { Write-Host "- $m" -ForegroundColor $renk; Yaz-Gunluk $m; if ($Arayuz) { Add-Kayit $m } }
+function Bekle($saniye) { $son = (Get-Date).AddSeconds($saniye); do { if ($Arayuz) { Adim }; Start-Sleep -Milliseconds 30 } while ((Get-Date) -lt $son) }
+function Sor($soru, $kisa) {
+    if ($Arayuz -and -not $Arayuz.IsDisposed) { return [string][Microsoft.VisualBasic.Interaction]::InputBox($soru, 'Allods', '') }
+    Write-Host $soru -ForegroundColor Yellow; Read-Host $kisa
+}
 function Get-Ozet($p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
 function Test-OyunAcik { [bool](Get-Process -Name 'AOgame' -ErrorAction SilentlyContinue) }
 function Read-Metin($p) { [IO.File]::ReadAllText($p).Trim() }
@@ -50,8 +56,7 @@ function Get-Baslatici {
     $kuran = @(Get-Kurulu 'Аллоды Онлайн' | ForEach-Object { [string]$_.UninstallString }) -join ' '
     if ($kuran -match 'astrumplay://') { return $var['astrum'] }
     if ($kuran -match '(vkplay|mailrugames)://') { return $var['vk'] }
-    Write-Host 'Oyunu hangisiyle aciyorsun?  1 = Astrum Play   2 = VK Play' -ForegroundColor Yellow
-    $sec = if ((Read-Host 'Secim') -eq '2') { 'vk' } else { 'astrum' }
+    $sec = if ((Sor 'Oyunu hangisiyle aciyorsun?  1 = Astrum Play   2 = VK Play' 'Secim').Trim() -eq '2') { 'vk' } else { 'astrum' }
     Write-Metin $ayar $sec
     $var[$sec]
 }
@@ -66,8 +71,7 @@ function Get-Klasor($ad, [string[]]$olasi, $denetim, $soru, $kuruluAd) {
         foreach ($o in $olasi) { $k = Join-Path $d.Name $o; if (Test-Path -LiteralPath (Join-Path $k $denetim)) { $bulunan = $k; break } }
     }
     if (-not $bulunan) {
-        Write-Host $soru -ForegroundColor Yellow
-        $bulunan = (Read-Host 'Klasor yolu').Trim().Trim('"')
+        $bulunan = ([string](Sor $soru 'Klasor yolu')).Trim().Trim('"')
         if (-not $bulunan -or -not (Test-Path -LiteralPath (Join-Path $bulunan $denetim))) { throw "Bu klasorde $denetim yok: $bulunan" }
     }
     Write-Metin $ayar $bulunan

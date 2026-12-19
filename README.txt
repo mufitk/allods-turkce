@@ -17,7 +17,7 @@ GEREKENLER
    (Аллоды Онлайн)
  - İnternet bağlantısı
 
- Türk Allods istemcisini kurman GEREKMEZ. Türkçe metin (7 MB)
+ Türk Allods istemcisini kurman GEREKMEZ. Türkçe metin (34 MB)
  ilk açılışta MY.GAMES'in sunucusundan indirilir.
 
 
@@ -62,7 +62,7 @@ yeni eklenen bazı yazılar bir süre Rusça kalabilir.
 
 BİLMEN GEREKENLER
 -----------------
- - Yazıların yaklaşık %80'i Türkçe, kalanı İngilizcedir.
+ - Yazıların yaklaşık %90'ı Türkçe, kalanı İngilizcedir.
  - Oyunun yazı tipinde ğ, ş, İ harfleri yok; yerlerine g, s, I
    görünür.
  - Bazı buff, yetenek, pet, bölge ve boss adları bilerek
@@ -83,14 +83,18 @@ SORUN ÇIKARSA
  * "Turkce metin uygulanamadi"
    Oyunu kapat, kısayoldan yeniden aç.
 
- * "Turkce metin indirilemedi"
+ * "Resmi Turkce metin indirilemedi"
    İnternet bağlantını denetle, pencereyi kapatıp yeniden aç.
 
- * Oyun bulunamadı
+ * "Rus Allods (Astrum Play / VK Play) bulunamadi"
    Pencere sorunca klasörün yolunu yapıştır. Örnek:
    C:\VK Play\Аллоды Онлайн
    Yanlış yazdıysan "cikti" klasöründeki oyun_klasoru.txt
    dosyasını silip yeniden dene.
+
+ * "Allods (AOgame) zaten acik"
+   Oyunu kapat. Açık kalmışsa Görev Yöneticisi'nde AOgame'i
+   kapat, sonra kısayoldan yeniden aç.
 
  * Başka bir sorun
    "cikti\gunluk.txt" dosyasındaki yazıyla birlikte GitHub
