@@ -32,9 +32,15 @@ function Show-Arayuz($surum, $onceki) {
         if ($kod -eq $onceki) { $f.AcceptButton = $d; $d.Font = New-Object System.Drawing.Font('Segoe UI', 12, [System.Drawing.FontStyle]::Bold); $aciklama.Text = $Diller[$kod].Aciklama }
         $f.Controls.Add($d); $x += 165
     }
+    $harf = New-Object System.Windows.Forms.CheckBox
+    $harf.Text = 'Türkçe harfleri olduğu gibi göster (ğ ş İ)'; $harf.AutoSize = $true; $harf.Name = 'harf'
+    $harf.Location = New-Object System.Drawing.Point(20, 137)
+    $harfAyar = Join-Path $Cikti 'turkce_harfler.txt'
+    $harf.Checked = (Test-Path -LiteralPath $harfAyar) -and (Read-Metin $harfAyar) -eq 'acik'
+    $f.Controls.Add($harf)
     $kayit = New-Object System.Windows.Forms.TextBox
     $kayit.Multiline = $true; $kayit.ReadOnly = $true; $kayit.ScrollBars = 'Vertical'; $kayit.BackColor = [System.Drawing.Color]::White
-    $kayit.Location = New-Object System.Drawing.Point(20, 145); $kayit.Size = New-Object System.Drawing.Size(480, 235); $kayit.Font = New-Object System.Drawing.Font('Consolas', 9)
+    $kayit.Location = New-Object System.Drawing.Point(20, 168); $kayit.Size = New-Object System.Drawing.Size(480, 212); $kayit.Font = New-Object System.Drawing.Font('Consolas', 9)
     $kayit.Name = 'kayit'
     $f.Controls.Add($kayit)
     $f.Add_FormClosing({ param($s, $e) if (-not $s.Tag) { $s.Tag = 'iptal' } })
@@ -49,7 +55,8 @@ function Adim { if ($Arayuz -and -not $Arayuz.IsDisposed) { [System.Windows.Form
 function Wait-Secim {
     while (-not $Arayuz.IsDisposed -and -not $Arayuz.Tag) { Adim; Start-Sleep -Milliseconds 30 }
     if ($Arayuz.IsDisposed) { return 'iptal' }
-    foreach ($c in $Arayuz.Controls) { if ($c -is [System.Windows.Forms.Button]) { $c.Enabled = $false } }
+    foreach ($c in $Arayuz.Controls) { if ($c -is [System.Windows.Forms.ButtonBase]) { $c.Enabled = $false } }
+    Write-Metin (Join-Path $Cikti 'turkce_harfler.txt') $(if ($Arayuz.Controls['harf'].Checked) { 'acik' } else { 'kapali' })
     $Arayuz.Tag
 }
 

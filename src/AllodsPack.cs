@@ -146,6 +146,9 @@ public static class AllodsPack
 
     // Oyunun yazi tipinde ğ ş İ yok
     public static string GameLetters(string s) { return s.Replace('ğ', 'g').Replace('Ğ', 'G').Replace('ş', 's').Replace('Ş', 'S').Replace('İ', 'I'); }
+    // true: ğ ş İ oldugu gibi yazilir (oyunun yazi tipi gosteriyorsa). false: eskisi gibi g s I. Anahtarlar her zaman GameLetters ile.
+    public static bool KeepLetters = false;
+    public static string Letters(string s) { return KeepLetters ? s : GameLetters(s); }
 
     // official: oyunun resmi paketi. source: tam Ingilizce metni iceren paket. Donus: official ile ayni sirada Ingilizce satirlar.
     // Iki paketin Ruscasi ayniysa satirlar dogrudan alinir; oyun guncellenmisse degismeyen Rusca satirlar eslestirilir.
@@ -195,7 +198,7 @@ public static class AllodsPack
             if (n < 1 || n > tags.Count || !seen.Add(n)) { bad = true; return ""; }
             return tags[n - 1].Value;
         });
-        return bad || seen.Count != tags.Count ? null : GameLetters(text);
+        return bad || seen.Count != tags.Count ? null : Letters(text);
     }
 
     // Resmi Turkcesi olmayan satirlara ek ceviriyi koyar. Etiketler Ingilizce satirdan geldigi icin sonuc dogrudan english'e yazilir.
@@ -258,7 +261,7 @@ public static class AllodsPack
             if (string.IsNullOrEmpty(t)) return line;
             var links = new Queue<string>(LinkRe.Matches(line).Cast<Match>().Select(m => m.Value));
             if (LinkRe.Matches(t).Count != links.Count) return line;
-            used++; return GameLetters(LinkRe.Replace(t, m => links.Dequeue()));
+            used++; return Letters(LinkRe.Replace(t, m => links.Dequeue()));
         }).ToArray();
         files[En] = files[Ru]; files[Ru] = Pack(table.Save(lines));
         SaveStored(outPak, files);

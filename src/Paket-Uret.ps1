@@ -49,7 +49,10 @@ function Get-TurkceMetin {
 
 Import-Cekirdek
 Get-TurkceMetin
-$imza = (@($Resmi, $kaynak, $trPak, $esleme, $korunan, $ek) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) -join "`r`n"
+# Turkce harfler (ğ ş İ): cikti\turkce_harfler.txt 'acik' ise oldugu gibi, yoksa g s I. Pencereden degistirilir.
+$harfAyar = Join-Path $Cikti 'turkce_harfler.txt'
+[AllodsPack]::KeepLetters = (Test-Path -LiteralPath $harfAyar) -and (Read-Metin $harfAyar) -eq 'acik'
+$imza = ((@($Resmi, $kaynak, $trPak, $esleme, $korunan, $ek) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) + "harfler:$([AllodsPack]::KeepLetters)") -join "`r`n"
 if ((Test-Path -LiteralPath $sonuc) -and (Test-Path -LiteralPath $ingSonuc) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $imza) { return }
 Soyle 'Turkce ve Ingilizce metin paketleri uretiliyor (yaklasik 1 dakika)...' Cyan
 $ru = $null
