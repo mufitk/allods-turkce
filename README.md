@@ -28,6 +28,12 @@ sunucusundan doğrudan bilgisayarına indirilir; burada oyuna ait metin dosyası
 Açılışta bir pencere çıkar: **Türkçe**, **English** ya da **Русский** düğmesine bas. Son seçimin hatırlanır.
 Rusça seçilince oyuna dokunulmaz, oyun olduğu gibi açılır. Pencereyi atlamak için `Turkce Oyna.bat tr`, `en` ya da `ru` yazarak çalıştırabilirsin.
 
+### Dile göre addonlar
+
+Türkçe addonlarını bu klasördeki `addonlar\tr` içine koy (`.pak` dosyası ya da klasör, oyundaki adıyla aynı).
+Türkçe açınca bunlar oyuna kurulur; oyundaki aynı adlı İngilizce addonlar önce `yedek\addonlar_en` içine alınır.
+English ya da Русский açınca İngilizce addonlar yedekten geri konur. Addonlara yalnızca oyun kapalıyken dokunulur.
+
 ### Astrum Play ve VK Play
 
 İkisi de desteklenir. Hangisi kuruluysa o kullanılır; ikisi de kuruluysa oyunu kurmuş olan seçilir. Seçilen program

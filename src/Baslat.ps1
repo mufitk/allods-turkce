@@ -73,6 +73,14 @@ try {
         throw 'Oyundaki metin dosyasi baska bir yamayla degistirilmis. Astrum Play / VK Play''de oyunun dosyalarini denetlet, sonra tekrar dene.'
     }
 
+    # Dile gore addonlar: Turkcede addonlar\tr kurulur, Ingilizce ve Ruscada oyundaki asillar geri konur
+    New-Item -ItemType Directory -Force (Join-Path $Kok 'addonlar\tr') | Out-Null
+    try {
+        . (Join-Path $PSScriptRoot 'Addonlar.ps1')
+        $n = Set-Addonlar $oyun $dil
+        if ($n) { Soyle $(if ($dil -eq 'tr') { "Turkce addonlar kuruldu ($n)." } else { "Oyunun Ingilizce addonlari geri kondu ($n)." }) }
+    } catch { Soyle "Addonlar degistirilemedi: $($_.Exception.Message)" DarkYellow }
+
     if ($dil -ne 'ru') {
         Update-Ingilizce
         & (Join-Path $PSScriptRoot 'Paket-Uret.ps1') -Resmi $resmi
