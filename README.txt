@@ -17,7 +17,7 @@ GEREKENLER
    (Аллоды Онлайн)
  - İnternet bağlantısı
 
- Türk Allods istemcisini kurman GEREKMEZ. Türkçe metin (7 MB)
+ Türk Allods istemcisini kurman GEREKMEZ. Türkçe metin (34 MB)
  ilk açılışta MY.GAMES'in sunucusundan indirilir.
 
 
@@ -62,7 +62,7 @@ yeni eklenen bazı yazılar bir süre Rusça kalabilir.
 
 BİLMEN GEREKENLER
 -----------------
- - Yazıların yaklaşık %80'i Türkçe, kalanı İngilizcedir.
+ - Yazıların yaklaşık %90'ı Türkçe, kalanı İngilizcedir.
  - Oyunun yazı tipinde ğ, ş, İ harfleri yok; yerlerine g, s, I
    görünür.
  - Bazı buff, yetenek, pet, bölge ve boss adları bilerek

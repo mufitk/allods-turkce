@@ -12,7 +12,7 @@ using Microsoft.Win32.SafeHandles;
 // .pak bir zip dosyasidir; icindeki .loc girdileri zlib ile sikistirilmis metin tablolaridir.
 public static class AllodsPack
 {
-    public const string En = "Bin/pack.eng_eu.loc", Ru = "Bin/pack.rus.loc", Single = "Bin/pack.loc";
+    public const string En = "Bin/pack.eng_eu.loc", Ru = "Bin/pack.rus.loc", Single = "Bin/pack.loc", Tr = "Bin/pack.tr.loc";
 
     // ---------------------------------------------------------------- okuma
     static Dictionary<string, byte[]> Load(string pak)
@@ -75,6 +75,11 @@ public static class AllodsPack
             }
             return result.ToArray();
         }
+    }
+
+    public static bool Has(string pak, string entry)
+    {
+        using (var zip = ZipFile.OpenRead(pak)) return zip.GetEntry(entry) != null;
     }
 
     public static string[] ReadLines(string pak, string entry, bool wide)

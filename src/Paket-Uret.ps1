@@ -6,22 +6,27 @@ $esleme = Join-Path $Kok 'veri\esleme.txt'; $trPak = Join-Path $Cikti 'tr_resmi.
 $sonuc = Join-Path $Cikti 'turkce.pak'; $damga = Join-Path $Cikti 'turkce_damga.txt'
 
 # Resmi Turkce metin. Oyunun Turk surumu kurulu olmasa da olur: MY.GAMES'in herkese acik dagitim sunucusundan yalnizca metin
-# dosyasi (7 MB) indirilir. Sunucu https desteklemiyor; inen dosyadan yalnizca parmak izi esleme.txt'de olan satirlar kullanilir.
-# esleme.txt degisince (yeni Turkce metne gore hazirlanmis surum) dosya yeniden indirilir; inemezse eldeki kullanilir.
+# dosyasi indirilir. Turk istemcisi 64 bit oldu: dosya artik Texts.pak (yaklasik 34 MB; Turkce + ayni sirada Ingilizce).
+# Eski Texts_x86.pak sunucuda yok. Sunucu https desteklemiyor; Turkce satirlar Ingilizce satirlarla eslestirilerek kullanilir.
+# Turkce metin her gun en fazla bir kez denetlenir; yeni Turk surumu cikmissa yeniden indirilir, inemezse eldeki kullanilir.
 function Get-TurkceMetin {
-    $trDamga = Join-Path $Cikti 'tr_resmi.txt'; $istenen = Get-Ozet $esleme; $var = Test-Path -LiteralPath $trPak
+    $trDamga = Join-Path $Cikti 'tr_resmi.txt'; $var = Test-Path -LiteralPath $trPak
+    $eldeki = if ((Test-Path -LiteralPath $trDamga) -and $var) { Read-Metin $trDamga } else { '' }
+    $denetim = Join-Path $Cikti 'tr_denetim.txt'; $bugun = Get-Date -Format 'yyyy-MM-dd'
+    if ($eldeki -like 'tr64:*' -and (Test-Path -LiteralPath $denetim) -and (Read-Metin $denetim) -eq $bugun) { return }
     if ($var -and (Test-Path -LiteralPath $trDamga) -and (Read-Metin $trDamga) -eq $istenen) { return }
     $hata = ''; $gecici = "$trPak.indirilen"
     try {
-        Soyle 'Resmi Turkce metin MY.GAMES sunucusundan indiriliyor (yaklasik 7 MB)...' Cyan
         $liste = [string](Invoke-WebRequest -Uri 'https://static.gc.my.games/torrents/patches/allodstr0.xml' -UseBasicParsing -TimeoutSec 30).Content
         $surumler = @([regex]::Matches($liste, 'allodstrdistrib(\d+)\.torrent') | ForEach-Object { [int]$_.Groups[1].Value } | Sort-Object -Descending -Unique)
         if (-not $surumler) { throw 'surum listesi okunamadi' }
+        if ($eldeki -eq "tr64:$($surumler[0])") { Write-Metin $denetim $bugun; return }
+        Soyle "Resmi Turkce metin (Turk surumu $($surumler[0])) MY.GAMES sunucusundan indiriliyor (yaklasik 34 MB)..." Cyan
         foreach ($s in $surumler) { foreach ($sunucu in 'master', 'source') {
             try {
-                Invoke-WebRequest -Uri "http://$sunucu.pkg.gc.my.games/packages/allodstrdistrib$s/data/Packs/Texts_x86.pak" -OutFile $gecici -UseBasicParsing -TimeoutSec 600
-                [void][AllodsPack]::ReadLines($gecici, [AllodsPack]::Single, $false)   # bozuk inmisse hata verir
-                Move-Item -LiteralPath $gecici -Destination $trPak -Force; Write-Metin $trDamga $istenen
+                Invoke-WebRequest -Uri "http://$sunucu.pkg.gc.my.games/packages/allodstrdistrib$s/data/Packs/Texts.pak" -OutFile $gecici -UseBasicParsing -TimeoutSec 900
+                [void][AllodsPack]::ReadLines($gecici, [AllodsPack]::Tr, $true)   # bozuk inmisse hata verir
+                Move-Item -LiteralPath $gecici -Destination $trPak -Force; Write-Metin $trDamga "tr64:$s"; Write-Metin $denetim $bugun
                 Yaz-Gunluk "resmi Turkce metin: surum $s, $sunucu"; return
             } catch { $hata = $_.Exception.Message; Yaz-Gunluk "Turkce metin $s/${sunucu}: $hata" }
         } }
@@ -33,8 +38,11 @@ function Get-TurkceMetin {
     if (-not (Test-Path -LiteralPath $eski)) {
         Soyle "Resmi Turkce metin indirilemedi: $hata" DarkYellow
         $tr = Get-Klasor 'turk_istemcisi' ('Games\MyGames\Allods Online TR (TR)', 'MyGames\Allods Online TR (TR)', 'Games\Allods Online TR (TR)', 'Allods Online TR (TR)', 'Program Files (x86)\MyGames\Allods Online TR (TR)') `
-            'data\Packs\Texts_x86.pak' 'Internet baglantini denetleyip yeniden dene (Enter). Turk Allods istemcisi kuruluysa klasorunu yapistirabilirsin:' 'Allods Online TR'
-        $eski = Join-Path $tr 'data\Packs\Texts_x86.pak'
+            'data\Packs' 'Internet baglantini denetleyip yeniden dene (Enter). Turk Allods istemcisi kuruluysa klasorunu yapistirabilirsin:' 'Allods Online TR'
+        # yeni istemcide Texts.pak, eskisinde Texts_x86.pak
+        $eski = Join-Path $tr 'data\Packs\Texts.pak'
+        if (-not (Test-Path -LiteralPath $eski) -or -not [AllodsPack]::Has($eski, [AllodsPack]::Tr)) { $eski = Join-Path $tr 'data\Packs\Texts_x86.pak' }
+        if (-not (Test-Path -LiteralPath $eski)) { throw "Turk istemcisinde metin dosyasi bulunamadi: $tr" }
     }
     Copy-Item -LiteralPath $eski -Destination $trPak -Force
 }
@@ -47,7 +55,14 @@ Soyle 'Turkce metin paketi uretiliyor (yaklasik 1 dakika)...' Cyan
 $ru = $null
 $en = [AllodsPack]::English($Resmi, $kaynak, [ref]$ru)
 $bilgi = ''; $bulunan = 0.0
-$cikan = [AllodsMap]::Apply([IO.File]::ReadAllLines($esleme), [AllodsPack]::ReadLines($trPak, [AllodsPack]::Single, $false), $ru, $en, [ref]$bulunan, [ref]$bilgi); Yaz-Gunluk $bilgi
+# Yeni Turk paketi: Ingilizce satirlarla eslestirilir. Eski 32 bit paket (eski kopya ya da eski Turk istemcisi): esleme.txt ile.
+$yeni = [AllodsPack]::Has($trPak, [AllodsPack]::Tr)
+if ($yeni) {
+    $cikan = [AllodsMap]::ApplyEnglish([AllodsPack]::ReadLines($trPak, [AllodsPack]::Tr, $true), [AllodsPack]::ReadLines($trPak, [AllodsPack]::En, $true), $ru, $en, [ref]$bulunan, [ref]$bilgi)
+} else {
+    $cikan = [AllodsMap]::Apply([IO.File]::ReadAllLines($esleme), [AllodsPack]::ReadLines($trPak, [AllodsPack]::Single, $false), $ru, $en, [ref]$bulunan, [ref]$bilgi)
+}
+Yaz-Gunluk $bilgi
 if ($bulunan -lt 50) { Remove-Item -LiteralPath $trPak -Force; throw 'Inen resmi Turkce metin taninmadi. Yeniden dene; duzelmezse GitHub sayfasindan bildir.' }
 
 # Addonlarin adiyla tanidigi buff, pet, boss adlari ve SaveRaid'in okudugu sorular Ingilizce kalir
@@ -58,7 +73,8 @@ $zayif = 0; $kalan = 0
 for ($i = 0; $i -lt $cikan.Count; $i++) {
     if (-not $cikan[$i]) { continue }
     $e = $en[$i]
-    if ([AllodsAlign]::Score($cikan[$i], $e, [AllodsAlign]::Sig($cikan[$i]), [AllodsAlign]::Sig($e)) -lt 0.3) { $cikan[$i] = $null; $zayif++; continue }
+    # eski yontemde satir kaymasi olabilir; yeni yontem ayni Ingilizce satiri buldugu icin bu denetime gerek yok
+    if (-not $yeni -and [AllodsAlign]::Score($cikan[$i], $e, [AllodsAlign]::Sig($cikan[$i]), [AllodsAlign]::Sig($e)) -lt 0.3) { $cikan[$i] = $null; $zayif++; continue }
     if ($e.Length -gt 400) { continue }
     $sade = ($e -replace '<[^>]*>', '').Trim().ToLowerInvariant()
     if ($ad.Contains($sade) -or $sade.StartsWith('rhythm:') -or $sade -match $soru) { $cikan[$i] = $null; $kalan++ }

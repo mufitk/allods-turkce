@@ -2,7 +2,7 @@
 
 Allods Online'ın Rus istemcisini (Astrum Play veya VK Play) Türkçe oynamak için başlatıcı.
 
-- Oyun metninin yaklaşık **%80'i Türkçe**, kalanı İngilizce olur.
+- Oyun metninin yaklaşık **%90'ı Türkçe**, kalanı İngilizce olur.
 - **Kendini günceller:** her açılışta yeni sürüm var mı diye bakar.
 
 > Bu, oyuncuların hazırladığı resmi olmayan bir araçtır; oyunun yapımcısı ve yayıncılarıyla bağlantısı yoktur.
@@ -15,7 +15,7 @@ Allods Online'ın Rus istemcisini (Astrum Play veya VK Play) Türkçe oynamak i�
 2. **Astrum Play** veya **VK Play** ile kurulmuş Rus Allods istemcisi (Аллоды Онлайн)
 3. İnternet bağlantısı (ilk kurulum ve güncellemeler için)
 
-**Türk Allods istemcisini kurman gerekmez.** Resmî Türkçe metin (7 MB) ilk açılışta MY.GAMES'in herkese açık dağıtım
+**Türk Allods istemcisini kurman gerekmez.** Resmî Türkçe metin (34 MB) ilk açılışta MY.GAMES'in herkese açık dağıtım
 sunucusundan doğrudan bilgisayarına indirilir; burada oyuna ait metin dosyası paylaşılmaz.
 
 ## Kurulum

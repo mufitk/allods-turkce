@@ -34,4 +34,41 @@ public static class AllodsMap {
     info = "esleme: Turkce satirlarin %" + found.ToString("0.0") + "'i bulundu, " + covered + " / " + real + " satir";
     return result;
   }
+
+  // Yeni (64 bit) Turk istemcisi: Texts.pak icinde Turkce (pack.tr.loc) ve ayni sirada Ingilizce (pack.eng_eu.loc) var.
+  // Oyunun Ingilizce satiri Turk istemcisindeki Ingilizce satirla ayniysa onun Turkcesi alinir. Parmak izi tablosu gerekmez.
+  // Sayilar ve ozel etiketler (bicim etiketleri haric) iki satirda ayni degilse ceviri alinmaz: guncellemede degismis satirdir.
+  // found: oyunun gercek satirlarinin yuzde kaci Turkce
+  static readonly System.Text.RegularExpressions.Regex SpaceRe = new System.Text.RegularExpressions.Regex("\\s+");
+  static readonly System.Text.RegularExpressions.Regex DigitRe = new System.Text.RegularExpressions.Regex("\\d+");
+  static readonly System.Text.RegularExpressions.Regex FormatRe = new System.Text.RegularExpressions.Regex("^</?(html|p|br|header|body)\\s*/?>$", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+  public static string Plain(string s) { return SpaceRe.Replace(TagRe.Replace(s, "").Replace('\u2019', '\''), " ").Trim().ToLowerInvariant(); }
+  public static string Shape(string s) {
+    var l = new List<string>();
+    foreach (System.Text.RegularExpressions.Match m in TagRe.Matches(s)) if (!FormatRe.IsMatch(m.Value)) l.Add(m.Value);
+    foreach (System.Text.RegularExpressions.Match m in DigitRe.Matches(s)) l.Add(m.Value);
+    l.Sort(StringComparer.Ordinal); return string.Join("|", l);
+  }
+
+  public static string[] ApplyEnglish(string[] trText, string[] trEnglish, string[] russian, string[] english, out double found, out string info) {
+    var exact = new Dictionary<string, string>(StringComparer.Ordinal); var loose = new Dictionary<string, string>(StringComparer.Ordinal);
+    for (int i = 0; i < trText.Length && i < trEnglish.Length; i++) {
+      string t = trText[i], e = trEnglish[i];
+      if (e.Length == 0 || !Real(t) || t.TrimStart().StartsWith("# placeholder")) continue;
+      if (!exact.ContainsKey(e)) exact[e] = t;
+      string p = Plain(e); if (p.Length > 0 && !loose.ContainsKey(p)) loose[p] = t;
+    }
+    var result = new string[russian.Length]; int real = 0, covered = 0, changed = 0;
+    for (int k = 0; k < russian.Length; k++) {
+      string en = k < english.Length ? english[k] : "", t;
+      if (!Real(russian[k]) && !Real(en)) continue;
+      real++;
+      if (en.Length == 0 || !(exact.TryGetValue(en, out t) || loose.TryGetValue(Plain(en), out t))) continue;
+      if (Shape(t) != Shape(en)) { changed++; continue; }
+      result[k] = t; covered++;
+    }
+    found = 100.0 * covered / Math.Max(1, real);
+    info = "Ingilizce ile esleme: " + covered + " / " + real + " satir (%" + found.ToString("0.0") + "), sayisi/etiketi degismis: " + changed;
+    return result;
+  }
 }
