@@ -1,6 +1,7 @@
 # Yeni surum (surum.json'daki numara artinca) Discord'daki Allods konusuna duyurulur.
 # Gerekenler (Settings > Secrets and variables > Actions):
 #   Secret   DISCORD_WEBHOOK_URL : Discord kanalinin webhook adresi
+#   DISCORD_ROLE_ID (asagida)   : etiketlenecek rol, ornegin @allods
 #   Variable DISCORD_THREAD_ID   : duyurunun gidecegi konunun (thread/forum gonderisi) kimligi
 name: Discord duyurusu
 
@@ -46,6 +47,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_THREAD_ID: ${{ vars.DISCORD_THREAD_ID }}
+          DISCORD_ROLE_ID: "961926879340822559"  # @allods rolu
           DUYURU_DOSYA: duyuru.json
           DENEME: ${{ (github.event_name == 'workflow_dispatch' && inputs.gonder != 'evet') && '1' || '0' }}
         run: python3 .github/duyuru/discord_gonder.py

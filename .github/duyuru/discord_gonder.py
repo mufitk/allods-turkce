@@ -5,6 +5,7 @@ Ortam degiskenleri:
   DISCORD_WEBHOOK_URL  webhook adresi (GitHub secret)
   DISCORD_THREAD_ID    forum/konu kimligi (istege bagli; webhook o kanalin icindeki konuya yazar)
   DUYURU_DOSYA         gonderilecek mesajin JSON dosyasi (baslik, aciklama, alanlar, link, renk)
+  DISCORD_ROLE_ID      etiketlenecek rolun kimligi (istege bagli, ornegin @allods)
   DENEME               "1" ise gondermez, yalnizca mesaji yazdirir
 """
 import json
@@ -33,6 +34,10 @@ def main() -> int:
         embed["url"] = d["link"]
     govde = {"username": d.get("gonderen", "Allods Türkçe"), "embeds": [embed],
              "allowed_mentions": {"parse": []}}
+    rol = os.environ.get("DISCORD_ROLE_ID", "").strip()
+    if rol.isdigit():
+        govde["content"] = f"<@&{rol}>"
+        govde["allowed_mentions"] = {"parse": [], "roles": [rol]}
 
     print(json.dumps(govde, ensure_ascii=False, indent=2))
     if os.environ.get("DENEME") == "1":
