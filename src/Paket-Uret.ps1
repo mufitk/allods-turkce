@@ -3,7 +3,7 @@ param([Parameter(Mandatory)][string]$Resmi)   # oyunun resmi (degistirilmemis) T
 . (Join-Path $PSScriptRoot 'Ortak.ps1')
 $kaynak = Join-Path $Cikti 'ingilizce_kaynak.pak'; $korunan = Join-Path $Kok 'veri\korunan_adlar.txt'; $ek = Join-Path $Kok 'veri\ek_ceviriler.txt'
 $esleme = Join-Path $Kok 'veri\esleme.txt'; $trPak = Join-Path $Cikti 'tr_resmi.pak'
-$sonuc = Join-Path $Cikti 'turkce.pak'; $damga = Join-Path $Cikti 'turkce_damga.txt'
+$sonuc = Join-Path $Cikti 'turkce.pak'; $damga = Join-Path $Cikti 'turkce_damga.txt'; $ingSonuc = Join-Path $Cikti 'ingilizce.pak'
 
 # Resmi Turkce metin. Oyunun Turk surumu kurulu olmasa da olur: MY.GAMES'in herkese acik dagitim sunucusundan yalnizca metin
 # dosyasi indirilir. Turk istemcisi 64 bit oldu: dosya artik Texts.pak (yaklasik 34 MB; Turkce + ayni sirada Ingilizce).
@@ -50,10 +50,13 @@ function Get-TurkceMetin {
 Import-Cekirdek
 Get-TurkceMetin
 $imza = (@($Resmi, $kaynak, $trPak, $esleme, $korunan, $ek) + @(Get-ChildItem -LiteralPath $PSScriptRoot -Filter *.cs | ForEach-Object { $_.FullName }) + $PSCommandPath | ForEach-Object { Get-Ozet $_ }) -join "`r`n"
-if ((Test-Path -LiteralPath $sonuc) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $imza) { return }
-Soyle 'Turkce metin paketi uretiliyor (yaklasik 1 dakika)...' Cyan
+if ((Test-Path -LiteralPath $sonuc) -and (Test-Path -LiteralPath $ingSonuc) -and (Test-Path -LiteralPath $damga) -and (Read-Metin $damga) -eq $imza) { return }
+Soyle 'Turkce ve Ingilizce metin paketleri uretiliyor (yaklasik 1 dakika)...' Cyan
 $ru = $null
 $en = [AllodsPack]::English($Resmi, $kaynak, [ref]$ru)
+# Ingilizce secenegi: HerasX'in tam Ingilizcesi, oyunun bu surumune gore hizalanmis (Turkce eklenmeden once)
+Yaz-Gunluk "Ingilizce paket: $([AllodsPack]::Build($Resmi, $en.Clone(), (New-Object 'string[]' 0), $ingSonuc))"
+if ($Arayuz) { Adim }
 $bilgi = ''; $bulunan = 0.0
 # Yeni Turk paketi: Ingilizce satirlarla eslestirilir. Eski 32 bit paket (eski kopya ya da eski Turk istemcisi): esleme.txt ile.
 $yeni = [AllodsPack]::Has($trPak, [AllodsPack]::Tr)

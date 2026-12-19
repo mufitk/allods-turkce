@@ -1,6 +1,9 @@
-﻿# Oyunu Turkce baslatir. Yontem HerasX'in Ingilizce yamasindaki gibidir: resmi dosya yerine konur, oyun Astrum Play
-# veya VK Play ile acilir, giris ekrani yuklenince (AstralIsle) metin dosyasi degistirilir.
+﻿# Oyunu Turkce, Ingilizce ya da Rusca baslatir. Yontem HerasX'in Ingilizce yamasindaki gibidir: resmi dosya yerine konur,
+# oyun Astrum Play veya VK Play ile acilir, giris ekrani yuklenince (AstralIsle) metin dosyasi degistirilir.
+# Rusca: oyuna dokunulmaz, resmi dosya yerindeyse oyun dogrudan acilir.
+# Secenekler: tr / en / ru (pencere acilmadan o dil), hazirla (yalnizca paketleri uret), guncellendi (ic kullanim).
 . (Join-Path $PSScriptRoot 'Guncelle.ps1')
+$Arayuz = $null
 try {
     Write-Metin $Gunluk "Baslangic $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')`r`n"
     $surum = ([IO.File]::ReadAllText((Join-Path $Kok 'surum.json')) | ConvertFrom-Json).surum
@@ -16,7 +19,28 @@ try {
 
 "@ -ForegroundColor Cyan
     if (Test-OyunAcik) { throw 'Allods (AOgame) zaten acik. Oyunu kapatip yeniden calistir.' }
-    if ($args -notcontains 'guncellendi' -and (Update-Proje)) { & $PSCommandPath guncellendi; exit }
+    [string[]]$secenek = @($args | Where-Object { $_ -in 'tr', 'en', 'ru', 'hazirla' })
+    if ($args -notcontains 'guncellendi' -and (Update-Proje)) { & $PSCommandPath guncellendi @secenek; exit }
+
+    # Dil: secenekte verildiyse o, yoksa pencereden. Son secim hatirlanir.
+    $dilAyar = Join-Path $Cikti 'dil.txt'
+    $dil = @($secenek | Where-Object { $_ -in 'tr', 'en', 'ru' })[0]
+    if ($secenek -contains 'hazirla') { $dil = 'tr' }
+    if (-not $dil) {
+        try {
+            . (Join-Path $PSScriptRoot 'Arayuz.ps1')
+            $onceki = if (Test-Path -LiteralPath $dilAyar) { Read-Metin $dilAyar } else { 'tr' }
+            $Arayuz = Show-Arayuz $surum $onceki
+            $dil = Wait-Secim
+            if ($dil -eq 'iptal') { exit }
+        } catch {
+            # pencere acilamazsa eskisi gibi Turkce devam
+            Yaz-Gunluk "pencere acilamadi: $($_.Exception.Message)"; $Arayuz = $null; $dil = 'tr'
+        }
+    }
+    Write-Metin $dilAyar $dil
+    $dilAd = @{ tr = 'Turkce'; en = 'Ingilizce'; ru = 'Rusca' }[$dil]
+    Soyle "Secilen dil: $dilAd"
 
     $oyun = Get-OyunKlasoru
     $metin = Join-Path $oyun 'data\Packs\Texts.pak'; $resmi = Join-Path $Yedek 'Texts.pak'
@@ -49,23 +73,27 @@ try {
         throw 'Oyundaki metin dosyasi baska bir yamayla degistirilmis. Astrum Play / VK Play''de oyunun dosyalarini denetlet, sonra tekrar dene.'
     }
 
-    Update-Ingilizce
-    & (Join-Path $PSScriptRoot 'Paket-Uret.ps1') -Resmi $resmi
-    if ($args -contains 'hazirla') { Soyle 'Turkce metin paketi hazir. Oyun baslatilmadi.' Green; exit }
-    $icerik = [IO.File]::ReadAllBytes((Join-Path $Cikti 'turkce.pak'))
+    if ($dil -ne 'ru') {
+        Update-Ingilizce
+        & (Join-Path $PSScriptRoot 'Paket-Uret.ps1') -Resmi $resmi
+        if ($secenek -contains 'hazirla') { Soyle 'Turkce ve Ingilizce metin paketleri hazir. Oyun baslatilmadi.' Green; exit }
+        $icerik = [IO.File]::ReadAllBytes((Join-Path $Cikti $(if ($dil -eq 'en') { 'ingilizce.pak' } else { 'turkce.pak' })))
+    }
     if ((Get-Ozet $metin) -ne (Get-Ozet $resmi)) { Copy-Item -LiteralPath $resmi -Destination $metin -Force; Soyle 'Oyunun asil metin dosyasi (Texts.pak) geri konuldu.' }
 
     Soyle "Oyun $($baslatici.Ad) ile baslatiliyor..."
     Start-Process $baslatici.Adres
+    if ($dil -eq 'ru') { Soyle 'Oyun Rusca, degistirilmeden aciliyor. Iyi oyunlar!' Green; Bekle 4; if ($Arayuz) { $Arayuz.Close() }; exit }
     $son = (Get-Date).AddMinutes(15)
-    while (-not (Test-OyunAcik)) { if ((Get-Date) -gt $son) { throw 'Oyun 15 dakikada baslamadi.' }; Start-Sleep -Milliseconds 100 }
+    while (-not (Test-OyunAcik)) { if ((Get-Date) -gt $son) { throw 'Oyun 15 dakikada baslamadi.' }; Bekle 0.1 }
     Soyle 'Giris ekrani bekleniyor, bu pencereyi kapatma...'
     [string[]]$adalar = Get-ChildItem -LiteralPath (Join-Path $oyun 'data\Packs') -Filter 'AstralIsle*.pak' -File | ForEach-Object { $_.FullName }
     $sorgu = $adalar.Count -gt 0 -and $null -ne [FileWatch]::Users($metin)
     Yaz-Gunluk "izlenen dosya: $($adalar.Count), sorgu: $sorgu"
-    if (-not $sorgu) { Start-Sleep -Seconds 5 }
+    if (-not $sorgu) { Bekle 5 }
     $uygulandi = $false
     while (Test-OyunAcik) {
+        if ($Arayuz) { Adim }
         [int[]]$surec = Get-Process -Name 'AOgame' -ErrorAction SilentlyContinue | ForEach-Object { $_.Id }
         if (-not $surec) { break }
         for ($i = 0; $i -lt 30 -and $sorgu -and -not ($hazir = [FileWatch]::UsedBy($adalar, $surec)); $i++) { Start-Sleep -Milliseconds 10 }
@@ -77,10 +105,14 @@ try {
         }
         break
     }
-    if (-not $uygulandi) { throw 'Turkce metin uygulanamadi. Oyunu kapatip yeniden dene.' }
-    Soyle 'Turkce metin uygulandi. Iyi oyunlar!' Green
-    Start-Sleep -Seconds 4
+    if (-not $uygulandi) { throw "$dilAd metin uygulanamadi. Oyunu kapatip yeniden dene." }
+    Soyle "$dilAd metin uygulandi. Iyi oyunlar!" Green
+    Bekle 4
+    if ($Arayuz) { $Arayuz.Close() }
 } catch {
     Write-Host ''; Soyle "HATA: $($_.Exception.Message)" Red; Yaz-Gunluk $_.ScriptStackTrace
-    Write-Host "Ayrinti: $Gunluk"; Read-Host 'Kapatmak icin Enter'
+    if ($Arayuz -and -not $Arayuz.IsDisposed) {
+        [void][System.Windows.Forms.MessageBox]::Show($Arayuz, "$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods - hata', 'OK', 'Error')
+        $Arayuz.Close()
+    } else { Write-Host "Ayrinti: $Gunluk"; Read-Host 'Kapatmak icin Enter' }
 }
