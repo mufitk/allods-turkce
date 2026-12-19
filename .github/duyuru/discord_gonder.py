@@ -32,7 +32,7 @@ def main() -> int:
     }
     if d.get("link"):
         embed["url"] = d["link"]
-    govde = {"username": d.get("gonderen", "Allods Türkçe"), "embeds": [embed],
+    govde = {"username": d.get("gonderen", "Saygın Goblin"), "embeds": [embed],
              "allowed_mentions": {"parse": []}}
     rol = os.environ.get("DISCORD_ROLE_ID", "").strip()
     if rol.isdigit():
