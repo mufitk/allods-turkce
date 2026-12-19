@@ -5474,3 +5474,41 @@ D9BDC3660DB10D59|Birinci Kayıt
 68BC683DFE4213D6|Onuncu Kayıt
 EF027517483AB097|Üçüncü Kayıt
 C262BA1823C988EB|Beşinci Kayıt
+R18AF353722DA700E|Bana hazineden bahset
+R9255B7E48A15316C|Büyük hazinenin hikayesi
+RE564348CB3C52E33|Muazzam hazinenin hikayesi
+R31B25FBA9BAB47EA|Reaktörü 500 birim soğut
+R6B415B7AD1380528|Bana büyük hazineden bahset
+R19B1DCFB81E829B5|Bana muazzam hazineden bahset
+RAD0958DC6188B0B4|Fitil yanıp bitince patlayacak!
+R961428490A2F5BE7|Harika, hazineyi bulmayı başardın!
+R7A9996B2C9C4821B|Askeri spor kompleksi 3. kademe rozeti.
+R7199A883AEE13752|Askeri spor kompleksi 2. kademe rozeti.
+R459DD221F148EB3E|Harika, büyük hazineyi bulmayı başardın!
+R64022D14BEA31274|Harika, muazzam hazineyi bulmayı başardın!
+RB81AD9AAC88B400B|Kudret Sınavı'na katıldığın için kazanıldı.
+RE9ED6DF1DA685878|Ben buradayım, yan dükkânda ise "Nezeb'in 12 Kahramanlığı" takımını indirime koymuşlar! Ah!
+R5C114772F2D913C2|{1}Ganimet{2}
+R30EBF336948EE7A2|{1} ve onun {2}{3}
+RE95A5D2F025E43B0|{1}3x3 Kapışma lider tablosu{2}
+RCB4FD9B5E293C803|{1}Doluluk{2}
+R8370BF05D84399CA|{1}Rakibi biraz yavaşlatır{2}
+R03A5AB67E8B64CB1|{1}Görev vereni görmeni sağlar{2}
+R48FAB555201F41CE|{1}yenilen yaratık sayısı{2}
+RC05B88053A1572DC|{1}10 Kudret İksiri al{2}
+RCAF4332BA9BEF601|{1}Hazine Avı: Blanche'ın Sırrı{2}
+RE2905D2309F359EB|{1}Zadaganlı Seyyar Satıcının Zulası{2}
+RC06578337F5CFBF6|{1} ve onun {2}{3}
+R893C1AEE926437A7|{1}{2}Şanslı Bilet{3}{4}
+R5BDD0942D17CCE21|{1}{2}Büyüklüğe Erişim{3}{4}
+R42EE0119CC058FC6|{1}Hazine Avı: Cunların Sırları{2}
+R61A442AF8C5A408A|{1}Hazine Avı: Akke'nin Buluntusu{2}
+R137BA167F598F80B|{1}Hazır!{2}\nKeseni kontrol et!{3}
+R0C3D97645A673F5D|{1}Kasa - {2}{3}
+R5A1E9A9029CFAEFC|{1}"Adonis" Locası{2}\nMonsalvat{3}
+RD6D6B491D4FFBC3B|{1}Firocious yenildi!{2}
+R12E86B070DCB42A3|{1}Hazine Avı: Dafne'nin Buluntusu{2}
+R72D051672F8D6BB0|{1}Hazine Avı: Buzlardaki Define{2}
+R1B3BC45B831C1329|{1}Hazine Avı: Parlayan Küre{2}
+RB94F9A22034F909B|{1}Verileri Max'ten aldın mı?{2}{3}{4}
+R4D75C332074CF82F|{1}Hazine Avı: Çe-Go'nun Dileği{2}

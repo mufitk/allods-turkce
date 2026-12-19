@@ -212,6 +212,22 @@ public static class AllodsPack
         return used;
     }
 
+    // Rusca satira bagli ek ceviriler (HerasX'in yontemi gibi: Rusca metin degismedikce ceviri kalir, oyun guncellense de).
+    // Satir: "R" + Rusca metnin parmak izi | Turkce. {1} {2}.. Rusca satirdaki etiketlerin sirasi. Ingilizceye bagli ceviriden once gelir.
+    public static int AddOwnRussian(string[] english, string[] russian, string[] turkish, string[] own)
+    {
+        var map = new Dictionary<string, string>(StringComparer.Ordinal); int used = 0;
+        foreach (string line in own) if (line.Length > 18 && line[0] == 'R' && line[17] == '|') map[line.Substring(1, 16)] = line.Substring(18);
+        if (map.Count == 0) return 0;
+        for (int i = 0; i < english.Length && i < russian.Length; i++)
+        {
+            string template; if (russian[i].Length == 0 || (i < turkish.Length && !string.IsNullOrEmpty(turkish[i]))) continue;
+            if (!map.TryGetValue(Fingerprint(russian[i]), out template)) continue;
+            string text = Fill(template, russian[i]); if (text != null) { english[i] = text; used++; }
+        }
+        return used;
+    }
+
     // Resmi cevirinin yanlis satira kaydigi yerler. Anahtar: "!" + parmak izi(Ingilizce, Rusca, yanlis Turkce; hic cevrilmemisse bos)
     public static string WrongKey(string english, string russian, string turkish)
     {

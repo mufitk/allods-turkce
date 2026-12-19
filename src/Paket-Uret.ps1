@@ -83,6 +83,9 @@ Yaz-Gunluk "zayif eslesme: $zayif, addonlar icin Ingilizce birakilan: $kalan"
 # Yanlis satira kaymis ceviriler
 Yaz-Gunluk "duzeltilen: $([AllodsPack]::FixWrong($en, $ru, $cikan, [IO.File]::ReadAllLines($ek))) satir"
 # Turk istemcisinde hic olmayan satirlar icin kendi cevirilerimiz
-Yaz-Gunluk "ek ceviri: $([AllodsPack]::AddOwn($en, $cikan, [IO.File]::ReadAllLines($ek))) satir"
+$ekSatirlar = [IO.File]::ReadAllLines($ek)
+Yaz-Gunluk "ek ceviri: $([AllodsPack]::AddOwn($en, $cikan, $ekSatirlar)) satir"
+# Rusca satira bagli ceviriler: Avrupa ve Turk surumunde olmayan, yalnizca Rus surumundeki satirlar
+Yaz-Gunluk "Rusca satira bagli ek ceviri: $([AllodsPack]::AddOwnRussian($en, $ru, $cikan, $ekSatirlar)) satir"
 Soyle ([AllodsPack]::Build($Resmi, $en, $cikan, $sonuc)) Green
 Write-Metin $damga $imza
