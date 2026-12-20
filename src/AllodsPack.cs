@@ -224,9 +224,11 @@ public static class AllodsPack
         if (map.Count == 0) return 0;
         for (int i = 0; i < english.Length && i < russian.Length; i++)
         {
-            string template; if (russian[i].Length == 0 || (i < turkish.Length && !string.IsNullOrEmpty(turkish[i]))) continue;
+            // Resmi Turkce satir Ingilizcenin aynisiysa cevrilmemis sayilir.
+            string template; bool official = i < turkish.Length && !string.IsNullOrEmpty(turkish[i]);
+            if (russian[i].Length == 0 || (official && turkish[i] != english[i])) continue;
             if (!map.TryGetValue(Fingerprint(russian[i]), out template)) continue;
-            string text = Fill(template, russian[i]); if (text != null) { english[i] = text; used++; }
+            string text = Fill(template, russian[i]); if (text != null) { english[i] = text; if (official) turkish[i] = ""; used++; }
         }
         return used;
     }

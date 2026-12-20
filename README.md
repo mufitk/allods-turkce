@@ -25,7 +25,7 @@ sunucusundan doğrudan bilgisayarına indirilir; burada oyuna ait metin dosyası
 3. **`Turkce Oyna.bat`** dosyasını çalıştır. İlk açılış bir iki dakika sürer; sonrakiler hızlıdır.
 4. Masaüstüne **Allods Turkce** kısayolu konur. Bundan sonra oyunu oradan aç ve pencere kendiliğinden kapanana kadar bekle.
 
-Açılışta bir pencere çıkar: **Türkçe**, **English** ya da **Русский** düğmesine bas. Son seçimin hatırlanır.
+Açılışta Allods temalı bir pencere çıkar: **Türkçe**, **English** ya da **Русский** düğmesi dili seçer ve pencerenin kendi dilini de o dile çevirir; oyun ancak **Oyunu başlat** düğmesine basınca açılır. Son seçimin hatırlanır.
 Rusça seçilince oyuna dokunulmaz, oyun olduğu gibi açılır. Pencereyi atlamak için `Turkce Oyna.bat tr`, `en` ya da `ru` yazarak çalıştırabilirsin.
 
 ### Dile göre addonlar

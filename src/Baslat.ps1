@@ -35,8 +35,10 @@ try {
             $dil = Wait-Secim
             if ($dil -eq 'iptal') { exit }
         } catch {
-            # pencere acilamazsa eskisi gibi Turkce devam
-            Yaz-Gunluk "pencere acilamadi: $($_.Exception.Message)"; $Arayuz = $null; $dil = 'tr'
+            # pencere acilamazsa oyunu kendiliginden acma: hatayi goster ve dur (ayrinti gunlukte)
+            Yaz-Gunluk "pencere acilamadi: $($_.Exception.Message)"; Yaz-Gunluk $_.ScriptStackTrace
+            try { [void][System.Windows.Forms.MessageBox]::Show("Pencere acilamadi:`r`n$($_.Exception.Message)`r`n`r`nSatir: $($_.InvocationInfo.ScriptLineNumber) $($_.InvocationInfo.ScriptName)`r`n`r`nOyunu pencere olmadan Turkce acmak icin: Turkce Oyna.bat tr", 'Allods - hata', 'OK', 'Error') } catch {}
+            exit
         }
     }
     Write-Metin $dilAyar $dil
