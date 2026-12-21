@@ -60,11 +60,13 @@ try {
 
     # Masaustu kisayolu
     try {
-        $bat = Join-Path $Kok 'Allods Trium Launcher.bat'
+        # AllodsTrium.exe ile kurulduysa kisayol exe'yi acar, yoksa Allods Trium Launcher.bat
+        $bat = Join-Path $Kok 'AllodsTrium.exe'; if (-not (Test-Path -LiteralPath $bat)) { $bat = Join-Path $Kok 'Allods Trium Launcher.bat' }
         $kisayol = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Allods Trium.lnk'))
         if ($kisayol.TargetPath -ne $bat) {
             $kisayol.TargetPath = $bat; $kisayol.WorkingDirectory = $Kok
-            $exe = Join-Path $oyun 'bin\AOgame.exe'; if (Test-Path -LiteralPath $exe) { $kisayol.IconLocation = "$exe,0" }
+            $exe = Join-Path $oyun 'bin\AOgame.exe'
+            if ($bat -like '*.exe') { $kisayol.IconLocation = "$bat,0" } elseif (Test-Path -LiteralPath $exe) { $kisayol.IconLocation = "$exe,0" }
             $kisayol.Save(); Soyle 'Masaustune "Allods Trium" kisayolu kondu.' Green
         }
     } catch { Soyle "Kisayol olusturulamadi: $($_.Exception.Message)" DarkYellow }
@@ -127,5 +129,9 @@ try {
     if ($Arayuz -and -not $Arayuz.IsDisposed) {
         [void][System.Windows.Forms.MessageBox]::Show($Arayuz, "$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods - hata', 'OK', 'Error')
         $Arayuz.Close()
+    } elseif ($env:ATRIUM_EXE) {
+        # AllodsTrium.exe: konsol gizli, hata pencereyle gosterilir
+        Add-Type -AssemblyName System.Windows.Forms
+        [void][System.Windows.Forms.MessageBox]::Show("$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods Trium - hata', 'OK', 'Error')
     } else { Write-Host "Ayrinti: $Gunluk"; Read-Host 'Kapatmak icin Enter' }
 }

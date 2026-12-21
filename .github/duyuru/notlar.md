@@ -5,7 +5,7 @@ son surumden bu yana olan commit basliklari kullanilir.
 "oran:" satiri duyuruda Turkce orani olarak gosterilir. Bu yorum blogu duyuruya girmez.
 Bu klasor oyunculara inmez (surum.json'a girmez).
 -->
-- Yeni ad: Allods Trium Launcher. Yeni pencere: hareketli logo ve afis, yesil-altin tema, diller sol altta, yuvarlak "Oyunu baslat".
-- Acilis dosyasi artik "Allods Trium Launcher.bat", masaustu kisayolu "Allods Trium".
-- Turkce harf secenegi kaldirildi (oyunun yazi tipi desteklemiyor).
+- Tek dosyalık kurulum: AllodsTrium.exe indir, çalıştır; kendiliğinden kurulur, masaüstüne "Allods Trium" kısayolu koyar.
+- Yeni pencere: hareketli afiş (ışık, süzülen yapraklar), orman yeşili-altın tema, ikonlu Addon / Klasör / Ayar / Günlük düğmeleri, parlayan yuvarlak "Oyunu başlat".
+- Durum paneli kurulum adımlarını tek tek gösterir; addonlar pencereden açılıp kapatılabilir.
 oran: %90

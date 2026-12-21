@@ -1,206 +1,502 @@
-﻿# Ana pencere: dil secimi + "Oyunu baslat" dugmesi + addon penceresi. Windows Forms; ek bir sey kurmak gerekmez.
+﻿# Allods Trium ana penceresi: ucan adalarla dil secimi, addon ve durum panelleri, yuvarlak "Oyunu baslat" dugmesi. Windows Forms; ek bir sey kurmak gerekmez.
 # Pencere yalnizca secim ve bilgi icindir: asil isi Baslat.ps1 yapar, uzun beklemelerde pencereyi Adim ile canli tutar.
 # Dil dugmesi yalnizca pencere dilini ve secimi degistirir; oyun "Oyunu baslat" dugmesine basilinca acilir.
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing, Microsoft.VisualBasic
 [System.Windows.Forms.Application]::EnableVisualStyles()
 
-# Allods temasi: koyu kahve arka plan, altin rengi yazi ve cerceve
-$script:Renk = @{
-    Zemin = [System.Drawing.Color]::FromArgb(8, 30, 28);  Panel = [System.Drawing.Color]::FromArgb(20, 70, 58)
-    Altin = [System.Drawing.Color]::FromArgb(240, 190, 100); Yazi = [System.Drawing.Color]::FromArgb(232, 220, 196)
-    Soluk = [System.Drawing.Color]::FromArgb(150, 134, 108); Secili = [System.Drawing.Color]::FromArgb(70, 200, 150)
-    Koyu = [System.Drawing.Color]::FromArgb(4, 22, 18)
+# Allods Trium temasi: afisle uyumlu koyu orman yesili, zumrut ve altin; turkuaz vurgu
+$global:ATRenk = @{
+    Zemin = [System.Drawing.Color]::FromArgb(10, 28, 24);   Panel = [System.Drawing.Color]::FromArgb(16, 40, 34)
+    Altin = [System.Drawing.Color]::FromArgb(236, 196, 110); Yazi = [System.Drawing.Color]::FromArgb(226, 236, 222)
+    Soluk = [System.Drawing.Color]::FromArgb(150, 172, 160); Secili = [System.Drawing.Color]::FromArgb(240, 210, 140)
+    Koyu = [System.Drawing.Color]::FromArgb(14, 26, 16); Cizgi = [System.Drawing.Color]::FromArgb(50, 96, 80)
+    Baslik = [System.Drawing.Color]::FromArgb(30, 70, 52); Yesil = [System.Drawing.Color]::FromArgb(120, 220, 150)
+    Mavi = [System.Drawing.Color]::FromArgb(60, 180, 120); Turkuaz = [System.Drawing.Color]::FromArgb(120, 230, 200)
 }
-$script:Yazitipi = 'Georgia'
+$global:ATYazitipi = 'Georgia'
 
 # Pencere dili: arayuz metinleri (Windows'ta bu yazi tipleri Turkce ve Kiril harflerini gosterir)
-$script:Metin = @{
-    tr = @{ Baslik = 'Oyunu hangi dilde açmak istiyorsun?'; Baslat = 'Oyunu başlat'; Addon = 'Addonlar'; Klasor = 'Klasör'; Gunluk = 'Günlük'; Addonlar = 'Addonlar'; Durum = 'DURUM'; Hosgeldin = 'Allods Trium''a hoş geldin'; Hazir = 'Hazır. Dili seç ve oyunu başlat.'
+$global:ATMetin = @{
+    tr = @{ Baslik = 'Oyunu hangi dilde açmak istiyorsun?'; Baslat = 'Oyunu başlat'; Addon = 'Addonları kur...'; Harf = 'Türkçe harfleri olduğu gibi göster (ğ ş İ)'
             Aciklama = 'Metnin yaklaşık %90''ı Türkçe, kalanı İngilizce.'; Kayit = 'Ayrıntılar'
             AdPencere = 'Addonları kur'; AdBilgi = "Her dil için bir klasör göster (örnek: addons-en, addons-tr) ve addonlarını oraya koy.`r`nOyun o dilde açılırken işaretli addonlar kurulur, diğer dillerinkiler kaldırılır."
             Gozat = 'Klasör seç...'; Kaydet = 'Kaydet'; Vazgec = 'Vazgeç'; KlasorYok = 'Klasör yok. Seç ya da oluştur, sonra addonlarını koy.'; Bulundu = 'addon bulundu.'; KlasorBasligi = 'addonlarının klasörü' }
-    en = @{ Baslik = 'Which language do you want to play in?'; Baslat = 'Start game'; Addon = 'Addons'; Klasor = 'Folder'; Gunluk = 'Log'; Addonlar = 'Addons'; Durum = 'STATUS'; Hosgeldin = 'Welcome to Allods Trium'; Hazir = 'Ready. Pick a language and start.'
+    en = @{ Baslik = 'Which language do you want to play in?'; Baslat = 'Start game'; Addon = 'Install addons...'; Harf = 'Show Turkish letters as they are (ğ ş İ)'
             Aciklama = 'Full English texts (HerasX / Allods-English).'; Kayit = 'Details'
             AdPencere = 'Install addons'; AdBilgi = "Pick a folder for each language (for example addons-en, addons-tr) and put your addons there.`r`nWhen the game starts in that language the checked addons are installed and the other languages' addons are removed."
             Gozat = 'Choose folder...'; Kaydet = 'Save'; Vazgec = 'Cancel'; KlasorYok = 'No such folder. Choose or create it, then put your addons in.'; Bulundu = 'addons found.'; KlasorBasligi = 'addons folder' }
-    ru = @{ Baslik = 'На каком языке запустить игру?'; Baslat = 'Запустить'; Addon = 'Аддоны'; Klasor = 'Папка'; Gunluk = 'Журнал'; Addonlar = 'Аддоны'; Durum = 'СОСТОЯНИЕ'; Hosgeldin = 'Добро пожаловать в Allods Trium'; Hazir = 'Готово. Выберите язык и запустите.'
+    ru = @{ Baslik = 'На каком языке запустить игру?'; Baslat = 'Запустить игру'; Addon = 'Установить аддоны...'; Harf = 'Показывать турецкие буквы как есть (ğ ş İ)'
             Aciklama = 'Оригинальный клиент, без изменений.'; Kayit = 'Подробности'
             AdPencere = 'Установка аддонов'; AdBilgi = "Укажите папку для каждого языка (например addons-en, addons-tr) и положите туда аддоны.`r`nПри запуске игры на этом языке отмеченные аддоны ставятся, аддоны других языков убираются."
             Gozat = 'Выбрать папку...'; Kaydet = 'Сохранить'; Vazgec = 'Отмена'; KlasorYok = 'Папки нет. Выберите или создайте её, затем положите аддоны.'; Bulundu = 'аддонов найдено.'; KlasorBasligi = 'папка аддонов' }
 }
-$script:Diller = [ordered]@{ tr = 'Türkçe'; en = 'English'; ru = 'Русский' }
-$script:Dil = 'tr'
-$script:UI = @{}
+# Yeni pencerenin metinleri (eski $global:ATMetin'e eklenir)
+$global:ATMetin2 = @{
+    tr = @{ Hosgeldin = "Allods Trium'a hoş geldin"; SeciliDil = 'Seçili dil'; AddonBaslik = 'Addonlar'; Durum = 'DURUM'
+            DAdon = 'Addon'; DKlasor = 'Klasör'; DAyar = 'Ayar'; DGunluk = 'Günlük'; Alt = 'Allods Trium · topluluk yaması, resmî değildir'
+            S1 = 'Allods Trium sürümü'; S1G = 'Allods Trium güncel'; S2 = 'Oyunu açacak program'; S3 = 'Resmî Türkçe metin'; S4 = 'Addonlar'; S4K = 'Addonlar kuruldu'
+            S5 = 'Hazır, "Oyunu başlat"a bas'; S5B = 'Oyun başlatılıyor'; Surum = 'sürüm'; TrSurum = 'Türk sürümü'; Hazir = 'Hazır.'; Bekle = 'Hazırlanıyor...'
+            AddonYok = 'klasör boş'; AyarBaslik = 'Ayarlar'; Tamam = 'Tamam' }
+    en = @{ Hosgeldin = 'Welcome to Allods Trium'; SeciliDil = 'Language'; AddonBaslik = 'Addons'; Durum = 'STATUS'
+            DAdon = 'Addons'; DKlasor = 'Folder'; DAyar = 'Settings'; DGunluk = 'Log'; Alt = 'Allods Trium · community patch, not official'
+            S1 = 'Allods Trium version'; S1G = 'Allods Trium up to date'; S2 = 'Game launcher'; S3 = 'Official Turkish text'; S4 = 'Addons'; S4K = 'Addons installed'
+            S5 = 'Ready, press "Start game"'; S5B = 'Starting the game'; Surum = 'version'; TrSurum = 'Turkish build'; Hazir = 'Ready.'; Bekle = 'Preparing...'
+            AddonYok = 'folder empty'; AyarBaslik = 'Settings'; Tamam = 'OK' }
+    ru = @{ Hosgeldin = 'Добро пожаловать в Allods Trium'; SeciliDil = 'Язык'; AddonBaslik = 'Аддоны'; Durum = 'СОСТОЯНИЕ'
+            DAdon = 'Аддоны'; DKlasor = 'Папка'; DAyar = 'Настройки'; DGunluk = 'Журнал'; Alt = 'Allods Trium · патч сообщества, неофициальный'
+            S1 = 'Версия Allods Trium'; S1G = 'Allods Trium обновлён'; S2 = 'Программа запуска'; S3 = 'Официальный турецкий текст'; S4 = 'Аддоны'; S4K = 'Аддоны установлены'
+            S5 = 'Готово, нажмите «Запустить игру»'; S5B = 'Игра запускается'; Surum = 'версия'; TrSurum = 'турецкая сборка'; Hazir = 'Готово.'; Bekle = 'Подготовка...'
+            AddonYok = 'папка пуста'; AyarBaslik = 'Настройки'; Tamam = 'OK' }
+}
+$global:ATKisa = @{ tr = 'Metnin %90''ı Türkçe'; en = 'full English text'; ru = 'оригинальный клиент' }
+$global:ATDiller = [ordered]@{ tr = 'Türkçe'; en = 'English'; ru = 'Русский' }
+$global:ATDil = 'tr'
+$global:ATUI = @{}
 
 function Set-Dugme($d, $secili) {
-    $d.FlatStyle = 'Flat'; $d.FlatAppearance.BorderColor = $script:Renk.Altin; $d.FlatAppearance.BorderSize = 1
+    $d.FlatStyle = 'Flat'; $d.FlatAppearance.BorderColor = $global:ATRenk.Altin; $d.FlatAppearance.BorderSize = 1
     $d.Cursor = [System.Windows.Forms.Cursors]::Hand
-    if ($secili) { $d.BackColor = $script:Renk.Secili; $d.ForeColor = $script:Renk.Koyu } else { $d.BackColor = $script:Renk.Panel; $d.ForeColor = $script:Renk.Altin }
+    if ($secili) { $d.BackColor = $global:ATRenk.Secili; $d.ForeColor = $global:ATRenk.Koyu } else { $d.BackColor = $global:ATRenk.Panel; $d.ForeColor = $global:ATRenk.Altin }
 }
 
-# veri\gorsel_*.txt: pencere gorselleri (base64). Guncelleyici yalnizca metin dosyasi indirdigi icin resimler boyle saklanir.
-function Get-Gorsel($ad) {
-    $yol = Join-Path $Kok "veri\gorsel_$ad.txt"
-    if (-not (Test-Path -LiteralPath $yol)) { return $null }
-    $ms = New-Object System.IO.MemoryStream(, [Convert]::FromBase64String([IO.File]::ReadAllText($yol).Trim()))
-    [System.Drawing.Image]::FromStream($ms)
+# Titremesiz cizim (DoubleBuffered korumali bir ozellik)
+function Set-CiftTampon($c) { $c.GetType().GetProperty('DoubleBuffered', [Reflection.BindingFlags]'NonPublic,Instance').SetValue($c, $true, $null) }
+
+function New-Yuvarlak($x, $y, $w, $h, $r) {
+    $p = New-Object System.Drawing.Drawing2D.GraphicsPath; $d = $r * 2
+    $p.AddArc($x, $y, $d, $d, 180, 90); $p.AddArc($x + $w - $d, $y, $d, $d, 270, 90)
+    $p.AddArc($x + $w - $d, $y + $h - $d, $d, $d, 0, 90); $p.AddArc($x, $y + $h - $d, $d, $d, 90, 90); $p.CloseFigure(); $p
+}
+function Get-Yazi($ad, $boy, $stil = 'Regular') { New-Object System.Drawing.Font($ad, [float]$boy, [System.Drawing.FontStyle]$stil) }
+# cizim hatasi gunluge bir kez yazilir (her karede tekrar etmesin)
+function Write-CizimHata($h) { $k = "$($h.InvocationInfo.ScriptLineNumber)"; if (-not $global:ATHatalar) { $global:ATHatalar = @{} }; if (-not $global:ATHatalar[$k]) { $global:ATHatalar[$k] = 1; Yaz-Gunluk "cizim, satir ${k}: $($h.Exception.Message)" } }
+# Doku: boyali tuval gibi ince lekeler ve firca izleri (zemine ve panellere hafifce bindirilir)
+function New-Doku {
+    $b = New-Object System.Drawing.Bitmap(192, 192); $g = [System.Drawing.Graphics]::FromImage($b); $g.SmoothingMode = 'AntiAlias'
+    $rnd = New-Object System.Random(11)
+    for ($i = 0; $i -lt 2600; $i++) {
+        $a = $rnd.Next(5, 24); $c = if ($rnd.Next(2)) { [System.Drawing.Color]::FromArgb($a, 200, 255, 220) } else { [System.Drawing.Color]::FromArgb($a, 0, 0, 0) }
+        $g.FillRectangle((New-Object System.Drawing.SolidBrush($c)), $rnd.Next(0, 192), $rnd.Next(0, 192), $rnd.Next(1, 3), $rnd.Next(1, 3))
+    }
+    for ($i = 0; $i -lt 46; $i++) {
+        $x = $rnd.Next(-20, 192); $y = $rnd.Next(0, 192); $u = $rnd.Next(18, 60)
+        $kalem = New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb($rnd.Next(6, 16), 180, 240, 200), [float]($rnd.Next(1, 4)))
+        $g.DrawBezier($kalem, $x, $y, $x + $u / 3, $y - $rnd.Next(2, 8), $x + 2 * $u / 3, $y + $rnd.Next(2, 8), $x + $u, $y + $rnd.Next(-6, 6))
+    }
+    $g.Dispose(); New-Object System.Drawing.TextureBrush($b)
+}
+function Get-Firca($renk) { New-Object System.Drawing.SolidBrush($renk) }
+
+# Durum panelinin satirlari: @(etiket, deger, renk)
+function Set-Durum($i, $etiket, $deger) {
+    $u = $global:AllodsUI; if (-not $u -or -not $u.Satirlar) { return }
+    if ($null -ne $etiket) { $u.Satirlar[$i][0] = $etiket }
+    if ($null -ne $deger) { $u.Satirlar[$i][1] = $deger }
+    if ($u.DurumKutu) { $u.DurumKutu.Invalidate() }
 }
 
-# Secili dilin addon listesini sol paneldeki listeye yazar
-function Update-AddonListesi($kod) {
-    $l = $script:UI.AddonListe; $l.Items.Clear()
+# Secili dilin addonlari (addon_ayar.json + klasor)
+function Update-AddonListesi {
+    $u = $global:AllodsUI
+    $u.Addonlar = @(); $u.AddonKlasor = ''; $u.AddonKayma = 0
     try {
-        $ayar = Get-AddonAyar
-        if (-not $ayar.Contains($kod)) { return }
-        $yol = $ayar[$kod].Klasor
-        if (-not $yol -or -not (Test-Path -LiteralPath $yol -PathType Container)) { [void]$l.Items.Add('-'); return }
-        $ad = @(Get-KlasorAddonlari $yol | Where-Object { $ayar[$kod].Kapali -notcontains $_.Name })
-        if (-not $ad.Count) { [void]$l.Items.Add('-') }
-        foreach ($a in $ad) { [void]$l.Items.Add($a.Name) }
+        $ayar = Get-AddonAyar; $a = $ayar[$global:ATDil]; $u.AddonKlasor = $a.Klasor
+        $u.Addonlar = @(Get-KlasorAddonlari $a.Klasor | ForEach-Object { @{ Ad = $_.Name; Acik = ($a.Kapali -notcontains $_.Name) } })
     } catch { Yaz-Gunluk "addon listesi: $($_.Exception.Message)" }
+    if ($u.Satirlar -and -not $u.Kilit) { $u.Satirlar[3][1] = "$(@($u.Addonlar | Where-Object { $_.Acik }).Count) / $(@($u.Addonlar).Count)" }
+    if ($u.AddonKutu) { $u.AddonKutu.Invalidate() }
 }
 
-# Pencere dilini degistirir: tum yazilar secilen dile gecer, secili dil dugmesi vurgulanir
+# Pencere dilini degistirir: tum yazilar secilen dile gecer
 function Set-PencereDili($kod) {
-    $script:Dil = $kod; $m = $script:Metin[$kod]; $u = $script:UI
-    $u.Baslat.Text = $m.Baslat; $u.Addon.Text = $m.Addon; $u.Klasor.Text = $m.Klasor; $u.Gunluk.Text = $m.Gunluk
-    $u.AddonBaslik.Text = "$($m.Addonlar) · $($script:Diller[$kod])"; $u.DurumBaslik.Text = $m.Durum
-    $u.Hosgeldin.Text = $m.Hosgeldin; $u.Secili.Text = $m.Aciklama; $u.Durum.Text = $m.Hazir
-    foreach ($k in $script:Diller.Keys) { Set-Dugme $u.Diller[$k] ($k -eq $kod) }
-    Update-AddonListesi $kod
-    $u.Form.Tag = ''
+    $global:ATDil = $kod; $m = $global:ATMetin[$kod]; $n = $global:ATMetin2[$kod]; $u = $global:ATUI
+    $u.Harf.Text = $m.Harf
+    $u.Satirlar[0][0] = $n.S1G; $u.Satirlar[1][0] = $n.S2; $u.Satirlar[2][0] = $n.S3; $u.Satirlar[3][0] = $n.S4; $u.Satirlar[4][0] = $n.S5
+    $u.Satirlar[0][1] = "$($n.Surum) $($u.Surum)"; if ($u.TrSurum) { $u.Satirlar[2][1] = "$($n.TrSurum) $($u.TrSurum)" }
+    $u.Durum = $n.Hazir
+    Update-AddonListesi
+    foreach ($c in $u.Form.Controls) { $c.Invalidate() }
+    $u.Form.Invalidate(); $u.Form.Tag = ''
 }
 
-function New-Etiket($x, $y, $w, $h, $boyut, $renk, $kalin) {
-    $l = New-Object System.Windows.Forms.Label
-    $l.AutoSize = $false; $l.BackColor = [System.Drawing.Color]::Transparent; $l.ForeColor = $renk
-    $l.Location = New-Object System.Drawing.Point($x, $y); $l.Size = New-Object System.Drawing.Size($w, $h)
-    $stil = if ($kalin) { [System.Drawing.FontStyle]::Bold } else { [System.Drawing.FontStyle]::Regular }
-    $l.Font = New-Object System.Drawing.Font($script:Yazitipi, $boyut, $stil); $l
+function Get-BaslaticiAdi {
+    try {
+        $ayar = Join-Path $Cikti 'baslatici.txt'
+        if (Test-Path -LiteralPath $ayar) { $s = (Read-Metin $ayar).ToLowerInvariant(); if ($s -eq 'astrum') { return 'Astrum Play' } elseif ($s -eq 'vk') { return 'VK Play' } }
+        $ad = @(@(foreach ($sema in 'mailrugames', 'vkplay', 'astrumplay') {
+            $k = [string](Get-ItemProperty "Registry::HKEY_CLASSES_ROOT\$sema\shell\open\command" -ErrorAction SilentlyContinue).'(default)'
+            if ($k -match '^"?([^"]+?\.exe)"?' -and (Test-Path -LiteralPath $Matches[1])) { if ((Split-Path -Leaf $Matches[1]) -like 'Astrum*') { 'Astrum Play' } else { 'VK Play' } }
+        }) | Select-Object -Unique)
+        if ($ad.Count -eq 1) { return $ad[0] }
+    } catch { Write-CizimHata $_ }
+    '—'
 }
 
 # Pencereyi kurar ve gosterir. Donus: pencere nesnesi. "Oyunu baslat"a basinca $Arayuz.Tag secilen dil (tr / en / ru) olur, kapatilirsa 'iptal'.
-# Yerlesim: ustte ALLODS / TRIUM LAUNCHER logosu ve araclar, ortada afis, altta addon ve durum panelleri, solda dil, sagda yuvarlak baslat dugmesi.
 function Show-Arayuz($surum, $onceki) {
-    $r = $script:Renk
+    $r = $global:ATRenk
     $f = New-Object System.Windows.Forms.Form
-    $f.Text = "Allods Trium Launcher - $surum"; $f.StartPosition = 'CenterScreen'; $f.FormBorderStyle = 'FixedSingle'
-    $f.MaximizeBox = $false; $f.ClientSize = New-Object System.Drawing.Size(760, 600); $f.Font = New-Object System.Drawing.Font('Segoe UI', 10)
-    $f.BackColor = $r.Zemin; $f.ForeColor = $r.Yazi; $f.Tag = ''
-    $zemin = Get-Gorsel 'zemin'; if ($zemin) { $f.BackgroundImage = $zemin; $f.BackgroundImageLayout = 'None' }
-    $tip = $f.GetType().GetProperty('DoubleBuffered', [Reflection.BindingFlags]'Instance,NonPublic'); $tip.SetValue($f, $true, $null)
-    $u = $script:UI = @{ Form = $f; Diller = @{} }
+    $f.Text = "Allods Trium $surum"; $f.StartPosition = 'CenterScreen'; $f.FormBorderStyle = 'FixedSingle'; $f.MaximizeBox = $false
+    $f.AutoScaleMode = 'None'; $f.ClientSize = New-Object System.Drawing.Size(760, 600); $f.Font = Get-Yazi 'Segoe UI' 10
+    $f.BackColor = $r.Zemin; $f.ForeColor = $r.Yazi; $f.Tag = ''; Set-CiftTampon $f
+    # global kopya: Paket-Uret.ps1 gibi & ile cagrilan betiklerde $script: baska kapsami gosterir
+    $u = $global:ATUI = $global:AllodsUI = @{ Form = $f; Diller = @{}; Surum = $surum; Zaman0 = [DateTime]::Now; Ilerleme = 0.0; Kilit = $false; Durum = '' }
+    try { $u.Doku = New-Doku } catch { Yaz-Gunluk "doku: $($_.Exception.Message)" }
 
-    # Hareketli logo (GIF; PictureBox kendisi oynatir)
-    $logo = New-Object System.Windows.Forms.PictureBox
-    $logo.Location = New-Object System.Drawing.Point(32, 22); $logo.Size = New-Object System.Drawing.Size(272, 69); $logo.BackColor = [System.Drawing.Color]::Transparent
-    $g = Get-Gorsel 'logo'; if ($g) { $logo.Image = $g } else { $logo.Visible = $false }
-    $f.Controls.Add($logo)
+    # pencere simgesi: altin "AT"
+    try {
+        $sb = New-Object System.Drawing.Bitmap(64, 64); $g = [System.Drawing.Graphics]::FromImage($sb); $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
+        $g.Clear($r.Zemin); $g.DrawRectangle((New-Object System.Drawing.Pen($r.Altin, 4)), 2, 2, 59, 59)
+        $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'; $so.LineAlignment = 'Center'
+        $g.DrawString('AT', (Get-Yazi $global:ATYazitipi 24 'Bold'), (Get-Firca $r.Altin), (New-Object System.Drawing.RectangleF(0, 3, 64, 62)), $so)
+        $g.Dispose(); $f.Icon = [System.Drawing.Icon]::FromHandle($sb.GetHicon())
+    } catch { Yaz-Gunluk "simge: $($_.Exception.Message)" }
 
-    # Ust araclar
-    $x = 470
-    foreach ($ad in 'Addon', 'Klasor', 'Gunluk') {
-        $d = New-Object System.Windows.Forms.Button
-        $d.Location = New-Object System.Drawing.Point($x, 40); $d.Size = New-Object System.Drawing.Size(84, 44); $d.Font = New-Object System.Drawing.Font('Segoe UI', 9, [System.Drawing.FontStyle]::Bold)
-        Set-Dugme $d $false; $f.Controls.Add($d); $u[$ad] = $d; $x += 90
-    }
-    $u.Addon.Add_Click({ try { if (Show-AddonPenceresi $script:UI.Form) { Update-AddonListesi $script:Dil } } catch { Yaz-Gunluk "addon penceresi: $($_.Exception.Message)"; [void][System.Windows.Forms.MessageBox]::Show($script:UI.Form, $_.Exception.Message, 'Allods Trium') } })
-    $u.Klasor.Add_Click({ try { Start-Process explorer.exe -ArgumentList "`"$Kok`"" } catch {} })
-    $u.Gunluk.Add_Click({ try { if (Test-Path -LiteralPath $Gunluk) { Start-Process notepad.exe -ArgumentList "`"$Gunluk`"" } } catch {} })
+    # Turkce harfler secenegi Ayar penceresinde durur
+    $u.Harf = New-Object System.Windows.Forms.CheckBox
+    $u.Harf.AutoSize = $true; $u.Harf.ForeColor = $r.Yazi; $u.Harf.Location = New-Object System.Drawing.Point(18, 20)
+    $harfAyar = Join-Path $Cikti 'turkce_harfler.txt'
+    $u.Harf.Checked = (Test-Path -LiteralPath $harfAyar) -and (Read-Metin $harfAyar) -eq 'acik'
 
-    # Afis: launcher klasorunde afis.png / afis.jpg varsa o (yavasca kayar; alt kisim gosterilmez), yoksa hareketli adalar
-    $afis = New-Object System.Windows.Forms.PictureBox
-    $afis.Location = New-Object System.Drawing.Point(33, 109); $afis.Size = New-Object System.Drawing.Size(700, 190); $afis.BackColor = $r.Koyu
-    $yerel = @('afis.png', 'afis.jpg', 'resim.png') | ForEach-Object { Join-Path $Kok $_ } | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
-    if ($yerel) {
+    # Durum satirlari
+    $u.Satirlar = @( @('', '', $r.Soluk), @('', (Get-BaslaticiAdi), $r.Soluk), @('', '—', $r.Soluk), @('', '', $r.Soluk), @('', '', $r.Yesil) )
+
+    # ---- zemin: altin cerceve, logo, alt yazi ----
+    $f.Add_Paint({
+        param($s, $e)
         try {
-            $ham = [System.Drawing.Image]::FromFile($yerel)
-            $gen = 780; $yuk = [int]($ham.Height * $gen / $ham.Width)
-            $script:AfisResim = New-Object System.Drawing.Bitmap($ham, $gen, $yuk); $ham.Dispose()
-            # resmin ust %55'i icinde gezinir: alttaki logo gorunmez
-            # resim.png (Allods logolu resim) icin yalnizca ust %55 gezilir: alttaki logo gorunmez
-            $sinir = if ($yerel -like '*resim.png') { [int]($yuk * 0.55) } else { $yuk }
-            $script:AfisMaxY = [Math]::Max(0, [Math]::Min($yuk - 190, $sinir - 190)); $script:AfisAdim = 0.0
-            $rs = New-Object Random; $script:Kivilcim = @(1..28 | ForEach-Object { @{ X = $rs.Next(0, 700); Y = $rs.Next(0, 190); H = 0.3 + $rs.NextDouble(); B = 2 + $rs.Next(0, 3) } })
-            $afis.Add_Paint({ param($s, $e)
-                $t = $script:AfisAdim; $ox = [int](40 + 40 * [Math]::Sin($t)); $oy = [int]($script:AfisMaxY / 2 * (1 - [Math]::Cos($t * 0.7)))
-                $e.Graphics.DrawImage($script:AfisResim, (New-Object System.Drawing.Rectangle(0, 0, 700, 190)), (New-Object System.Drawing.Rectangle($ox, $oy, 700, 190)), [System.Drawing.GraphicsUnit]::Pixel)
-                # yukselen kivilcimlar
-                $e.Graphics.SmoothingMode = 'AntiAlias'
-                foreach ($k in $script:Kivilcim) {
-                    $k.Y -= $k.H; if ($k.Y -lt -4) { $k.Y = 194; $k.X = ($k.X * 7 + 131) % 700 }
-                    $a = [int](120 + 100 * [Math]::Sin($t * 20 + $k.X))
-                    $fr = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb([Math]::Max(20, $a), 170, 255, 200))
-                    $e.Graphics.FillEllipse($fr, [float]($k.X + 6 * [Math]::Sin($k.Y / 20)), [float]$k.Y, $k.B, $k.B); $fr.Dispose()
-                } })
-            $u.AfisSaat = New-Object System.Windows.Forms.Timer; $u.AfisSaat.Interval = 50
-            $u.AfisSaat.Add_Tick({ $script:AfisAdim += 0.003; $script:UI.Afis.Invalidate() }); $u.AfisSaat.Start()
-        } catch { Yaz-Gunluk "afis: $($_.Exception.Message)"; $yerel = $null }
+            $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
+            $w = $s.ClientSize.Width; $h = $s.ClientSize.Height
+            $cer = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point($w, $h)), [System.Drawing.Color]::FromArgb(110, 84, 40), [System.Drawing.Color]::FromArgb(236, 196, 110))
+            $g.FillRectangle($cer, 0, 0, $w, $h)
+            $ic = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 10)), (New-Object System.Drawing.Point(0, ($h - 10))), [System.Drawing.Color]::FromArgb(14, 40, 34), [System.Drawing.Color]::FromArgb(6, 20, 18))
+            $g.FillRectangle($ic, 10, 10, $w - 20, $h - 20); if ($v.Doku) { $g.FillRectangle($v.Doku, 10, 10, $w - 20, $h - 20) }
+            $g.DrawRectangle((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(70, 100, 60), 1)), 10, 10, $w - 21, $h - 21)
+            # logo: ALLODS / T R I U M
+            $lf = Get-Yazi $global:ATYazitipi 34 'Bold'
+            $lb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 28)), (New-Object System.Drawing.Point(0, 76)), [System.Drawing.Color]::FromArgb(250, 224, 160), [System.Drawing.Color]::FromArgb(176, 124, 52))
+            $g.DrawString('ALLODS', $lf, (Get-Firca ([System.Drawing.Color]::FromArgb(90, 0, 0, 0))), 37, 27)
+            $g.DrawString('ALLODS', $lf, $lb, 34, 24)
+            $g.DrawString('T  R  I  U  M', (Get-Yazi 'Segoe UI' 10 'Bold'), (Get-Firca $r.Turkuaz), 92, 72)
+            $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'
+            $g.DrawString($global:ATMetin2[$global:ATDil].Alt, (Get-Yazi 'Segoe UI' 8.5), (Get-Firca $r.Soluk), (New-Object System.Drawing.RectangleF(0, 573, $w, 18)), $so)
+            # durum yazisi ve ilerleme cubugu
+            $g.DrawString($v.Durum, (Get-Yazi 'Segoe UI' 9.5), (Get-Firca $r.Yazi), 178, 494)
+            $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(6, 20, 18))), 180, 516, 400, 22)
+            $dolu = [int](396 * [Math]::Min(1.0, [double]$v.Ilerleme))
+            if ($dolu -gt 0) {
+                $mb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 518)), (New-Object System.Drawing.Point(0, 536)), [System.Drawing.Color]::FromArgb(150, 245, 180), [System.Drawing.Color]::FromArgb(28, 140, 90))
+                $g.FillRectangle($mb, 182, 518, $dolu, 18)
+                for ($x = 182 + 66; $x -lt 182 + $dolu; $x += 66) { $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(8, 50, 34))), $x, 518, 2, 18) }
+            }
+            $g.DrawRectangle((New-Object System.Drawing.Pen($r.Altin, 1.5)), 180, 516, 400, 22)
+        } catch { Write-CizimHata $_ }
+    })
+
+    # ---- ust sag: simge dugmeleri ----
+    $dugmeler = @(
+        @{ Ad = 'DAdon'; Simge = [string][char]::ConvertFromUtf32(0x1F9E9); Is = { if ($global:AllodsUI.Kilit) { return }; if (Show-AddonPenceresi $global:AllodsUI.Form) { Update-AddonListesi } } }
+        @{ Ad = 'DKlasor'; Simge = [string][char]::ConvertFromUtf32(0x1F4C1); Is = { $k = $global:AllodsUI.AddonKlasor; if (-not ($k -and (Test-Path -LiteralPath $k))) { $k = $Kok }; Start-Process explorer.exe "`"$k`"" } }
+        @{ Ad = 'DAyar'; Simge = [string][char]0x2699; Is = { if (-not $global:AllodsUI.Kilit) { Show-AyarPenceresi } } }
+        @{ Ad = 'DGunluk'; Simge = [string][char]::ConvertFromUtf32(0x1F4DC); Is = { if (Test-Path -LiteralPath $Gunluk) { Start-Process notepad.exe "`"$Gunluk`"" } } }
+    )
+    $x = 470
+    foreach ($d in $dugmeler) {
+        $p = New-Object System.Windows.Forms.Panel; $p.Size = New-Object System.Drawing.Size(56, 56); $p.Location = New-Object System.Drawing.Point($x, 34)
+        $p.Region = New-Object System.Drawing.Region((New-Yuvarlak 0 0 56 56 8)); $p.Cursor = [System.Windows.Forms.Cursors]::Hand; $p.Tag = @{ Ad = $d.Ad; Simge = $d.Simge; Is = $d.Is; Ustte = $false }; Set-CiftTampon $p
+        $p.Add_Paint({
+            param($s, $e)
+            try {
+                $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'; $t = $s.Tag
+                $g.Clear([System.Drawing.Color]::FromArgb(13, 37, 31))
+                $yol = New-Yuvarlak 1 1 53 53 7
+                $ic = if ($t.Ustte) { [System.Drawing.Color]::FromArgb(40, 84, 60) } else { [System.Drawing.Color]::FromArgb(20, 46, 36) }
+                $g.FillPath((Get-Firca $ic), $yol); $g.DrawPath((New-Object System.Drawing.Pen($r.Altin, $(if ($t.Ustte) { 2.5 } else { 1.5 }))), $yol)
+                $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'
+                $g.DrawString($t.Simge, (Get-Yazi 'Segoe UI Emoji' 15), (Get-Firca $r.Altin), (New-Object System.Drawing.RectangleF(0, 4, 56, 30)), $so)
+                $g.DrawString($global:ATMetin2[$global:ATDil][$t.Ad], (Get-Yazi 'Segoe UI' 7.5), (Get-Firca $r.Yazi), (New-Object System.Drawing.RectangleF(0, 35, 56, 16)), $so)
+            } catch { Write-CizimHata $_ }
+        })
+        $p.Add_MouseEnter({ param($s) $s.Tag.Ustte = $true; $s.Invalidate() })
+        $p.Add_MouseLeave({ param($s) $s.Tag.Ustte = $false; $s.Invalidate() })
+        $p.Add_Click({ param($s) try { & $s.Tag.Is } catch { Yaz-Gunluk "dugme: $($_.Exception.Message)"; [void][System.Windows.Forms.MessageBox]::Show($global:AllodsUI.Form, $_.Exception.Message, 'Allods Trium') } })
+        $f.Controls.Add($p); $x += 66
     }
-    if (-not $yerel) { $g = Get-Gorsel 'afis'; if ($g) { $afis.Image = $g } }
-    $u.Afis = $afis
-    $u.Hosgeldin = New-Etiket 330 12 360 40 17 $r.Altin $true; $u.Hosgeldin.TextAlign = 'MiddleRight'
-    $u.Secili = New-Etiket 12 150 440 26 9 $r.Yazi $false; $u.Secili.BackColor = [System.Drawing.Color]::FromArgb(170, 4, 20, 16); $u.Secili.TextAlign = 'MiddleLeft'
-    $afis.Controls.Add($u.Hosgeldin); $afis.Controls.Add($u.Secili)
-    $f.Controls.Add($afis)
 
-    # Addon paneli
-    $u.AddonBaslik = New-Etiket 40 314 236 22 10 $r.Altin $true
-    $u.AddonListe = New-Object System.Windows.Forms.ListBox
-    $u.AddonListe.Location = New-Object System.Drawing.Point(36, 344); $u.AddonListe.Size = New-Object System.Drawing.Size(242, 100)
-    $u.AddonListe.BorderStyle = 'None'; $u.AddonListe.BackColor = [System.Drawing.Color]::FromArgb(6, 22, 20); $u.AddonListe.ForeColor = $r.Yazi; $u.AddonListe.SelectionMode = 'None'
-    # Durum paneli (ayrintilar)
-    $u.DurumBaslik = New-Etiket 304 314 420 22 10 $r.Altin $true
-    $u.Kayit = New-Object System.Windows.Forms.TextBox
-    $u.Kayit.Multiline = $true; $u.Kayit.ReadOnly = $true; $u.Kayit.ScrollBars = 'Vertical'; $u.Kayit.BorderStyle = 'None'
-    $u.Kayit.BackColor = [System.Drawing.Color]::FromArgb(6, 22, 20); $u.Kayit.ForeColor = $r.Yazi
-    $u.Kayit.Location = New-Object System.Drawing.Point(300, 344); $u.Kayit.Size = New-Object System.Drawing.Size(428, 100); $u.Kayit.Font = New-Object System.Drawing.Font('Consolas', 9); $u.Kayit.Name = 'kayit'
-    $f.Controls.AddRange(@($u.AddonBaslik, $u.AddonListe, $u.DurumBaslik, $u.Kayit))
+    # ---- afis: uc ucan ada (TR / EN / RU), secili dilin adasi parlar ----
+    $u.Afis = New-Object System.Windows.Forms.Panel; $u.Afis.Size = New-Object System.Drawing.Size(706, 196); $u.Afis.Location = New-Object System.Drawing.Point(30, 106)
+    Set-CiftTampon $u.Afis; $u.Afis.Cursor = [System.Windows.Forms.Cursors]::Hand
+    $rnd = New-Object System.Random(7); $u.Yildiz = @(for ($i = 0; $i -lt 40; $i++) { @($rnd.Next(4, 700), $rnd.Next(4, 110), $rnd.Next(1, 3)) })
+    # ada: dil, orta x, ust y, genislik, evre
+    $u.Adalar = @( @{ Dil = 'tr'; X = 150; Y = 92; G = 150; E = 0.0; Agac = 2; Kule = $false }, @{ Dil = 'en'; X = 368; Y = 78; G = 190; E = 2.1; Agac = 0; Kule = $true }, @{ Dil = 'ru'; X = 563; Y = 122; G = 120; E = 4.2; Agac = 1; Kule = $false } )
+    # afis resmi: launcher klasorunde afis.jpg / afis.png varsa o, yoksa veri\gorsel_afis.txt; ikisi de yoksa ucan adalar cizilir.
+    try {
+        $dosya = @('afis.jpg', 'afis.png') | ForEach-Object { Join-Path $Kok $_ } | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
+        $bayt = if ($dosya) { [IO.File]::ReadAllBytes($dosya) } elseif (Test-Path -LiteralPath (Join-Path $Kok 'veri\gorsel_afis.txt')) { [Convert]::FromBase64String([IO.File]::ReadAllText((Join-Path $Kok 'veri\gorsel_afis.txt')).Trim()) }
+        if ($bayt) {
+            $k = [System.Drawing.Image]::FromStream((New-Object IO.MemoryStream(,$bayt)))
+            # bir kez 900 piksel genislige olceklenir; her karede bu kucuk kopyadan kesilir
+            $gw = 900; $gh = [int]($k.Height * $gw / $k.Width); $ab = New-Object System.Drawing.Bitmap($gw, $gh); $g = [System.Drawing.Graphics]::FromImage($ab)
+            $g.InterpolationMode = 'HighQualityBicubic'; $g.DrawImage($k, 0, 0, $gw, $gh); $g.Dispose(); $k.Dispose()
+            $u.AfisResim = $ab; $u.AfisOlcek = [Math]::Min($gw / 706.0, $gh / 196.0)
+            # dikey odak: resmin ortasinin biraz ustu, cok az asagi yukari suzulur
+            $u.AfisMerkez = $gh * 0.5; $u.AfisSalinim = $gh * 0.03
+        }
+    } catch { Yaz-Gunluk "afis: $($_.Exception.Message)" }
+    $u.Parcalar = @(for ($i = 0; $i -lt 26; $i++) { @{ X = $rnd.Next(0, 706); Y = $rnd.Next(0, 196); Hiz = 0.4 + $rnd.NextDouble(); Evre = $rnd.NextDouble() * 6.28; Boy = 3 + $rnd.Next(0, 5); Tur = $(if ($i % 3 -eq 0) { 0 } else { 1 }) } })
+    $u.Afis.Add_Paint({
+        param($s, $e)
+        try {
+            $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
+            $w = 706; $h = 196; $t = ([DateTime]::Now - $v.Zaman0).TotalSeconds
+            if ($v.AfisResim) {
+                # afis: 30 sn'de bir yavasca yakinlasip uzaklasir, yuz ve sac boyunca suzulur
+                $ar = $v.AfisResim; $z = 1.0 + 0.07 * (0.5 - 0.5 * [Math]::Cos($t * 2 * [Math]::PI / 30))
+                $vw = [float]($w / $z * $v.AfisOlcek); $vh = [float]($h / $z * $v.AfisOlcek)
+                $cx = $ar.Width * 0.62 + ($ar.Width - $vw) / 2 * 0.25 * [Math]::Sin($t * 2 * [Math]::PI / 44)
+                $cy = $v.AfisMerkez + $v.AfisSalinim * [Math]::Sin($t * 2 * [Math]::PI / 26 + 1)
+                $sx = [float][Math]::Max(0, [Math]::Min($ar.Width - $vw, $cx - $vw / 2)); $sy = [float][Math]::Max(0, [Math]::Min($ar.Height - $vh, $cy - $vh / 2))
+                $g.InterpolationMode = 'Bilinear'
+                $g.DrawImage($ar, (New-Object System.Drawing.RectangleF(0, 0, $w, $h)), (New-Object System.Drawing.RectangleF($sx, $sy, $vw, $vh)), 'Pixel')
+                # alt kenar karartma: yazilar okunsun, yuz acik kalsin
+                $kb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 108)), (New-Object System.Drawing.Point(0, 198)), [System.Drawing.Color]::FromArgb(0, 4, 20, 16), [System.Drawing.Color]::FromArgb(190, 4, 20, 16))
+                $g.FillRectangle($kb, 0, 110, $w, 86)
+            } else {
+                # gokyuzu: lacivert -> mor -> turuncu
+                $gb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point(0, $h)), [System.Drawing.Color]::Black, [System.Drawing.Color]::Black)
+                $cb = New-Object System.Drawing.Drawing2D.ColorBlend(4)
+                $cb.Colors = @([System.Drawing.Color]::FromArgb(22, 22, 58), [System.Drawing.Color]::FromArgb(58, 40, 88), [System.Drawing.Color]::FromArgb(150, 80, 90), [System.Drawing.Color]::FromArgb(236, 150, 70))
+                $cb.Positions = [float[]]@(0, 0.45, 0.75, 1); $gb.InterpolationColors = $cb
+                $g.FillRectangle($gb, 0, 0, $w, $h)
+                foreach ($y in $v.Yildiz) { $a = [int](140 + 100 * [Math]::Sin($t * 1.5 + $y[0])); $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb([int][Math]::Max(0, [Math]::Min(255, $a)), 255, 255, 255))), [int]$y[0], [int]$y[1], [int]$y[2], [int]$y[2]) }
+                foreach ($ada in $v.Adalar) {
+                    $oy = [float](4 * [Math]::Sin($t * 1.6 + $ada.E)); $cx = [float]$ada.X; $ty = [float]($ada.Y + $oy); $yg = [float]($ada.G / 2)
+                    if ($ada.Dil -eq $global:ATDil) {
+                        # parilti
+                        $pp = New-Object System.Drawing.Drawing2D.GraphicsPath; $pp.AddEllipse($cx - $yg * 1.6, $ty - 70, $yg * 3.2, 170)
+                        $pb = New-Object System.Drawing.Drawing2D.PathGradientBrush($pp); $pb.CenterColor = [System.Drawing.Color]::FromArgb(150, 255, 214, 130); $pb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 255, 200, 120))
+                        $g.FillPath($pb, $pp)
+                    }
+                    # kaya govdesi
+                    $govde = [System.Drawing.PointF[]]@((New-Object System.Drawing.PointF(($cx - $yg), ($ty + 6))), (New-Object System.Drawing.PointF(($cx + $yg), ($ty + 6))), (New-Object System.Drawing.PointF(($cx + $yg * 0.55), ($ty + 40))), (New-Object System.Drawing.PointF(($cx + $yg * 0.1), ($ty + 62))), (New-Object System.Drawing.PointF(($cx - $yg * 0.25), ($ty + 52))), (New-Object System.Drawing.PointF(($cx - $yg * 0.6), ($ty + 36))))
+                    $kb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF(0, $ty)), (New-Object System.Drawing.PointF(0, ($ty + 62))), [System.Drawing.Color]::FromArgb(78, 62, 100), [System.Drawing.Color]::FromArgb(36, 28, 52))
+                    $g.FillPolygon($kb, $govde)
+                    # cimen
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb(64, 120, 50))), $cx - $yg, $ty - 2, $yg * 2, 16)
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb(104, 168, 70))), $cx - $yg + 4, $ty - 3, $yg * 2 - 8, 11)
+                    for ($i = 0; $i -lt $ada.Agac; $i++) {
+                        $ax = $cx - $yg * 0.55 + $i * 30; $ay = $ty + 2
+                        $g.FillPolygon((Get-Firca ([System.Drawing.Color]::FromArgb(34, 80, 44))), [System.Drawing.PointF[]]@((New-Object System.Drawing.PointF($ax, ($ay - 30 + $i * 6))), (New-Object System.Drawing.PointF(($ax - 9), $ay)), (New-Object System.Drawing.PointF(($ax + 9), $ay))))
+                    }
+                    if ($ada.Kule) {
+                        $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(214, 200, 176))), $cx - 5, $ty - 28, 10, 30)
+                        $g.FillPolygon((Get-Firca ([System.Drawing.Color]::FromArgb(150, 70, 60))), [System.Drawing.PointF[]]@((New-Object System.Drawing.PointF($cx, ($ty - 48))), (New-Object System.Drawing.PointF(($cx - 9), ($ty - 26))), (New-Object System.Drawing.PointF(($cx + 9), ($ty - 26)))))
+                    }
+                    $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'
+                    $g.DrawString($ada.Dil.ToUpperInvariant(), (Get-Yazi $global:ATYazitipi 11 'Bold'), (Get-Firca ([System.Drawing.Color]::FromArgb(240, 236, 228))), (New-Object System.Drawing.RectangleF(($cx - 40), ($ty + 16), 80, 22)), $so)
+                }
+            }
+            # isik huzmesi: 9 saniyede bir afisin ustunden gecer
+            $hx = [float]((($t * 110) % ($w + 900)) - 300)
+            $hb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF($hx, 0)), (New-Object System.Drawing.PointF(($hx + 180), 60)), [System.Drawing.Color]::FromArgb(0, 200, 255, 220), [System.Drawing.Color]::FromArgb(0, 200, 255, 220))
+            $hc = New-Object System.Drawing.Drawing2D.ColorBlend(3); $hc.Colors = @([System.Drawing.Color]::FromArgb(0, 200, 255, 220), [System.Drawing.Color]::FromArgb(46, 210, 255, 230), [System.Drawing.Color]::FromArgb(0, 200, 255, 220)); $hc.Positions = [float[]]@(0, 0.5, 1); $hb.InterpolationColors = $hc
+            $g.FillRectangle($hb, 0, 0, $w, $h)
+            # suzulen cicek yapraklari ve kivilcimlar
+            foreach ($p in $v.Parcalar) {
+                $px = [float](((($p.X + $t * $p.Hiz * 14) % ($w + 40)) + $w + 40) % ($w + 40) - 20)
+                $py = [float](((($p.Y - $t * $p.Hiz * 5 + 14 * [Math]::Sin($t * 0.8 + $p.Evre)) % ($h + 40)) + $h + 40) % ($h + 40) - 20)
+                $al = [int](120 + 100 * [Math]::Sin($t * 1.3 + $p.Evre)); $al = [Math]::Max(30, [Math]::Min(230, $al))
+                if ($p.Tur -eq 0) {
+                    $g.TranslateTransform($px, $py); $g.RotateTransform([float](($t * 40 * $p.Hiz + $p.Evre * 57) % 360))
+                    $yb = Get-Firca ([System.Drawing.Color]::FromArgb($al, 210, 255, 224)); $bo = [float]$p.Boy
+                    for ($k = 0; $k -lt 5; $k++) { $g.RotateTransform(72); $g.FillEllipse($yb, [float](-$bo / 4), [float](-$bo), [float]($bo / 2), $bo) }
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb($al, 150, 255, 170))), [float](-$bo / 5), [float](-$bo / 5), [float]($bo / 2.5), [float]($bo / 2.5))
+                    $g.ResetTransform()
+                } else {
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb([int]($al / 3), 120, 255, 190))), [float]($px - 4), [float]($py - 4), 8, 8)
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb($al, 220, 255, 230))), [float]($px - 1.5), [float]($py - 1.5), 3, 3)
+                }
+            }
+            # hos geldin yazisi
+            $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Far'
+            $hy = $(if ($v.AfisResim) { 146 } else { 16 }); $hf = Get-Yazi $global:ATYazitipi $(if ($v.AfisResim) { 18 } else { 21 }) 'Bold, Italic'; $hr = New-Object System.Drawing.RectangleF(0, $hy, ($w - 22), 40)
+            $g.DrawString($global:ATMetin2[$global:ATDil].Hosgeldin, $hf, (Get-Firca ([System.Drawing.Color]::FromArgb(140, 0, 0, 0))), (New-Object System.Drawing.RectangleF(2, ($hy + 2), ($w - 22), 40)), $so)
+            $g.DrawString($global:ATMetin2[$global:ATDil].Hosgeldin, $hf, (Get-Firca ([System.Drawing.Color]::FromArgb(250, 214, 120))), $hr, $so)
+            # secili dil etiketi
+            $et = "$($global:ATMetin2[$global:ATDil].SeciliDil): $($global:ATDiller[$global:ATDil]) · $($global:ATKisa[$global:ATDil])"
+            $ef = Get-Yazi 'Segoe UI' 9.5; $eb = $g.MeasureString($et, $ef)
+            $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(170, 24, 20, 24))), 24, 154, $eb.Width + 18, 26)
+            $g.FillRectangle((Get-Firca $r.Altin), 24, 154, 3, 26)
+            $g.DrawString($et, $ef, (Get-Firca ([System.Drawing.Color]::FromArgb(240, 232, 214))), 34, 158)
+            $g.DrawRectangle((New-Object System.Drawing.Pen($r.Altin, 3)), 1, 1, $w - 3, $h - 3)
+        } catch { Write-CizimHata $_ }
+    })
+    # adaya tiklayinca o dil secilir
+    $u.Afis.Add_MouseClick({
+        param($s, $e)
+        try {
+            $v = $global:AllodsUI; if ($v.Kilit -or $v.AfisResim) { return }
+            foreach ($ada in $v.Adalar) { if ([Math]::Abs($e.X - $ada.X) -lt $ada.G / 2 -and $e.Y -gt $ada.Y - 40 -and $e.Y -lt $ada.Y + 64) { Set-PencereDili $ada.Dil } }
+        } catch { Yaz-Gunluk "ada: $($_.Exception.Message)" }
+    })
+    $f.Controls.Add($u.Afis)
 
-    # Dil dugmeleri (sol alt)
+    # ---- panel cizimi: baslik serit + cerceve ----
+    $u.PanelCiz = {
+        param($g, $w, $h, $baslik)
+        $r = $global:ATRenk
+        $g.Clear([System.Drawing.Color]::FromArgb(10, 30, 26)); if ($global:AllodsUI.Doku) { $g.FillRectangle($global:AllodsUI.Doku, 0, 0, $w, $h) }
+        $bb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point(0, 28)), [System.Drawing.Color]::FromArgb(44, 86, 62), [System.Drawing.Color]::FromArgb(20, 46, 36))
+        $g.FillRectangle($bb, 0, 0, $w, 28)
+        $g.DrawLine((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(190, 160, 80), 1)), 0, 28, $w, 28)
+        $g.DrawString($baslik, (Get-Yazi $global:ATYazitipi 11 'Bold'), (Get-Firca $r.Altin), 12, 4)
+        $g.DrawRectangle((New-Object System.Drawing.Pen($r.Cizgi, 1.5)), 0, 0, $w - 1, $h - 1)
+    }
+
+    # ---- addon paneli ----
+    $u.AddonKutu = New-Object System.Windows.Forms.Panel; $u.AddonKutu.Size = New-Object System.Drawing.Size(254, 140); $u.AddonKutu.Location = New-Object System.Drawing.Point(30, 310)
+    Set-CiftTampon $u.AddonKutu
+    $u.AddonKutu.Add_Paint({
+        param($s, $e)
+        try {
+            $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'ClearTypeGridFit'; $n = $global:ATMetin2[$global:ATDil]
+            & $v.PanelCiz $g 254 140 "$($n.AddonBaslik) · $($global:ATDiller[$global:ATDil])"
+            $yf = Get-Yazi 'Segoe UI' 9.5; $y = 32
+            $liste = @($v.Addonlar)
+            for ($i = $v.AddonKayma; $i -lt [Math]::Min($liste.Count, $v.AddonKayma + 4); $i++) {
+                $a = $liste[$i]; $isaret = if ($a.Acik) { [string][char]0x2611 } else { [string][char]0x2610 }
+                $g.DrawString("$isaret $([IO.Path]::GetFileNameWithoutExtension($a.Ad))", $yf, (Get-Firca $(if ($a.Acik) { $r.Yazi } else { $r.Soluk })), 12, $y); $y += 21
+            }
+            $kl = if ($v.AddonKlasor) { Split-Path -Leaf $v.AddonKlasor } else { '' }
+            $alt = if ($liste.Count) { "$kl · $($liste.Count) addon" } else { "$kl · $($n.AddonYok)" }
+            if ($liste.Count -gt 4) { $alt += "   ($($v.AddonKayma + 1)-$([Math]::Min($liste.Count, $v.AddonKayma + 4)))" }
+            $g.DrawString($alt, (Get-Yazi 'Segoe UI' 9.5 'Bold'), (Get-Firca $r.Yesil), 12, 116)
+        } catch { Write-CizimHata $_ }
+    })
+    # tiklanan addon acilir / kapanir (addon_ayar.json'a yazilir)
+    $u.AddonKutu.Add_MouseClick({
+        param($s, $e)
+        try {
+            $v = $global:AllodsUI; if ($v.Kilit -or $e.Y -lt 32 -or $e.Y -ge 116) { return }
+            $i = $v.AddonKayma + [int][Math]::Floor(($e.Y - 32) / 21); if ($i -ge @($v.Addonlar).Count -or $i -ge $v.AddonKayma + 4) { return }
+            $a = $v.Addonlar[$i]; $a.Acik = -not $a.Acik
+            $ayar = Get-AddonAyar; $ayar[$global:ATDil].Kapali = @($v.Addonlar | Where-Object { -not $_.Acik } | ForEach-Object { $_.Ad }); Save-AddonAyar $ayar
+            $s.Invalidate()
+        } catch { Yaz-Gunluk "addon isareti: $($_.Exception.Message)" }
+    })
+    $u.AddonKutu.Add_MouseEnter({ param($s) $s.Focus() })
+    $u.AddonKutu.Add_MouseWheel({
+        param($s, $e)
+        $v = $global:AllodsUI; $n = @($v.Addonlar).Count
+        $v.AddonKayma = [Math]::Max(0, [Math]::Min([Math]::Max(0, $n - 4), $v.AddonKayma - [Math]::Sign($e.Delta))); $s.Invalidate()
+    })
+    $f.Controls.Add($u.AddonKutu)
+
+    # ---- durum paneli ----
+    $u.DurumKutu = New-Object System.Windows.Forms.Panel; $u.DurumKutu.Size = New-Object System.Drawing.Size(440, 140); $u.DurumKutu.Location = New-Object System.Drawing.Point(294, 310)
+    Set-CiftTampon $u.DurumKutu
+    $u.DurumKutu.Add_Paint({
+        param($s, $e)
+        try {
+            $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'ClearTypeGridFit'
+            & $v.PanelCiz $g 440 140 $global:ATMetin2[$global:ATDil].Durum
+            $yf = Get-Yazi 'Segoe UI' 9.5; $sag = New-Object System.Drawing.StringFormat; $sag.Alignment = 'Far'; $y = 32
+            foreach ($sat in $v.Satirlar) {
+                $g.DrawString($sat[0], $yf, (Get-Firca $r.Yazi), 12, $y)
+                $g.DrawString($sat[1], $yf, (Get-Firca $sat[2]), (New-Object System.Drawing.RectangleF(200, $y, 226, 20)), $sag); $y += 21
+            }
+        } catch { Write-CizimHata $_ }
+    })
+    $f.Controls.Add($u.DurumKutu)
+
+    # ---- dil dugmeleri ----
     $y = 468
-    foreach ($kod in $script:Diller.Keys) {
-        $d = New-Object System.Windows.Forms.Button
-        $d.Text = $script:Diller[$kod]; $d.Tag = $kod; $d.Size = New-Object System.Drawing.Size(124, 32); $d.Location = New-Object System.Drawing.Point(32, $y)
-        $d.Font = New-Object System.Drawing.Font($script:Yazitipi, 11, [System.Drawing.FontStyle]::Bold)
-        $d.Add_Click({ param($s) try { Set-PencereDili $s.Tag } catch { Yaz-Gunluk "dil dugmesi: $($_.Exception.Message)" } })
+    foreach ($kod in $global:ATDiller.Keys) {
+        $d = New-Object System.Windows.Forms.Panel; $d.Size = New-Object System.Drawing.Size(126, 34); $d.Location = New-Object System.Drawing.Point(30, $y)
+        $d.Tag = $kod; $d.Cursor = [System.Windows.Forms.Cursors]::Hand; Set-CiftTampon $d; $d.Region = New-Object System.Drawing.Region((New-Yuvarlak 0 0 126 34 16))
+        $d.Add_Paint({
+            param($s, $e)
+            try {
+                $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'; $sec = $s.Tag -eq $global:ATDil
+                $g.Clear([System.Drawing.Color]::FromArgb(8, 24, 21))
+                $yol = New-Yuvarlak 1 1 123 31 15
+                if ($sec) {
+                    $b = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point(0, 34)), [System.Drawing.Color]::FromArgb(252, 230, 170), [System.Drawing.Color]::FromArgb(214, 168, 84))
+                    $g.FillPath($b, $yol)
+                } else { $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb(22, 52, 40))), $yol) }
+                $g.DrawPath((New-Object System.Drawing.Pen($r.Altin, 1.5)), $yol)
+                $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'; $so.LineAlignment = 'Center'
+                $g.DrawString($global:ATDiller[$s.Tag], (Get-Yazi $global:ATYazitipi 11 $(if ($sec) { 'Bold' } else { 'Regular' })), (Get-Firca $(if ($sec) { $r.Koyu } else { $r.Yazi })), (New-Object System.Drawing.RectangleF(0, 1, 126, 32)), $so)
+            } catch { Write-CizimHata $_ }
+        })
+        $d.Add_Click({ param($s) try { if (-not $global:AllodsUI.Kilit) { Set-PencereDili $s.Tag } } catch { Yaz-Gunluk "dil dugmesi: $($_.Exception.Message)" } })
         $f.Controls.Add($d); $u.Diller[$kod] = $d; $y += 38
     }
 
-    # Durum yazisi ve ilerleme cubugu
-    $u.Durum = New-Etiket 180 490 400 20 9 $r.Yazi $false; $u.Durum.Name = 'durum'
-    $u.Cubuk = New-Object System.Windows.Forms.ProgressBar
-    $u.Cubuk.Location = New-Object System.Drawing.Point(180, 516); $u.Cubuk.Size = New-Object System.Drawing.Size(400, 22); $u.Cubuk.Name = 'cubuk'
-    $f.Controls.AddRange(@($u.Durum, $u.Cubuk))
+    # ---- yuvarlak "Oyunu baslat" ----
+    $u.Baslat = New-Object System.Windows.Forms.Panel; $u.Baslat.Size = New-Object System.Drawing.Size(128, 128); $u.Baslat.Location = New-Object System.Drawing.Point(602, 460)
+    $bp = New-Object System.Drawing.Drawing2D.GraphicsPath; $bp.AddEllipse(0, 0, 128, 128); $u.Baslat.Region = New-Object System.Drawing.Region($bp)
+    $u.Baslat.Cursor = [System.Windows.Forms.Cursors]::Hand; Set-CiftTampon $u.Baslat
+    $u.Baslat.Add_Paint({
+        param($s, $e)
+        try {
+            $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
+            $g.Clear([System.Drawing.Color]::FromArgb(8, 24, 21))
+            $t = ([DateTime]::Now - $v.Zaman0).TotalSeconds; $nabiz = if ($v.Kilit) { 0.3 } else { 0.5 + 0.5 * [Math]::Sin($t * 2.2) }
+            # dis parilti
+            $pp = New-Object System.Drawing.Drawing2D.GraphicsPath; $pp.AddEllipse(0, 0, 127, 127)
+            $pb = New-Object System.Drawing.Drawing2D.PathGradientBrush($pp); $pb.CenterColor = [System.Drawing.Color]::FromArgb([int](60 + 80 * $nabiz), 90, 220, 240); $pb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 90, 220, 240))
+            $g.FillPath($pb, $pp)
+            # altin halka
+            $hb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 6)), (New-Object System.Drawing.Point(0, 122)), [System.Drawing.Color]::FromArgb(250, 224, 150), [System.Drawing.Color]::FromArgb(150, 104, 40))
+            $g.FillEllipse($hb, 6, 6, 116, 116)
+            # ic: camgobegi kure
+            $ip = New-Object System.Drawing.Drawing2D.GraphicsPath; $ip.AddEllipse(12, 12, 104, 104)
+            $ib = New-Object System.Drawing.Drawing2D.PathGradientBrush($ip); $ib.CenterPoint = New-Object System.Drawing.PointF(57, 50)
+            $ib.CenterColor = [System.Drawing.Color]::FromArgb(255, [int](70 + 50 * $nabiz), [int](200 + 30 * $nabiz), 222); $ib.SurroundColors = @([System.Drawing.Color]::FromArgb(255, 8, 52, 70))
+            $g.FillPath($ib, $ip)
+            $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'; $so.LineAlignment = 'Center'
+            $yazi = $global:ATMetin[$global:ATDil].Baslat -replace ' ', "`n"
+            $g.DrawString($yazi, (Get-Yazi $global:ATYazitipi 14 'Bold, Italic'), (Get-Firca ([System.Drawing.Color]::FromArgb(120, 0, 0, 0))), (New-Object System.Drawing.RectangleF(1, 2, 128, 128)), $so)
+            $g.DrawString($yazi, (Get-Yazi $global:ATYazitipi 14 'Bold, Italic'), (Get-Firca ([System.Drawing.Color]::FromArgb(210, 255, 230))), (New-Object System.Drawing.RectangleF(0, 0, 128, 128)), $so)
+        } catch { Write-CizimHata $_ }
+    })
+    $u.Baslat.Add_Click({ try { if (-not $global:AllodsUI.Kilit) { $global:AllodsUI.Form.Tag = $global:ATDil } } catch { Yaz-Gunluk "baslat dugmesi: $($_.Exception.Message)" } })
+    $f.Controls.Add($u.Baslat)
+    # Enter = Oyunu baslat
+    $f.KeyPreview = $true
+    $f.Add_KeyDown({ param($s, $e) if ($e.KeyCode -eq 'Return' -and -not $global:AllodsUI.Kilit) { $s.Tag = $global:ATDil } })
 
-    # Yuvarlak "Oyunu baslat"
-    $u.Baslat = New-Object System.Windows.Forms.Button
-    $u.Baslat.Size = New-Object System.Drawing.Size(122, 122); $u.Baslat.Location = New-Object System.Drawing.Point(604, 462)
-    $u.Baslat.Font = New-Object System.Drawing.Font($script:Yazitipi, 12, [System.Drawing.FontStyle]::Bold)
-    $yol = New-Object System.Drawing.Drawing2D.GraphicsPath; $yol.AddEllipse(0, 0, 122, 122); $u.Baslat.Region = New-Object System.Drawing.Region($yol)
-    Set-Dugme $u.Baslat $true; $u.Baslat.FlatAppearance.BorderSize = 0
-    $u.Baslat.Add_Click({ try { $script:UI.Form.Tag = $script:Dil } catch { Yaz-Gunluk "baslat dugmesi: $($_.Exception.Message)" } })
-    $f.Controls.Add($u.Baslat); $f.AcceptButton = $u.Baslat
-    # baslat dugmesi hafifce parlar
-    $u.Saat = New-Object System.Windows.Forms.Timer; $u.Saat.Interval = 60; $script:Parilti = 0.0
-    $u.Saat.Add_Tick({ $script:Parilti += 0.08; $k = [int](30 * (1 + [Math]::Sin($script:Parilti)))
-        $script:UI.Baslat.BackColor = [System.Drawing.Color]::FromArgb(40 + $k, [Math]::Min(255, 180 + $k), 130 + $k) })
-    $u.Saat.Start()
+    # ---- canlandirma: adalar suzulur, dugme nabiz atar ----
+    $u.Zaman = New-Object System.Windows.Forms.Timer; $u.Zaman.Interval = 50
+    $u.Zaman.Add_Tick({ try { $v = $global:AllodsUI; $v.Afis.Invalidate(); $v.Baslat.Invalidate() } catch {} })
+    $u.Zaman.Start()
+    $f.Add_FormClosed({ try { $global:AllodsUI.Zaman.Stop() } catch {} })
 
-    $alt = New-Etiket 10 586 740 14 7 $r.Soluk $false; $alt.Font = New-Object System.Drawing.Font('Segoe UI', 7); $alt.TextAlign = 'MiddleCenter'
-    $alt.Text = "Allods Trium Launcher · ATL $surum"; $f.Controls.Add($alt)
-
-    if ($onceki -notin $script:Diller.Keys) { $onceki = 'tr' }
+    if ($onceki -notin $global:ATDiller.Keys) { $onceki = 'tr' }
     Set-PencereDili $onceki
-    $f.Add_FormClosing({ param($s, $e) if (-not $s.Tag) { $s.Tag = 'iptal' }; foreach ($t in $script:UI.Saat, $script:UI.AfisSaat) { if ($t) { $t.Stop() } } })
+    $f.Add_FormClosing({ param($s, $e) if (-not $s.Tag) { $s.Tag = 'iptal' } })
     $f.Show(); $f.Activate()
     $f
+}
+
+# Ayar penceresi: Turkce harfler secenegi
+function Show-AyarPenceresi {
+    $r = $global:ATRenk; $n = $global:ATMetin2[$global:ATDil]; $u = $global:AllodsUI
+    $f = New-Object System.Windows.Forms.Form
+    $f.Text = $n.AyarBaslik; $f.StartPosition = 'CenterParent'; $f.FormBorderStyle = 'FixedDialog'; $f.MaximizeBox = $false; $f.MinimizeBox = $false
+    $f.ClientSize = New-Object System.Drawing.Size(420, 110); $f.Font = Get-Yazi 'Segoe UI' 10; $f.BackColor = $r.Zemin; $f.ForeColor = $r.Yazi
+    $kutu = New-Object System.Windows.Forms.CheckBox; $kutu.AutoSize = $true; $kutu.Location = New-Object System.Drawing.Point(18, 20)
+    $kutu.Text = $global:ATMetin[$global:ATDil].Harf; $kutu.Checked = $u.Harf.Checked; $f.Controls.Add($kutu)
+    $tamam = New-Object System.Windows.Forms.Button; $tamam.Text = $n.Tamam; $tamam.DialogResult = 'OK'; Set-Dugme $tamam $true
+    $tamam.Location = New-Object System.Drawing.Point(300, 66); $tamam.Size = New-Object System.Drawing.Size(105, 32); $f.Controls.Add($tamam); $f.AcceptButton = $tamam
+    if ($f.ShowDialog($u.Form) -eq 'OK') { $u.Harf.Checked = $kutu.Checked }
 }
 
 # "Addonlari kur" penceresi: her dil icin klasor secilir, klasordeki addonlar listelenir, kurulacaklar isaretlenir.
 # Ayar cikti\addon_ayar.json'a yazilir; addonlar oyun acilirken (Baslat.ps1 -> Set-Addonlar) kurulur. Pencere dili ana pencerenin dilidir.
 function Show-AddonPenceresi($sahip) {
-    $r = $script:Renk; $m = $script:Metin[$script:Dil]
+    $r = $global:ATRenk; $m = $global:ATMetin[$global:ATDil]
     $ayar = Get-AddonAyar
     $f = New-Object System.Windows.Forms.Form
     $f.Text = $m.AdPencere; $f.StartPosition = 'CenterParent'; $f.FormBorderStyle = 'FixedDialog'; $f.MaximizeBox = $false; $f.MinimizeBox = $false
@@ -211,7 +507,7 @@ function Show-AddonPenceresi($sahip) {
     $sekmeler.Location = New-Object System.Drawing.Point(15, 62); $sekmeler.Size = New-Object System.Drawing.Size(550, 320); $f.Controls.Add($sekmeler)
     $durum = @{}
     foreach ($d in $AddonDiller) {
-        $t = New-Object System.Windows.Forms.TabPage; $t.Text = $script:Diller[$d]; $t.BackColor = $r.Panel; $t.ForeColor = $r.Yazi; [void]$sekmeler.TabPages.Add($t)
+        $t = New-Object System.Windows.Forms.TabPage; $t.Text = $global:ATDiller[$d]; $t.BackColor = $r.Panel; $t.ForeColor = $r.Yazi; [void]$sekmeler.TabPages.Add($t)
         $kutu = New-Object System.Windows.Forms.TextBox; $kutu.Location = New-Object System.Drawing.Point(8, 10); $kutu.Size = New-Object System.Drawing.Size(410, 26)
         $kutu.Text = $ayar[$d].Klasor; $kutu.BackColor = $r.Zemin; $kutu.ForeColor = $r.Yazi; $t.Controls.Add($kutu)
         $goz = New-Object System.Windows.Forms.Button; $goz.Text = $m.Gozat; $goz.Location = New-Object System.Drawing.Point(424, 8); $goz.Size = New-Object System.Drawing.Size(108, 28); Set-Dugme $goz $false; $t.Controls.Add($goz)
@@ -229,7 +525,7 @@ function Show-AddonPenceresi($sahip) {
             $not.Text = "$($ad.Count) $($m.Bulundu)"
         }
         & $yenile $kutu $liste $not $ayar[$d].Kapali $m
-        $goz.Tag = @{ Dil = $script:Diller[$d]; Kutu = $kutu; Liste = $liste; Not = $not; Yenile = $yenile; M = $m }
+        $goz.Tag = @{ Dil = $global:ATDiller[$d]; Kutu = $kutu; Liste = $liste; Not = $not; Yenile = $yenile; M = $m }
         $goz.Add_Click({
             $g = $args[0].Tag
             $fb = New-Object System.Windows.Forms.FolderBrowserDialog; $fb.Description = "$($g.Dil) - $($g.M.KlasorBasligi)"
@@ -260,21 +556,34 @@ function Show-AddonPenceresi($sahip) {
 # Pencereyi canli tutar (Windows "yanit vermiyor" demesin)
 function Adim { if ($Arayuz -and -not $Arayuz.IsDisposed) { [System.Windows.Forms.Application]::DoEvents() } }
 
-# "Oyunu baslat"a basilana kadar bekler; dil dugmeleri o sirada serbestce degistirilebilir
+# "Oyunu baslat"a basilana kadar bekler; dil secimi o sirada serbestce degistirilebilir
 function Wait-Secim {
     while (-not $Arayuz.IsDisposed -and -not $Arayuz.Tag) { Adim; Start-Sleep -Milliseconds 30 }
     if ($Arayuz.IsDisposed) { return 'iptal' }
     $secim = $Arayuz.Tag
     if ($secim -ne 'iptal') {
-        foreach ($c in $Arayuz.Controls) { if ($c -is [System.Windows.Forms.Button]) { $c.Enabled = $false } }
-        $c = $Arayuz.Controls['cubuk']; if ($c) { $c.Style = 'Marquee' }
+        $v = $global:AllodsUI; $v.Kilit = $true
+        $v.Satirlar[4][0] = $global:ATMetin2[$global:ATDil].S5B; $v.Satirlar[4][1] = '…'; $v.Durum = $global:ATMetin2[$global:ATDil].Bekle; $v.Ilerleme = 0.04
+        Write-Metin (Join-Path $Cikti 'turkce_harfler.txt') $(if ($v.Harf.Checked) { 'acik' } else { 'kapali' })
+        $Arayuz.Invalidate(); $v.DurumKutu.Invalidate()
     }
     $secim
 }
 
+# Baslat.ps1'in yazilari: alttaki durum yazisi, ilerleme cubugu ve DURUM paneli bunlardan guncellenir.
+# $global kullanilir: & ile cagrilan betiklerde (Paket-Uret.ps1) $script: baska kapsami gosterir.
 function Add-Kayit($m) {
     if (-not $Arayuz -or $Arayuz.IsDisposed) { return }
-    # Paket-Uret.ps1 gibi & ile cagrilan betiklerde $script:UI gorunmez; kutu pencereden adiyla bulunur
-    $k = $Arayuz.Controls['kayit']; if ($k) { $k.AppendText("- $m`r`n") }
-    $d = $Arayuz.Controls['durum']; if ($d) { $d.Text = "$m" }; Adim
+    $v = $global:AllodsUI; if (-not $v) { return }
+    $n = $global:ATMetin2[$global:ATDil]; if (-not $n) { $n = $global:ATMetin2['tr'] }
+    $v.Durum = [string]$m
+    if ($v.Kilit) { $v.Ilerleme = [Math]::Min(0.95, $v.Ilerleme + 0.09) }
+    if ($m -match 'Allods Turkce guncel \(surum (\d+)\)' -or $m -match 'Allods Turkce surum (\d+) kuruldu') { $v.Satirlar[0][1] = "$($n.Surum) $($Matches[1])" }
+    elseif ($m -match 'Oyunu acacak program: (.+)$') { $v.Satirlar[1][1] = $Matches[1] }
+    elseif ($m -match 'Turk surumu (\d+)') { $v.Satirlar[2][1] = "$($n.TrSurum) $($Matches[1])" }
+    elseif ($m -match '^Addonlar .+ \((\d+) degisiklik\)') { $v.Satirlar[3][0] = $n.S4K; $v.Satirlar[3][1] = $Matches[1] }
+    elseif ($m -match 'baslatiliyor') { $v.Ilerleme = 1.0; $v.Satirlar[4][1] = [string][char]0x2714 }
+    if ($m -match '^HATA') { $v.Satirlar[4][1] = [string][char]0x2716; $v.Satirlar[4][2] = [System.Drawing.Color]::FromArgb(240, 110, 90) }
+    $Arayuz.Invalidate(); if ($v.DurumKutu) { $v.DurumKutu.Invalidate() }
+    Adim
 }

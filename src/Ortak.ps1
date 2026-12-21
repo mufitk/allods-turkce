@@ -17,7 +17,8 @@ function Yaz-Gunluk($m) { try { Add-Content -LiteralPath $Gunluk -Encoding UTF8 
 function Soyle($m, $renk = 'Gray') { Write-Host "- $m" -ForegroundColor $renk; Yaz-Gunluk $m; if ($Arayuz) { Add-Kayit $m } }
 function Bekle($saniye) { $son = (Get-Date).AddSeconds($saniye); do { if ($Arayuz) { Adim }; Start-Sleep -Milliseconds 30 } while ((Get-Date) -lt $son) }
 function Sor($soru, $kisa) {
-    if ($Arayuz -and -not $Arayuz.IsDisposed) { return [string][Microsoft.VisualBasic.Interaction]::InputBox($soru, 'Allods', '') }
+    # AllodsTrium.exe ile acildiysa konsol gizlidir: soru her zaman pencereyle sorulur
+    if (($Arayuz -and -not $Arayuz.IsDisposed) -or $env:ATRIUM_EXE) { Add-Type -AssemblyName Microsoft.VisualBasic; return [string][Microsoft.VisualBasic.Interaction]::InputBox($soru, 'Allods Trium', '') }
     Write-Host $soru -ForegroundColor Yellow; Read-Host $kisa
 }
 function Get-Ozet($p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
