@@ -4,3 +4,7 @@ yedek/
 # kullanicinin kendi Turkce addonlari (addon dosyalari depoya konmaz)
 addonlar/
 *.pak
+afis.png
+afis.jpg
+resim.png
+kurulum/*.exe

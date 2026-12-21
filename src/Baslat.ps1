@@ -60,12 +60,12 @@ try {
 
     # Masaustu kisayolu
     try {
-        $bat = Join-Path $Kok 'Turkce Oyna.bat'
-        $kisayol = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Allods Turkce.lnk'))
+        $bat = Join-Path $Kok 'Allods Trium Launcher.bat'
+        $kisayol = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Allods Trium.lnk'))
         if ($kisayol.TargetPath -ne $bat) {
             $kisayol.TargetPath = $bat; $kisayol.WorkingDirectory = $Kok
             $exe = Join-Path $oyun 'bin\AOgame.exe'; if (Test-Path -LiteralPath $exe) { $kisayol.IconLocation = "$exe,0" }
-            $kisayol.Save(); Soyle 'Masaustune "Allods Turkce" kisayolu kondu.' Green
+            $kisayol.Save(); Soyle 'Masaustune "Allods Trium" kisayolu kondu.' Green
         }
     } catch { Soyle "Kisayol olusturulamadi: $($_.Exception.Message)" DarkYellow }
 

@@ -1,6 +1,10 @@
 {
-  "surum": 20,
+  "surum": 21,
   "dosyalar": [
+    {
+      "yol": "Allods Trium Launcher.bat",
+      "sha256": "351F3C71FD6B4F2C8D4CFDB4EADD26B1F0C4BE24CF2DCAADCFA02AFE583B6672"
+    },
     {
       "yol": "multilang.bat",
       "sha256": "81E976BEBBEE31658A1EA764B37C6035AB8DD3BF53983B7F53A07B759F5B7F95"
@@ -35,11 +39,11 @@
     },
     {
       "yol": "src/Arayuz.ps1",
-      "sha256": "76AB175C3CC0CF2B59860AD77A48488F3493EE0332C4556241B56D5CC74AB657"
+      "sha256": "E52AFCB7982DD24A2B77A9208C71CD086F8FDE8E23E2A75062FA78A1CC999BBD"
     },
     {
       "yol": "src/Baslat.ps1",
-      "sha256": "21D2B776544D0EA404FD10B5591825C7CC5F4C50E05A930F9BF052204FFC20A3"
+      "sha256": "745188B2CE646F777726B5A9FE30912F1FBECF2EC765356C567582DB1D85F3D2"
     },
     {
       "yol": "src/Guncelle.ps1",
@@ -68,6 +72,18 @@
     {
       "yol": "veri/esleme.txt",
       "sha256": "5D4C118B905A5ABC7A98859141CBE19F1E34E970C9D3A286ABAD6D6378EBD0E0"
+    },
+    {
+      "yol": "veri/gorsel_afis.txt",
+      "sha256": "685D6B42C5E79CB1B50E78E712E9AC0BFA6E92147FA284ACDDDF09321F1FA545"
+    },
+    {
+      "yol": "veri/gorsel_logo.txt",
+      "sha256": "1B1021C52907FC28324FF45D8F9010F228DB5567F506646B785ACCEFB6DB3B49"
+    },
+    {
+      "yol": "veri/gorsel_zemin.txt",
+      "sha256": "8A01A773CEA4AD85C8B70F6C632E6A1DB8275110545A076B93875ED60304E3F9"
     },
     {
       "yol": "veri/korunan_adlar.txt",

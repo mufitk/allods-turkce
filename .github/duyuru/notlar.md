@@ -5,7 +5,7 @@ son surumden bu yana olan commit basliklari kullanilir.
 "oran:" satiri duyuruda Turkce orani olarak gosterilir. Bu yorum blogu duyuruya girmez.
 Bu klasor oyunculara inmez (surum.json'a girmez).
 -->
-- Yeni Allods temali pencere: dil secince pencere dili de degisir, oyun "Oyunu baslat" dugmesine basinca acilir.
-- Dil dugmesinin ustune gelince cikan hata penceresi giderildi.
-- Hikayeler, gorevler, konusmalar, yetenek ve gelisim asamasi aciklamalari Turkceye cevrildi (adlar bilerek Ingilizce).
+- Yeni ad: Allods Trium Launcher. Yeni pencere: hareketli logo ve afis, yesil-altin tema, diller sol altta, yuvarlak "Oyunu baslat".
+- Acilis dosyasi artik "Allods Trium Launcher.bat", masaustu kisayolu "Allods Trium".
+- Turkce harf secenegi kaldirildi (oyunun yazi tipi desteklemiyor).
 oran: %90
