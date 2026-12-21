@@ -229,20 +229,33 @@ function Show-Arayuz($surum, $onceki) {
     $rnd = New-Object System.Random(7); $u.Yildiz = @(for ($i = 0; $i -lt 40; $i++) { @($rnd.Next(4, 700), $rnd.Next(4, 110), $rnd.Next(1, 3)) })
     # ada: dil, orta x, ust y, genislik, evre
     $u.Adalar = @( @{ Dil = 'tr'; X = 150; Y = 92; G = 150; E = 0.0; Agac = 2; Kule = $false }, @{ Dil = 'en'; X = 368; Y = 78; G = 190; E = 2.1; Agac = 0; Kule = $true }, @{ Dil = 'ru'; X = 563; Y = 122; G = 120; E = 4.2; Agac = 1; Kule = $false } )
-    # afis resmi: launcher klasorunde afis.jpg / afis.png varsa o, yoksa veri\gorsel_afis.txt; ikisi de yoksa ucan adalar cizilir.
-    try {
-        $dosya = @('afis.jpg', 'afis.png') | ForEach-Object { Join-Path $Kok $_ } | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
-        $bayt = if ($dosya) { [IO.File]::ReadAllBytes($dosya) } elseif (Test-Path -LiteralPath (Join-Path $Kok 'veri\gorsel_afis.txt')) { [Convert]::FromBase64String([IO.File]::ReadAllText((Join-Path $Kok 'veri\gorsel_afis.txt')).Trim()) }
-        if ($bayt) {
+    # afis resimleri: launcher klasorundeki afis*.png / afis*.jpg (yalnizca o bilgisayarda) ve veri\gorsel_afis*.txt (herkese).
+    # Birden coksa 8 saniyede bir yumusak gecisle donerler; hic yoksa ucan adalar cizilir.
+    $u.Afisler = New-Object System.Collections.ArrayList
+    $kaynak = @(Get-ChildItem -LiteralPath (Join-Path $Kok 'veri') -Filter 'gorsel_afis*.txt' -File -ErrorAction SilentlyContinue | Sort-Object Name) + @(Get-ChildItem -LiteralPath $Kok -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -match '^afis.*\.(png|jpg)$' } | Sort-Object Name)
+    foreach ($d in $kaynak) {
+        try {
+            $bayt = if ($d.Extension -eq '.txt') { [Convert]::FromBase64String([IO.File]::ReadAllText($d.FullName).Trim()) } else { [IO.File]::ReadAllBytes($d.FullName) }
             $k = [System.Drawing.Image]::FromStream((New-Object IO.MemoryStream(,$bayt)))
             # bir kez 900 piksel genislige olceklenir; her karede bu kucuk kopyadan kesilir
             $gw = 900; $gh = [int]($k.Height * $gw / $k.Width); $ab = New-Object System.Drawing.Bitmap($gw, $gh); $g = [System.Drawing.Graphics]::FromImage($ab)
             $g.InterpolationMode = 'HighQualityBicubic'; $g.DrawImage($k, 0, 0, $gw, $gh); $g.Dispose(); $k.Dispose()
-            $u.AfisResim = $ab; $u.AfisOlcek = [Math]::Min($gw / 706.0, $gh / 196.0)
-            # dikey odak: resmin ortasinin biraz ustu, cok az asagi yukari suzulur
-            $u.AfisMerkez = $gh * 0.5; $u.AfisSalinim = $gh * 0.03
-        }
-    } catch { Yaz-Gunluk "afis: $($_.Exception.Message)" }
+            [void]$u.Afisler.Add(@{ R = $ab; O = [Math]::Min($gw / 706.0, $gh / 196.0); M = $gh * 0.42; S = $gh * 0.03 })
+        } catch { Yaz-Gunluk "afis $($d.Name): $($_.Exception.Message)" }
+    }
+    $u.AfisResim = $u.Afisler.Count -gt 0
+    # tek resmi kesip cizer: 30 sn'de bir yavasca yakinlasip uzaklasir, hafifce kayar; $alfa < 1 ise saydam (gecis)
+    $u.AfisCiz = {
+        param($g, $a, $t, $alfa)
+        $w = 706; $h = 196; $ar = $a.R; $z = 1.0 + 0.07 * (0.5 - 0.5 * [Math]::Cos($t * 2 * [Math]::PI / 30))
+        $vw = [float]($w / $z * $a.O); $vh = [float]($h / $z * $a.O)
+        $cx = $ar.Width * 0.5 + ($ar.Width - $vw) / 2 * 0.6 * [Math]::Sin($t * 2 * [Math]::PI / 44)
+        $cy = $a.M + $a.S * [Math]::Sin($t * 2 * [Math]::PI / 26 + 1)
+        $sx = [float][Math]::Max(0, [Math]::Min($ar.Width - $vw, $cx - $vw / 2)); $sy = [float][Math]::Max(0, [Math]::Min($ar.Height - $vh, $cy - $vh / 2))
+        $ia = New-Object System.Drawing.Imaging.ImageAttributes
+        if ($alfa -lt 1) { $cm = New-Object System.Drawing.Imaging.ColorMatrix; $cm.Matrix33 = [float]$alfa; $ia.SetColorMatrix($cm) }
+        $g.DrawImage($ar, (New-Object System.Drawing.Rectangle(0, 0, $w, $h)), $sx, $sy, $vw, $vh, [System.Drawing.GraphicsUnit]::Pixel, $ia)
+    }
     $u.Parcalar = @(for ($i = 0; $i -lt 26; $i++) { @{ X = $rnd.Next(0, 706); Y = $rnd.Next(0, 196); Hiz = 0.4 + $rnd.NextDouble(); Evre = $rnd.NextDouble() * 6.28; Boy = 3 + $rnd.Next(0, 5); Tur = $(if ($i % 3 -eq 0) { 0 } else { 1 }) } })
     $u.Afis.Add_Paint({
         param($s, $e)
@@ -250,14 +263,10 @@ function Show-Arayuz($surum, $onceki) {
             $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
             $w = 706; $h = 196; $t = ([DateTime]::Now - $v.Zaman0).TotalSeconds
             if ($v.AfisResim) {
-                # afis: 30 sn'de bir yavasca yakinlasip uzaklasir, yuz ve sac boyunca suzulur
-                $ar = $v.AfisResim; $z = 1.0 + 0.07 * (0.5 - 0.5 * [Math]::Cos($t * 2 * [Math]::PI / 30))
-                $vw = [float]($w / $z * $v.AfisOlcek); $vh = [float]($h / $z * $v.AfisOlcek)
-                $cx = $ar.Width * 0.62 + ($ar.Width - $vw) / 2 * 0.25 * [Math]::Sin($t * 2 * [Math]::PI / 44)
-                $cy = $v.AfisMerkez + $v.AfisSalinim * [Math]::Sin($t * 2 * [Math]::PI / 26 + 1)
-                $sx = [float][Math]::Max(0, [Math]::Min($ar.Width - $vw, $cx - $vw / 2)); $sy = [float][Math]::Max(0, [Math]::Min($ar.Height - $vh, $cy - $vh / 2))
-                $g.InterpolationMode = 'Bilinear'
-                $g.DrawImage($ar, (New-Object System.Drawing.RectangleF(0, 0, $w, $h)), (New-Object System.Drawing.RectangleF($sx, $sy, $vw, $vh)), 'Pixel')
+                # 8 saniyede bir sonraki resme 1.2 saniyelik yumusak gecis
+                $g.InterpolationMode = 'Bilinear'; $n = $v.Afisler.Count; $sira = [int][Math]::Floor($t / 8); $ic = $t - $sira * 8
+                & $v.AfisCiz $g $v.Afisler[$sira % $n] $t 1.0
+                if ($n -gt 1 -and $ic -gt 6.8) { & $v.AfisCiz $g $v.Afisler[($sira + 1) % $n] $t (($ic - 6.8) / 1.2) }
                 # alt kenar karartma: yazilar okunsun, yuz acik kalsin
                 $kb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 108)), (New-Object System.Drawing.Point(0, 198)), [System.Drawing.Color]::FromArgb(0, 4, 20, 16), [System.Drawing.Color]::FromArgb(190, 4, 20, 16))
                 $g.FillRectangle($kb, 0, 110, $w, 86)

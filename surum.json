@@ -1,5 +1,5 @@
 {
-    "surum":  22,
+    "surum":  23,
     "dosyalar":  [
                      {
                          "yol":  "Allods Trium Launcher.bat",
@@ -39,7 +39,7 @@
                      },
                      {
                          "yol":  "src/Arayuz.ps1",
-                         "sha256":  "37F560E73A29C58CCDBCE8295C3B477F283B048C0101C87202BAB35F06070D34"
+                         "sha256":  "02087DBF0FCB94A4685F5339913E916DE924EDB784D4CD23613072FF7DE5FDDA"
                      },
                      {
                          "yol":  "src/Baslat.ps1",
@@ -76,6 +76,14 @@
                      {
                          "yol":  "veri/gorsel_afis.txt",
                          "sha256":  "3770214DDC32B315A782B9DDE192059A5D00C906DC9852CCDFE77958F4FF5165"
+                     },
+                     {
+                         "yol":  "veri/gorsel_afis2.txt",
+                         "sha256":  "954D465D9665143546ECFCB5CFD0DE406D17E9CF17A51C4F124D8480154B63DF"
+                     },
+                     {
+                         "yol":  "veri/gorsel_afis3.txt",
+                         "sha256":  "104B25F26A1E1CACC5E9FE5A6D8D3D03D05271A0A9AFF639EBD2756E634350F3"
                      },
                      {
                          "yol":  "veri/korunan_adlar.txt",

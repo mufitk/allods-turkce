@@ -5,7 +5,6 @@ son surumden bu yana olan commit basliklari kullanilir.
 "oran:" satiri duyuruda Turkce orani olarak gosterilir. Bu yorum blogu duyuruya girmez.
 Bu klasor oyunculara inmez (surum.json'a girmez).
 -->
-- Tek dosyalık kurulum: AllodsTrium.exe indir, çalıştır; kendiliğinden kurulur, masaüstüne "Allods Trium" kısayolu koyar.
-- Yeni pencere: hareketli afiş (ışık, süzülen yapraklar), orman yeşili-altın tema, ikonlu Addon / Klasör / Ayar / Günlük düğmeleri, parlayan yuvarlak "Oyunu başlat".
-- Durum paneli kurulum adımlarını tek tek gösterir; addonlar pencereden açılıp kapatılabilir.
+- Afiş artık dönüyor: bilge, Power of Metal ve meyhanedeki gibberlingler 8 saniyede bir yumuşak geçişle değişir.
+- Kendi resmini eklemek istersen launcher klasörüne afis_ ile başlayan bir .png ya da .jpg koy; o da sırayla döner.
 oran: %90
