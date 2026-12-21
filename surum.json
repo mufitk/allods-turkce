@@ -1,5 +1,5 @@
 {
-    "surum":  23,
+    "surum":  24,
     "dosyalar":  [
                      {
                          "yol":  "Allods Trium Launcher.bat",
@@ -11,7 +11,7 @@
                      },
                      {
                          "yol":  "README.md",
-                         "sha256":  "219BF73235C2498A44B41A08694A91EF5569E7A0414F953124EA0512B2132DB5"
+                         "sha256":  "DC20DE9E8EFC154F609382FB9B8AD7B6A9CA12C8635502F6AA66B4EECC13CA61"
                      },
                      {
                          "yol":  "README.txt",
@@ -39,11 +39,11 @@
                      },
                      {
                          "yol":  "src/Arayuz.ps1",
-                         "sha256":  "02087DBF0FCB94A4685F5339913E916DE924EDB784D4CD23613072FF7DE5FDDA"
+                         "sha256":  "E402387DC61B37B6F1B9CC3464E308F9CE3EC294B06C02D7086991C490AE62DD"
                      },
                      {
                          "yol":  "src/Baslat.ps1",
-                         "sha256":  "695F14D168363205A99840C668EE288E1C117EF8818394368D6C9C90A35CF096"
+                         "sha256":  "E23735337C125FB51FAF902893007BF95A38B6CB873DEA4EFEE34EFD05B66747"
                      },
                      {
                          "yol":  "src/Guncelle.ps1",

@@ -20,14 +20,10 @@ sunucusundan doğrudan bilgisayarına indirilir; burada oyuna ait metin dosyası
 
 ## Kurulum
 
-**En kolayı:** [AllodsTrium.exe](https://github.com/mufitk/allods-turkce/raw/main/AllodsTrium.exe) dosyasını indirip çalıştır. Kendiliğinden kurulur (`%LOCALAPPDATA%\Allods Trium`), masaüstüne ve Başlat menüsüne **Allods Trium** kısayolu koyar ve pencereyi açar.
-
-Elle kurmak istersen:
-
 1. [ZIP dosyasını indir](https://github.com/mufitk/allods-turkce/archive/refs/heads/main.zip) ve bir klasöre çıkar.
 2. Oyunu Astrum Play'den (veya VK Play'den) bir kez normal şekilde aç ve kapat.
-3. **`Turkce Oyna.bat`** dosyasını çalıştır. İlk açılış bir iki dakika sürer; sonrakiler hızlıdır.
-4. Masaüstüne **Allods Turkce** kısayolu konur. Bundan sonra oyunu oradan aç ve pencere kendiliğinden kapanana kadar bekle.
+3. **`Allods Trium Launcher.bat`** dosyasını çalıştır. İlk açılış bir iki dakika sürer; sonrakiler hızlıdır.
+4. Masaüstüne **Allods Trium** kısayolu konur. Bundan sonra oyunu oradan aç ve pencere kendiliğinden kapanana kadar bekle.
 
 Açılışta Allods temalı bir pencere çıkar: **Türkçe**, **English** ya da **Русский** düğmesi dili seçer ve pencerenin kendi dilini de o dile çevirir; oyun ancak **Oyunu başlat** düğmesine basınca açılır. Son seçimin hatırlanır.
 Rusça seçilince oyuna dokunulmaz, oyun olduğu gibi açılır. Pencereyi atlamak için `Turkce Oyna.bat tr`, `en` ya da `ru` yazarak çalıştırabilirsin.
