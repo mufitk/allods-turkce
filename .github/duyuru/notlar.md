@@ -5,7 +5,5 @@ son surumden bu yana olan commit basliklari kullanilir.
 "oran:" satiri duyuruda Turkce orani olarak gosterilir. Bu yorum blogu duyuruya girmez.
 Bu klasor oyunculara inmez (surum.json'a girmez).
 -->
-- Kurulum yine ZIP ile: indir, çıkar, "Allods Trium Launcher.bat" dosyasını çalıştır. Exe kurulum kaldırıldı.
-- Pencere örneğe göre düzeltildi: "TRIUM LAUNCHER" logosu, Allods'a uygun yazı tipleri, nefes alan parlak "Oyunu başlat" düğmesi.
-- Afişler artık titremiyor; bilge, Power of Metal ve gibberlingler yumuşak geçişle dönüyor.
+- Pencerenin başlık çubuğu kaldırıldı: pencere boş bir yerinden tutulup sürüklenir, sağ üstte küçült ve kapat düğmeleri var (Esc de kapatır).
 oran: %90

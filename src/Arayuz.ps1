@@ -136,7 +136,7 @@ function Get-BaslaticiAdi {
 function Show-Arayuz($surum, $onceki) {
     $r = $global:ATRenk
     $f = New-Object System.Windows.Forms.Form
-    $f.Text = "Allods Trium $surum"; $f.StartPosition = 'CenterScreen'; $f.FormBorderStyle = 'FixedSingle'; $f.MaximizeBox = $false
+    $f.Text = "Allods Trium $surum"; $f.StartPosition = 'CenterScreen'; $f.FormBorderStyle = 'None'; $f.MaximizeBox = $false
     $f.AutoScaleMode = 'None'; $f.ClientSize = New-Object System.Drawing.Size(760, 600); $f.Font = Get-Yazi 'Constantia' 10
     $f.BackColor = $r.Zemin; $f.ForeColor = $r.Yazi; $f.Tag = ''; Set-CiftTampon $f
     # global kopya: Paket-Uret.ps1 gibi & ile cagrilan betiklerde $script: baska kapsami gosterir
@@ -476,9 +476,20 @@ function Show-Arayuz($surum, $onceki) {
     })
     $u.Baslat.Add_Click({ try { if (-not $global:AllodsUI.Kilit) { $global:AllodsUI.Form.Tag = $global:ATDil } } catch { Yaz-Gunluk "baslat dugmesi: $($_.Exception.Message)" } })
     $f.Controls.Add($u.Baslat)
+    # baslik cubugu yok: pencere bos bir yerinden tutulup suruklenir; sag ustte kucult ve kapat dugmeleri
+    if (-not ('ATPencere' -as [type])) { Add-Type -Namespace '' -Name 'ATPencere' -MemberDefinition '[DllImport("user32.dll")] public static extern bool ReleaseCapture(); [DllImport("user32.dll")] public static extern System.IntPtr SendMessage(System.IntPtr h, int m, int w, int l);' }
+    $f.Add_MouseDown({ param($s, $e) if ($e.Button -eq 'Left') { [void][ATPencere]::ReleaseCapture(); [void][ATPencere]::SendMessage($s.Handle, 0xA1, 2, 0) } })
+    foreach ($d in @(@{ X = 702; Y = '—'; Is = 'kucult' }, @{ X = 728; Y = '✕'; Is = 'kapat' })) {
+        $l = New-Object System.Windows.Forms.Label; $l.Text = $d.Y; $l.Tag = $d.Is; $l.Size = New-Object System.Drawing.Size(24, 20); $l.Location = New-Object System.Drawing.Point($d.X, 11)
+        $l.TextAlign = 'MiddleCenter'; $l.Font = Get-Yazi 'Segoe UI' 10 'Bold'; $l.ForeColor = $global:ATRenk.Altin; $l.BackColor = [System.Drawing.Color]::FromArgb(14, 40, 34); $l.Cursor = 'Hand'
+        $l.Add_MouseEnter({ param($s, $e) $s.ForeColor = [System.Drawing.Color]::White; $s.BackColor = $(if ($s.Tag -eq 'kapat') { [System.Drawing.Color]::FromArgb(170, 40, 30) } else { [System.Drawing.Color]::FromArgb(40, 84, 60) }) })
+        $l.Add_MouseLeave({ param($s, $e) $s.ForeColor = $global:ATRenk.Altin; $s.BackColor = [System.Drawing.Color]::FromArgb(14, 40, 34) })
+        $l.Add_Click({ param($s, $e) if ($s.Tag -eq 'kapat') { $global:AllodsUI.Form.Close() } else { $global:AllodsUI.Form.WindowState = 'Minimized' } })
+        $f.Controls.Add($l)
+    }
     # Enter = Oyunu baslat
     $f.KeyPreview = $true
-    $f.Add_KeyDown({ param($s, $e) if ($e.KeyCode -eq 'Return' -and -not $global:AllodsUI.Kilit) { $s.Tag = $global:ATDil } })
+    $f.Add_KeyDown({ param($s, $e) if ($e.KeyCode -eq 'Return' -and -not $global:AllodsUI.Kilit) { $s.Tag = $global:ATDil } elseif ($e.KeyCode -eq 'Escape') { $s.Close() } })
 
     # ---- canlandirma: adalar suzulur, dugme nabiz atar ----
     $u.Zaman = New-Object System.Windows.Forms.Timer; $u.Zaman.Interval = 50

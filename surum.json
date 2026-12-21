@@ -1,5 +1,5 @@
 {
-    "surum":  24,
+    "surum":  25,
     "dosyalar":  [
                      {
                          "yol":  "Allods Trium Launcher.bat",
@@ -39,7 +39,7 @@
                      },
                      {
                          "yol":  "src/Arayuz.ps1",
-                         "sha256":  "E402387DC61B37B6F1B9CC3464E308F9CE3EC294B06C02D7086991C490AE62DD"
+                         "sha256":  "2A31CF7F3C4A21F25DB18DE24AC224F54959368C09083224DCCB80FE8F50D730"
                      },
                      {
                          "yol":  "src/Baslat.ps1",
