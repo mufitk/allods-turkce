@@ -92,7 +92,7 @@ function Show-Arayuz($surum, $onceki) {
 
     $u.Kayit = New-Object System.Windows.Forms.TextBox
     $u.Kayit.Multiline = $true; $u.Kayit.ReadOnly = $true; $u.Kayit.ScrollBars = 'Vertical'; $u.Kayit.BackColor = $r.Panel; $u.Kayit.ForeColor = $r.Yazi; $u.Kayit.BorderStyle = 'FixedSingle'
-    $u.Kayit.Location = New-Object System.Drawing.Point(20, 256); $u.Kayit.Size = New-Object System.Drawing.Size(500, 194); $u.Kayit.Font = New-Object System.Drawing.Font('Consolas', 9)
+    $u.Kayit.Location = New-Object System.Drawing.Point(20, 256); $u.Kayit.Size = New-Object System.Drawing.Size(500, 194); $u.Kayit.Font = New-Object System.Drawing.Font('Consolas', 9); $u.Kayit.Name = 'kayit'
     $f.Controls.Add($u.Kayit)
 
     if ($onceki -notin $script:Diller.Keys) { $onceki = 'tr' }
@@ -180,5 +180,6 @@ function Wait-Secim {
 
 function Add-Kayit($m) {
     if (-not $Arayuz -or $Arayuz.IsDisposed) { return }
-    $script:UI.Kayit.AppendText("- $m`r`n"); Adim
+    # Paket-Uret.ps1 gibi & ile cagrilan betiklerde $script:UI gorunmez; kutu pencereden adiyla bulunur
+    $k = $Arayuz.Controls['kayit']; if ($k) { $k.AppendText("- $m`r`n") }; Adim
 }

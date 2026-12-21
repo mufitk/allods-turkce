@@ -1,5 +1,5 @@
 {
-  "surum": 19,
+  "surum": 20,
   "dosyalar": [
     {
       "yol": "multilang.bat",
@@ -35,7 +35,7 @@
     },
     {
       "yol": "src/Arayuz.ps1",
-      "sha256": "2C26881200D081BD5F8C28891ED92B0E2A004222686709931B761547AED50FD5"
+      "sha256": "76AB175C3CC0CF2B59860AD77A48488F3493EE0332C4556241B56D5CC74AB657"
     },
     {
       "yol": "src/Baslat.ps1",
