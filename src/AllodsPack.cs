@@ -261,6 +261,8 @@ public static class AllodsPack
         {
             string t = i < turkish.Length ? turkish[i] : null;
             if (string.IsNullOrEmpty(t)) return line;
+            // Resmi Turkcede <html> sarmalayicisi dusmusse oyun etiketleri duz yazi gibi gosterir: Ingilizcedeki gibi sarilir
+            if (line.StartsWith("<html>") && t.IndexOf("<html", StringComparison.OrdinalIgnoreCase) < 0) t = "<html>" + t + "</html>";
             var links = new Queue<string>(LinkRe.Matches(line).Cast<Match>().Select(m => m.Value));
             if (LinkRe.Matches(t).Count != links.Count) return line;
             used++; return Letters(LinkRe.Replace(t, m => links.Dequeue()));

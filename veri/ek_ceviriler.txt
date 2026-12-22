@@ -15655,3 +15655,291 @@ R30409694BCBB82A1|Novograd limanında Miroslav Nebosvetov ile buluş.
 RC1ABA2E4E2DFC806|Çürük Bataklıklar'da 4 bataklık mantarı öldür. Bunu Slobodka'daki druid Vulasay'a bildir.
 RF247423102C27834|Dünyada tuhaf şeyler oluyor. Gerçekten ilginç zamanlarda yaşıyoruz… İyiye mi, kötüye mi, bilinmez.
 R44E3AAA5B90084B9|{1}{2}Bana yeni bir şey anlatabilir misin? İlginç…{3}{4}
+R8999F1312312594A|{1}Oylama sonuçları:{2}
+R485DD3A055CD62B6|{1}Astralın bu katmanının sonunda kaybolur.{2}
+RFD3318CA17F87F0C|{1}{2}3x3 Çatışma sıralamasını aç{3}{4}
+R451AF2CDF559540C|{1}Geçit: {2}{3}
+R64514F89C0689A1B|{1}Favorilerde en fazla 10 bölge olabilir.{2}
+R1D29D49A5BF7C3E6|{1}Sağlık {2}%30{3} azaldı.{4}
+RDF1142685CBEEEB7|{1}{2}3x3 düello sıralamasını aç{3}{4}
+RFD50252209A030CD|{1}{2}6x6 düello sıralamasını aç{3}{4}
+RD8F731F3E718DEC5|{1}Mana: {2}{3}%{4}{5}
+R587C389CDA75E9FB|{1}Verilen hasar {2}%50{3} arttı.{4}
+R40799652FD2EC529|{1}{2}Kader Puanı: {3}{4}{5}
+R46743A65035F5F66|{1}Toplam miktar: {2}{3}
+R9B6109EF398A47F0|{1}Sağlık: {2}{3}%{4}{5}
+R7BCD7196D506974B|{1}İndirilmesine kalan süre:{2}{3}
+R0CD92ACAC0315166|{1}Enerji: {2}{3}%{4}{5}
+RDA17FB0501FA1C90|{1}Alınan iyileştirme {2}%30{3} azaldı.{4}
+R0D5AFD33F578B9CD|{1}Düşman oyuncular size saldıramaz.{2}
+R9F508547524B6340|{1}{2}+{3}{4} İrade{5}
+R00CE7E0A4573B28E|{1}Malzeme satın al: {2}
+RDE109641C108A09E|{1}{2}{3}{4} Kıvılcım deneyimi verir.{5}
+R590FBBEAE1E51722|{1}{2}Bonus Kader Puanı: {3}{4}{5}
+R3C8606FD8317D8DB|{1}Binek sağlığı: {2}{3}%{4}{5}
+RF0D58D9F1C059D99|{1}Evcil hayvan sağlığı: {2}{3}%{4}{5}
+R459323FB971075C6|{1}Alınan hasarı {2}%30{3} artırır.{4}
+R4ABBB5FA5195F621|{1}{2}Etkin olmayan Kader Puanı: {3}{4}{5}
+RDF5A9AFA9323D6D6|{1}Enkarnasyon: {2}{3}{4} şu an oyunda{5}
+R087A376CB410601D|{1}{2}Elde edildiği yer: {3}.{4}{5}
+R0235E78408D07806|{1}- {2}500 birim{3} şununla takas edilebilir: {4};{5}
+R84D15FAE928A7A22|{1}- {2}500 birim{3} şununla takas edilebilir: {4};{5}
+R4EE673610F2AC31A|{1}{2}Mod: {3}{4}{5}
+R6C80BE6D64C37909|{1}Nekromant her saniye {2}1{3} damla kan kazanır.{4}
+R1ED59FC207F8FFBF|{1}Loncayı yalnızca lider dağıtabilir{2}
+R0CAF459E99F71C3F|{1}Boşta pelerin yok{2}
+RCB09505FC82B2826|{1}Dikkat, öldünüz!{2}
+R4E8D6096941538E5|{1}{2}Oyun tarzı: {3}{4}{5}
+R91EDD6250E95A72D|{1}{2}Yönelimler: {3}{4}{5}
+RC67F5AC0CA9D6521|{1}Oyunda PvP var.{2}
+R214CF4BAAE325DC4|{1}Loncadan gerçekten ayrılmak istiyor musunuz?{2}
+R4514B073CA3904F7|{1}Etkinin her kademesi için alınan hasar {2}%2{3} artar.{4}
+RD4CAFE41AC9E3FEC|{1}Loncayı gerçekten dağıtmak istiyor musunuz?{2}
+RD78509B2C55F384F|{1}Dikkat, diriltiliyorsunuz!{2}
+RA2A5D14772621CD8|{1}Gerçekten çıkmak istiyor musunuz?{2}
+R1DCF4CA36D7990A1|{1}{2}Oyuncu sayısı:{3} {4}{5}
+R6D048F1F1C5FF3FF|{1}{2}Ün derecesi:{3} {4}{5}
+RCEAFCCB13043D259|{1}Ayarlar otomatik belirlensin mi?{2}
+R149BFE92D2C1CABD|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+R6CC67989BB129295|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+RF88DB68C8C21FEC1|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+RFE64BEC477272433|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+R38B70CE3168B8350|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+R35698078BC95EE6C|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+R3F2C544CAC14564C|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+RA874B3956B6AE9A6|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez.{5}
+R08AC1A4077335859|{1}{2}{3}{4} gerçekten kovulsun mu?{5}
+RA8002B2BB954B84F|{1}{2}Eşya türü ve sınıfı{3}{4}
+R1B7C1A742A4DCA4C|{1}{2}"{3}"{4} yeteneğinin bekleme süresi yarıya iner.{5}
+RED7D98A015B66629|{1}Loncadan gerçekten ayrılmak istiyor musunuz?{2}
+RE621D282874B7C9A|{1}Takımı gerçekten dağıtmak istiyor musunuz?{2}
+R24EC2DBC3F04CB6C|{1}{2}{3}. seviye kale:{4} {5}{6}
+R7A1905AC3D808502|{1}Ayarları gerçekten sıfırlamak istiyor musunuz?{2}
+R45A700F96D011F94|{1}Loncayı gerçekten dağıtmak istiyor musunuz?{2}
+R7D479CA3A5201C7B|{1}Mana: {2} / {3} {4}( %{5} ){6}{7}
+R3D2BD57039FD485B|{1}{2}"{3}"{4} yeteneği yeniden tetiklenemez.{5}
+RB4FF837C5DFE4701|{1}{2}"{3}"{4} yeteneği yeniden tetiklenemez.{5}
+RD2CEC9C97974EE16|{1}{2}"{3}"{4} yeteneği yeniden tetiklenemez.{5}
+R6209AAF15EF2C367|{1}{2}{3}. seviye muhafız:{4} {5}{6}
+R3864CC15E1CA0B4A|{1}Reaktörün kendini imhası iptal edildi{2}
+RDF85EE1A12F4E58A|{1}{2} enkaz parçası toplandı.{3}
+RBB016BA904DB5004|{1}Sağlık: {2} / {3} {4}( %{5} ){6}{7}
+R5C11F475DECC733A|{1}Enerji: {2} / {3} {4}( %{5} ){6}{7}
+RAF37D4FF8064D4C2|{1}{2}{3}\n{4}Elde edildiği yer: {5}.{6}{7}
+R7E03237333221B80|{1}Karakter dengesi düzenlemesi {2}{3}:{4}{5}
+R60CCAB278894BCCB|{1}Bu etki sürerken {2}"{3}"{4} etkisini alamazsınız.{5}
+R1E77B58FB8CB13CA|{1}Bu etki sürerken {2}"{3}"{4} etkisini alamazsınız.{5}
+R86D3A28B6CD6921F|{1}Reaktörün kendini imha etmesine kalan süre:{2}{3}
+R175CA945E0CE8ECF|{1}{2} / {3}{4}
+R223E6FD6612D006E|{1}Yenilenme: {2}{3}{4}, aralık {5}{6} sn{7}{8}
+R388C40701186C73D|{1}Binek sağlığı: {2} / {3} {4}( %{5} ){6}{7}
+R94FFC0B252660FD0|{1}Evcil hayvan sağlığı: {2} / {3} {4}( %{5} ){6}{7}
+R75EA0D155ACAAAF5|{1}Sürüm tarihi: {2}.{3}.{4} ( {5} ){6}
+RA9F960C375A56D76|{1}{2}"{3}"{4} yeteneğinin hasarı {5}%{6}{7} artar.{8}
+RE624DF97A8AF6D3D|{1}Mevcut: {2}{3}{4}{5}
+R70E2EB1E606AAA9A|{1}{2}"{3}"{4} etkinken mistik saniyede {5}1 birim{6} stres kaybeder.{7}
+RF82892DE3287B6C1|{1}{2}Seviyeye kalan: {3} / {4} {5}{6}( %{7} ){8}{9}
+R33A1AE37107B0877|{1}{2}"{3}"{4}, {5}"{6}"{7} etkisini uygulayamaz.{8}
+RAC3546D5E733C747|{1}{2}"{3}"{4}, {5}"{6}"{7} etkisini uygulayamaz.{8}
+R72276DBA3DFA9F22|{1}Satın alınan depo: {2} / {3}{4}
+RE20C55EE49EC9104|{1}Tüm değişikliklerin bedeli: {2}{3}{4}{5}
+R47341619C989F38F|{1}{2}"{3}"{4} etkisinin süresi {5}%{6}{7} artar.{8}
+R6FA752306DD73B50|{1}Dost hedefi {2}{3} birim{4} sağlık iyileştiren kutsama. {5}\n{6}{7}
+R8F6FA57D6C581575|{1}{2}{3}\nKana Susamışlık iyileştirmesinin etkinliği {4}%{5}{6} azalır.{7}
+R77B27D88B1232CDA|{1}{2}{3}\nMühendisin verdiği tüm asit hasarı {4}%{5} artar.{6}{7}
+R5AD6A9C2A86B95ED|{1}{2} etkisini kaldırır ve alınan iyileştirmeyi {3}%50{4} artırır ({5}40 sn{6} de bir defadan sık değil).{7}
+R142F795FA6BAE157|{1}{2}"{3}"{4} hedefte {5}"{6}"{7} olumsuz etkisini bırakamaz{8}
+R173E526A560B0A6F|{1}{2}"{3}"{4} hedefte {5}"{6}"{7} olumsuz etkisini bırakamaz{8}
+RD7888C8862CE6CD9|{1}{2}"{3}"{4} hedefte {5}"{6}"{7} olumsuz etkisini bırakamaz{8}
+R7FE9ECB9DBC0B609|{1}{2}{3}\nNekromant düşmanı cezalandırmak için ölümün kendisini çağırır ve ona {4}{5} birim{6} hasar verir.{7}
+REBDD9F274A20B998|{1}{2}"{3}"{4} ve {5}"{6}"{7} yetenekleri artık kaynak gerektirmez.{8}
+R7B778509F344E889|{1}{2}{3}\n{4}"{5}"{6} yeteneğinin bekleme süresi {7}%15{8} kısalır.{9}
+RAC3A408DC30AA04C|{1}{2}{3}\n{4}{5}\nHareket hızı {6}%{7}{8} artar.{9}
+RB6C812E191319D0A|{1}{2}{3}{4}{5}Yaratıklardan alınan hasar {6}%{7}{8} azalır.{9}
+RDEF73DBC222F4690|{1}{2}"{3}"{4} yeteneği her patlatılan fantom için stresi {5}{6} birim{7} azaltır.{8}
+RB67F71D8AEAF37C9|{1}{2}"{3}"{4} yeteneği var olan her fantom için stresi {5}{6} birim{7} azaltır.{8}
+R579E64013CF82317|{1}Hedefin bilinci sağlam; {5}"{6}"{7} gelişim aşamasından {2}"{3}"{4} etkisini alamaz.{8}
+RA7BC2E5F9C19DF41|{1}{2}"{3}"{4} ve {5}"{6}"{7} etkilerinin vuruş sayısı {8}4{9} artar.{10}
+R50EED3513E45D44E|{1}{2}{3}\n{4}{5}\nDemonoloğun en yüksek sağlığı {6}%{7}{8} artar.{9}
+RF47D96C35208BC92|{1}Düşmanlar saldırıya hazır; {5}"{6}"{7} yeteneğinden {2}"{3}"{4} etkisini alamazlar.{8}
+RB57FED9A6DDA8F91|{1}{2}Bu eşya "Arkeoloji" etkinliğine aittir ve koleksiyoncular için büyük değer taşır.{3}\nOnu diğer oyunculara elden ya da açık artırmada satabilirsiniz.{4}{5}
+RDF3DC36A775FBD71|{1}{2}{3}\nHedefin kanına güçlü bir virüs sokar; virüs {7}16 sn{8} boyunca her saniye {4}{5} birim{6} hasar verir.{9}
+R7466C5B51EFB1605|{1}Etkinin 3. kademesinde {2}"{3}"{4} ve {5}"{6}"{7} yetenekleri takıntı harcamadan kullanılabilir.{8}
+RFAEEFCDBA69DB804|{1}{2}"{3}"{4} ayrıca ana hedefe en yakın bir hedefi daha etkiler.{5}\nEtki süresi {6}1,5 sn{7}.{8}
+R6A78734099858141|{1}{2}{3}\n{4}"{5}"{6} etkisi altındayken mistiğin verdiği tüm hasar {7}%{8}{9} artar.{10}
+R6502767EE7A7E9D6|{1}{2}{3}\n{4}"{5}"{6} ayrıca izcinin aldığı tüm hasarı {7}%{8}{9} azaltır.{10}
+R96B43440DD6FA112|{1}{2}{3}\n{4}"{5}"{6} yeteneğinin sakatlıklarda sağladığı hasar azaltımını {7}%{8}{9} artırır.{10}
+RE7F7F84CF1281363|{1}Lonca üyeleri savaş dışındayken can, mana ve enerji yenilenme hızları iki katına çıkar.{2}\nEtki {3}Cezalılar{4} ve {5}Dışlanmışlar{6} üzerinde geçerli değildir.{7}
+R417708FAAA559AFE|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez. "{5}" hedefte {6}"{7}"{8} etkisini bırakamaz.{9}
+RC86B3EB72614187F|{1}{2}"{3}"{4} gelişim aşamasının etkisi yeniden tetiklenemez. "{5}" hedefte {6}"{7}"{8} etkisini bırakamaz.{9}
+R9E1ED1770E7A39F3|{1}{2}{3}\n{4}"{5}"{6} kullanıldığında hedef {9}{10} sn{11} boyunca {7}yaralanır{8}.{12}
+R550DB3CA501CE54A|{1}{2}"{3}"{4} kullanıldıktan sonra etki alanındaki tüm düşman karakterler savaşçıyı hedef alır ve {5}2,5 sn{6} boyunca hedef değiştiremez.{7}
+REF8B12636DB01FCA|{1}{2}{3}\n{4}"{5}"{6} yeteneğinin sağlık yenilemesi bir saniye erken gerçekleşir ve iyileştirme etkinliği {7}%20{8} artar.{9}
+R9BB227E860C08912|{1}{2}{3}\nDemonolog yerçekimini bozarak etki alanındaki tüm düşmanları seçilen noktaya çeker. Çekilen düşmanlar {4}{5} sn{6} boyunca yere serilir.{7}
+R61D331163D4052CB|{1}{2}{3}\n{4}"{5}"{6} ve {7}"{8}"{9} etkilerinin süresi {10}%{11}{12} artar.{13}
+R09064CAE9A4649C1|{1}{4}"{5}"{6} yeteneğinin hedefi çevresindeki {2}15 m{3} içindeki tüm düşmanlar yeteneğin merkezine çekilir. Yeteneğin bekleme süresi {7}%{8}{9} artar.{10}
+R11B3E127F7FDDC32|{1}{2}{3}\n{4}"{5}"{6} yeteneği {7}40 m{8} içindeki grup üyelerine {10}{11} sn{12} boyunca {9} etkisini uygular.{13}
+R2A03B8127614C9FE|{1}Tek atış; hedefe {2}{3}{4} birim hasar verir ve onu {7}{8} sn{9} boyunca {5}sersemletir{6}.{10}\nSavaş üstünlüğünü {11}10 birim{12} artırır.{13}
+R3A3DB03277A2848F|{1}{2}"{3}"{4}, {5}"{6}"{7}, {8}"{9}"{10} ve {11}"{12}"{13} büyülerinin verdiği hasar artar.{14}
+RFDC27A80D47672A2|{1}{2}"{3}"{4}, {5}"{6}"{7} ve {8}"{9}"{10} yetenekleri hedefte {11}"{12}"{13} etkisini bırakamaz.{14}
+RF42AA0AD9CC5CE30|{1}Hedef eski yara izleriyle kaplı; bu yüzden {5}"{6}"{7} ve {8}"{9}"{10} yeteneklerinden {2}"{3}"{4} etkisini alamaz.{11}
+RA89F94B5D40B80D2|{1}{2}{3}\n{4}"{5}"{6} ayrıca hedef her hasar aldığında onu {7}{8} birim{9} sağlık iyileştirir; ancak saniyede {10}1{11} defadan sık değil.{12}
+R47B632C82E9404DC|{1}{2}{3}\n{4}{5}\n{6}{7}\n{8}{9}\nAstral gücüyle yüklü büyülü saldırı düşmana {10}{11} birim{12} hasar verir.{13}
+RF55BAC218F593051|{1}{2}"{3}"{4} büyüsü büyücünün üzerinden {5}{6}{7} olumsuz büyü etkisini kaldırır.{8}\nYeteneğin bekleme süresi {9}%{10}{11} azalır.{12}
+R636D165DABEC8D53|{1}{2}{3}\n{4}"{5}"{6} ya da {7}"{8}"{9} kullanıldığında hedef {12}{13} sn{14} boyunca {10}yavaşlatılır{11}.{15}
+R2239C6A8038EBED0|{1}{2}{3}\n{4}"{5}"{6} ya da {7}"{8}"{9} kullanıldıktan sonra sonraki üç yaylımın hasarı {10}{11} birim{12} artar.{13}
+RC99E0C9DE4A32446|{1}{2}{3}\nRahibin tüm yeteneklerinin hasarı {4}%{5}{6} artar.{7}\n{8}{9}\nRahibin tüm yeteneklerinin hasarı {10}%{11}{12} artar.{13}
+R00670943E65B5341|{1}{2}{3}\n{4}"{5}"{6} etkinken ve herhangi bir hedefte {7}"{8}"{9} sürdürülürken stres saniyede {10}1{11} birim daha hızlı azalır.{12}
+R4603940C5E3A337E|{1}{2}"Kudret"{3} değeri {4}%{5}{6} artar.{7}\n{8}{9}\n{10}Savaş üstünlüğünün{11} temel değeri {12}{13} birim{14} artar.{15}
+R8D5A2FC39920FC0B|{1}Fantomların ve hayalet suikastçının hasarı {2}%{3}{4} artar.{5}\n{6}"{7}"{8} ve {9}"{10}"{11} yeteneklerinin hasarı {12}%{13}{14} artar.{15}
+R5A8057DEA767278B|{1}{8}"{9}"{10} etkisi sürerken kullanılan {2}"{3}"{4} ve {5}"{6}"{7} yeteneklerinin hasarını {11}%{12}{13} artırır.{14}
+R99F442975E68BF5C|{1}{2}{3}\nRahibin tüm yeteneklerinin Işık hasarı {4}%{5}{6} artar.{7}\n{8}{9}\nRahibin tüm yeteneklerinin Işık hasarı {10}%{11}{12} artar.{13}
+R5A6F4E3988A2EB1E|{1}Mistik hedefinin zihniyle sağlam bir bağ kurar.{2}\nHedefe {3}telkinler{4} uygulamayı mümkün kılar.{5}\nHedef ile mistik arasındaki mesafe 40 m'yi aşarsa bağ kopar. {6}\nMistik aynı anda yalnızca bir bağ sürdürebilir.{7}
+RC5B279903762BD57|{1}Rahibe {11}{12} sn{13} içinde {5}"{6}"{7} ve {8}"{9}"{10} yeteneklerini {2}{3}{4} kez anında kullanma imkânı verir.{14}
+R3620BE4740D7E460|{1}{2}{3}\n{4}{5}\n{6}{7}\nDemonolog yerçekimini bozarak etki alanındaki tüm düşmanları kendine çeker. Çekilen düşmanlar {8}{9} sn{10} boyunca yere serilir.{11}
+RE081ECB048FCC867|{1}{2}{3}\nDüşmana korkunç bir hastalık salar; hastalık anında {4}{5} birim{6} hasar verir, ayrıca {12}16 sn{13} içinde {10}20{11} kez {7}{8} birim{9} ek hasar verir.{14}
+RD6B37B8044098100|{1}{2}{3}\nDüşmanı kutsal alevle tutuşturur ve {4}{5} birim{6} hasar verir. Tutuşan hedef {10}{11} sn{12} boyunca her saniye {7}{8} birim{9} ek hasar alır.{13}
+R6083E6D9D0E9E5B9|{1}{2}"{3}"{4} etkisinin süresini {5}{6} sn{7} uzatır.{8}\n{9}"{10}"{11} yeteneğinin hasarını {12}%{13}{14} artırır{15}
+RA68BD88A239D33D7|{1}{2}"{3}"{4} etkisi sonraki {5}"{6}"{7} ya da {8}"{9}"{10} büyüsünün hasarını {11}%{12}{13} artırır. Kademe sayısından gelen bonus toplanmaz.{14}
+R9793FDCF64DB27E8|{1}{2}{3}\n{4}"{5}"{6} yeteneğinin hasarı {7}%{8} artar.{9}{10}\n{11}"{12}"{13} yeteneğinin hasarı {14}%{15} azalır.{16}{17}
+R2D2538AE434A0511|{1}{2}"{3}"{4}, {5}"{6}"{7}, {8}"{9}"{10}, {11}"{12}"{13} ve {14}"{15}"{16} büyülerinin verdiği hasar artar.{17}
+R4876F3C373958CA4|{1}Parlak bir büyü çakması düşmanı sersemletir ve ona {5}{6} sn{7} boyunca büyü yapmasını yasaklayan {2}"{3}"{4} etkisini uygular. Hedef bir karakter değilse {8}çaresiz{9} kalır.{10}
+RF44E4E0DB0EA5DA4|{1}{2}{3}\n{4}"{5}"{6} etkinken hedef {7}"{8}"{9} yeteneğinden her hasar aldığında {13}1,5 sn{14} boyunca {10}"{11}"{12} etkisini alır.{15}
+R2D8077C601E9179A|{1}{2}{3}\n{4}"{5}"{6} kullanıldıktan sonra sonraki {7}"{8}"{9} ya da {10}"{11}"{12} yeteneğinin hasarı {13}%{14}{15} artar.{16}
+R309177FF39E97305|{1}{2}"{3}"{4}, {5}"{6}"{7}, {8}"{9}"{10} ve {11}"{12}"{13} yetenekleri hedefi {16}{17} sn{18} boyunca {14}yavaşlatır{15}.{19}
+RA666A10A00FD01C3|{1}{2}{3}\n{4}{5}\n{6}{7}\n{8}{9}\nDüşmana {10}{11} birim{12} hasar veren acımasız bir saldırı.{13}\nTakıntıyı {14}{15}{16} artırır.{17}
+R9B236C158A647804|{1}{2}{3}\n{7}"{8}"{9} hedefine uygulanan {4}"{5}"{6} yeteneği, hedefin {13}8 m{14} çevresindeki tüm düşmanlara ayrıca kendi hasarının {10}%{11}{12} kadarını verir.{15}
+R73FB1BEE0F3B2BDF|{1}{2}{3}\n{4}"{5}"{6}, {7}"{8}"{9}, {10}"{11}"{12} ve {13}"{14}"{15} yeteneklerinin hasarı {16}%{17}{18} artar.{19}
+RF22C07A2F635900A|{1}{2}"{3}"{4} {5}%{6}{7} daha fazla hasar verir.{8}\n{9}{10}\n{11}"{12}"{13} kullanımında harcanan savaş üstünlüğü kadar enerjiyi savaşçıya geri verir.{14}
+RF0F5F67901F677FD|{1}{2}{3}\n{4}{5}\nDemonoloğun uğursuz güçleri hedefe ve onun {6}{7} m{8} çevresindeki tüm düşmanlara {9}{10} birim{11} hasar verir. {12}\nTakıntıyı {13}{14}{15} artırır.{16}
+RF0FFBB059A3B8178|{1}{2}{3}\n{4}{5}\nDemonolog uzun bir transa girer ve yetenek boyunca kendini {8}8{9} kez en yüksek sağlığının {6}%10{7} kadar iyileştirir.{10}\nBu yetenek, nitelikler dahil iyileştirmeye yönelik tüm bonus ve cezalardan etkilenir.{11}
+R9293F7F632DD6FE8|{1}{2}{3}\n{4}{5}\nHedefe ve onun {6}{7} m{8} çevresindeki tüm düşmanlara büyülü kılıç yağdırarak {9}{10} birim{11} hasar verir.{12}\nTakıntıyı {13}{14}{15} artırır.{16}
+R4F58153B734E4578|{1}{2}{3}\n{4}"{5}"{6} tetiklendiğinde savaşçıyı en yüksek sağlığının {7}%{8}{9} kadar da iyileştirir. Savaşçının {10}"{11}"{12} etkisi alınan iyileştirmeyi ayrıca artırabilir.{13}
+RB4C676D5FB48DC41|{1}{2}{3}\n{4}"{5}"{6} yeteneğinin hasarı {7}%{8}{9} artar. {10}\n{11}"{12}"{13} her kritik hasar verdiğinde rahip {14}1 birim{15} {16}bağnazlık{17} kazanır.{18}
+R04CD16308E203116|{1}{2}"{3}"{4} ve {5}"{6}"{7} izciye {8}"{9}"{10} etkisini uygular; bu etki sonraki {11}"{12}"{13} yeteneğinin hasarını {14}%{15}{16} artırır.{17}
+RB23F48308E0E5FCF|{1}{2}{3}\nParlayan bir ışın düşmana {4}{5} birim{6} hasar verir, ardından {7}8 m{8} içindeki rastgele bir düşmana geçer. Yetenek en fazla {9}8{10} hedefi vurabilir; aynı hedef ikinci kez vurulamaz.{11}\n{12}{13}
+R4FE9C4234B745C4E|{1}Buz tanrısının güçlerinin etkisine giren yaratıkların bedenlerinde bulunabilen sıra dışı bir eşya. Görünüşe göre kalplerini bu eşyaya dönüştürüyor.{2}\n{3}{4}{5}\n{6}{7} ya da {8} {9} ve {10}.{11}{12}
+R3CDBA9BA3E8CBB81|{1}{2}"{3}"{4} ve {5}"{6}"{7} yeteneklerinin kullanımı {8}"{9}"{10}, {11}"{12}"{13} ve {14}"{15}"{16} yeteneklerinin kalan bekleme süresini {17}2 sn{18} azaltır.{19}
+R1B80E3F783689D12|{1}{2}{3}\n{4}{5}İyileştirme Yönü{6}{7} etkinliğini ayrıca {8}%{9}{10} artırır.{11}\n{12}"{13}"{14} tüm verilen iyileştirmeyi {18}20 sn{19} boyunca {15}%{16}{17} artırır.{20}
+RE896AB3C167E77D5|{1}{2}"{3}"{4} yeteneği izciye {8}{9} sn{10} boyunca {5}"{6}"{7} etkisini uygular. {11}\n{12}"{13}"{14} etkinken izci {15}%40{16} daha az periyodik ve alan hasarı alır.{17}
+R62EF254B93A34409|{1}{2}{3}\n{4}"{5}"{6} yeteneği {7}%{8}{9} daha hızlı hazırlanır.{10}\n{11}"{12}"{13} ortaya çıktığında {16}20 m{17} içindeki tüm grup üyelerini {18}{19} sn{20} boyunca {14}hızlandırır{15}.{21}
+R1C22EFCA8476817F|{1}{2}{3}\n{4}{5} m{6} içindeki grup üyelerine {13}{14} sn{15} boyunca verdikleri hasarı {10}%{11}{12} artıran {7}"{8}"{9} etkisini uygular.{16}\n{17}{18}
+R4D033FDC5492B305|{1}Hedef {2}"{3}"{4} yeteneğinin etkisi altındaysa, ona uygulanan {5}"{6}"{7} ya da {8}"{9}"{10} yeteneği ayrıca hedefin {14}8 m{15} çevresindeki tüm düşmanlara kendi hasarının {11}%{12}{13} kadarını verir.{16}
+RFB16BC32919ED374|{1}Hedef {2}"Kılıç Girdabı"{3} etkisi altındaysa, ona uygulanan {4}"{5}"{6} ya da {7}"{8}"{9} yeteneği hedefin {10}8 m{11} çevresindeki tüm düşmanlara yayılır. Ek hedefler bu etkiden yalnızca {12}%70{13} hasar alır{14}
+RB7FB38514255D5A8|{1}{2}"{3}"{4} büyüsü kullanıldığında büyücünün {5}8 m{6} çevresindeki tüm düşmanlar {7}"{8}"{9} etkisini alır; etkinin gücü tamamen ilgili yeteneğin rütbesine bağlıdır.{10}\n{11}"{12}"{13} yeteneği öğrenilmemişse bu gelişim aşaması çalışmaz.{14}
+R4BE048EF16261FF4|{1}{2}{3}\n{4}{5}\nDemonolog yere ezici bir darbe indirir ve çevresindeki tüm düşmanlara {6}{7} birim{8} hasar verir. Bu yeteneğin hasarı {9}%{10}{11} daha fazla tehdit yaratır.{12}\nTakıntıyı {13}{14}{15} artırır.{16}
+R4F90F8EA40C128C5|{1}{2}{3}\n{4}{5}\n{6}{7}\nDemonolog savaş alanında bir kasırga gibi ilerler, varış noktasının {11}{12} m{13} çevresindeki tüm düşmanlara {8}{9} birim{10} Karanlık hasarı verir ve onları {14}{15} sn{16} boyunca yavaşlatır.{17}
+R07B13B1DE86A2D89|{1}{2}{3}\n{4}"{5}"{6} etkisinin hedefi mistikten her kontrol etkisi aldığında, onun {7}7 m{8} çevresindeki iki düşman {11}0,5 sn{12} boyunca {9}yönünü şaşırır{10}.{13}\nUzun kontrol etkileri, hareketsiz kılmalar ve düşmanın direncini yok sayan kontrollerle tetiklenmez.{14}
+R0F0BEEAA102D575B|{1}{2}{3}\n{4}"{5}"{6} ve {7}"{8}"{9} büyülerinin hasarı {10}%{11}{12} artar.{13}\nHedef ayrıca {16}2 sn{17} boyunca {14}yaralanır{15}.{18}\nAynı hedef bu etkiyi {19}10 sn{20} de bir defadan sık alamaz.{21}
+RB21FCC526B6CFCA3|{1}Tapınakçı {2}{3} sn{4} boyunca çevresinde {5}5 m{6} yarıçaplı saf ışıktan bir hapishane oluşturur.{7}\nZindana düşen düşmanlar felç olur ve hareket yeteneklerini kullanamaz.{8}\n{9}3{10} Ejderha gözyaşı harcar. Kullanılan gözyaşlarının kalitesi hapishanenin süresini etkiler.{11}\n{12}{13}
+RB5C77DBC09CC1CA9|{1}{2}{3}\nYaylımlar hedefte {4}"{5}"{6} etkisini bırakır ({7}2{8} kez birikir); bu etki, hedefin sonraki {9}"{10}"{11} ya da {12}"{13}"{14} yeteneğinden aldığı hasarı her kademe için {15}{16} birim{17} artırır.{18}
+RDB2781B59DDC2934|{1}{2}"{3}"{4} etkisini ayrıca {5}%{6}{7} güçlendirir.{8}\n{9}{10}\n{11}{12}\n{13}"{14}"{15} büyüsünün ve {16}"{17}"{18} gelişim aşamasının verdiği hasar {19}%{20}{21} artar.{22}
+R7B2EC88E4A9CE24F|{1}Her yaratığın bir eterik bedeni vardır: gerçek bedeninin bir tür kalıbıdır ama gerçek maddesellikten yoksundur. Yine de eterik bir varlığı bile maddeye dönüştürebilen büyüler vardır.{2}\n{3}{4}{5}\n{6}{7} ya da {8} {9} ve {10}.{11}{12}
+RCBADFCEAAB91D583|{1}{2}"{3}"{4} vuruşu artık {10}{11}{12} etkinse hedefi {7}{8} sn{9}, {16}{17}{18} etkinse {13}{14} sn{15} boyunca {5}zayıflatır{6}; ancak {21}20 sn{22} de {19}1{20} defadan sık değil.{23}
+RB2DAD63D5778C7CD|{1}{2}"{3}"{4} etkisi sürerken alınan hasarı ayrıca {5}%{6}{7} azaltır ve normal hızın {8}%{9}{10} kadarıyla hareket etmeye izin verir.{11}\n{12}{13}{14}{15}\n{16}"{17}"{18} yeteneği artık enerji harcamaz.{19}
+R150230B65A967BC0|{1}{2}"{3}"{4} ve {5}"{6}"{7} yeteneklerinin hasarı {8}%{9}{10} artar.{11}\n{12}"{13}"{14} düşmanda {17}{18} sn{19} boyunca {15}karşı konulmaz korku{16} yaratır; ancak {22}10 sn{23} de {20}1{21} defadan sık değil.{24}
+REE5C2793E6AE75E1|{1}Ozan belirtilen alana anında ışınlanır. {2}{3} sn{4} boyunca {5}15 m{6} çevresindeki tüm düşmanlar her saniye {7}1 sn{8} sersemler. Bu sersemletme direnci yok sayar.{9}\n{10}5{11} ejderha gözyaşı harcar. Gözyaşlarının kalitesi yeteneğin süresini ve bekleme süresini belirler.{12}\n{13}{14}
+R02D99E111B46CE40|{1}{2}"{3}"{4} yeteneğinin iyileştirmesi {5}%{6}{7} artar. Ayrıca {8}"{9}"{10} ortaya çıktığında etki alanındaki tüm müttefikleri {11}{12} birim{13} iyileştirir; bu iyileştirme {14}"{15}"{16} yeteneğinin her seviyesiyle katlanarak güçlenir.{17}
+RDD4DAEBABDBA73AC|{1}{2}{3}\n{4}"{5}"{6} ve {7}"{8}"{9} yeteneklerinin kullanımı mevcut stresi {10}{11}{12} birim, {13}"{14}"{15} ve {16}"{17}"{18} yeteneklerinin kalan bekleme süresini {19}{20} sn{21} azaltır.{22}
+RB3D60767AFA423A2|{1}{2}{3}\n{4}{5}\n{6}{7}\nHedefin ve onun {8}8 m{9} çevresindeki tüm düşmanların zihnini etkiler. {10}\nDüşmanlar etki süresince {14}5{15} kez {11}{12} birim{13} hasar alır.{16}\nYetenek başlarken mistiğin taşıdığı her stres birimi için hasar {17}%1,5{18} artar.{19}
+R5DA97E6707BDC498|{1}{2}{3}\n{4}"{5}"{6} ve {7}"{8}"{9} yeteneklerinin hasarı {10}%{11}{12} artar; {13}"Kutsal Toprak"{14} alanında kullanılırlarsa tapınakçıya {18}{19} birim{20} hasar emen {15}"{16}"{17} etkisini uygularlar.{21}
+RB4C0EA530E4E3ADE|{1}{2}{3}\nSavaşta her {4}{5} sn{6} de bir rahip {7}1 birim{8} {9}bağnazlık{10} kazanır ya da {11}%{12}{13} olasılıkla rahip ve {14}{15} m{16} içindeki rastgele bir grup ya da takım üyesi {17}"{18}"{19} etkisini alır; etkinin gücü aynı adlı yeteneğin seviyesine bağlıdır.{20}
+R914EB152061CCFED|{1}Rahibin aldığı hasar {2}%{3}{4} azalır. Rahip {5}"{6}"{7}, {8}"{9}"{10}, {11}"{12}"{13} ya da {14}"{15}"{16} yeteneklerinden hasar emme etkisi altındaysa hasar azaltımı {17}%{18}{19} olur.{20}
+R4F6BEDA77AA2EDEC|{1}{2}{3}\n{4}"{5}"{6} varış noktasının {7}6,5 m{8} çevresindeki tüm grup üyelerini {9}{10}{11} sağlık iyileştirir.{12}\n{13}{14}{15}{16}\n{17}"{18}"{19} kullanıldıktan sonra rahip {22}{23} sn{24} boyunca {20}hızlanır{21}.{25}
+R6964F5D8387E53E5|{1}{2}"{3}"{4} yeteneğinin bekleme süresini {5}%{6}{7} azaltır.{8}\n{9}{10}\n{11}"{12}"{13} etkisinin harcanan her yükü {14}1 birim{15} inanç verir ve {16}"{17}"{18} yeteneğinin bekleme süresini {19}{20} sn{21} kısaltır.{22}
+R1C4673BF97183A16|{1}{2}{3}\n{4}"{5}"{6} kalkanı kırıldığında taşıyıcısının {7}5 m{8} çevresindeki tüm düşmanlar {11}{12} sn{13} boyunca {9}çaresiz{10} kalır.{14}\n{15}"{16}"{17} ve {18}"{19}"{20} yeteneklerinin bekleme süresi {21}%{22}{23} kısalır.{24}
+R2E8EA72AE042A79C|{1}{2}{3}\nMistik hedefi boğar ve etki süresince ona {7}5{8} kez {4}{5} birim{6} hasar verir. Her hasar stresi {9}{10} birim{11} artırır.{12}\nYetenek başlarken eksik olan her stres birimi için verilen hasar artar. En yüksek bonus sıfır streste elde edilir ve {13}%{14}{15} olur.{16}
+R6016C95CDBAFCC09|{1}{2}{3}\nRuhu yaralayan müzik hedefe ve çevresindeki düşmanlara {4}{5} birim{6} hasar verir. {7}\nSonraki etüt, ana hedefin {11}{12} m{13} çevresindeki tüm düşmanlara kendi hasarının {8}%{9}{10} kadarını verir.{14}\nBu etki {15}"{16}"{17} yeteneğinin etkisiyle aynı anda çalışamaz.{18}
+RF98E6453DF2EF8F4|{1}{2}{3}\nKoruyucu destek grubundaki herhangi bir yeteneğin kullanımı mühendise {4}{5} sn{6} boyunca o yeteneğe karşılık gelen ek {7}"Taktik"{8} etkisini uygular. Bu etki sürerken {9}"{10}"{11} kurulduğunda uygulanan destek etkisini gruba yeniden uygular. {12}\n{13}"Taktik"{14} bu sırada sona ermez.{15}
+RFDF125E840D21ECF|{1}{2}{3}\nKoruyucu destek grubundaki herhangi bir yeteneğin kullanımı mühendise {4}{5} sn{6} boyunca o yeteneğe karşılık gelen ek {7}"Taktik"{8} etkisini uygular. Bu etki sürerken {9}"{10}"{11} kurulduğunda uygulanan destek etkisini gruba yeniden uygular. {12}\n{13}"Taktik"{14} bu sırada sona ermez.{15}
+RF962E3998F04FB51|{1}{2}{3}\n{4}"{5}"{6} kullanıldıktan sonra sonraki {7}"{8}"{9} hazırlık süresi olmadan kullanılır ve {10}"{11}"{12} yeteneğinin kalan bekleme süresini {13}%{14}{15}, ayrıca ozanın her {18}100{19} birim {20}Hakimiyet{21} değeri için {16}%1,5{17} azaltır.{22}
+R0E6FCFF2C39F1E5E|{1}{2}{3}\nBağnazlık yokken rahibin verdiği tüm iyileştirme {4}%{5}{6} güçlenir.{7}\nRahibin bağnazlığı bittiğinde {8}{9} sn{10} boyunca "Umut Işını" etkisini alır; bu etki {11}"{12}"{13} ve {14}"{15}"{16} yeteneklerini anında kullanmaya izin verir.{17}\nEtki yeniden {18}10 sn{19} sonra ortaya çıkabilir.{20}
+R06549044CFA260FE|{1}{2}{3}\n{4}"{5}"{6} ya da {7}"{8}"{9} yeteneği {13}10 sn{14} boyunca {10}"{11}"{12} etkisini uygular; bu etki {15}"{16}"{17} yeteneğinin sonraki hasarını {18}%{19}{20} artırır.{21}\n{22}"{23}"{24} yeteneği hazırlık olmadan kullanılabilir.{25}
+RBDE83841AA1E53FB|{1}{2}"{3}"{4} büyüsü {5}%{6}{7} olasılıkla büyücüye {8}"{9}"{10} etkisini uygular ({11}6{12} kez birikir); bu etki {13}"{14}"{15}, {16}"{17}"{18} ve {19}"{20}"{21} büyülerinin hazırlık süresini her kademe için üçte bir azaltır.{22}
+R59ED34B19C5068A2|{1}{2}"{3}"{4} büyüsü {5}%{6}{7} olasılıkla büyücüye {8}"{9}"{10} etkisini uygular ({11}6{12} kez birikir); bu etki {13}"{14}"{15}, {16}"{17}"{18} ve {19}"{20}"{21} büyülerinin hazırlık süresini her kademe için üçte bir azaltır.{22}
+R76A7F3D88C5C5EC7|{1}{2}{3}\n{4}{5}\n{6}"{7}"{8}, {9}"{10}"{11} ve {12}"{13}"{14} yeteneklerinin emdiği hasar miktarı {15}%{16}{17} artar. {18}"{19}"{20} yeteneğinin iyileştirmesi ve {21}"{22}"{23} yeteneğinin hasarı da aynı oranda artar.{24}
+R75898B01631EE334|{1}{2}{3}\nSavaşçı {4}{5} sn{6} boyunca savunma duruşuna geçer; hareket hızı {7}%{8}{9} değerine düşer, aldığı hasar {10}%{11}{12} azalır.{13}\nSavaşçı ayrıca {14}yaralarını{15} dağlayarak etkilerinden kurtulur.{16}\n{17}{18}\nEtki süresi {19}{20} sn{21} olur.{22}
+RF33FBE6CCCDAD1B7|{1}{2}{3}\nTüm {4}telkinlerin{5} hasarı {6}%{7}{8} artar.{9}\nAyrıca {10}"{11}"{12} etkisi sürerken {13}"{14}"{15}, {16}"{17}"{18}, {19}"{20}"{21} ve {22}"{23}"{24} yeteneklerinin hasarı {25}%{26}{27} artar.{28}
+R15CD940BC8EFCB32|{1}{2}{3}\n{4}{5}\nOzan lavtasını duyguyla yere vurur. Büyülü ses {8}20 m{9} çevresindeki tüm düşmanların {10}2 sn{11} boyunca {6}yönünü şaşırtır{7} ve {15}{16} sn{17} boyunca her saniye {12}{13}{14} hasar verir.{18}\n{19}4{20} ejderha gözyaşı harcar. Verilen hasar gözyaşlarının kalitesine bağlıdır.{21}\n{22}{23}
+RB6A13BEEEC4E631E|{1}{2}{3}{4}{5}\n{6}{7}{8}{9}\n{10}"{11}"{12} ve {13}"{14}"{15} düşmanda {18}{19} sn{20}, {21}Destek Yönünde{22} ise {23}{24} sn{25} boyunca {16}karşı konulmaz korku{17} yaratır; ancak {28}10 sn{29} de {26}1{27} defadan sık değil.{30}
+RDD018A96D5F25D0C|{1}{2}{3}\n{4}{5}\nDost hedefe {6}6 sn{7} boyunca bir Işık kıvılcımı verir. Her saniye hedef ve onun {8}15 m{9} çevresindeki tüm müttefikler {10}{11} birim{12} sağlık iyileşir, tüm düşmanlar ise {13}{14} birim{15} Işık hasarı alır. {16}\n{17}5{18} ejderha gözyaşı harcar. Gözyaşlarının kalitesi yeteneğin bekleme süresini azaltır.{19}\n{20}{21}
+RFB9E5CA140967CBC|{1}{8}"{9}"{10} etkisi altında kullanılan {2}"{3}"{4} ve {5}"{6}"{7} yetenekleri {11}%{12}{13} daha fazla hasar verir ve rahibe ayrıca {14}{15} birim{16} inanç kazandırır; ancak {17}"{18}"{19} etkisi olmadan bu yeteneklerin hasarı {20}%{21}{22} azalır.{23}
+RD5386425677E7263|{1}{2}{3}\nSavaşta alınan her kanon {4}%{5}{6} olasılıkla tapınakçıya {7}"{8}" {9} etkisinin bir kademesini verir ({10}20{11} kez birikir). {12}\n{13}"{14}"{15}, {16}"{17}"{18} yeteneğinin hasarını her kademe için {19}%{20}{21} artırır. Bu sırada tüm kademeler harcanır.{22}
+R95AC8F5FC21ED145|{1}{2}{3}\nYetenek kullanıldığında hedef {7}5 sn{8} boyunca yavaşlatma ve hareketsiz kılmaya bağışıklık veren {4}"{5}"{6} etkisini, ayrıca {14}"{15}"{16} sürdükçe her saniye {12}1 sn{13} lik {9}"{10}"{11} etkisini alır.{17}\nMüttefiklere ya da ozanın kendisine uygulanabilir. Müttefiklere uygulandığında ozan da aynı etkiyi alır.{18}
+RF59F4CCA77DFEDB1|{1}{2}"{3}"{4} ya da {5}"{6}"{7} yetenekleri {8}"{9}"{10}, {11}"{12}"{13} ve {14}"{15}"{16} yeteneklerinin kalan bekleme süresini {17}{18} sn{19}, ayrıca mistikten kaldırılan her {22}"{23}"{24} kademesi için {20} 1 sn{21} azaltır.{25}
+R3955D248634D1481|{1}{2}{3}\n{4}"{5}"{6} kullanıldıktan sonra savaşçı {7}{8} sn{9} boyunca {10}"{11}"{12} etkisini alır; bu etki sakatlıklarda biriken hasarı her saniye {13}{14} birim{15} azaltır. Bu değer savaşçının her {19}100 birim{20} {21}Hakimiyet{22} değeri için {16}%{17}{18} artar.{23}
+R778183027CE9B6AD|{1}{2}"{3}"{4} yeteneğinin hasarı {5}%{6}{7} artar{8}\n{9}"{10}"{11} yeteneğinin periyodik hasarı her {15}bağnazlık{16} birimi için {12}%{13}{14} artar; en yüksek bonus {17}3 birim{18} {19}bağnazlıkta{20} elde edilir.{21}\n{22}"{23}"{24} artık {25}bağnazlık{26} harcamaz.{27}
+R28414CC4F203EE07|{1}{2}{3}\nNekromant gerçekliği büker, grubundan bir üyeyi {4}{5} sn{6} boyunca hayaletler dünyasına gönderir ve üzerinden rastgele bir olumsuz büyü etkisini kaldırır.{7}\nPeçeyle gizlenen karakter hareket edebilir, yenilmez olur ve kontrol etkilerinden etkilenmez; ancak sağlığı {8}1 birim{9} kalır.{10}\nYalnızca savaşta çalışır. Karakterler bu yetenekten {11}120 sn{12} de bir defadan sık etkilenemez.{13}
+R056E34C16E5E45AC|{1}{5}"{6}"{7} ya da {8}"{9}"{10} etkisi olan hedefe yapılan yönlendirilmiş saldırı ya da {2}"{3}"{4} yeteneği ona ayrıca {11}{12} birim{13} astral hasar verir.{14}\nEtki {15}0,5 sn{16} de bir defadan sık gerçekleşemez.{17}\n{18}{19}{20}{21}\n{22}"{23}"{24} yeteneği hareket halindeyken kullanılabilir.{25}
+RFC88A6515125DA66|{1}{2}{3}\nAşağılayıcı bir bağırış hedefi {6}5 sn{7} boyunca demonoloğa saldırmaya {4}kışkırtır{5}.{8}\nDüşman karakterin demonolog dışındaki tüm hedeflere verdiği hasar {9}%50{10} azalır.{11}\nDüşman demonoloğa sağlığının {12}%20{13} sinden fazla hasar verirse bu etkiden erken kurtulur.{14}\n{15}Düşman karakterlere karşı kullanıldığında bekleme süresi {16}30 sn{17} olur.{18}{19}
+R3D15A935ED897125|{1}{2}{3}\n{4}"{5}"{6}, {7}"{8}"{9} ve {10}"{11}"{12} yeteneklerinin şu etkilerden herhangi birinin altındaki hedeflere verdiği hasar {25}%{26}{27} artar: {13}"{14}"{15}, {16}"{17}"{18}, {19}"{20}"{21} ya da {22}"{23}"{24}.{28}
+R64B164E639E56E86|{1}{11}"{12}"{13} etkisi olan hedefe {2}"{3}"{4}, {5}"{6}"{7} ya da {8}"{9}"{10} yeteneklerinin periyodik hasarı {14}"{15}"{16} yeteneğinin kalan bekleme süresini {17}{18} sn{19} azaltır.{20}\n{21}{22}\nFantomların ve hayalet suikastçının saldırı hasarı {23}%{24}{25} artar.{26}
+RC55E594BEBEE5BFE|{1}{2}{3}\nMühendis, gökten belirtilen noktaya düşen güçlü bir dev çağırır.{4}\nDev her {8}{9} sn{10} de düşmana {5}{6} birim{7} fiziksel hasar verir. Dev {11}{12} sn{13} boyunca var olur.{14}\n{15}{16}{17} ejderha gözyaşı harcar. Daha kaliteli gözyaşları kullanıldığında verilen hasar ve süre artar.{18}\n{19}{20}
+RD776ADEDC6E24898|{1}{2}"{3}"{4} vurduğu düşmanlarda kanama başlatır; onlara {5}{6} sn{7} boyunca saniyede bir {11}{12} birim{13} hasar veren {8}"{9}"{10} etkisini uygular.{14}\n{15}{16}\n{17}"{18}"{19} etkisinin süresi {20}{21} sn{22} olur, hasarı {23}%{24} artar.{25}{26}
+REE63C2BD276D6CB0|{1}{2}{3}\nSavaşçının sağlığı {4}%{5}{6} altına düştüğünde {7}{8} sn{9} boyunca alınan hasarı {13}%{14}{15} azaltan ve tüm sınıf yeteneklerinin bedelini {16}%{17}{18} düşüren {10}"{11}"{12} etkisini alır.{19}\nYetenek en fazla {20}{21} sn{22} de bir yeniden tetiklenebilir.{23}
+R7A16A0FE16566F35|{1}{2}"{3}"{4} ya da {5}"{6}"{7} yetenekleri nekromanta {11}"{12}"{13} etkisinin {8}{9}{10} kademesini uygular (en fazla {14}{15}{16}). {17}\n{18}"{19}"{20} kullanıldığında tüm {21}"Ölüm Mührü"{22} kademelerini emer ve emilen her kademe için ek {23}{24} birim{25} Karanlık hasarı verir.{26}
+R7A4E32654E935FC3|{1}{2}"{3}"{4} yeteneğinin etkisi bittiğinde alanındaki en fazla {5}{6}{7} düşman {8}{9} sn{10} boyunca aynı adlı yeteneğin öğrenilmiş rütbesine karşılık gelen {11}"{12}"{13} etkisini alır.{14}\nTapınakçının {15}"Lanet"{16} etkisini güçlendiren diğer yetenekleri bu etkiyi etkilemez.{17}\n{18}"{19}"{20} yeteneğinin öğrenilmiş olması gerekir.{21}
+R1E302650C9004C95|{1}{2}{3}\n{4}{5}\n{6}{7}\n{8}{9}\n{10}{11}\nKaranlık enerji fışkırması düşmana {12}{13} birim{14} hasar verir ve ona {15}{16} sn{17} boyunca saniyede bir {21}{22} birim{23} Karanlık hasarı veren {18}"{19}"{20} etkisini uygular.{24}\nTakıntıyı {25}{26}{27} artırır.{28}
+R22610C158E068D1B|{1}{2}{3}\n{4}{5}\nSavaşçı acıyı zihninin derinliklerine iter ve sakatlıklardan en yüksek sağlığının {6}%{7}{8} kadar hasarı emer. Bu değer savaşçının her {12}100 birim{13} {14}Hakimiyet{15} değeri için {9}%{10}{11} artar.{16}\n{17}{18}\n{19}{20}\nSağlığın {21}%{22}{23} kadarını yeniler.{24}
+RF1C33EE4956B96AA|{1}{2}{3}\n{4}{5}\n{6}{7} birim{8} hasar veren acımasız bir vuruş.{9}\nHedefe, savaşçının hamlelerinden aldığı hasarı {13}%{14}{15} artıran {10}"{11}"{12} etkisini uygular (üç kez birikir). Hedef kontrol etkisi altındaysa etkinin üç kademesini birden alır.{16}\nSavaş üstünlüğünü {17}{18} birim{19} artırır.{20}
+R51D2661DCAEE547F|{1}{2}"{3}"{4} yeteneğinin bekleme süresini {5}%{6}{7} azaltır.{8}\n{9}"{10}"{11}, {12}"{13}"{14}, {15}"{16}"{17} ve {18}"{19}"{20} yetenekleri {21}%{22}{23} olasılıkla {24}"{25}"{26} yeteneğinin bekleme süresini {27}{28} sn{29} azaltır.{30}
+R632388194452C5B5|{1}{2}{3}\n{4}{5}\nDemonolog güçlü bir büyüyle çevresindeki düşmanları ezer ve {6}{7} birim{8} hasar verir.{9}\nTakıntıyı {10}{11}{12} artırır.{13}\nKullanıldığında {17}"{18}"{19} etkisinin en fazla {14}{15}{16} kademesini harcar; harcanan her kademe için verilen hasar ve kazanılan takıntı {20}%{21}{22} artar.{23}
+R5F4830EBD23F2EF3|{1}{2}{3}\n{4}{5}\n{6}{7}\nKaranlık enerji fışkırması hedefi ve {8}{9} m{10} içindeki tüm düşmanları vurur; {11}{12} birim{13} hasar verir ve onlara {14}{15} sn{16} boyunca saniyede bir {20}{21} birim{22} Karanlık hasarı veren {17}"{18}"{19} etkisini uygular.{23}\nTakıntıyı {24}{25}{26} artırır.{27}
+R4FF442D59C8B5E66|{1}{2}{3}\nAşağılayıcı bir bağırış {6}20 m{7} içindeki tüm düşmanları {8}5 sn{9} boyunca demonoloğa saldırmaya {4}kışkırtır{5}.{10}\nDüşman karakterin demonolog dışındaki tüm hedeflere verdiği hasar {11}%50{12} azalır.{13}\nDüşman demonoloğa sağlığının {14}%20{15} sinden fazla hasar verirse bu etkiden erken kurtulur.{16}\n{17}Düşman karakterlere karşı kullanıldığında bekleme süresi {18}160 sn{19} olur.{20}{21}
+R1590B41FA76D0818|{1}{2}{3}\n{4}"{5}"{6} ya da {7}"{8}"{9} yetenekleri tapınakçıya {13}"{14}"{15} etkisinin {10}{11}{12} kademesini verir ({16}20{17} kez birikir).{18}\n{19}"{20}"{21}, {22}"{23}"{24} yeteneğinin hasarını her kademe için {25}%{26}{27} artırır. Bu sırada tüm kademeler harcanır.{28}
+R518D7E0A1DCDF379|{1}{2}"{3}"{4} etkisinin en fazla yük sayısı {5}{6} olur.{7}{8}\n{9}"{10}"{11} yeteneğiyle uygulanan etki kademesi sayısını {12}{13} artırır.{14}{15}\nHedefte zaten {16}"{17}"{18} etkisi varsa, ona uygulanan {19}"{20}"{21} bu etkiyi {22}{23} m{24} içindeki tüm hedeflere yayar.{25}
+R8CB356F6D86B2D3F|{1}{2}{3}\nEtkin bir büyü varken kullanılan {4}"{5}"{6} ek özellikler kazanır.{7}\n{8}{9}\n{10}: izci {13}2 sn{14} boyunca {11}hızlanır{12}.{15}\n{16}: {17}8 m{18} içindeki tüm düşmanlar etki süresince her saniye {19}{20}{21} zehir hasarı alır.{22}\n{23}: izci üzerinden rastgele bir olumsuz büyü etkisini kaldırır.{24}
+R9D13CE8B86BC9DCB|{1}{2}{3}\nHasar alarak {4}"{5}"{6} etkisinin bir kademesini kaybettiğinde demonolog artık {9}{10} m{11} çevresindeki tüm düşmanları {12}{13} sn{14} boyunca {7}zayıflatır{8}.{15}\n{16}{17}{18}{19}\n{20}"{21}"{22} artık hedefi {25}{26} sn{27} boyunca {23}zayıflatır{24}; ancak {30}20 sn{31} de {28}1{29} defadan sık değil.{32}
+R79B8F17060BBDB88|{1}{2}{3}\nSavaşa girerken savaşçı {10}10 sn{11} boyunca tekniklerin hasarını {12}%{13}{14} artıran {7}"{8}"{9} etkisinden {4}{5}{6} yük alır.{15}\nHer hamle {16}1{17} yük ekler; {18}"{19}"{20} ise hedefteki her kanama için {21}1{22} yük daha ekler.{23}\nEn fazla {24}{25}{26} yük. Her teknik {27}1{28} yük harcar. Süre dolunca yükler sırayla yanar.{29}
+R8E6600B73F8BCBCD|{1}{2}"{3}"{4} ve {5}"{6}"{7} yeteneklerinin hasarı {8}%{9}{10}, {11}"{12}"{13} yeteneğinin hasarı ise {14}%{15}{16} artar.{17}\nYakın dövüş yetenekleri artık Işık hasarı verir ve menzilleri {18}{19} m{20} artar.{21}\n{22}"{23}"{24} gelişim aşaması öğrenilmemişse alınan tüm hasar {25}%{26} azalır.{27}{28}
+RA7539F6C8EC06190|{1}{2}{3}{4}{5}\n{6}"{7}"{8} ve {9}"{10}"{11} yetenekleri hedefi {14}{15} sn{16} boyunca {12}zayıflatır{13}; ancak {19}20{20} saniyede {17}1{18} defadan sık değil.{21}\n{22}{23}{24}{25}\n{26}"{27}"{28} artık etki alanındaki tüm düşmanları {31}{32} sn{33} boyunca {29}zayıflatır{30}.{34}
+RDFA7777A1BDAA3C6|{1}{2}{3}\n{4}"{5}"{6}, {7}"{8}"{9} ve {10}"{11}"{12} {13}%{14}{15} olasılıkla tapınakçıya {16}"{17}"{18} etkisini uygular; bu etki sonraki {19}"{20}"{21} ya da {22}"{23}"{24} kullanımının hasarını her kademe için {25}%{26}{27} artırır ({28}3{29} kez birikir).{30}
+RA4E144C3CFFB45B3|{1}{2}"{3}"{4}, {5}"{6}"{7} ve {8}"{9}"{10} büyüleri düşmana hasar verdiğinde {11}"{12}"{13} etkisinin kademe sayısı {14}{15} artar.{16}{17}\n{18}"{19}"{20} her hasar verdiğinde etki alanındaki tüm hedeflerde, varsa {21}"{22}"{23} etkisinin kademe sayısını {24}{25}{26} artırır.{27}
+R803D197C988896F6|{1}{2}{3}\n{4}{5}\n{6}{7}\nBüyücü {8}2 sn{9} boyunca büyüyü hazırlar, ardından büyücünün {10}{11} m{12} çevresindeki tüm düşmanlara hasar veren inanılmaz güçte bir element ritüeli başlatır. Ritüel {13}{14} birim{15} hasar verir; hasar yetenek sürdürüldükçe her saniye artar.{16}\n{17}5{18} ejderha gözyaşı harcar. Daha kaliteli ejderha gözyaşları kullanıldığında büyünün hasarı artar.{19}\n{20}{21}
+R82933B63E16C2B9F|{1}{2}{3}\n{4}{5}\nOzanın büyülü bir ses dalgası yaratan ilham dolu şarkısı. Dalga {9}30 m{10} içindeki {6}{7}{8} hedef arasında sıçrar, aynı hedefe iki kez geçmez.{11}\nDalga düşmanlara {12}{13} birim{14} astral hasar verir, müttefikleri {15}{16} birim{17} iyileştirir. {18}\n{19}{20}\nMüttefikler ayrıca {21}{22} sn{23} boyunca {24}"{25}"{26} etkisini alır.{27}
+R650B559489DBCD27|{1}{2}"{3}"{4} ve {5}"{6}"{7} yetenekleri hedef {11}"{12}"{13} etkisi altındaysa ona ayrıca {8}{9} birim{10} fiziksel hasar verir ve etkinin süresini {14}{15} sn{16} uzatır.{17}\nBu yeteneğin verdiği hasar tapınakçının {18}Hakimiyetini{19} ayrıca tetiklemez.{20}\n{21}{22}\nVerilen fiziksel hasarı {23}%{24}{25} artırır.{26}
+R558EE489E31DF9FD|{1}{2}"{3}"{4} ve {5}"{6}"{7} {8}%{9}{10} olasılıkla {11}2{12} birim inanç verir.{13}\nYeteneklerin hedefi {14}"{15}"{16} etkisini alır ({17}3{18} kez birikir); etki bittiğinde rahibe {19}1{20} birim inanç verir ve {21}15 m{22} içindeki grup üyelerini her kademe için {23}{24}{25} iyileştirir.{26}\nEtki {27}3{28} kademeye ulaştığında {29}"{30}"{31} anında tetiklenir.{32}
+RF01AB791E03BEFEC|{1}{2}"{3}"{4} ve {5}"{6}"{7} yetenekleri ana hedefin {11}{12} m{13} çevresindeki tüm düşmanlara da {8}{9} birim{10} hasar verir.{14}\n{15}"{16}"{17} kullanıldığında büyücünün altında {18}{19} sn{20} boyunca {21}{22} m{23} yarıçaplı kızgın plazma alanı kalır; alan var olduğu sürece düşmanlara {27}3{28} kez {24}{25} birim{26} hasar verir.{29}
+R1D995FD26EE52002|{1}{2}{3}{4}{5}\n{6}"{7}"{8} ve {9}"{10}"{11} yetenekleri paladine {15}10 sn{16} boyunca {12}"{13}"{14} etkisini uygular.{17}\n{18}"{19}"{20} etkisinin kademe sayısı {21}6{22} olduğunda sonraki {23}"{24}"{25} ve {26}"{27}"{28} saldırısı onları emer ve hedefte {31}{32} sn{33} boyunca {29}karşı konulmaz korku{30} yaratır.{34}
+RA0A4B954394C0034|{1}{2}{3}\n{4}{5}\nDemonolog hedefi ve onun {6}{7} m{8} çevresindeki tüm düşmanları lanetler, onlara {9}{10} birim{11} hasar verir.{12}\n{13}"{14}"{15} yeteneği öğrenilmişse demonolog {16}"{17}"{18} etkisinden {19}{20}{21} adet alır.{22}\n{23}"{24}"{25}, bir kademe harcayarak {26}"{27}"{28} yeteneğini her sağlık seviyesindeki hedefe uygulamaya izin verir.{29}
+RF131AD1706A9DC9C|{1}{2}{3}\n{4}{5}\n{6}{7}\nDemonoloğun yere savurduğu geniş vuruş düşmanı delen büyülü kılıçlar çıkarır. {8}{9} birim{10} hasar verir. Bu yeteneğin hasarı {11}%{12}{13} daha fazla tehdit yaratır.{14}\nAyrıca demonolog {15}{16} sn{17} boyunca her kademe için alınan hasarı {21}%{22}{23} azaltan {18}"{19}"{20} etkisini alır ({24}5{25} kez birikir).{26}
+RD386A76DA76530E9|{1}{2}{3}\n{4}{5}\n{6}{7}\n{8}{9}\nDemonolog hedefe nifak laneti uygular ve ona {10}{11} birim{12} hasar verir.{13}\n{14}"{15}"{16} yeteneği öğrenilmişse demonolog {17}"{18}"{19} etkisinden {20}{21}{22} adet alır.{23}\n{24}"{25}"{26}, bir kademe harcayarak {27}"{28}"{29} yeteneğini her sağlık seviyesindeki hedefe uygulamaya izin verir.{30}
+RD13D2C5B4045F9C9|{1}{2}{3}\n{4}{5}\n{6}"{7}"{8} ve {9}"{10}"{11} büyüleri sağlığı {12}%{13}{14} ya da altında olan hedefe {18}{19} sn{20} boyunca her saniye {21}{22} birim{23} Karanlık hasarı veren {15}"{16}"{17} etkisini uygular. Bu etki {24}2{25} kez birikebilir.{26}\nAyrıca {27}"{28}"{29} büyüsü artık {30}3{31} damla kan yeniler.{32}
+RB5EADA4365668B3B|{1}Büyücü {2}4 sn{3} boyunca görünmez olur ve kendine {9}{10}{11} etkinse {7}2 sn{8}, {14}{15}{16} etkinse {12}6 sn{13} süren {4}"{5}"{6} olumlu etkisini uygular.{17}\n{18}"{19}"{20} {21}Hız{22} değerini {23}250{24} artırır.{25}\nBüyücü hasar alırsa, saldırırsa ya da {26}"{27}"{28} dışında herhangi bir büyü yapmaya çalışırsa görünmezlik sona erer.{29}
+R77AE28ED2191AF2C|{1}{2}{3}\nStres {13}{14} birimin{15} üzerindeyse {10}"{11}"{12} kullanıldığında {4}%{5}{6} olasılıkla {7}"{8}"{9} otomatik olarak uygulanır.{16}\n{17}"{18}"{19} artık hedefi {22}{23} sn{24} boyunca {20}yaralar{21}.{25}\nOtomatik uygulandığında {26}"{27}"{28} stres eklemez.{29}\n{30}"{31}"{32} yeteneğinin öğrenilmiş olması gerekir. Yetenek bekleme süresindeyken uygulanamaz.{33}
+RE90906DF95A9B8BE|{1}{2}{3}\n{4}{5}\nHedefe {6}"{7}"{8} etkisini uygular; bu etki altında hedef hiçbir şey yapamaz ama hasar da almaz. {9}\nEtki dost karakterlerde {10}{11} sn{12}, düşmanlarda {13}{14} sn{15} sürer.{16}\n{17}{18}{19} altında kullanıldığında büyünün düşmanlara yönelik etkisinin süresi {20}%200{21} e kadar uzar.{22}\n{23}4{24} ejderha gözyaşı harcar. Daha kaliteli ejderha gözyaşları yeteneğin bekleme süresini azaltır.{25}\n{26}{27}
+RE439DD6A68FE769C|{1}{2}{3}\nSavaşa girerken tapınakçı {7}"{8}"{9} etkisinden {4}{5}{6} kademe alır ({10}20{11} kez birikir). {12}\nTapınakçı savaşta {13}{14} sn{15} boyunca yakın dövüş yeteneği kullanmazsa, ardından her {16}{17} sn{18} de bu etkiden {19}{20}{21} kademe alır.{22}\n{23}"{24}"{25}, {26}"{27}"{28} yeteneğinin hasarını her kademe için {29}%{30}{31} artırır. Bu sırada tüm kademeler harcanır.{32}
+R48D79212D4DCFCD1|{1}{2}"{3}"{4}, {5}"{6}"{7} ve {8}"{9}"{10} yetenekleri hasar verdiğinde mistiğe {14}8 sn{15} boyunca {11}"{12}"{13} etkisini uygular. {16}\nSonraki {17}"{18}"{19} ya da {20}"{21}"{22}, {26}"{27}"{28} etkisinin her kademesi için ek {23}{24}{25} hasar verir ve kaldırılan her kademe için stresi {29}{30} birim{31} artırır. Bu sırada tüm kademeler kaldırılır.{32}\nEn fazla kademe sayısı: {33}{34}{35}.{36}
+R3AF5C61A6A3392FB|{1}{2}{3}\n{4}1. rütbede:{5} {6}"{7}"{8} ve {9}"{10}"{11} hedefi {14}0,5 sn{15} boyunca {12}yavaşlatır{13}.{16}\n{17}2. rütbede:{18} {19}"{20}"{21} ayrıca hedefi ve onun {24}8 m{25} çevresindeki tüm düşmanları {26}1,5 sn{27} boyunca {22}hareketsiz kılar{23}.{28}\n{29}3. rütbede:{30} {31}"{32}"{33} ayrıca tüm hedeflere {37}2 sn{38} boyunca {34}"{35} "{36} uygular; ancak {41}30 sn{42} de {39}1{40} defadan sık değil.{43}
+R20438D356695F013|{1}{2}{3}\n{4}{5}{6} her {7}{8}.{9} saldırıda düşmana {13}10 sn{14} boyunca {10}"{11}"{12} etkisini uygular; bu etkiye sahip düşmana sonraki {15}"{16}"{17} onu {20}2 sn{21} boyunca {18}çaresiz{19} bırakır. ({22}{23}{24} bu etkinin süresini etkilemez.){25}\nAyrıca {26}"{27}"{28} uygulandığında nekromant {29}%{30}{31} olasılıkla {32}"{33}"{34} etkisini alır; etkinin gücü aynı adlı yeteneğin seviyesine bağlıdır.{35}
+R0A9D0E81DBD2BE7A|{1}{2}"{3}"{4} büyüsü bittiğinde {5}%{6}{7} olasılıkla {8}1{9} buz elementi ve {12}"{13}"{14} etkisinden {10}3{11} kademe kazanılır ({15}6{16} kez birikir); bunlar {17}"{18}"{19}, {20}"{21}"{22} ya da {23}"{24}"{25} büyülerini anında kullanmaya izin verir.{26}\n{27}{28}{29}{30}\n{31}"{32}"{33} yeteneğinin hedefi ayrıca {36}{37} sn{38} boyunca {34}savunmasız{35} kalır; ancak {39}40 sn{40} de bir defadan sık değil.{41}
+RCE0BF2C8656B715C|{1}İzci, doğanın öfkesini düşmanların başına indirmek için gizli bir büyü kullanır.{2}\nOnun {3}20 m{4} çevresindeki tüm düşmanlar hayvan kılığına girer ve {5}{6} sn{7} boyunca izciden korkuyla kaçar.{8}\nBu yetenek etkinken izcinin verdiği hasar {9}%{10}{11}, hareket hızı {12}%{13}{14}, yetenek hazırlama ve bekleme hızı {15}%{16}{17} artar; ayrıca kontrol etkilerine karşı bağışıklık kazanır.{18}\nYetenek hareket halindeyken kullanılabilir.{19}\n{20}5{21} ejderha gözyaşı harcar. Gözyaşı kalitesi arttıkça etki süresi uzar, yeteneğin bekleme süresi kısalır.{22}\n{23}{24}
+RB39E7D6371612E29|{1}{2}{3}\n{4}"{5}"{6}, {7}"{8}"{9}, {10}"{11}"{12} ve {13}"{14}"{15} hedefte {18}1,33 sn{19} boyunca {16}karşı konulmaz korku{17} yaratır; ancak {22}10 sn{23} de {20}1{21} defadan sık değil.{24}\n{25}{26}{27}{28}\n{29}"{30}"{31}, {32}"{33}"{34}, {35}"{36}"{37} ve {38}"{39}"{40} hedefte {43}4 sn{44} boyunca {41}karşı konulmaz korku{42} yaratır; ancak {47}10 sn{48} de {45}1{46} defadan sık değil.{49}
+RF9494490EB803EA6|{1}{2}{3}\nMistiğin {4}{5} m{6} çevresindeki düşmanların zihnini etkileyen güçlü bir zihinsel çaba. Alandaki tüm düşmanlara {7}{8} birim{9} hasar verir ve onları {12}{13} sn{14} boyunca {10}yönünü şaşırtır{11}.{15}\nVerilen hasar mistiğin taşıdığı her stres birimi için {16}%{17}{18}, uygulanan etkinin süresi ise her {22}25 birim{23} için {19}{20} sn{21} artar.{24}\n{25}{26}{27} ejderha gözyaşı harcar. Hasar ve yön şaşırtma süresi gözyaşlarının kalitesine bağlıdır.{28}\n{29}{30}
+R33625B6491881A8F|{1}{2}{3}\n{4}"{5}"{6} etkisinin süresi ve bekleme süresi {7}2{8} katına çıkar.{9}\nTemel etkiye ek olarak izcinin aldığı periyodik ve alan hasarı {10}%60{11} azalır, hareket hızı {12}%15{13} artar.{14}\nİzci {17}6 sn{18} boyunca {15}hızlanır{16}; bu etki ancak {19}30 sn{20} sonra yeniden tetiklenebilir.{21}\n{22}"{23}"{24} etkisi sürerken izci bir kontrol etkisine maruz kalırsa {27}6 sn{28} boyunca {25}cesaretlenir{26} ({29}30 sn{30} de bir defadan sık değil).{31}\nYetenek artık teçhizat gerektirmez.{32}
+RA0723530DD81CC03|{1}{2}{3}\nYetenek sürdükçe savaşçı canlı bir çelik girdabına dönüşür ve kontrol etkilerine bağışıklı olarak savaş alanında koşar. {4}\nGirdap {5}{6} m{7} içindeki tüm düşmanları içine çeker, onları savaşçıyı izlemeye zorlar ve etki süresince {11}8{12} kez {8}{9} birim{10} hasar verir.{13}\nKargaşa güçlü bir son darbeyle biter: {17}{18} m{19} içindeki tüm düşmanlara {14}{15} birim{16} hasar verir ve onları {20}{21} sn{22} boyunca yere serer. {23}\n{24}{25}{26} ejderha gözyaşı harcar. Yeteneğin hasarı gözyaşlarının kalitesine bağlıdır.{27}\n{28}{29}
+R091DEC83E1E79257|{1}{2}"{3}"{4} ve {5}"{6}"{7} yetenekleri ayrıca {8}{9}{10} damla kan kazandırır.{11}\n{12}{13}\n{14}{15}\n{16}"{17}"{18} ve {19}"{20}"{21} yeteneklerinin hasarı {22}%{23}{24} artar.{25}\n{29}"{30}"{31} yeteneği düşmandan {26}"{27}"{28} olumsuz etkisini kaldırdığında, {32}"{33}"{34} gelişim aşaması öğrenilmişse nekromant {40}{41} sn{42} boyunca saniyede {38}1{39} damla kan kazandıran {35}"{36}"{37} olumlu etkisini alır.{43}
+RDA637DF2DB56BEA9|{1}{2}{3}\nGöksel yumruklar {4}{5} sn{6} boyunca tapınakçının {7}8 m{8} çevresine darbe yağdırır.{9}\nBu alandaki tüm düşmanlar {10}%70{11} yavaşlar ve her saniye {12}{13} birim{14} hasar alır. {15}\nBu auradaki düşman karakterler her sınıf yeteneği kullandığında tapınakçı onlara ek {16}{17} birim{18} hasar verir ve onları kendine çeker. {19}\nEtki sona erdiğinde tapınakçı son darbeyi indirir: alandaki tüm düşmanlar {20}{21} birim{22} hasar alır ve {23}{24} sn{25} boyunca korkuyla kaçar.{26}\n{27}6{28} ejderha gözyaşı harcar. Yeteneğin hasarı gözyaşlarının kalitesine bağlıdır.{29}\n{30}{31}
+R2DE0C23E2EC27C1C|{1}{2}{3}\nOzanın büyüleyici şarkısı {4}{5} m{6} içindeki tüm grup ya da takım üyelerinden rastgele bir olumsuz büyü etkisini kaldırır ve {7}{8} sn{9} boyunca yavaşlatma ve hareketsiz kılma etkilerine bağışıklık verir.{10}\nBüyü etkisi başarıyla kaldırılırsa {19}{20} sn{21} boyunca {14}Hız{15} değerini {16}{17}{18} artıran {11}"{12}"{13} etkisini uygular.{22}\nAyrıca sonraki {29}{30} sn{31} boyunca her {26}{27} sn{28} de rastgele bir olumsuz büyü etkisini daha kaldıran {23}"{24}"{25} etkisini uygular.{32}
+R80D1B82E2030C439|{1}{2}"{3}"{4} ve {5}"{6}"{7} yetenekleri isabet ettiğinde hedefe {11}{12}{13} kademeli {8}"{9}"{10} etkisini uygular ({14}20{15} kez birikir).{16}\n{35}"{36}"{37} etkisi altındaki düşman, {17}"{18}"{19}, {20}"{21}"{22}, {23}"{24}"{25}, {26}"{27}"{28}, {29}"{30}"{31} ve {32}"{33}"{34} dışındaki büyülerden büyücüden hasar aldığında, bir kademe harcanarak ayrıca {38}{39} birim{40} buz hasarı ve aynı miktarda elektrik hasarı alır.{41}
+RF36826556C6A5A14|{1}{2}"{3}"{4} ve {5}"{6}"{7} yetenekleri isabet ettiğinde {8}%{9}{10} olasılıkla hedefe {13}"{14}"{15} etkisinden {11}2{12} kademe uygular ({16}20{17} kez birikir).{18}\n{37}"{38}"{39} etkisi altındaki düşman, {19}"{20}"{21}, {22}"{23}"{24}, {25}"{26}"{27}, {28}"{29}"{30}, {31}"{32}"{33} ve {34}"{35}"{36} dışındaki büyülerden büyücüden hasar aldığında, bir kademe harcanarak ayrıca {40}{41} birim{42} buz hasarı ve aynı miktarda elektrik hasarı alır.{43}
+RCAF91CA7EA7E1542|{1}{2}{3}\nBu gelişim aşaması Tapınakçıya şu imkânları verir:{4}\n{5}"{6}"{7} etkisi süre dolarak biterse kurban ayrıca {8}{9} birim{10} Işık hasarı alır.{11}\nAyrıca {12}"{13}"{14} etkisi süre dolarak biterse kurban ayrıca {15}{16} birim{17} Işık hasarı alır.{18}\nTapınakçı {19}"{20}"{21} ya da {22}"{23}"{24} yeteneğini kullanırsa etkilerden biri erken kaldırılır ve süre dolmuş gibi aynı hasarı verir.{25}\nHedefte iki etki birden varsa önce {26}"{27}"{28} kaldırılır.{29}\nBu hasar {30}"Yakma"{31} ve {32}"Lanet"{33} hasarını etkileyen gelişim aşamalarıyla artar.{34}
+R4D15336789C5F161|{1}{2}{3}\n{4}"{5}"{6} yeteneği savaşçıya {7}"{8}"{9} etkisini uygular. Etkinin temel süresi {10}{11} sn{12} dir ve {16}"{17}"{18} yeteneğinin öğrenilen her rütbesi için {13}{14} sn{15} uzar. {19}\n{20}"{21}"{22}: {23}\nYaratıklardan alınan hasar {24}%{25}{26} azalır. Ayrıca {27}"{28}"{29}, {30}"{31}"{32} ve {33}"{34}"{35} ana hedefin {36}{37} m{38} çevresindeki tüm yaratıklara hasar verir. Bu yeteneklerin ve {39}"{40}"{41} yeteneğinin yaratıklara verdiği hasar {42}%{43}{44} artar.{45}
+R697846C66D09E1AA|{1}Nekromant bir ritüel yaparak kendine ve hizmetkârına {5}{6}{7} saniye boyunca {2}"{3}"{4} etkisini uygular. {8}\nBu etki sürerken: {9}\nNekromantın verdiği hasar {10}%{11}{12} artar ve yetenekler hareket halindeyken hazırlanıp sürdürülebilir.{13}\n{14}Muhafız{15} saldırılarıyla ek bir {16}"{17}"{18} kademesi uygular.{19}\n{20}Kadavra{21} her saldırıda hedefe {22}"{23}"{24} etkisi bulaştırır. Etkinin gücü yardımcının rütbesine karşılık gelir.{25}\n{26}Ruh Boğan{27} ayrıca tüm verilen iyileştirmeyi {28}%{29}{30} artırır.{31}\n{32}"Saldırı Yönü"{33} ya da {34}"Destek Yönü"{35} etkinken nekromant her saniye ayrıca {36}1{37} damla kan kazanır.{38}\n{39}4{40} ejderha gözyaşı harcar. Gözyaşı kalitesi arttıkça etki süresi uzar.{41}\n{42}{43}
+R3FF390F32C14022C|{1}{2}"{3}"{4}, {5}"{6}"{7}, {8}"{9}"{10}, {11}"{12}"{13}, {14}"{15}"{16}, {17}"{18}"{19} ve {20}"{21}"{22} yetenekleri {23}%{24}{25} olasılıkla izciye {26}"{27}"{28} etkisini verir; bu etki {29}{30} sn{31} boyunca sonraki taktik yeteneği teçhizat harcamadan kullanmaya izin verir.{32}\n{33}{34}\n{35}"{36}"{37} etkisini alma olasılığı {38}%{39}{40} artar. Ayrıca etkiyi aldığında izci en yüksek sağlığının {41}%{42}{43} kadar iyileşir. İyileştirme izcinin {44}Dayanıklılığıyla{45} artar.{46}\nTaktik yetenekler şunlardır: {47}"{48}"{49}, {50}"{51}"{52}, {53}"{54}"{55}, {56}"{57}"{58} ve {59}"{60}"{61}.{62}
+R0F36EDD3375C2E3D|{1}{2}"{3}"{4}, {5}"{6}"{7}, {8}"{9}"{10}, {11}"{12}"{13}, {14}"{15}"{16} ya da {17}"{18}"{19} büyülerinden sonra büyücü {20}%20{21} olasılıkla {22}"{23}"{24} etkisini alır; bu etki element gücü gerektiren herhangi bir büyüyü element harcamadan kullanmaya izin verir.{25}\nHarcanan her {26}"{27}"{28} kademesi için büyücü {31}"{32}"{33} etkisinden {29}1{30} kademe kazanır. {34}"{35}"{36} etkisi varken {37}"{38}"{39}, {40}"{41}"{42}, {43}"{44}"{45} ve {46}"{47}"{48} büyülerini kullanan büyücü tüm {49}"{50}"{51} kademelerini emer ve ek {52}{53}{54} buz hasarı ile aynı miktarda elektrik hasarı verir.{55}\nYeniden tetiklenmesi ancak {56}{57} sn{58} sonra mümkündür.{59}
+R21302C9DC46CC4F7|{1}{2}{3}\nMühendis hava desteği çağırır ve {4}4 sn{5} sonra belirtilen alana eşi görülmemiş güçte bir mana bombası düşer; bomba alandaki tüm düşmanlara {6}{7} birim{8} hasar verir, onları {9}4 sn{10} sersemletir ve {11}1 sn{12} kör eder.{13}\nBomba ardında {14}15 sn{15} boyunca mana yayılımıyla kirlenmiş bir alan bırakır; bu alan her saniye düşmanları {18}{19} sn{20} boyunca {16}yavaşlatır{17}, en yüksek sağlıklarını düşürür ve {23}"{24}"{25} etkisinin her kademesi için aldıkları hasarı {21}%1{22} artırır.{26}\n{27}{28}{29}{30}\nBu alandaki düşmanlar her saniye {33}{34} sn{35} boyunca {31}savunmasız{32} kalır.{36}\nCanavarlar ise yalnızca bomba düştüğü anda {39}{40} sn{41} boyunca {37}savunmasız{38} kalır; {42}"{43}"{44} etkisinde kalmaya devam etmek onları {45}savunmasız{46} yapmaz.{47}\n{48}10{49} ejderha gözyaşı harcar. Yeteneğin hasarı gözyaşlarının kalitesine bağlıdır.{50}\n{51}{52}
+RD78E34937E731035|{1}Nekromant {2}{3} sn{4} boyunca bir karanlık yaratığı çağırır.{5}\n{6}{7}{8}{9}\nEl en yakın düşmanı izler ve {10}{11} sn{12} de bir saldırır. El'in her darbesi {16}8 m{17} içinde {13}{14} birim{15} Karanlık hasarı verir.{18}\n{19}{20}{21}{22}\nEl hedefi yerinde tutar, onu sersemletir ve {25}3 sn{26} boyunca her saniye hedefin en yüksek sağlığının {23}%10{24} u kadar hasar verir.{27}\n{28}Hedef yalnızca bir kahraman olabilir{29}{30}\n{31}{32}{33}{34}\nEl ortaya çıktığında {35}40 m{36} içindeki tüm grup üyelerine {40}5 sn{41} boyunca her saniye hedefin en yüksek sağlığının {42}%10{43} unu yenileyen {37}"{38}"{39} etkisini uygular.{44}\nEl alan saldırılarından {45}%90{46} daha az hasar alır.{47}\n{48}El'in aldığı hiçbir iyileştirme etki etmez.{49}{50}\n{51}5{52} ejderha gözyaşı harcar. Gözyaşı kalitesi arttıkça etki süresi uzar ve yeteneğin bekleme süresi kısalır.{53}\n{54}{55}
+R866BAD2D9BCD34C3|{1}Rahip {5}{6} sn{7} boyunca çevresinde {2}{3} m{4} yarıçaplı koruyucu bir aura sürdürür.{8}\nKale içindeki bir takım üyesinin sağlığı {9}%{10}{11} altına düşerse en yüksek sağlığının {12}%{13}{14} kadar iyileşir (yetenek süresince yalnızca bir kez).{15}\nAyrıca Kale'deki bir grup üyesi her hasar aldığında auradaki tüm grup üyeleri {19}{20} sn{21} boyunca {16}"{17}"{18} etkisini alır.{22}\n{23}{24}{25}{26}\nKale'deki bir grup üyesi hasar aldığında auradaki tüm grup üyeleri {30}{31} sn{32} boyunca {33}%60{34} etkinlikle {27}"{28}"{29} etkisini alır.{35}\n{36}{37}{38}{39}\nAuranın uyguladığı {40}"{41}"{42} etkisinin etkinliği {43}3.{44} rütbeye karşılık gelir, süresi ise {45}{46} sn{47} olur.{48}\n6 ejderha gözyaşı harcar. İyileştirmenin etkinliği gözyaşlarının kalitesine bağlıdır.{49}\n{50}{51}
+!FEA4A3BFFF3BBFB8|{1}{2}{3}, {4}, {5}. seviye ({6}{7}{8}){9}{10}
+RB337BD66DF917BA3|Zırh Efsunu Tomarı
+R31775DB066E588CE|Silah Efsunu Tomarı
+RB9DE7D71B79B898D|Bulunan tomarı Anton'a göster
+RE0E78EE9A4EBA4B9|Tomar burada kullanılamaz!
+RCBD0E32AE4246D3B|Eski Valir dilindeki tomarı göster
+REB71B1C2CC08CA8D|Rastgele Binek Tomarı
+RE5EF2C36A17276C9|Rastgele Binek Tomarı Parçası
+R145300E33B7A1AA7|{1}1 tomar {2} x5 ile takas edilebilir.{3}
+R06BCC36EDF8C662C|{1}1 tomar {2} x5 ile takas edilebilir.{3}
+RAE74A26E15487BED|{1}1 tomar {2} x50 ile takas edilebilir.{3}
+RB7BDF1A055199D4B|{1}1 tomar {2} x50 ile takas edilebilir.{3}
