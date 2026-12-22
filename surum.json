@@ -1,5 +1,5 @@
 {
-    "surum":  25,
+    "surum":  26,
     "dosyalar":  [
                      {
                          "yol":  "Allods Trium Launcher.bat",
@@ -35,7 +35,7 @@
                      },
                      {
                          "yol":  "src/AllodsPack.cs",
-                         "sha256":  "69CCE739D3F97E983E4E632D3041B22DB4EF4BEF80C9331A3715B60E1A79F33C"
+                         "sha256":  "1E1D6EE03D4E3DAF1277B37FC9E95588FAA2CFDD8AFC8FCFB62E455D18BB8414"
                      },
                      {
                          "yol":  "src/Arayuz.ps1",
@@ -67,7 +67,7 @@
                      },
                      {
                          "yol":  "veri/ek_ceviriler.txt",
-                         "sha256":  "80AB2751405D40A85BDAA4B6E98A8FCF0538605686BB5DDF95F733D6BC1076B0"
+                         "sha256":  "0125EE291BA065A962C4124FA83E288A699EE4C03D5CA96524C07BC5B462789F"
                      },
                      {
                          "yol":  "veri/esleme.txt",
