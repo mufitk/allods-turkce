@@ -39,7 +39,7 @@
         },
         {
             "yol": "src/Arayuz.ps1",
-            "sha256": "560652A56CAB451E8AA7EFE38461188770E22819527B4F3C1794419502E54553"
+            "sha256": "49ADEABF4CBEFF772C18F0E42C81E570F62471DF88745CF0D5EAE9302C8CB6DF"
         },
         {
             "yol": "src/Baslat.ps1",
@@ -91,7 +91,7 @@
         },
         {
             "yol": "veri/gorsel_logo.txt",
-            "sha256": "42DE8C41752DC2A12BC742FAD6ED1B787430EE79F848545293E645F4EA1A5076"
+            "sha256": "446B38691FDABA8B64DACF95ECEC3B9EC4B12B3084671C65E0598B21FF5E1B66"
         }
     ]
 }

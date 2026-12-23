@@ -6,12 +6,12 @@ Add-Type -AssemblyName System.Windows.Forms, System.Drawing, Microsoft.VisualBas
 
 # Allods Trium temasi: afisle uyumlu koyu orman yesili, zumrut ve altin; turkuaz vurgu
 $global:ATRenk = @{
-    Zemin = [System.Drawing.Color]::FromArgb(10, 28, 24);   Panel = [System.Drawing.Color]::FromArgb(16, 40, 34)
-    Altin = [System.Drawing.Color]::FromArgb(236, 196, 110); Yazi = [System.Drawing.Color]::FromArgb(226, 236, 222)
-    Soluk = [System.Drawing.Color]::FromArgb(150, 172, 160); Secili = [System.Drawing.Color]::FromArgb(240, 210, 140)
-    Koyu = [System.Drawing.Color]::FromArgb(14, 26, 16); Cizgi = [System.Drawing.Color]::FromArgb(50, 96, 80)
-    Baslik = [System.Drawing.Color]::FromArgb(30, 70, 52); Yesil = [System.Drawing.Color]::FromArgb(120, 220, 150)
-    Mavi = [System.Drawing.Color]::FromArgb(60, 180, 120); Turkuaz = [System.Drawing.Color]::FromArgb(120, 230, 200)
+    Zemin = [System.Drawing.Color]::FromArgb(16, 13, 9);   Panel = [System.Drawing.Color]::FromArgb(26, 21, 14)
+    Altin = [System.Drawing.Color]::FromArgb(236, 196, 110); Yazi = [System.Drawing.Color]::FromArgb(243, 230, 200)
+    Soluk = [System.Drawing.Color]::FromArgb(176, 160, 130); Secili = [System.Drawing.Color]::FromArgb(240, 210, 140)
+    Koyu = [System.Drawing.Color]::FromArgb(28, 18, 6); Cizgi = [System.Drawing.Color]::FromArgb(110, 84, 40)
+    Baslik = [System.Drawing.Color]::FromArgb(60, 44, 20); Yesil = [System.Drawing.Color]::FromArgb(120, 220, 150)
+    Mavi = [System.Drawing.Color]::FromArgb(214, 168, 84); Turkuaz = [System.Drawing.Color]::FromArgb(240, 200, 120)
 }
 $global:ATYazitipi = 'Palatino Linotype'
 
@@ -239,9 +239,9 @@ function Show-Arayuz($surum, $onceki) {
             $w = $s.ClientSize.Width; $h = $s.ClientSize.Height
             $cer = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point($w, $h)), [System.Drawing.Color]::FromArgb(110, 84, 40), [System.Drawing.Color]::FromArgb(236, 196, 110))
             $g.FillRectangle($cer, 0, 0, $w, $h)
-            $ic = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 10)), (New-Object System.Drawing.Point(0, ($h - 10))), [System.Drawing.Color]::FromArgb(14, 40, 34), [System.Drawing.Color]::FromArgb(6, 20, 18))
+            $ic = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 10)), (New-Object System.Drawing.Point(0, ($h - 10))), [System.Drawing.Color]::FromArgb(26, 21, 14), [System.Drawing.Color]::FromArgb(10, 8, 6))
             $g.FillRectangle($ic, 10, 10, $w - 20, $h - 20); if ($v.Doku) { $g.FillRectangle($v.Doku, 10, 10, $w - 20, $h - 20) }
-            $g.DrawRectangle((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(70, 100, 60), 1)), 10, 10, $w - 21, $h - 21)
+            $g.DrawRectangle((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(120, 92, 44), 1)), 10, 10, $w - 21, $h - 21)
             # logo: ALLODS / TRIUM LAUNCHER
             if (-not $v.LogoYol) {
                 $lf = Get-Yazi $global:ATYazitipi 36 'Bold'
@@ -254,12 +254,12 @@ function Show-Arayuz($surum, $onceki) {
             $g.DrawString($global:ATMetin2[$global:ATDil].Alt, (Get-Yazi 'Constantia' 8.5), (Get-Firca $r.Soluk), (New-Object System.Drawing.RectangleF(0, 573, $w, 18)), $so)
             # durum yazisi ve ilerleme cubugu
             $g.DrawString($v.Durum, (Get-Yazi 'Constantia' 9.5), (Get-Firca $r.Yazi), 178, 494)
-            $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(6, 20, 18))), 180, 516, 400, 22)
+            $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(10, 8, 6))), 180, 516, 400, 22)
             $dolu = [int](396 * [Math]::Min(1.0, [double]$v.Ilerleme))
             if ($dolu -gt 0) {
-                $mb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 518)), (New-Object System.Drawing.Point(0, 536)), [System.Drawing.Color]::FromArgb(150, 245, 180), [System.Drawing.Color]::FromArgb(28, 140, 90))
+                $mb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 518)), (New-Object System.Drawing.Point(0, 536)), [System.Drawing.Color]::FromArgb(255, 232, 160), [System.Drawing.Color]::FromArgb(176, 120, 36))
                 $g.FillRectangle($mb, 182, 518, $dolu, 18)
-                for ($x = 182 + 66; $x -lt 182 + $dolu; $x += 66) { $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(8, 50, 34))), $x, 518, 2, 18) }
+                for ($x = 182 + 66; $x -lt 182 + $dolu; $x += 66) { $g.FillRectangle((Get-Firca ([System.Drawing.Color]::FromArgb(60, 40, 12))), $x, 518, 2, 18) }
             }
             $g.DrawRectangle((New-Object System.Drawing.Pen($r.Altin, 1.5)), 180, 516, 400, 22)
         } catch { Write-CizimHata $_ }
@@ -280,9 +280,9 @@ function Show-Arayuz($surum, $onceki) {
             param($s, $e)
             try {
                 $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'; $t = $s.Tag
-                $g.Clear([System.Drawing.Color]::FromArgb(13, 37, 31))
+                $g.Clear([System.Drawing.Color]::FromArgb(24, 19, 12))
                 $yol = New-Yuvarlak 1 1 53 53 7
-                $ic = if ($t.Ustte) { [System.Drawing.Color]::FromArgb(40, 84, 60) } else { [System.Drawing.Color]::FromArgb(20, 46, 36) }
+                $ic = if ($t.Ustte) { [System.Drawing.Color]::FromArgb(70, 54, 26) } else { [System.Drawing.Color]::FromArgb(30, 24, 14) }
                 $g.FillPath((Get-Firca $ic), $yol); $g.DrawPath((New-Object System.Drawing.Pen($r.Altin, $(if ($t.Ustte) { 2.5 } else { 1.5 }))), $yol)
                 $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'
                 $g.DrawString($t.Simge, (Get-Yazi 'Segoe UI Emoji' 15), (Get-Firca $r.Altin), (New-Object System.Drawing.RectangleF(0, 4, 56, 30)), $so)
@@ -338,7 +338,7 @@ function Show-Arayuz($surum, $onceki) {
                 & $v.AfisCiz $g $v.Afisler[$sira % $n] $t 1.0
                 if ($n -gt 1 -and $ic -gt 6.8) { & $v.AfisCiz $g $v.Afisler[($sira + 1) % $n] $t (($ic - 6.8) / 1.2) }
                 # alt kenar karartma: yazilar okunsun, yuz acik kalsin
-                $kb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 108)), (New-Object System.Drawing.Point(0, 198)), [System.Drawing.Color]::FromArgb(0, 4, 20, 16), [System.Drawing.Color]::FromArgb(190, 4, 20, 16))
+                $kb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 108)), (New-Object System.Drawing.Point(0, 198)), [System.Drawing.Color]::FromArgb(0, 10, 8, 6), [System.Drawing.Color]::FromArgb(200, 10, 8, 6))
                 $g.FillRectangle($kb, 0, 110, $w, 86)
             } else {
                 # gokyuzu: lacivert -> mor -> turuncu
@@ -377,8 +377,8 @@ function Show-Arayuz($surum, $onceki) {
             }
             # isik huzmesi: 9 saniyede bir afisin ustunden gecer
             $hx = [float]((($t * 110) % ($w + 900)) - 300)
-            $hb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF($hx, 0)), (New-Object System.Drawing.PointF(($hx + 180), 60)), [System.Drawing.Color]::FromArgb(0, 200, 255, 220), [System.Drawing.Color]::FromArgb(0, 200, 255, 220))
-            $hc = New-Object System.Drawing.Drawing2D.ColorBlend(3); $hc.Colors = @([System.Drawing.Color]::FromArgb(0, 200, 255, 220), [System.Drawing.Color]::FromArgb(46, 210, 255, 230), [System.Drawing.Color]::FromArgb(0, 200, 255, 220)); $hc.Positions = [float[]]@(0, 0.5, 1); $hb.InterpolationColors = $hc
+            $hb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF($hx, 0)), (New-Object System.Drawing.PointF(($hx + 180), 60)), [System.Drawing.Color]::FromArgb(0, 255, 220, 150), [System.Drawing.Color]::FromArgb(0, 255, 220, 150))
+            $hc = New-Object System.Drawing.Drawing2D.ColorBlend(3); $hc.Colors = @([System.Drawing.Color]::FromArgb(0, 255, 220, 150), [System.Drawing.Color]::FromArgb(50, 255, 230, 170), [System.Drawing.Color]::FromArgb(0, 255, 220, 150)); $hc.Positions = [float[]]@(0, 0.5, 1); $hb.InterpolationColors = $hc
             $g.FillRectangle($hb, 0, 0, $w, $h)
             # suzulen cicek yapraklari ve kivilcimlar
             foreach ($p in $v.Parcalar) {
@@ -387,13 +387,13 @@ function Show-Arayuz($surum, $onceki) {
                 $al = [int](120 + 100 * [Math]::Sin($t * 1.3 + $p.Evre)); $al = [Math]::Max(30, [Math]::Min(230, $al))
                 if ($p.Tur -eq 0) {
                     $g.TranslateTransform($px, $py); $g.RotateTransform([float](($t * 40 * $p.Hiz + $p.Evre * 57) % 360))
-                    $yb = Get-Firca ([System.Drawing.Color]::FromArgb($al, 210, 255, 224)); $bo = [float]$p.Boy
+                    $yb = Get-Firca ([System.Drawing.Color]::FromArgb($al, 255, 236, 180)); $bo = [float]$p.Boy
                     for ($k = 0; $k -lt 5; $k++) { $g.RotateTransform(72); $g.FillEllipse($yb, [float](-$bo / 4), [float](-$bo), [float]($bo / 2), $bo) }
-                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb($al, 150, 255, 170))), [float](-$bo / 5), [float](-$bo / 5), [float]($bo / 2.5), [float]($bo / 2.5))
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb($al, 255, 200, 110))), [float](-$bo / 5), [float](-$bo / 5), [float]($bo / 2.5), [float]($bo / 2.5))
                     $g.ResetTransform()
                 } else {
-                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb([int]($al / 3), 120, 255, 190))), [float]($px - 4), [float]($py - 4), 8, 8)
-                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb($al, 220, 255, 230))), [float]($px - 1.5), [float]($py - 1.5), 3, 3)
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb([int]($al / 3), 255, 190, 90))), [float]($px - 4), [float]($py - 4), 8, 8)
+                    $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb($al, 255, 244, 210))), [float]($px - 1.5), [float]($py - 1.5), 3, 3)
                 }
             }
             # hos geldin yazisi
@@ -424,8 +424,8 @@ function Show-Arayuz($surum, $onceki) {
     $u.PanelCiz = {
         param($g, $w, $h, $baslik)
         $r = $global:ATRenk
-        $g.Clear([System.Drawing.Color]::FromArgb(10, 30, 26)); if ($global:AllodsUI.Doku) { $g.FillRectangle($global:AllodsUI.Doku, 0, 0, $w, $h) }
-        $bb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point(0, 28)), [System.Drawing.Color]::FromArgb(44, 86, 62), [System.Drawing.Color]::FromArgb(20, 46, 36))
+        $g.Clear([System.Drawing.Color]::FromArgb(20, 16, 11)); if ($global:AllodsUI.Doku) { $g.FillRectangle($global:AllodsUI.Doku, 0, 0, $w, $h) }
+        $bb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point(0, 28)), [System.Drawing.Color]::FromArgb(70, 52, 24), [System.Drawing.Color]::FromArgb(30, 24, 14))
         $g.FillRectangle($bb, 0, 0, $w, 28)
         $g.DrawLine((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(190, 160, 80), 1)), 0, 28, $w, 28)
         $g.DrawString($baslik, (Get-Yazi $global:ATYazitipi 11 'Bold'), (Get-Firca $r.Altin), 12, 4)
@@ -488,62 +488,84 @@ function Show-Arayuz($surum, $onceki) {
     })
     $f.Controls.Add($u.DurumKutu)
 
-    # ---- dil dugmeleri ----
-    $y = 468
+    # ---- dil dugmeleri: kabartmali; fare ustune gelince hafifce kalkar ve parlar ----
+    $y = 462
     foreach ($kod in $global:ATDiller.Keys) {
-        $d = New-Object System.Windows.Forms.Panel; $d.Size = New-Object System.Drawing.Size(126, 34); $d.Location = New-Object System.Drawing.Point(30, $y)
-        $d.Tag = $kod; $d.Cursor = [System.Windows.Forms.Cursors]::Hand; Set-CiftTampon $d; $d.Region = New-Object System.Drawing.Region((New-Yuvarlak 0 0 126 34 16))
+        $d = New-Object System.Windows.Forms.Panel; $d.Size = New-Object System.Drawing.Size(140, 40); $d.Location = New-Object System.Drawing.Point(24, $y)
+        $d.Tag = @{ Kod = $kod; Ustte = $false; Kalk = 0.0 }; $d.Cursor = [System.Windows.Forms.Cursors]::Hand; Set-CiftTampon $d
         $d.Add_Paint({
             param($s, $e)
             try {
-                $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'; $sec = $s.Tag -eq $global:ATDil
-                $g.Clear([System.Drawing.Color]::FromArgb(8, 24, 21))
-                $yol = New-Yuvarlak 1 1 123 31 15
-                if ($sec) {
-                    $b = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 0)), (New-Object System.Drawing.Point(0, 34)), [System.Drawing.Color]::FromArgb(252, 230, 170), [System.Drawing.Color]::FromArgb(214, 168, 84))
-                    $g.FillPath($b, $yol)
-                } else { $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb(22, 52, 40))), $yol) }
-                $g.DrawPath((New-Object System.Drawing.Pen($r.Altin, 1.5)), $yol)
+                $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'; $sec = $s.Tag.Kod -eq $global:ATDil
+                $g.Clear([System.Drawing.Color]::FromArgb(14, 11, 8)); $k = [float]$s.Tag.Kalk; $oy = 4 - 3 * $k
+                # golge
+                $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb([int](90 + 60 * $k), 0, 0, 0))), (New-Yuvarlak 9 ([int]($oy + 4)) 124 31 6))
+                if ($sec -or $k -gt 0.05) {
+                    $pp = New-Object System.Drawing.Drawing2D.GraphicsPath; $pp.AddEllipse(0, [float]($oy - 4), 140, 42)
+                    $pb = New-Object System.Drawing.Drawing2D.PathGradientBrush($pp); $pb.CenterColor = [System.Drawing.Color]::FromArgb([int]($(if ($sec) { 90 } else { 0 }) + 70 * $k), 240, 184, 74); $pb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 240, 184, 74))
+                    $g.FillPath($pb, $pp)
+                }
+                $yol = New-Yuvarlak 6 ([int]$oy) 128 30 6
+                if ($sec) { $c1 = [System.Drawing.Color]::FromArgb(255, 240, 184); $c2 = [System.Drawing.Color]::FromArgb(168, 116, 31) } else { $c1 = [System.Drawing.Color]::FromArgb([int](42 + 20 * $k), [int](36 + 16 * $k), 24); $c2 = [System.Drawing.Color]::FromArgb(18, 15, 10) }
+                $b = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF(0, $oy)), (New-Object System.Drawing.PointF(0, ($oy + 30))), $c1, $c2)
+                if ($sec) { $cb = New-Object System.Drawing.Drawing2D.ColorBlend(4); $cb.Colors = @($c1, [System.Drawing.Color]::FromArgb(226, 176, 79), [System.Drawing.Color]::FromArgb(168, 116, 31), [System.Drawing.Color]::FromArgb(201, 146, 54)); $cb.Positions = [float[]]@(0, 0.45, 0.56, 1); $b.InterpolationColors = $cb }
+                $g.FillPath($b, $yol)
+                # ust parlak cizgi, alt koyu kenar: kabartma
+                $g.DrawLine((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb($(if ($sec) { 230 } else { 50 }), 255, 255, 255), 1)), 12, [float]($oy + 1.5), 128, [float]($oy + 1.5))
+                $g.DrawLine((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(150, 0, 0, 0), 2)), 12, [float]($oy + 28), 128, [float]($oy + 28))
+                $g.DrawPath((New-Object System.Drawing.Pen($(if ($sec -or $k -gt 0.5) { [System.Drawing.Color]::FromArgb(255, 227, 154) } else { [System.Drawing.Color]::FromArgb(122, 95, 42) }), 1.2)), $yol)
                 $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'; $so.LineAlignment = 'Center'
-                $g.DrawString($global:ATDiller[$s.Tag], (Get-Yazi $global:ATYazitipi 11 $(if ($sec) { 'Bold' } else { 'Regular' })), (Get-Firca $(if ($sec) { $r.Koyu } else { $r.Yazi })), (New-Object System.Drawing.RectangleF(0, 1, 126, 32)), $so)
+                $g.DrawString($global:ATDiller[$s.Tag.Kod], (Get-Yazi $global:ATYazitipi 11 'Bold'), (Get-Firca $(if ($sec) { [System.Drawing.Color]::FromArgb(28, 18, 6) } elseif ($k -gt 0.5) { [System.Drawing.Color]::FromArgb(255, 227, 154) } else { $r.Yazi })), (New-Object System.Drawing.RectangleF(6, $oy, 128, 30)), $so)
             } catch { Write-CizimHata $_ }
         })
-        $d.Add_Click({ param($s) try { if (-not $global:AllodsUI.Kilit) { Set-PencereDili $s.Tag } } catch { Yaz-Gunluk "dil dugmesi: $($_.Exception.Message)" } })
-        $f.Controls.Add($d); $u.Diller[$kod] = $d; $y += 38
+        $d.Add_MouseEnter({ param($s) $s.Tag.Ustte = $true })
+        $d.Add_MouseLeave({ param($s) $s.Tag.Ustte = $false })
+        $d.Add_Click({ param($s) try { if (-not $global:AllodsUI.Kilit) { Set-PencereDili $s.Tag.Kod } } catch { Yaz-Gunluk "dil dugmesi: $($_.Exception.Message)" } })
+        $f.Controls.Add($d); $u.Diller[$kod] = $d; $y += 42
     }
 
-    # ---- yuvarlak "Oyunu baslat" ----
-    $u.Baslat = New-Object System.Windows.Forms.Panel; $u.Baslat.Size = New-Object System.Drawing.Size(150, 150); $u.Baslat.Location = New-Object System.Drawing.Point(592, 438)
-    $bp = New-Object System.Drawing.Drawing2D.GraphicsPath; $bp.AddEllipse(0, 0, 150, 150); $u.Baslat.Region = New-Object System.Drawing.Region($bp)
-    $u.Baslat.Cursor = [System.Windows.Forms.Cursors]::Hand; Set-CiftTampon $u.Baslat
+    # ---- altin "OYNA" plakasi: nefes alir gibi parlar, ustunden isik gecer; fare ustundeyken buyur ----
+    $u.Baslat = New-Object System.Windows.Forms.Panel; $u.Baslat.Size = New-Object System.Drawing.Size(166, 100); $u.Baslat.Location = New-Object System.Drawing.Point(584, 466)
+    $u.Baslat.Cursor = [System.Windows.Forms.Cursors]::Hand; Set-CiftTampon $u.Baslat; $u.Baslat.Tag = @{ Ustte = $false; Kalk = 0.0 }
+    $u.Baslat.Add_MouseEnter({ param($s) $s.Tag.Ustte = $true })
+    $u.Baslat.Add_MouseLeave({ param($s) $s.Tag.Ustte = $false })
     $u.Baslat.Add_Paint({
         param($s, $e)
         try {
-            $v = $global:AllodsUI; $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
-            $g.Clear([System.Drawing.Color]::FromArgb(8, 24, 21))
-            # nefes: 3 saniyelik yavas soluk; parilti buyuyup kuculur, cekirdek parlar
-            $t = ([DateTime]::Now - $v.Zaman0).TotalSeconds; $nabiz = if ($v.Kilit) { 0.15 } else { 0.5 - 0.5 * [Math]::Cos($t * 2 * [Math]::PI / 3) }
-            $hr = 52 + 20 * $nabiz
-            $pp = New-Object System.Drawing.Drawing2D.GraphicsPath; $pp.AddEllipse([float](75 - $hr - 8), [float](75 - $hr - 8), [float](2 * $hr + 16), [float](2 * $hr + 16))
-            $pb = New-Object System.Drawing.Drawing2D.PathGradientBrush($pp); $pb.CenterColor = [System.Drawing.Color]::FromArgb([int](120 + 120 * $nabiz), 120, 240, 255); $pb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 60, 200, 230))
-            $cb = New-Object System.Drawing.Drawing2D.Blend(3); $cb.Factors = [float[]]@(0, 0.6, 1); $cb.Positions = [float[]]@(0, 0.35, 1); $pb.Blend = $cb
-            $g.FillPath($pb, $pp)
-            # altin halka (nefesle parlar)
-            $p = [int](40 * $nabiz)
-            $hb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 15)), (New-Object System.Drawing.Point(0, 135)), [System.Drawing.Color]::FromArgb(255, [Math]::Min(255, 240 + $p), [Math]::Min(255, 214 + $p), 140 + $p), [System.Drawing.Color]::FromArgb(150, 100, 36))
-            $g.FillEllipse($hb, 17, 17, 116, 116)
-            $g.DrawEllipse((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(160, 255, 240, 190), 1.5)), 18, 18, 114, 114)
-            # ic: parlak turkuaz kure, ustte parlama
-            $ip = New-Object System.Drawing.Drawing2D.GraphicsPath; $ip.AddEllipse(24, 24, 102, 102)
-            $ib = New-Object System.Drawing.Drawing2D.PathGradientBrush($ip); $ib.CenterPoint = New-Object System.Drawing.PointF(75, 66)
-            $ib.CenterColor = [System.Drawing.Color]::FromArgb(255, [int](110 + 90 * $nabiz), [int](225 + 30 * $nabiz), 255); $ib.SurroundColors = @([System.Drawing.Color]::FromArgb(255, 10, 70, 96))
-            $g.FillPath($ib, $ip)
-            $gb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.Point(0, 28)), (New-Object System.Drawing.Point(0, 72)), [System.Drawing.Color]::FromArgb(110, 255, 255, 255), [System.Drawing.Color]::FromArgb(0, 255, 255, 255))
-            $g.FillEllipse($gb, 40, 28, 70, 40)
+            $v = $global:AllodsUI; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'
+            $g.Clear([System.Drawing.Color]::FromArgb(12, 10, 7))
+            $t = ([DateTime]::Now - $v.Zaman0).TotalSeconds; $n = if ($v.Kilit) { 0.1 } else { 0.5 - 0.5 * [Math]::Cos($t * 2 * [Math]::PI / 2.4) }
+            $k = [float]$s.Tag.Kalk; $b = 1 + 0.03 * $n + 0.04 * $k
+            $pw = [float](150 * $b); $ph = [float](64 * $b); $px = [float](83 - $pw / 2); $py = [float](50 - $ph / 2)
+            # parilti
+            $gp = New-Object System.Drawing.Drawing2D.GraphicsPath; $gp.AddEllipse([float]($px - 16), [float]($py - 20), [float]($pw + 32), [float]($ph + 40))
+            $gb = New-Object System.Drawing.Drawing2D.PathGradientBrush($gp); $gb.CenterColor = [System.Drawing.Color]::FromArgb([int](60 + 130 * $n + 50 * $k), 255, 196, 90); $gb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 255, 196, 90))
+            $g.FillPath($gb, $gp)
+            $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb(150, 0, 0, 0))), (New-Yuvarlak ([int]$px + 2) ([int]$py + 6) ([int]$pw) ([int]$ph) 7))
+            $yol = New-Yuvarlak ([int]$px) ([int]$py) ([int]$pw) ([int]$ph) 7
+            $lb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF(0, $py)), (New-Object System.Drawing.PointF(0, ($py + $ph))), [System.Drawing.Color]::White, [System.Drawing.Color]::Black)
+            $cb = New-Object System.Drawing.Drawing2D.ColorBlend(4); $p = [int](20 * $n)
+            $cb.Colors = @([System.Drawing.Color]::FromArgb(255, 243, 196), [System.Drawing.Color]::FromArgb(240, [Math]::Min(255, 195 + $p), 90), [System.Drawing.Color]::FromArgb(182, 125, 34), [System.Drawing.Color]::FromArgb(217, 164, 65)); $cb.Positions = [float[]]@(0, 0.4, 0.6, 1)
+            $lb.InterpolationColors = $cb; $g.FillPath($lb, $yol)
+            # isik huzmesi: 2.4 saniyede bir soldan saga gecer
+            $g.SetClip($yol); $hx = [float]($px - 60 + (($t % 2.4) / 2.4) * ($pw + 120))
+            $sb = New-Object System.Drawing.Drawing2D.LinearGradientBrush((New-Object System.Drawing.PointF($hx, 0)), (New-Object System.Drawing.PointF(($hx + 50), 0)), [System.Drawing.Color]::FromArgb(0, 255, 255, 255), [System.Drawing.Color]::FromArgb(0, 255, 255, 255))
+            $sc = New-Object System.Drawing.Drawing2D.ColorBlend(3); $sc.Colors = @([System.Drawing.Color]::FromArgb(0, 255, 255, 255), [System.Drawing.Color]::FromArgb(170, 255, 255, 255), [System.Drawing.Color]::FromArgb(0, 255, 255, 255)); $sc.Positions = [float[]]@(0, 0.5, 1); $sb.InterpolationColors = $sc
+            $g.FillRectangle($sb, $hx, $py, 50, $ph); $g.ResetClip()
+            # kabartma: ust beyaz cizgi, alt koyu kenar, ic cerceve
+            $g.DrawLine((New-Object System.Drawing.Pen([System.Drawing.Color]::White, 1.5)), [float]($px + 6), [float]($py + 2), [float]($px + $pw - 6), [float]($py + 2))
+            $g.DrawLine((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(107, 69, 16), 3)), [float]($px + 6), [float]($py + $ph - 2.5), [float]($px + $pw - 6), [float]($py + $ph - 2.5))
+            $g.DrawPath((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(255, 242, 192), 1.5)), $yol)
+            $g.DrawPath((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(110, 107, 69, 16), 1)), (New-Yuvarlak ([int]$px + 5) ([int]$py + 5) ([int]$pw - 10) ([int]$ph - 10) 5))
+            # yukselen kivilcimlar
+            for ($i = 0; $i -lt 10; $i++) {
+                $a = (($t * 0.45 + $i / 10.0) % 1.0); $kx = [float](14 + (($i * 53) % 150)); $ky = [float](96 - $a * 70)
+                $g.FillEllipse((Get-Firca ([System.Drawing.Color]::FromArgb([int](220 * (1 - $a)), 255, 233, 168))), $kx, $ky, 3, 3)
+            }
             $so = New-Object System.Drawing.StringFormat; $so.Alignment = 'Center'; $so.LineAlignment = 'Center'
-            $yazi = $global:ATMetin[$global:ATDil].Baslat -replace ' ', "`n"
-            $g.DrawString($yazi, (Get-Yazi $global:ATYazitipi 14 'Bold, Italic'), (Get-Firca ([System.Drawing.Color]::FromArgb(120, 0, 0, 0))), (New-Object System.Drawing.RectangleF(1, 2, 150, 150)), $so)
-            $g.DrawString($yazi, (Get-Yazi $global:ATYazitipi 14 'Bold, Italic'), (Get-Firca ([System.Drawing.Color]::FromArgb(255, 255, 248))), (New-Object System.Drawing.RectangleF(0, 0, 150, 150)), $so)
+            $yazi = @{ tr = 'OYNA'; en = 'PLAY'; ru = 'ИГРАТЬ' }[$global:ATDil]; $yf = Get-Yazi $global:ATYazitipi ([float](20 * $b)) 'Bold'; $yr = New-Object System.Drawing.RectangleF($px, $py, $pw, $ph)
+            $g.DrawString($yazi, $yf, (Get-Firca ([System.Drawing.Color]::FromArgb(120, 255, 246, 210))), (New-Object System.Drawing.RectangleF($px, ($py + 1.5), $pw, $ph)), $so)
+            $g.DrawString($yazi, $yf, (Get-Firca ([System.Drawing.Color]::FromArgb(40, 24, 6))), $yr, $so)
         } catch { Write-CizimHata $_ }
     })
     $u.Baslat.Add_Click({ try { if (-not $global:AllodsUI.Kilit) { $global:AllodsUI.Form.Tag = $global:ATDil } } catch { Yaz-Gunluk "baslat dugmesi: $($_.Exception.Message)" } })
@@ -553,9 +575,9 @@ function Show-Arayuz($surum, $onceki) {
     $f.Add_MouseDown({ param($s, $e) if ($e.Button -eq 'Left') { [void][ATPencere]::ReleaseCapture(); [void][ATPencere]::SendMessage($s.Handle, 0xA1, 2, 0) } })
     foreach ($d in @(@{ X = 702; Y = '—'; Is = 'kucult' }, @{ X = 728; Y = '✕'; Is = 'kapat' })) {
         $l = New-Object System.Windows.Forms.Label; $l.Text = $d.Y; $l.Tag = $d.Is; $l.Size = New-Object System.Drawing.Size(24, 20); $l.Location = New-Object System.Drawing.Point($d.X, 11)
-        $l.TextAlign = 'MiddleCenter'; $l.Font = Get-Yazi 'Segoe UI' 10 'Bold'; $l.ForeColor = $global:ATRenk.Altin; $l.BackColor = [System.Drawing.Color]::FromArgb(14, 40, 34); $l.Cursor = 'Hand'
-        $l.Add_MouseEnter({ param($s, $e) $s.ForeColor = [System.Drawing.Color]::White; $s.BackColor = $(if ($s.Tag -eq 'kapat') { [System.Drawing.Color]::FromArgb(170, 40, 30) } else { [System.Drawing.Color]::FromArgb(40, 84, 60) }) })
-        $l.Add_MouseLeave({ param($s, $e) $s.ForeColor = $global:ATRenk.Altin; $s.BackColor = [System.Drawing.Color]::FromArgb(14, 40, 34) })
+        $l.TextAlign = 'MiddleCenter'; $l.Font = Get-Yazi 'Segoe UI' 10 'Bold'; $l.ForeColor = $global:ATRenk.Altin; $l.BackColor = [System.Drawing.Color]::FromArgb(26, 21, 14); $l.Cursor = 'Hand'
+        $l.Add_MouseEnter({ param($s, $e) $s.ForeColor = [System.Drawing.Color]::White; $s.BackColor = $(if ($s.Tag -eq 'kapat') { [System.Drawing.Color]::FromArgb(170, 40, 30) } else { [System.Drawing.Color]::FromArgb(70, 54, 26) }) })
+        $l.Add_MouseLeave({ param($s, $e) $s.ForeColor = $global:ATRenk.Altin; $s.BackColor = [System.Drawing.Color]::FromArgb(26, 21, 14) })
         $l.Add_Click({ param($s, $e) if ($s.Tag -eq 'kapat') { $global:AllodsUI.Form.Close() } else { $global:AllodsUI.Form.WindowState = 'Minimized' } })
         $f.Controls.Add($l)
     }
@@ -565,7 +587,15 @@ function Show-Arayuz($surum, $onceki) {
 
     # ---- canlandirma: adalar suzulur, dugme nabiz atar ----
     $u.Zaman = New-Object System.Windows.Forms.Timer; $u.Zaman.Interval = 50
-    $u.Zaman.Add_Tick({ try { $v = $global:AllodsUI; $v.Afis.Invalidate(); $v.Baslat.Invalidate() } catch {} })
+    $u.Zaman.Add_Tick({
+        try {
+            $v = $global:AllodsUI; $v.Afis.Invalidate(); $v.Baslat.Invalidate()
+            foreach ($c in @(@($v.Diller.Values) + $v.Baslat)) {
+                $hedef = if ($c.Tag.Ustte) { 1.0 } else { 0.0 }; $k = [double]$c.Tag.Kalk
+                if ([Math]::Abs($hedef - $k) -gt 0.01) { $c.Tag.Kalk = $k + ($hedef - $k) * 0.35; if ($c -ne $v.Baslat) { $c.Invalidate() } }
+            }
+        } catch {}
+    })
     $u.Zaman.Start()
     $f.Add_FormClosed({ try { $global:AllodsUI.Zaman.Stop() } catch {} })
 
@@ -573,7 +603,7 @@ function Show-Arayuz($surum, $onceki) {
     Set-PencereDili $onceki
     $f.Add_FormClosing({ param($s, $e) if (-not $s.Tag) { $s.Tag = 'iptal' } })
     $f.Show(); $f.Activate()
-    if ($u.LogoYol) { try { $u.Logo = [ATLogoPencere]::new($f, [string[]][IO.File]::ReadAllLines($u.LogoYol), -130, -130, 590, 260); $u.Logo.Baslat() } catch { Yaz-Gunluk "logo: $($_.Exception.Message)"; $u.LogoYol = $null; $f.Invalidate() } }
+    if ($u.LogoYol) { try { $u.Logo = [ATLogoPencere]::new($f, [string[]][IO.File]::ReadAllLines($u.LogoYol), -90, -90, 590, 260); $u.Logo.Baslat() } catch { Yaz-Gunluk "logo: $($_.Exception.Message)"; $u.LogoYol = $null; $f.Invalidate() } }
     $f
 }
 
