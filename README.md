@@ -22,15 +22,15 @@ sunucusundan doğrudan bilgisayarına indirilir; burada oyuna ait metin dosyası
 
 1. [ZIP dosyasını indir](https://github.com/mufitk/allods-turkce/archive/refs/heads/main.zip) ve bir klasöre çıkar.
 2. Oyunu Astrum Play'den (veya VK Play'den) bir kez normal şekilde aç ve kapat.
-3. **`Allods Trium Launcher.bat`** dosyasını çalıştır. İlk açılış bir iki dakika sürer; sonrakiler hızlıdır.
+3. **`AllodsTR.bat`** dosyasını çalıştır. İlk açılış bir iki dakika sürer; sonrakiler hızlıdır.
 4. Masaüstüne **Allods Trium** kısayolu konur. Bundan sonra oyunu oradan aç ve pencere kendiliğinden kapanana kadar bekle.
 
 Açılışta Allods temalı bir pencere çıkar: **Türkçe**, **English** ya da **Русский** düğmesi dili seçer ve pencerenin kendi dilini de o dile çevirir; oyun ancak **Oyunu başlat** düğmesine basınca açılır. Son seçimin hatırlanır.
-Rusça seçilince oyuna dokunulmaz, oyun olduğu gibi açılır. Pencereyi atlamak için `Turkce Oyna.bat tr`, `en` ya da `ru` yazarak çalıştırabilirsin.
+Rusça seçilince oyuna dokunulmaz, oyun olduğu gibi açılır. Pencereyi atlamak için `AllodsTR.bat tr`, `en` ya da `ru` yazarak çalıştırabilirsin.
 
 ### Dile göre addonlar
 
-Önce `multilang.bat` (ya da `Turkce Oyna.bat`) çalıştırılır; açılan pencerede **Addonları kur...** düğmesi her dil için bir klasör göstermeni ister
+Önce `multilang.bat` (ya da `AllodsTR.bat`) çalıştırılır; açılan pencerede **Addonları kur...** düğmesi her dil için bir klasör göstermeni ister
 (varsayılan: bu klasördeki `addons-tr`, `addons-en`, `addons-ru`; istediğin başka bir klasörü de seçebilirsin). Addonlarını (`.pak` dosyası ya da klasör)
 o dilin klasörüne koy; pencerede kurulmasını istemediklerinin işaretini kaldır. Oyunu o dilde açınca işaretli addonlar kurulur, oyundaki aynı adlı addonlar
 önce `yedek\addonlar_en` içine alınır. Başka dile geçince kurulanlar kaldırılıp yedekler geri konur. Klasörde olmayan addonlara dokunulmaz,

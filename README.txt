@@ -27,7 +27,7 @@ GEREKENLER
     (ZIP'in içinden çalıştırma.)
  2. Oyunu Astrum Play'den (veya VK Play'den) bir kez
     normal aç, sonra kapat.
- 3. "Turkce Oyna.bat" dosyasına çift tıkla.
+ 3. "AllodsTR.bat" dosyasına çift tıkla.
     İlk hazırlık bir iki dakika sürer.
  4. Pencere kendiliğinden kapanana kadar bekle.
     Masaüstüne "Allods Turkce" kısayolu konur.
@@ -39,7 +39,7 @@ HER ZAMANKİ KULLANIM
  - Siyah pencereyi kapatma, işi bitince kendisi kapanır.
  - Rusça oynamak için oyunu doğrudan Astrum Play'den
    (veya VK Play'den) aç.
- - Klasörü taşırsan "Turkce Oyna.bat" dosyasını bir kez
+ - Klasörü taşırsan "AllodsTR.bat" dosyasını bir kez
    yeniden çalıştır, kısayol düzelir.
 
 

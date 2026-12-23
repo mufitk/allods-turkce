@@ -2,7 +2,7 @@
     "surum": 27,
     "dosyalar": [
         {
-            "yol": "Allods Trium Launcher.bat",
+            "yol": "AllodsTR.bat",
             "sha256": "351F3C71FD6B4F2C8D4CFDB4EADD26B1F0C4BE24CF2DCAADCFA02AFE583B6672"
         },
         {
@@ -11,15 +11,11 @@
         },
         {
             "yol": "README.md",
-            "sha256": "DC20DE9E8EFC154F609382FB9B8AD7B6A9CA12C8635502F6AA66B4EECC13CA61"
+            "sha256": "90B651EF2BF19A8924513800D0F28364B007F5089ABEBC1E9752197AF8FB802E"
         },
         {
             "yol": "README.txt",
-            "sha256": "EE5615AE8A2F91DBDF91311A59DBC965DD4E12FAE5DDE9082AB096AB75A306EA"
-        },
-        {
-            "yol": "Turkce Oyna.bat",
-            "sha256": "351F3C71FD6B4F2C8D4CFDB4EADD26B1F0C4BE24CF2DCAADCFA02AFE583B6672"
+            "sha256": "F7487A1547F295E7A33296293CEF3C0310DC5A461662DECAFD5445DCEB8FD7CC"
         },
         {
             "yol": "src/Addonlar.ps1",
@@ -43,7 +39,7 @@
         },
         {
             "yol": "src/Baslat.ps1",
-            "sha256": "E23735337C125FB51FAF902893007BF95A38B6CB873DEA4EFEE34EFD05B66747"
+            "sha256": "789BE9C48060DD658F5D665A1C57C2614543DBC92D9294907C92F7E3AAB13E3B"
         },
         {
             "yol": "src/Guncelle.ps1",

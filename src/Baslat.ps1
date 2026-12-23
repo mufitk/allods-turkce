@@ -52,21 +52,23 @@ try {
 
     # Surum 11 ve oncesinden kalan addon dosyalari. Addon cevrilmisse yalnizca geri alma araci durur.
     $geriAl = @(Get-ChildItem -LiteralPath (Join-Path $Yedek 'addonlar') -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -notlike '*_geri' }).Count -gt 0
-    $kalan = @('Turkce Addonlari Kur.bat', 'veri\addon_cevirileri.txt', 'addonlar\Universe.zip', 'addonlar\DemoShowCustomDD.zip', 'cikti\addon_secimi.txt', 'cikti\addonlar_turkce.txt', 'cikti\kurulan_addonlar.txt')
+    $kalan = @('Turkce Addonlari Kur.bat', 'veri\addon_cevirileri.txt', 'addonlar\Universe.zip', 'addonlar\DemoShowCustomDD.zip', 'cikti\addon_secimi.txt', 'cikti\addonlar_turkce.txt', 'cikti\kurulan_addonlar.txt', 'Turkce Oyna.bat', 'Allods Trium Launcher.bat')
     if (-not $geriAl) { $kalan += 'Turkce Addonlari Geri Al.bat', 'src\Addon-Kur.ps1' }
     foreach ($d in $kalan) { $p = Join-Path $Kok $d; if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force } }
     $p = Join-Path $Kok 'addonlar'; if ((Test-Path -LiteralPath $p) -and -not (Get-ChildItem -LiteralPath $p -Force)) { Remove-Item -LiteralPath $p }
     Import-Cekirdek
 
-    # Masaustu kisayolu
+    # Masaustu kisayolu: AllodsTR. Eski "Allods Trium" kisayolu bu klasoru gosteriyorsa kaldirilir.
     try {
-        $bat = Join-Path $Kok 'Allods Trium Launcher.bat'
-        $kisayol = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Allods Trium.lnk'))
+        $bat = Join-Path $Kok 'AllodsTR.bat'; $sh = New-Object -ComObject WScript.Shell; $masa = [Environment]::GetFolderPath('Desktop')
+        $eski = Join-Path $masa 'Allods Trium.lnk'
+        if ((Test-Path -LiteralPath $eski) -and $sh.CreateShortcut($eski).WorkingDirectory -eq $Kok) { Remove-Item -LiteralPath $eski -Force }
+        $kisayol = $sh.CreateShortcut((Join-Path $masa 'AllodsTR.lnk'))
         if ($kisayol.TargetPath -ne $bat) {
             $kisayol.TargetPath = $bat; $kisayol.WorkingDirectory = $Kok
             $exe = Join-Path $oyun 'bin\AOgame.exe'
             if (Test-Path -LiteralPath $exe) { $kisayol.IconLocation = "$exe,0" }
-            $kisayol.Save(); Soyle 'Masaustune "Allods Trium" kisayolu kondu.' Green
+            $kisayol.Save(); Soyle 'Masaustune "AllodsTR" kisayolu kondu.' Green
         }
     } catch { Soyle "Kisayol olusturulamadi: $($_.Exception.Message)" DarkYellow }
 
