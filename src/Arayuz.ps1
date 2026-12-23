@@ -133,11 +133,12 @@ function Get-BaslaticiAdi {
 }
 
 # Pencereyi kurar ve gosterir. Donus: pencere nesnesi. "Oyunu baslat"a basinca $Arayuz.Tag secilen dil (tr / en / ru) olur, kapatilirsa 'iptal'.
-# Kose logosu: launcher klasorundeki logo.gif (yalnizca o bilgisayarda, depoya girmez). Pencerenin sol ust kosesinden disari tasar,
-# arka plani yoktur (katmanli pencere, piksel bazinda saydamlik) ve GIF'in kareleriyle oynar.
+# Kose logosu: veri\gorsel_logo.txt'deki katmanlar (usturlap halkalari + ALLODS yazisi). Pencerenin sol ust kosesinden disari tasar,
+# arka plani yoktur (katmanli pencere, piksel bazinda saydamlik); halkalar kendi hizlarinda doner.
 if (-not ('ATLogoPencere' -as [type])) {
     Add-Type -ReferencedAssemblies System.Windows.Forms, System.Drawing -TypeDefinition @'
-using System; using System.Drawing; using System.Drawing.Imaging; using System.Runtime.InteropServices; using System.Windows.Forms;
+using System; using System.Diagnostics; using System.Drawing; using System.Drawing.Drawing2D; using System.Drawing.Imaging; using System.IO;
+using System.Runtime.InteropServices; using System.Windows.Forms;
 public class ATLogoPencere : Form {
     [StructLayout(LayoutKind.Sequential)] struct PT { public int x, y; public PT(int a, int b) { x = a; y = b; } }
     [StructLayout(LayoutKind.Sequential)] struct SZ { public int cx, cy; public SZ(int a, int b) { cx = a; cy = b; } }
@@ -149,38 +150,48 @@ public class ATLogoPencere : Form {
     [DllImport("gdi32.dll")] static extern bool DeleteDC(IntPtr dc);
     [DllImport("gdi32.dll")] static extern IntPtr SelectObject(IntPtr dc, IntPtr o);
     [DllImport("gdi32.dll")] static extern bool DeleteObject(IntPtr o);
-    Bitmap[] kareler; int[] sureler; int sira; Timer zaman; Form sahip; Point kayma;
-    public ATLogoPencere(Form sahip, string yol, int kx, int ky) {
+    Bitmap[] resim; float[] hiz, mx, my; Bitmap tuval; Timer zaman; Stopwatch saat = Stopwatch.StartNew(); Form sahip; Point kayma;
+    // satir: hiz;merkezX;merkezY;base64 PNG  ("#" ile baslayan satirlar aciklama)
+    public ATLogoPencere(Form sahip, string[] satirlar, int kx, int ky, int en, int boy) {
         this.sahip = sahip; kayma = new Point(kx, ky);
         FormBorderStyle = FormBorderStyle.None; ShowInTaskbar = false; StartPosition = FormStartPosition.Manual;
-        using (Image gif = Image.FromFile(yol)) {
-            int n = 1; try { n = gif.GetFrameCount(FrameDimension.Time); } catch { }
-            kareler = new Bitmap[n]; sureler = new int[n];
-            PropertyItem gecikme = null; try { gecikme = gif.GetPropertyItem(0x5100); } catch { }
-            for (int i = 0; i < n; i++) {
-                if (n > 1) gif.SelectActiveFrame(FrameDimension.Time, i);
-                kareler[i] = new Bitmap(gif.Width, gif.Height, PixelFormat.Format32bppArgb);
-                using (Graphics g = Graphics.FromImage(kareler[i])) g.DrawImage(gif, 0, 0, gif.Width, gif.Height);
-                int d = gecikme != null && gecikme.Value.Length >= 4 * (i + 1) ? BitConverter.ToInt32(gecikme.Value, 4 * i) * 10 : 30;
-                sureler[i] = Math.Max(20, d);
-            }
+        var r = new System.Collections.Generic.List<Bitmap>(); var h = new System.Collections.Generic.List<float>();
+        var x = new System.Collections.Generic.List<float>(); var y = new System.Collections.Generic.List<float>();
+        var ic = System.Globalization.CultureInfo.InvariantCulture;
+        foreach (string s in satirlar) {
+            if (string.IsNullOrWhiteSpace(s) || s.StartsWith("#")) continue;
+            string[] p = s.Trim().Split(';'); if (p.Length != 4) continue;
+            using (var ms = new MemoryStream(Convert.FromBase64String(p[3]))) using (var b = new Bitmap(ms)) r.Add(new Bitmap(b));
+            h.Add(float.Parse(p[0], ic)); x.Add(float.Parse(p[1], ic)); y.Add(float.Parse(p[2], ic));
         }
-        Size = kareler[0].Size;
-        sahip.Move += delegate { Yerlestir(); }; sahip.Resize += delegate { Visible = sahip.WindowState != FormWindowState.Minimized; Yerlestir(); };
-        sahip.FormClosed += delegate { if (zaman != null) zaman.Stop(); Close(); };
-        zaman = new Timer(); zaman.Interval = sureler[0];
-        zaman.Tick += delegate { sira = (sira + 1) % kareler.Length; zaman.Interval = sureler[sira]; Ciz(); };
+        if (r.Count == 0) throw new Exception("logo katmani yok");
+        resim = r.ToArray(); hiz = h.ToArray(); mx = x.ToArray(); my = y.ToArray();
+        tuval = new Bitmap(en, boy, PixelFormat.Format32bppArgb); Size = new Size(en, boy);
+        sahip.Move += delegate { Yerlestir(); };
+        sahip.Resize += delegate { Visible = sahip.WindowState != FormWindowState.Minimized; Yerlestir(); };
+        sahip.FormClosed += delegate { zaman.Stop(); Close(); };
+        zaman = new Timer(); zaman.Interval = 33; zaman.Tick += delegate { Ciz(); };
     }
     protected override CreateParams CreateParams { get { CreateParams c = base.CreateParams; c.ExStyle |= 0x80000 | 0x20 | 0x80 | 0x08000000; return c; } }
     protected override bool ShowWithoutActivation { get { return true; } }
-    public void Baslat() { Yerlestir(); Show(sahip); Ciz(); if (kareler.Length > 1) zaman.Start(); }
-    void Yerlestir() { Location = new Point(sahip.Left + kayma.X, sahip.Top + kayma.Y); }
+    public void Baslat() { Yerlestir(); Show(sahip); Ciz(); zaman.Start(); }
+    void Yerlestir() { Location = new Point(sahip.Left + kayma.X, sahip.Top + kayma.Y); if (IsHandleCreated) Ciz(); }
     void Ciz() {
-        if (!IsHandleCreated) return;
-        Bitmap b = kareler[sira]; IntPtr ekran = GetDC(IntPtr.Zero), dc = CreateCompatibleDC(ekran), hb = IntPtr.Zero, eski = IntPtr.Zero;
+        if (!IsHandleCreated || !Visible) return;
+        float t = (float)saat.Elapsed.TotalSeconds;
+        using (Graphics g = Graphics.FromImage(tuval)) {
+            g.Clear(Color.Transparent); g.SmoothingMode = SmoothingMode.AntiAlias;
+            g.InterpolationMode = InterpolationMode.HighQualityBicubic; g.PixelOffsetMode = PixelOffsetMode.HighQuality; g.CompositingQuality = CompositingQuality.HighQuality;
+            for (int i = 0; i < resim.Length; i++) {
+                g.ResetTransform(); g.TranslateTransform(mx[i], my[i]);
+                if (hiz[i] != 0) g.RotateTransform((hiz[i] * t) % 360f);
+                g.DrawImage(resim[i], -resim[i].Width / 2f, -resim[i].Height / 2f, resim[i].Width, resim[i].Height);
+            }
+        }
+        IntPtr ekran = GetDC(IntPtr.Zero), dc = CreateCompatibleDC(ekran), hb = IntPtr.Zero, eski = IntPtr.Zero;
         try {
-            hb = b.GetHbitmap(Color.FromArgb(0)); eski = SelectObject(dc, hb);
-            PT konum = new PT(Left, Top), sifir = new PT(0, 0); SZ boy = new SZ(b.Width, b.Height);
+            hb = tuval.GetHbitmap(Color.FromArgb(0)); eski = SelectObject(dc, hb);
+            PT konum = new PT(Left, Top), sifir = new PT(0, 0); SZ boy = new SZ(tuval.Width, tuval.Height);
             BF bf = new BF(); bf.Op = 0; bf.Flags = 0; bf.Alpha = 255; bf.Format = 1;
             UpdateLayeredWindow(Handle, ekran, ref konum, ref boy, dc, ref sifir, 0, ref bf, 2);
         } finally { ReleaseDC(IntPtr.Zero, ekran); if (hb != IntPtr.Zero) { SelectObject(dc, eski); DeleteObject(hb); } DeleteDC(dc); }
@@ -198,7 +209,7 @@ function Show-Arayuz($surum, $onceki) {
     # global kopya: Paket-Uret.ps1 gibi & ile cagrilan betiklerde $script: baska kapsami gosterir
     $u = $global:ATUI = $global:AllodsUI = @{ Form = $f; Diller = @{}; Surum = $surum; Zaman0 = [DateTime]::Now; Ilerleme = 0.0; Kilit = $false; Durum = '' }
     try { $u.Doku = New-Doku } catch { Yaz-Gunluk "doku: $($_.Exception.Message)" }
-    $u.LogoYol = @(Get-ChildItem -LiteralPath $Kok -Filter 'logo.gif' -File -ErrorAction SilentlyContinue)[0].FullName
+    $u.LogoYol = Join-Path $Kok 'veri\gorsel_logo.txt'; if (-not (Test-Path -LiteralPath $u.LogoYol)) { $u.LogoYol = $null }
 
     # pencere simgesi: altin "AT"
     try {
@@ -560,7 +571,7 @@ function Show-Arayuz($surum, $onceki) {
     Set-PencereDili $onceki
     $f.Add_FormClosing({ param($s, $e) if (-not $s.Tag) { $s.Tag = 'iptal' } })
     $f.Show(); $f.Activate()
-    if ($u.LogoYol) { try { $u.Logo = [ATLogoPencere]::new($f, $u.LogoYol, -60, -40); $u.Logo.Baslat() } catch { Yaz-Gunluk "logo: $($_.Exception.Message)"; $u.LogoYol = $null; $f.Invalidate() } }
+    if ($u.LogoYol) { try { $u.Logo = [ATLogoPencere]::new($f, [string[]][IO.File]::ReadAllLines($u.LogoYol), -130, -130, 590, 260); $u.Logo.Baslat() } catch { Yaz-Gunluk "logo: $($_.Exception.Message)"; $u.LogoYol = $null; $f.Invalidate() } }
     $f
 }
 
