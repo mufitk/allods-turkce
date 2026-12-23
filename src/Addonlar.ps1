@@ -75,6 +75,9 @@ function Remove-Addon($yol) {
 }
 
 function Copy-Addon($kaynak, $hedef) {
+    # kaynak ile hedef ayni yersa (dil klasoru oyunun Addons klasoru secilmisse) silip kopyalamak kaynagi yok eder
+    if ([IO.Path]::GetFullPath($kaynak).TrimEnd('\') -ieq [IO.Path]::GetFullPath($hedef).TrimEnd('\')) { Yaz-Gunluk "addon kaynagi ile hedefi ayni, dokunulmadi: $hedef"; return }
+    if (-not (Test-Path -LiteralPath $kaynak)) { Yaz-Gunluk "addon kaynagi yok, hedef silinmedi: $kaynak"; return }
     Remove-Addon $hedef
     $k = Get-UzunYol $kaynak; $h = Get-UzunYol $hedef
     if ([IO.File]::Exists($k)) { [IO.File]::Copy($k, $h, $true); return }
