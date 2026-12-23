@@ -79,15 +79,8 @@ try {
         throw 'Oyundaki metin dosyasi baska bir yamayla degistirilmis. Astrum Play / VK Play''de oyunun dosyalarini denetlet, sonra tekrar dene.'
     }
 
-    # Dile gore addonlar: secilen dilin klasorundeki isaretli addonlar kurulur, baska dilinkiler kaldirilip oyunun asillari geri konur
-    try {
-        . (Join-Path $PSScriptRoot 'Addonlar.ps1')
-        Initialize-AddonKlasorleri
-        $n = Set-Addonlar $oyun $dil
-        if ($n) { Soyle "Addonlar $dilAd icin duzenlendi ($n degisiklik)." }
-        $n = Set-AddonAyarlari $oyun $dil
-        if ($n) { Soyle "Addon ayarlari $dilAd icin degistirildi ($n dosya)." }
-    } catch { Soyle "Addonlar degistirilemedi: $($_.Exception.Message)" DarkYellow }
+    # Addonlara dokunulmaz (kullanici istegi, surum 28). Onceki surumlerin yedek\ altindaki addon yedekleri yerinde kalir.
+    if ($Arayuz) { $Arayuz.AddonKlasoru((Join-Path $oyun 'data\Mods\Addons')) }
 
     if ($dil -ne 'ru') {
         Update-Ingilizce
@@ -128,11 +121,11 @@ try {
 } catch {
     Write-Host ''; Soyle "HATA: $($_.Exception.Message)" Red; Yaz-Gunluk $_.ScriptStackTrace
     if ($Arayuz -and -not $Arayuz.IsDisposed) {
-        [void][System.Windows.Forms.MessageBox]::Show($Arayuz, "$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods - hata', 'OK', 'Error')
+        $Arayuz.Hata("$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods - hata')
         $Arayuz.Close()
     } elseif ($env:ATRIUM_EXE) {
         # AllodsTrium.exe: konsol gizli, hata pencereyle gosterilir
         Add-Type -AssemblyName System.Windows.Forms
-        [void][System.Windows.Forms.MessageBox]::Show("$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods Trium - hata', 'OK', 'Error')
+        [void][System.Windows.Forms.MessageBox]::Show("$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods - hata', 'OK', 'Error')
     } else { Write-Host "Ayrinti: $Gunluk"; Read-Host 'Kapatmak icin Enter' }
 }

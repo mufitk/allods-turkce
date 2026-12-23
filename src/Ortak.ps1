@@ -18,7 +18,7 @@ function Soyle($m, $renk = 'Gray') { Write-Host "- $m" -ForegroundColor $renk; Y
 function Bekle($saniye) { $son = (Get-Date).AddSeconds($saniye); do { if ($Arayuz) { Adim }; Start-Sleep -Milliseconds 30 } while ((Get-Date) -lt $son) }
 function Sor($soru, $kisa) {
     # AllodsTrium.exe ile acildiysa konsol gizlidir: soru her zaman pencereyle sorulur
-    if (($Arayuz -and -not $Arayuz.IsDisposed) -or $env:ATRIUM_EXE) { Add-Type -AssemblyName Microsoft.VisualBasic; return [string][Microsoft.VisualBasic.Interaction]::InputBox($soru, 'Allods Trium', '') }
+    if (($Arayuz -and -not $Arayuz.IsDisposed) -or $env:ATRIUM_EXE) { Add-Type -AssemblyName Microsoft.VisualBasic; return [string][Microsoft.VisualBasic.Interaction]::InputBox($soru, 'Allods', '') }
     Write-Host $soru -ForegroundColor Yellow; Read-Host $kisa
 }
 function Get-Ozet($p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }

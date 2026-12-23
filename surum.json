@@ -1,5 +1,5 @@
 {
-    "surum": 27,
+    "surum": 28,
     "dosyalar": [
         {
             "yol": "AllodsTR.bat",
@@ -19,7 +19,7 @@
         },
         {
             "yol": "src/Addonlar.ps1",
-            "sha256": "7E3146315C9D2ED6CD07F2C35AB3E6AF88645C306E75FDDE1E16F52199515285"
+            "sha256": "19C012F77C58008395B2C832C5C7030835227BE21E5A22B38D2FBD6B1CAE35C7"
         },
         {
             "yol": "src/AllodsAlign.cs",
@@ -35,11 +35,11 @@
         },
         {
             "yol": "src/Arayuz.ps1",
-            "sha256": "C5EEF9473AD927029C788F837061CA66568A0AFC96565B7F00D4ADC59713C6B4"
+            "sha256": "ED2AD7F9D8F124A132AEC80BFB9826F4D4674ABAEF98738BA1757A56B4E56F40"
         },
         {
             "yol": "src/Baslat.ps1",
-            "sha256": "789BE9C48060DD658F5D665A1C57C2614543DBC92D9294907C92F7E3AAB13E3B"
+            "sha256": "664598117536E28392568B4BDB1D2B6A8E8CEC0AE2D7379A25A826CE79333714"
         },
         {
             "yol": "src/Guncelle.ps1",
@@ -47,7 +47,7 @@
         },
         {
             "yol": "src/Ortak.ps1",
-            "sha256": "E426ED18E8151DBF3C47FDB2B20D2A24386288D449611828A9B1FE740741AD41"
+            "sha256": "EC74D0C7DC90295EB5BE2A1935FC73082F6FB3D36C6D250AD3F7F57B34318AE2"
         },
         {
             "yol": "src/Paket-Uret.ps1",
@@ -86,8 +86,8 @@
             "sha256": "76EC0D18358EFFDC399D444B9122CC951B58B25730A7EE5932CD85C9D49F1F99"
         },
         {
-            "yol": "veri/gorsel_logo.txt",
-            "sha256": "446B38691FDABA8B64DACF95ECEC3B9EC4B12B3084671C65E0598B21FF5E1B66"
+            "yol": "src/AllodsPencere.cs",
+            "sha256": "5543AC48B197578EAA52432819FD7FA9CD49FAC3FD8309D89737E7CE231756EF"
         }
     ]
 }
