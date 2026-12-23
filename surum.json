@@ -35,11 +35,11 @@
         },
         {
             "yol": "src/Arayuz.ps1",
-            "sha256": "ED2AD7F9D8F124A132AEC80BFB9826F4D4674ABAEF98738BA1757A56B4E56F40"
+            "sha256": "5870FF4472CD1C957B60268D83A6D38F924C23067758226DB1308ABBFEEA461B"
         },
         {
             "yol": "src/Baslat.ps1",
-            "sha256": "664598117536E28392568B4BDB1D2B6A8E8CEC0AE2D7379A25A826CE79333714"
+            "sha256": "4243DB904C8004A26E785270AAAF4456791AF0A3A00E355E7EF5C27B43445BB1"
         },
         {
             "yol": "src/Guncelle.ps1",
@@ -87,7 +87,7 @@
         },
         {
             "yol": "src/AllodsPencere.cs",
-            "sha256": "5543AC48B197578EAA52432819FD7FA9CD49FAC3FD8309D89737E7CE231756EF"
+            "sha256": "A9F61F197A9DFE40EC82591002F9D20C641A7C9617008073946A7915D1550031"
         }
     ]
 }

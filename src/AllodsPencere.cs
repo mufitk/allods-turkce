@@ -18,6 +18,8 @@ public class AllodsPencere
     readonly ManualResetEvent hazir = new ManualResetEvent(false);
     volatile string secim = "";
     public string Secim { get { return secim; } }
+    // pencerede o an secili dil (tr / en); durum yazilari buna gore cevrilir
+    public string Dil { get { var f = form; return f == null ? "tr" : f.SeciliDil; } }
     public bool IsDisposed { get { return form == null || form.IsDisposed || form.Kapandi; } }
 
     // dil: "tr" ya da "en"; afisler: resim dosyalari ya da base64 metin dosyalari; addonKlasor bos olabilir
@@ -146,6 +148,7 @@ class AllodsForm : Form
     }
 
     public void DurumAyarla(string m, double i) { durum = m ?? ""; if (i >= 0) ilerleme = Math.Max(0, Math.Min(1, i)); Invalidate(new Rectangle(0, Y - ALT, G, ALT)); }
+    public string SeciliDil { get { return dil; } }
     public void Kilitle() { kilit = true; durum = M[dil][6]; Invalidate(); }
 
     void Oyna() { if (kilit) return; sahip.Sec(dil); Kilitle(); }
@@ -193,7 +196,7 @@ class AllodsForm : Form
 
         // durum ve ilerleme
         int px = 450, pw = G - 260 - px;
-        using (var b = new SolidBrush(Yazi)) g.DrawString(Kisalt(g, durum, fYazi, pw), fYazi, b, px, y0 + 24);
+        using (var b = new SolidBrush(Yazi)) { var sf = new StringFormat { Trimming = StringTrimming.EllipsisWord, LineAlignment = StringAlignment.Far }; g.DrawString(durum, fYazi, b, new RectangleF(px, y0 + 8, pw, 40), sf); }
         using (var b = new SolidBrush(Color.FromArgb(50, 255, 255, 255))) g.FillRectangle(b, px, y0 + 52, pw, 4);
         if (ilerleme > 0) {
             int w = (int)(pw * ilerleme);

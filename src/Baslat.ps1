@@ -121,7 +121,8 @@ try {
 } catch {
     Write-Host ''; Soyle "HATA: $($_.Exception.Message)" Red; Yaz-Gunluk $_.ScriptStackTrace
     if ($Arayuz -and -not $Arayuz.IsDisposed) {
-        $Arayuz.Hata("$($_.Exception.Message)`r`n`r`nAyrinti: $Gunluk", 'Allods - hata')
+        $en = $Arayuz.Dil -eq 'en'
+        $Arayuz.Hata("$(Convert-Durum $_.Exception.Message $Arayuz.Dil)`r`n`r`n$(if ($en) { 'Details' } else { 'Ayrıntı' }): $Gunluk", $(if ($en) { 'Allods - error' } else { 'Allods - hata' }))
         $Arayuz.Close()
     } elseif ($env:ATRIUM_EXE) {
         # AllodsTrium.exe: konsol gizli, hata pencereyle gosterilir
