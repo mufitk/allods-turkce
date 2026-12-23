@@ -136,7 +136,8 @@ function Get-BaslaticiAdi {
 # Kose logosu: veri\gorsel_logo.txt'deki katmanlar (usturlap halkalari + ALLODS yazisi). Pencerenin sol ust kosesinden disari tasar,
 # arka plani yoktur (katmanli pencere, piksel bazinda saydamlik); halkalar kendi hizlarinda doner.
 if (-not ('ATLogoPencere' -as [type])) {
-    Add-Type -ReferencedAssemblies System.Windows.Forms, System.Drawing -TypeDefinition @'
+    # derlenemezse pencere eski yazili logoyla acilir
+    try { Add-Type -ReferencedAssemblies System.Windows.Forms, System.Drawing -TypeDefinition @'
 using System; using System.Diagnostics; using System.Drawing; using System.Drawing.Drawing2D; using System.Drawing.Imaging; using System.IO;
 using System.Runtime.InteropServices; using System.Windows.Forms;
 public class ATLogoPencere : Form {
@@ -198,6 +199,7 @@ public class ATLogoPencere : Form {
     }
 }
 '@
+    } catch { Yaz-Gunluk "logo derlenemedi: $($_.Exception.Message)" }
 }
 
 function Show-Arayuz($surum, $onceki) {
@@ -209,7 +211,7 @@ function Show-Arayuz($surum, $onceki) {
     # global kopya: Paket-Uret.ps1 gibi & ile cagrilan betiklerde $script: baska kapsami gosterir
     $u = $global:ATUI = $global:AllodsUI = @{ Form = $f; Diller = @{}; Surum = $surum; Zaman0 = [DateTime]::Now; Ilerleme = 0.0; Kilit = $false; Durum = '' }
     try { $u.Doku = New-Doku } catch { Yaz-Gunluk "doku: $($_.Exception.Message)" }
-    $u.LogoYol = Join-Path $Kok 'veri\gorsel_logo.txt'; if (-not (Test-Path -LiteralPath $u.LogoYol)) { $u.LogoYol = $null }
+    $u.LogoYol = Join-Path $Kok 'veri\gorsel_logo.txt'; if (-not ((Test-Path -LiteralPath $u.LogoYol) -and ('ATLogoPencere' -as [type]))) { $u.LogoYol = $null }
 
     # pencere simgesi: altin "AT"
     try {
