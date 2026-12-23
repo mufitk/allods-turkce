@@ -31,7 +31,7 @@
         },
         {
             "yol": "src/AllodsPack.cs",
-            "sha256": "1E1D6EE03D4E3DAF1277B37FC9E95588FAA2CFDD8AFC8FCFB62E455D18BB8414"
+            "sha256": "FF48F2C1EFCD19FDC39817762E4334F5051BE6407737ECE739C02FEA6D867FFA"
         },
         {
             "yol": "src/Arayuz.ps1",
@@ -51,7 +51,7 @@
         },
         {
             "yol": "src/Paket-Uret.ps1",
-            "sha256": "8CE087BC07B58987641C2198020F7677DC273390B1308FAF3B2A2771F9E4C551"
+            "sha256": "B7A16D3C3C30401865D1BB801FE5D4C0AEE0071100AE514BFFA0089F9910FC9A"
         },
         {
             "yol": "src/Surum-Hazirla.ps1",

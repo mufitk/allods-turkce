@@ -252,6 +252,134 @@ public static class AllodsPack
         return used;
     }
 
+    // ---------------------------------------------------------------- sayi esitleme
+    // Oyun Rus surumunde sayilari degistirince (gorev adedi, bedel, kusak numarasi...) HerasX Ingilizcesi ve onunla eslesen resmi Turkce
+    // eski sayida kalabilir. Rusca satir esastir: Rusca ile Ingilizce satirdaki sayilarin adedi esitse ve yalnizca bazilari farkliysa,
+    // Ingilizce ve Turkce satirdaki eski sayi Ruscadaki yeni sayiyla degistirilir. Emin olunamayan satirlara dokunulmaz (sayi sozcukle
+    // yazilmis, yuzde/kat, sure birimi farkli, sira degismis, yil, sira sayisi vb.). Rusca satirdaki <t href="..."/> baglantisi bir
+    // sayiya gidiyorsa ("25. kusak") o sayi satira konmus gibi okunur: Ingilizce satirlar sayiyi dogrudan yazar.
+    static readonly Regex HrefRe = new Regex("<t href=\"([0-9a-f]{16})\"\\s*/>", RegexOptions.Compiled);
+    static readonly Regex NumRe = new Regex(@"(?<![\w.,])\d+(?:[.,]\d+)*", RegexOptions.Compiled);
+    static readonly Regex OnlyNumRe = new Regex(@"^\s*\d+\s*$", RegexOptions.Compiled);
+    static readonly Regex RuWords = new Regex(@"тысяч|тыс\.|миллион|млн|полтора|половин|один|одн[аоиу]|два|две|три|четыр|пят[иь]|шест|сем[ьи]|восем|девят|десят|сто\b|\bраз|\d\s*раз|\bдо\s+\d", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    static readonly Regex EnWords = new Regex(@"\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|million|half|third|twice|double|triple|quarter)\b", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    static readonly Regex Ordinal = new Regex(@"\d-[а-яё]|\d(st|nd|rd|th)\b", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    static readonly Regex[] UnitRe = {
+        new Regex("^(sec|сек)", RegexOptions.IgnoreCase), new Regex("^(min|мин)", RegexOptions.IgnoreCase),
+        new Regex("^(hour|час)", RegexOptions.IgnoreCase), new Regex("^(day|дн|сут)", RegexOptions.IgnoreCase) };
+
+    class Num { public string Value; public bool Percent; public int Unit; }
+
+    static string Resolve(string line, string[] table)
+    {
+        return HrefRe.Replace(line, m =>
+        {
+            string hex = m.Groups[1].Value; long id = 0;
+            for (int k = 0; k < 8; k++) id |= Convert.ToInt64(hex.Substring(2 * k, 2), 16) << (8 * k);
+            return id >= 0 && id < table.Length && OnlyNumRe.IsMatch(table[id]) ? table[id].Trim() : m.Value;
+        });
+    }
+
+    // Belirsiz yazimda (ornek "3.000") null
+    static string NormNumber(string tok, bool strict)
+    {
+        if (Regex.IsMatch(tok, @"^\d+$")) return tok.TrimStart('0').Length == 0 ? "0" : tok.TrimStart('0');
+        if (Regex.IsMatch(tok, @"^\d{1,3}(,\d{3})+$")) return tok.Replace(",", "").TrimStart('0');
+        if (Regex.IsMatch(tok, @"^\d{1,3}(\.\d{3})+$") && !strict) return tok.Replace(".", "").TrimStart('0');
+        if (Regex.IsMatch(tok, @"^\d+[.,]\d{1,2}$|^\d+[.,]\d{4,}$")) return tok.Replace(',', '.');
+        return null;
+    }
+
+    static List<Num> Numbers(string s)
+    {
+        string text = TagRe.Replace(s, " "); var list = new List<Num>();
+        foreach (Match m in NumRe.Matches(text))
+        {
+            string v = NormNumber(m.Value, true); if (v == null) return null;
+            int after = m.Index + m.Length; if (after < text.Length && text[after] < 128 && char.IsLetter(text[after])) return null; // 4b, 6B6G.. gibi kodlar
+            string next = text.Substring(m.Index + m.Length, Math.Min(2, text.Length - m.Index - m.Length)).TrimStart();
+            string word = text.Substring(m.Index + m.Length, Math.Min(12, text.Length - m.Index - m.Length)).TrimStart(' ', '%');
+            int unit = 0; for (int k = 0; k < UnitRe.Length; k++) if (UnitRe[k].IsMatch(word)) { unit = k + 1; break; }
+            list.Add(new Num { Value = v, Percent = next.StartsWith("%"), Unit = unit });
+        }
+        return list;
+    }
+
+    // Satir icin eski -> yeni sayi tablosu; emin degilse null
+    static Dictionary<string, string> NumberPlan(string ru, string en, string[] ruAll, string[] enAll)
+    {
+        if (en.Length == 0 || ru.Length > 600 || en.Length > 1500) return null;
+        if (ru.StartsWith("(технический") || en.StartsWith("# placeholder")) return null;
+        string ruText = Resolve(ru, ruAll), enText = Resolve(en, enAll);
+        if (RuWords.IsMatch(ru) || EnWords.IsMatch(en) || Ordinal.IsMatch(ru + " " + en)) return null;
+        var a = Numbers(ruText); var b = Numbers(enText);
+        if (a == null || b == null || a.Count == 0 || a.Count != b.Count || a.Count > 8) return null;
+        if (a.Select(x => x.Value).OrderBy(x => x, StringComparer.Ordinal).SequenceEqual(b.Select(x => x.Value).OrderBy(x => x, StringComparer.Ordinal))) return null;
+        var map = new Dictionary<string, string>(StringComparer.Ordinal);
+        for (int i = 0; i < a.Count; i++)
+        {
+            Num x = b[i], y = a[i]; if (x.Value == y.Value) continue;
+            if (x.Percent != y.Percent) return null;
+            double dx, dy; bool ix = Regex.IsMatch(x.Value, @"^\d+$"), iy = Regex.IsMatch(y.Value, @"^\d+$");
+            if (ix && iy && x.Value.Length <= 4 && y.Value.Length <= 4 && int.Parse(x.Value) >= 900 && int.Parse(x.Value) <= 2100 && int.Parse(y.Value) >= 900 && int.Parse(y.Value) <= 2100) return null;
+            if (double.TryParse(x.Value, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out dx) &&
+                double.TryParse(y.Value, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out dy) && dx == dy) return null;
+            string old; if (map.TryGetValue(x.Value, out old) && old != y.Value) return null;
+            map[x.Value] = y.Value;
+        }
+        if (map.Count == 0 || map.ContainsValue("0")) return null;
+        foreach (var x in b) if (map.ContainsValue(x.Value)) return null;
+        foreach (var y in a) if (map.ContainsKey(y.Value)) return null;
+        for (int i = 0; i < a.Count; i++)
+            if (a[i].Value != b[i].Value && a[i].Unit != 0 && b[i].Unit != 0 && a[i].Unit != b[i].Unit) return null;
+        for (int i = 0; i < a.Count; i++) if (a[i].Value == b[i].Value && map.ContainsKey(b[i].Value)) return null;
+        return map;
+    }
+
+    static string ApplyNumbers(string text, Dictionary<string, string> map)
+    {
+        return Regex.Replace(text, @"(<[^>]*>)|((?<![\w.,])\d+(?:[.,]\d+)*)", m =>
+        {
+            if (m.Groups[1].Success) return m.Value;
+            string v = NormNumber(m.Value, false), now; if (v == null || !map.TryGetValue(v, out now)) return m.Value;
+            char sep = m.Value.Contains(",") && Regex.IsMatch(m.Value, @"^\d{1,3}(,\d{3})+$") ? ',' : m.Value.Contains(".") && Regex.IsMatch(m.Value, @"^\d{1,3}(\.\d{3})+$") ? '.' : '\0';
+            if (now.Contains(".") && m.Value.Contains(",") && sep == '\0') now = now.Replace('.', ',');
+            if (sep != '\0' && Regex.IsMatch(now, @"^\d{4,}$"))
+            {
+                var sb = new StringBuilder(); int first = now.Length % 3;
+                if (first > 0) sb.Append(now, 0, first);
+                for (int p = first; p < now.Length; p += 3) { if (sb.Length > 0) sb.Append(sep); sb.Append(now, p, 3); }
+                now = sb.ToString();
+            }
+            return now;
+        });
+    }
+
+    // englishOut: english'in kopyasi (esitlenmis Ingilizce paketi icin). Donus: degisen satir sayisi.
+    public static int SyncEnglish(string[] russian, string[] english, string[] englishOut)
+    {
+        int n = 0;
+        for (int i = 0; i < english.Length && i < russian.Length; i++)
+        {
+            var map = NumberPlan(russian[i], english[i], russian, english); if (map == null) continue;
+            string text = ApplyNumbers(englishOut[i], map); if (text != englishOut[i]) { englishOut[i] = text; n++; }
+        }
+        return n;
+    }
+
+    // turkish: resmi Turkce (ya da ek ceviri) satirlari; english ESITLENMEMIS Ingilizce (Turkce onunla eslesmisti)
+    public static int SyncTurkish(string[] russian, string[] english, string[] turkish)
+    {
+        int n = 0;
+        for (int i = 0; i < english.Length && i < russian.Length && i < turkish.Length; i++)
+        {
+            if (string.IsNullOrEmpty(turkish[i])) continue;
+            var map = NumberPlan(russian[i], english[i], russian, english); if (map == null) continue;
+            string text = ApplyNumbers(turkish[i], map); if (text != turkish[i]) { turkish[i] = text; n++; }
+        }
+        return n;
+    }
+
     // Oyunun okuyacagi paketi yazar: oyun Rusca bolumu okudugu icin Turkce oraya, Rusca ise Ingilizce bolume konur.
     // turkish[i] bos ise Ingilizce satir kalir. Eski surumdeki ic baglantilar (href/id) guncel satirdan alinir.
     public static string Build(string official, string[] english, string[] turkish, string outPak)

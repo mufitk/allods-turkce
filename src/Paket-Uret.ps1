@@ -58,7 +58,9 @@ Soyle 'Turkce ve Ingilizce metin paketleri uretiliyor (yaklasik 1 dakika)...' Cy
 $ru = $null
 $en = [AllodsPack]::English($Resmi, $kaynak, [ref]$ru)
 # Ingilizce secenegi: HerasX'in tam Ingilizcesi, oyunun bu surumune gore hizalanmis (Turkce eklenmeden once)
-Yaz-Gunluk "Ingilizce paket: $([AllodsPack]::Build($Resmi, $en.Clone(), (New-Object 'string[]' 0), $ingSonuc))"
+# Oyun Rus surumunde sayi degistirdiyse (gorev adedi, bedel, kusak numarasi) Rusca satirdaki guncel sayi Ingilizceye de yazilir
+$ingilizceSayi = $en.Clone(); Yaz-Gunluk "Ingilizce satirlarda sayi esitlenen: $([AllodsPack]::SyncEnglish($ru, $en, $ingilizceSayi)) satir"
+Yaz-Gunluk "Ingilizce paket: $([AllodsPack]::Build($Resmi, $ingilizceSayi, (New-Object 'string[]' 0), $ingSonuc))"
 if ($Arayuz) { Adim }
 $bilgi = ''; $bulunan = 0.0
 # Yeni Turk paketi: Ingilizce satirlarla eslestirilir. Eski 32 bit paket (eski kopya ya da eski Turk istemcisi): esleme.txt ile.
@@ -88,10 +90,15 @@ for ($i = 0; $i -lt $cikan.Count; $i++) {
 Yaz-Gunluk "zayif eslesme: $zayif, addonlar icin Ingilizce birakilan: $kalan"
 # Yanlis satira kaymis ceviriler
 Yaz-Gunluk "duzeltilen: $([AllodsPack]::FixWrong($en, $ru, $cikan, [IO.File]::ReadAllLines($ek))) satir"
+# Turkce satirlarda da eski sayilar kalabilir (resmi Turkce Ingilizce satira baglidir): Rusca satirdaki guncel sayi esas
+Yaz-Gunluk "Turkce satirlarda sayi esitlenen: $([AllodsPack]::SyncTurkish($ru, $en, $cikan)) satir"
+$enOrijinal = $en.Clone()
 # Turk istemcisinde hic olmayan satirlar icin kendi cevirilerimiz
 $ekSatirlar = [IO.File]::ReadAllLines($ek)
 Yaz-Gunluk "ek ceviri: $([AllodsPack]::AddOwn($en, $cikan, $ekSatirlar)) satir"
 # Rusca satira bagli ceviriler: Avrupa ve Turk surumunde olmayan, yalnizca Rus surumundeki satirlar
 Yaz-Gunluk "Rusca satira bagli ek ceviri: $([AllodsPack]::AddOwnRussian($en, $ru, $cikan, $ekSatirlar)) satir"
+# Ceviri eklenmemis (Ingilizce kalan) satirlar da guncel sayiyla
+[void][AllodsPack]::SyncEnglish($ru, $enOrijinal, $en)
 Soyle ([AllodsPack]::Build($Resmi, $en, $cikan, $sonuc)) Green
 Write-Metin $damga $imza
