@@ -497,12 +497,12 @@ function Show-Arayuz($surum, $onceki) {
             param($s, $e)
             try {
                 $r = $global:ATRenk; $g = $e.Graphics; $g.SmoothingMode = 'AntiAlias'; $g.TextRenderingHint = 'AntiAlias'; $sec = $s.Tag.Kod -eq $global:ATDil
-                $g.Clear([System.Drawing.Color]::FromArgb(14, 11, 8)); $k = [float]$s.Tag.Kalk; $oy = 4 - 3 * $k
+                $g.Clear([System.Drawing.Color]::FromArgb(14, 11, 8)); $k = [float]$s.Tag.Kalk; $oy = 4 - 1.5 * $k
                 # golge
-                $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb([int](90 + 60 * $k), 0, 0, 0))), (New-Yuvarlak 9 ([int]($oy + 4)) 124 31 6))
+                $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb([int](90 + 30 * $k), 0, 0, 0))), (New-Yuvarlak 9 ([int]($oy + 4)) 124 31 6))
                 if ($sec -or $k -gt 0.05) {
                     $pp = New-Object System.Drawing.Drawing2D.GraphicsPath; $pp.AddEllipse(0, [float]($oy - 4), 140, 42)
-                    $pb = New-Object System.Drawing.Drawing2D.PathGradientBrush($pp); $pb.CenterColor = [System.Drawing.Color]::FromArgb([int]($(if ($sec) { 90 } else { 0 }) + 70 * $k), 240, 184, 74); $pb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 240, 184, 74))
+                    $pb = New-Object System.Drawing.Drawing2D.PathGradientBrush($pp); $pb.CenterColor = [System.Drawing.Color]::FromArgb([int]($(if ($sec) { 90 } else { 0 }) + 40 * $k), 240, 184, 74); $pb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 240, 184, 74))
                     $g.FillPath($pb, $pp)
                 }
                 $yol = New-Yuvarlak 6 ([int]$oy) 128 30 6
@@ -536,10 +536,10 @@ function Show-Arayuz($surum, $onceki) {
             $g.Clear([System.Drawing.Color]::FromArgb(12, 10, 7))
             $t = ([DateTime]::Now - $v.Zaman0).TotalSeconds; $n = if ($v.Kilit) { 0.1 } else { 0.5 - 0.5 * [Math]::Cos($t * 2 * [Math]::PI / 2.4) }
             $k = [float]$s.Tag.Kalk; $n = $k; $b = 1.0
-            $pw = [float](150 * $b); $ph = [float](64 * $b); $px = [float](83 - $pw / 2); $py = [float](50 - $ph / 2)
+            $pw = [float](150 * $b); $ph = [float](64 * $b); $px = [float](83 - $pw / 2); $py = [float](50 - $ph / 2 - 1.5 * $k)
             # parilti
             $gp = New-Object System.Drawing.Drawing2D.GraphicsPath; $gp.AddEllipse([float]($px - 16), [float]($py - 20), [float]($pw + 32), [float]($ph + 40))
-            $gb = New-Object System.Drawing.Drawing2D.PathGradientBrush($gp); $gb.CenterColor = [System.Drawing.Color]::FromArgb([int](200 * $k), 255, 196, 90); $gb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 255, 196, 90))
+            $gb = New-Object System.Drawing.Drawing2D.PathGradientBrush($gp); $gb.CenterColor = [System.Drawing.Color]::FromArgb([int](40 + 80 * $k), 255, 196, 90); $gb.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 255, 196, 90))
             $g.FillPath($gb, $gp)
             $g.FillPath((Get-Firca ([System.Drawing.Color]::FromArgb(150, 0, 0, 0))), (New-Yuvarlak ([int]$px + 2) ([int]$py + 6) ([int]$pw) ([int]$ph) 7))
             $yol = New-Yuvarlak ([int]$px) ([int]$py) ([int]$pw) ([int]$ph) 7
