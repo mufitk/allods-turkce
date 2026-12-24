@@ -1,10 +1,5 @@
-# uretilen/indirilen dosyalar: oyuna ait metin icerir, yukleme
-cikti/
-yedek/
-# kullanicinin kendi Turkce addonlari (addon dosyalari depoya konmaz)
-addonlar/
+node_modules
+target
+dist
 *.pak
-afis.png
-afis.jpg
-resim.png
-kurulum/*.exe
+.superpowers/

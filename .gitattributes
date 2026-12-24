@@ -1,2 +1,3 @@
-# surum.json ozetleri tutsun diye satir sonlari degismesin
-* -text
+* text=auto eol=lf
+*.png binary
+*.ico binary
