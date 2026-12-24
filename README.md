@@ -5,10 +5,12 @@ Allods Online'ın Rus istemcisini (VK Play ya da Astrum Play) Türkçe metinle o
 > Topluluk projesidir, resmî bağı yoktur, ticari değildir.
 > Bu araç oyunun bir metin dosyasını değiştirir. Oyunda hile koruması vardır; buna izin verildiğine dair güvence yoktur. Kullanma sorumluluğu sana aittir.
 
-**[Son sürümü indir](https://github.com/mufitk/allods-turkce/releases/latest)**
+## [⬇ Son sürümü indir (TR-Dil-Yamasi-Kur.bat)](https://github.com/mufitk/allods-turkce/releases/latest/download/TR-Dil-Yamasi-Kur.bat)
+
+İnen dosyayı çalıştır; eski sürümün üzerine kurulur. Yeşil "Code" düğmesinden inen zip kurulum dosyası değil, kaynak koddur. [Bütün sürümler ve notlar](https://github.com/mufitk/allods-turkce/releases)
 
 ## Kullanım
-1. Son sürüm sayfasından `TR-Dil-Yamasi-Kur.bat` dosyasını indirip çalıştır. Kurulum dosyasını bu sayfadan indirir, doğrular ve açar (yönetici izni gerekmez). İstersen `x64-setup.exe` dosyasını doğrudan da indirebilirsin. Dosyalar dijital imzalı olmadığı için Windows açarken uyarı gösterebilir.
+1. Yukarıdaki bağlantıdan `TR-Dil-Yamasi-Kur.bat` dosyasını indirip çalıştır. Kurulum dosyasını sürüm sayfasından indirir, doğrular ve açar (yönetici izni gerekmez). İstersen `x64-setup.exe` dosyasını doğrudan da indirebilirsin. Dosyalar dijital imzalı olmadığı için Windows açarken uyarı gösterebilir.
 2. **TÜRKÇE OYNA**'ya bas. İlk hazırlıkta yaklaşık 50 MB iner.
 3. Araç oyunu açar, giriş ekranı yüklenirken Türkçe metni koyar.
 4. Oyun kapanınca orijinal dosya geri konur ve araç kendiliğinden kapanır. Araç o sırada kapanmışsa bunu bir sonraki açılışında yapar.
