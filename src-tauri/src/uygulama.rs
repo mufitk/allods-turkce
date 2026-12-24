@@ -14,7 +14,7 @@ use tauri_plugin_opener::OpenerExt;
 use crate::backup::{sha256_file, Backup, BackupState};
 use crate::config::{Config, Launcher};
 use crate::flow::{self, gizle, Durum, Mesgul, Sonuc, World};
-use crate::{game, sources, translate, watch, KORUNAN, TOPLULUK};
+use crate::{game, haber, sources, translate, watch, KORUNAN, TOPLULUK};
 
 const KLASOR: &str = "TR Dil Yamasi Araci";
 const OYUN_YOK: &str = "Oyun klasörü bulunamadı. Ayarlar'dan içinde \"data\" klasörü olan oyun klasörünü seç.";
@@ -224,7 +224,9 @@ async fn oyna(app: AppHandle, u: State<'_, Arc<Uygulama>>) -> Sonuc<()> {
         flow::run(&Gercek::yeni(u)?, &|d: Durum| {
             u.yaz(&format!("{:?} {:?}: {}", d.adim, d.hal, d.mesaj));
             let _ = app.emit("durum", d);
-        })
+        })?;
+        u.yaz("Oyun kapandı, orijinal dosya yerinde");
+        Ok(())
     })
     .await
 }
@@ -268,6 +270,27 @@ async fn bilgi(u: State<'_, Arc<Uygulama>>) -> Sonuc<Bilgi> {
     })
     .await
     .map_err(metin)
+}
+
+#[tauri::command]
+async fn haberler(u: State<'_, Arc<Uygulama>>) -> Sonuc<Vec<haber::Haber>> {
+    let u = u.inner().clone();
+    tauri::async_runtime::spawn_blocking(move || {
+        haber::getir(&sources::Web::default(), &u.kok.join("haberler.json")).map_err(|e| {
+            u.yaz(&format!("Haberler alınamadı: {e}"));
+            e.to_string()
+        })
+    })
+    .await
+    .map_err(metin)?
+}
+
+#[tauri::command]
+fn haber_ac(adres: String, app: AppHandle) -> Sonuc<()> {
+    if !haber::adres_gecerli(&adres) {
+        return Err("Bu adres açılamaz.".into());
+    }
+    app.opener().open_url(adres, None::<&str>).map_err(metin)
 }
 
 #[tauri::command]
@@ -331,7 +354,7 @@ pub fn run() {
                 }
             }
         })
-        .invoke_handler(tauri::generate_handler![oyna, orijinale_don, ayar_oku, ayar_yaz, bilgi, gunlugu_ac])
+        .invoke_handler(tauri::generate_handler![oyna, orijinale_don, ayar_oku, ayar_yaz, bilgi, haberler, haber_ac, gunlugu_ac])
         .run(tauri::generate_context!())
         .expect("uygulama başlatılamadı");
 }

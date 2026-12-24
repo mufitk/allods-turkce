@@ -2,7 +2,7 @@
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "TR Dil Yaması Aracı",
   "mainBinaryName": "tr-dil-yamasi",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "identifier": "com.trdilyamasi.arac",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -14,13 +14,14 @@
     "windows": [
       {
         "title": "TR Dil Yaması Aracı",
-        "width": 1120,
-        "height": 630,
+        "width": 1089,
+        "height": 657,
         "resizable": false,
         "maximizable": false,
         "decorations": false,
         "center": true,
-        "backgroundColor": "#0B0E1F"
+        "transparent": true,
+        "shadow": false
       }
     ],
     "security": {

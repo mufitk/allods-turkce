@@ -37,6 +37,11 @@ export default function Ayarlar({ ayar, bilgi, hata, degistir, klasorSec, gunlug
           <input type="checkbox" checked={ayar.harfleri_koru} onChange={(e) => degistir({ harfleri_koru: e.target.checked })} />
           Türkçe harfleri koru: ç, ğ, ı, İ, ö, ş, ü (oyunda bozuk görünebilir)
         </label>
+        <label className="satir secenek">
+          <input type="checkbox" checked={ayar.hareket} onChange={(e) => degistir({ hareket: e.target.checked })} />
+          Hareketli arka plan
+        </label>
+        <p className="kucuk">Türkçe paket: {bilgi?.sha256_kisa ?? "ilk açılışta hazırlanır"}</p>
         <p className="kucuk">{RISK}</p>
         <div className="satir son"><button onClick={gunlugeBak}>Günlüğü aç</button><button className="ana" onClick={kapat}>Kapat</button></div>
       </section>

@@ -2,13 +2,15 @@ import { act, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, expect, test, vi } from "vitest";
 import App from "./App";
-import { BASLANGIC, indirge, type Ayar, type Durum } from "./durum";
+import { BASLANGIC, indirge, type Ayar, type Durum, type Haber } from "./durum";
 
 const s = vi.hoisted(() => ({
   dinle: (_: unknown) => {},
   ayar: {} as Ayar,
   oyna: { bitir: () => {}, dus: (_: string) => {} },
   cagri: [] as [string, unknown][],
+  haber: null as Haber[] | null,
+  kapat: vi.fn(),
 }));
 vi.mock("@tauri-apps/api/event", () => ({
   listen: async (_: string, f: (e: { payload: unknown }) => void) => {
@@ -16,7 +18,7 @@ vi.mock("@tauri-apps/api/event", () => ({
     return () => {};
   },
 }));
-vi.mock("@tauri-apps/api/window", () => ({ getCurrentWindow: () => ({ minimize: vi.fn(), close: vi.fn() }) }));
+vi.mock("@tauri-apps/api/window", () => ({ getCurrentWindow: () => ({ minimize: vi.fn(), close: s.kapat }) }));
 vi.mock("@tauri-apps/plugin-dialog", () => ({ open: async () => "D:\\Oyun" }));
 vi.mock("@tauri-apps/api/core", () => ({
   invoke: (ad: string, a: { ayar: Ayar }) => {
@@ -24,6 +26,7 @@ vi.mock("@tauri-apps/api/core", () => ({
     if (ad === "ayar_oku") return Promise.resolve(s.ayar);
     if (ad === "ayar_yaz") { s.ayar = a.ayar; return Promise.resolve(); }
     if (ad === "bilgi") return Promise.resolve({ surum: "0.1.0", sha256_kisa: "ab12cd34", oyun_klasoru: "C:\\Oyun", baslaticilar: ["vk", "astrum"] });
+    if (ad === "haberler") return s.haber ? Promise.resolve(s.haber) : Promise.reject("ağ yok");
     if (ad === "oyna") return new Promise<void>((ok, no) => { s.oyna = { bitir: ok, dus: no }; });
     return Promise.resolve();
   },
@@ -32,10 +35,10 @@ vi.mock("@tauri-apps/api/core", () => ({
 const yolla = (d: Durum) => act(() => s.dinle(d));
 const dugme = (ad: string) => screen.getByRole("button", { name: ad });
 async function ac(onayli = true) {
-  s.ayar = { oyun_klasoru: null, baslatici: null, harfleri_koru: false, uyari_onaylandi: onayli };
+  s.ayar = { oyun_klasoru: null, baslatici: null, harfleri_koru: false, uyari_onaylandi: onayli, hareket: true };
   s.cagri = [];
   render(<App />);
-  await screen.findByText(/ab12cd34/);
+  await screen.findByText(/0\.1\.0/);
 }
 const cagrildi = (ad: string) => s.cagri.some(([a]) => a === ad);
 beforeEach(() => vi.clearAllMocks());
@@ -59,6 +62,7 @@ test("iş sürerken düğmeler kapanır, bitince açılır", async () => {
   await userEvent.click(dugme("Türkçe Oyna"));
   expect(cagrildi("oyna")).toBe(true);
   yolla({ adim: "yedek", hal: "suruyor", mesaj: "denetleniyor" });
+  expect(screen.getByRole("status")).toHaveTextContent("Orijinal dosyanın yedeği: denetleniyor");
   expect(dugme("Türkçe Oyna")).toBeDisabled();
   expect(dugme("Orijinale Dön")).toBeDisabled();
   expect(screen.getByTestId("sahne")).toHaveAttribute("data-hal", "calisiyor");
@@ -90,6 +94,7 @@ test("uyarı onaylanmadan oynanamaz", async () => {
 test("ayarlar kaydedilir", async () => {
   await ac();
   await userEvent.click(dugme("Ayarlar"));
+  expect(screen.getByText(/ab12cd34/)).toBeInTheDocument();
   await userEvent.click(screen.getByRole("checkbox", { name: /Türkçe harfleri koru/ }));
   await userEvent.click(screen.getByRole("radio", { name: "Astrum Play" }));
   await userEvent.click(dugme("Klasör seç"));
@@ -101,4 +106,52 @@ test("orijinale dönünce haber verilir", async () => {
   await userEvent.click(dugme("Orijinale Dön"));
   expect(cagrildi("orijinale_don")).toBe(true);
   expect(await screen.findByText("Orijinal dosya yerinde.")).toBeInTheDocument();
+});
+
+test("panelde Türkçe haberler durur ve tıklanınca sayfası açılır", async () => {
+  s.haber = [{ baslik: "Yılbaşı kutlamaları!", ozet: "Yeni Yıl kapıda.", tarih: "20.12.2026", adres: "https://allods.ru/news.php?article=1" }];
+  await ac();
+  const haber = await screen.findByRole("button", { name: /Yılbaşı kutlamaları!/ });
+  expect(haber).toHaveTextContent("Yeni Yıl kapıda.");
+  expect(haber).toHaveTextContent("20.12.2026");
+  await userEvent.click(haber);
+  expect(s.cagri).toContainEqual(["haber_ac", { adres: "https://allods.ru/news.php?article=1" }]);
+  s.haber = null;
+});
+
+test("haber alınamazsa oyun yine açılabilir", async () => {
+  await ac();
+  expect(await screen.findByText(/Haberler şu an alınamıyor/)).toBeInTheDocument();
+  expect(screen.queryByRole("alert")).toBeNull();
+  expect(dugme("Türkçe Oyna")).toBeEnabled();
+});
+
+test("arka plan hareketi açık gelir, ayarlardan kapatılır", async () => {
+  await ac();
+  expect(screen.getByRole("main")).not.toHaveAttribute("data-duragan");
+  await userEvent.click(dugme("Ayarlar"));
+  await userEvent.click(screen.getByRole("checkbox", { name: "Hareketli arka plan" }));
+  await waitFor(() => expect(s.ayar.hareket).toBe(false));
+  expect(screen.getByRole("main")).toHaveAttribute("data-duragan");
+});
+
+test("oyun açıkken arka plan duraklar", async () => {
+  await ac();
+  await userEvent.click(dugme("Türkçe Oyna"));
+  expect(screen.getByRole("main")).not.toHaveAttribute("data-oyunda");
+  yolla({ adim: "uygula", hal: "tamam", mesaj: "" });
+  expect(screen.getByRole("main")).toHaveAttribute("data-oyunda");
+  await act(async () => s.oyna.bitir());
+  expect(screen.getByRole("main")).not.toHaveAttribute("data-oyunda");
+});
+
+test("oyun kapanıp dosya geri konunca başlatıcı kapanır, hatada açık kalır", async () => {
+  await ac();
+  await userEvent.click(dugme("Türkçe Oyna"));
+  await act(async () => s.oyna.dus("Dosya geri konamadı"));
+  expect(s.kapat).not.toHaveBeenCalled();
+  await userEvent.click(dugme("Türkçe Oyna"));
+  expect(s.kapat).not.toHaveBeenCalled();
+  await act(async () => s.oyna.bitir());
+  expect(s.kapat).toHaveBeenCalledOnce();
 });

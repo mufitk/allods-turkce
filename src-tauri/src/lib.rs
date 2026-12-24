@@ -2,6 +2,7 @@ pub mod backup;
 pub mod config;
 pub mod flow;
 pub mod game;
+pub mod haber;
 pub mod pak;
 mod sayi;
 pub mod sources;

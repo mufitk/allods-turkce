@@ -65,9 +65,16 @@ pub fn parse_command(scheme: &str, command: &str) -> Option<(Launcher, String)> 
     if !exe.is_file() {
         return None;
     }
-    // eski mailrugames adresi iki programdan birine ait olabilir
-    let astrum = exe.file_name()?.to_string_lossy().to_lowercase().starts_with("astrum");
-    Some((if astrum { Launcher::Astrum } else { Launcher::Vk }, format!("{scheme}://play/0.359")))
+    // Eski mailrugames adresi iki programdan birine ait olabilir; başka program (ör. site açan cmd.exe) sayılmaz.
+    let ad = exe.file_name()?.to_string_lossy().to_lowercase();
+    let who = if ad.starts_with("astrum") {
+        Launcher::Astrum
+    } else if ad.starts_with("gamecenter") || ad.starts_with("vkplay") {
+        Launcher::Vk
+    } else {
+        return None;
+    };
+    Some((who, format!("{scheme}://play/0.359")))
 }
 
 pub fn find_launchers() -> Vec<(Launcher, String)> {
@@ -138,6 +145,17 @@ mod tests {
         assert_eq!(parse_command("mailrugames", &k(&a)), Some((Launcher::Astrum, "mailrugames://play/0.359".into())));
         assert_eq!(parse_command("vkplay", &k(&v)), Some((Launcher::Vk, "vkplay://play/0.359".into())));
         assert_eq!(parse_command("vkplay", &k(&d.path().join("yok.exe"))), None);
+    }
+
+    /// VK Play kaldırılınca adresi, site açan bir cmd.exe komutuna bağlı kalabiliyor.
+    #[test]
+    fn site_acan_kalinti_program_sayilmaz() {
+        let d = tempfile::tempdir().unwrap();
+        let cmd = d.path().join("cmd.exe");
+        std::fs::write(&cmd, b"").unwrap();
+        let kalinti = r#"/c start "" "https://vkplay.ru/about/?gccommand=%1""#;
+        assert_eq!(parse_command("vkplay", &format!("{} {kalinti}", cmd.display())), None);
+        assert_eq!(parse_command("vkplay", &format!("cmd.exe {kalinti}")), None);
     }
 
     #[test]

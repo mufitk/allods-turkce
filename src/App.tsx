@@ -3,11 +3,11 @@ import { listen } from "@tauri-apps/api/event";
 import { getCurrentWindow } from "@tauri-apps/api/window";
 import { open } from "@tauri-apps/plugin-dialog";
 import { useCallback, useEffect, useState } from "react";
-import Adimlar from "./components/Adimlar";
 import Ayarlar from "./components/Ayarlar";
+import Haberler from "./components/Haberler";
 import Sahne, { type SahneHali } from "./components/Sahne";
 import Uyari from "./components/Uyari";
-import { BASLANGIC, indirge, type Ayar, type Bilgi, type Durum } from "./durum";
+import { ADIM_ADI, BASLANGIC, indirge, type Ayar, type Bilgi, type Durum } from "./durum";
 import "./stil.css";
 
 const FERAGAT = "Topluluk projesidir, resmî bağı yoktur, ticari değildir.";
@@ -60,6 +60,8 @@ export default function App() {
     try {
       await invoke(komut);
       setNot(bitti);
+      // Oyun kapandı, orijinal dosya yerinde: işi biten araç kapanır. Hata olursa açık kalır.
+      if (komut === "oyna") void getCurrentWindow().close();
     } catch (e) {
       setHata(String(e));
     }
@@ -80,11 +82,13 @@ export default function App() {
 
   const biten = adimlar.filter((a) => a.hal === "tamam").length;
   const oran = suruyor ? Math.max(biten / adimlar.length, 0.06) : 1;
-  const durum = hata ? "HATA" : oynaniyor ? "OYUN AÇIK" : suruyor ? "HAZIRLANIYOR" : "HAZIR";
-  const cubuk = hata ? "İşlem tamamlanamadı" : oynaniyor ? "Türkçe uygulandı, iyi oyunlar!" : suruyor ? `Hazırlanıyor (%${Math.round((biten / adimlar.length) * 100)})` : "Oyun başlatılmaya hazır";
+  const sondan = [...adimlar].reverse();
+  const simdiki = sondan.find((a) => a.hal === "suruyor") ?? sondan.find((a) => a.hal === "tamam");
+  const adim = simdiki ? `${ADIM_ADI[simdiki.adim]}${simdiki.mesaj ? `: ${simdiki.mesaj}` : ""}` : "Hazırlanıyor";
+  const cubuk = hata ? "İşlem tamamlanamadı" : oynaniyor ? "Türkçe uygulandı. Oyun kapanınca orijinal dosya geri konacak." : suruyor ? adim : not ?? "Oyun başlatılmaya hazır";
 
   return (
-    <main data-hal={hal}>
+    <main data-hal={hal} data-oyunda={oynaniyor || undefined} data-duragan={ayar?.hareket === false || undefined}>
       <Sahne hal={hal} />
       <div className="icerik" inert={ortulu} aria-hidden={ortulu || undefined}>
         <h1 className="gizli">TR Dil Yaması Aracı</h1>
@@ -95,16 +99,11 @@ export default function App() {
           <button aria-label="Kapat" onClick={() => pencere.close()} />
         </nav>
         <span className="surum"><b>TR</b> v{bilgi?.surum ?? "…"}</span>
-        <section className="durum">
-          <h2>DURUM: <span>{durum}</span></h2>
-          <Adimlar adimlar={adimlar} />
-          <p className="paket">Paket: {bilgi?.sha256_kisa ?? "ilk açılışta hazırlanır"}</p>
-          {hata ? <p role="alert" className="hata">{hata}</p>
-            : <p className="not">{oynaniyor ? "Oyun kapanınca orijinal dosya geri konacak. Bu pencereyi küçültebilirsin." : not ?? "Son haritanın görevleri ve sohbet mesajları Türkçe."}</p>}
-        </section>
-        <div className="cubuk"><i style={{ transform: `scaleX(${oran})` }} /><span>{cubuk}</span></div>
+        <Haberler />
+        {hata && <p role="alert" className="hata bildirim">{hata}</p>}
+        <div className="cubuk"><i style={{ transform: `scaleX(${oran})` }} /><span role="status">{cubuk}</span></div>
         <button className="oyna" aria-label="Türkçe Oyna" onClick={() => calistir("oyna", "Oyun kapandı, orijinal dosya yerinde.")} disabled={suruyor || !ayar || uyariAcik}>
-          {oynaniyor ? "OYUN AÇIK" : suruyor ? "HAZIRLANIYOR" : "TÜRKÇE OYNA"}
+          <i /><b>{oynaniyor ? "OYUN AÇIK" : suruyor ? "HAZIRLANIYOR" : "TÜRKÇE OYNA"}</b>
         </button>
         <button className="don" onClick={() => calistir("orijinale_don", "Orijinal dosya yerinde.")} disabled={suruyor}>Orijinale Dön</button>
         <button className="ufak g" onClick={() => void invoke("gunlugu_ac").catch((e) => setHata(String(e)))}>Günlük</button>

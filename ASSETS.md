@@ -2,7 +2,7 @@
 
 | Varlık | Kaynak | Lisans |
 |---|---|---|
-| Astral sahne ve çerçeve (`src/varlik/arka.webp`) | Proje sahibinin 24.12.2026'da verdiği tasarım görseli; oyun adı, logosu ve sabit yazılar silindi | Kaynağı proje sahibinde |
+| Astral sahne, çerçeve ve hareketli parçalar (`src/varlik/*.webp`) | Proje sahibinin 24.12.2026'da verdiği tasarım görseli; oyun adı, logosu ve sabit yazılar silindi | Kaynağı proje sahibinde |
 | Uygulama simgesi (`varlik/simge.svg`, `src-tauri/icons/`) | Bu proje için çizildi, `tauri icon` ile üretildi | Projeyle aynı |
 | Yazı tipleri (Palatino Linotype, Segoe UI) | Windows'ta kurulu olan kullanılır, dağıtılmaz | Microsoft |
 
