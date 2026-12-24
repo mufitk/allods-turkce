@@ -41,6 +41,12 @@ cargo run --example indir -- KLASOR
 cargo run --example tara -- RESMI_Texts.pak KLASOR/ingilizce_kaynak.pak KLASOR/turkce_kaynak.pak CIKTI.jsonl
 ```
 
+## Gizlilik
+Araç kullanıcıdan veri toplamaz ve hiçbir yere kişisel bilgi göndermez. İnternete yalnızca metin kaynaklarını indirmek için bağlanır: `github.com`, `raw.githubusercontent.com` (İngilizce metin) ve `gc.my.games` (resmî Türkçe metin). Bu sunucular, her indirmede olduğu gibi IP adresini görür. Günlük yalnızca bilgisayarında durur.
+
+## Kaldırma
+Windows Ayarlar → Uygulamalar → Yüklü uygulamalar → TR Dil Yaması Aracı → Kaldır. Önce oyunu kapat ve araçta **Orijinale Dön**'e bas.
+
 ## Eski yama
 Önceki `AllodsTR.bat` sürümü artık geliştirilmiyor. Dosyaları [arsiv/eski-yama](https://github.com/mufitk/allods-turkce/tree/arsiv/eski-yama) dalında duruyor.
 
