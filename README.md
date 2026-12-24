@@ -8,7 +8,7 @@ Allods Online'ın Rus istemcisini (VK Play ya da Astrum Play) Türkçe metinle o
 **[Son sürümü indir](https://github.com/mufitk/allods-turkce/releases/latest)**
 
 ## Kullanım
-1. Son sürüm sayfasından `x64-setup.exe` dosyasını indirip çalıştır (yönetici izni gerekmez) ve aracı aç. Dosya henüz dijital imzalı olmadığı için Windows "tanınmayan uygulama" uyarısı gösterebilir.
+1. Son sürüm sayfasından `TR-Dil-Yamasi-Kur.bat` dosyasını indirip çalıştır. Kurulum dosyasını bu sayfadan indirir, doğrular ve açar (yönetici izni gerekmez). İstersen `x64-setup.exe` dosyasını doğrudan da indirebilirsin. Dosyalar dijital imzalı olmadığı için Windows açarken uyarı gösterebilir.
 2. **TÜRKÇE OYNA**'ya bas. İlk hazırlıkta yaklaşık 50 MB iner.
 3. Araç oyunu açar, giriş ekranı yüklenirken Türkçe metni koyar.
 4. Oyun kapanınca orijinal dosya geri konur. Araç o sırada kapanmışsa bunu bir sonraki açılışında yapar.
