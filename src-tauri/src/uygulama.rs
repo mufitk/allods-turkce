@@ -14,9 +14,10 @@ use tauri_plugin_opener::OpenerExt;
 use crate::backup::{sha256_file, Backup, BackupState};
 use crate::config::{Config, Launcher};
 use crate::flow::{self, gizle, Durum, Mesgul, Sonuc, World};
-use crate::{game, haber, sources, translate, watch, KORUNAN, TOPLULUK};
+use crate::{game, guncelle, haber, sources, translate, watch, KORUNAN, TOPLULUK};
 
 const KLASOR: &str = "TR Dil Yamasi Araci";
+const GUNCELLEME: &str = "guncelleme";
 const OYUN_YOK: &str = "Oyun klasörü bulunamadı. Ayarlar'dan içinde \"data\" klasörü olan oyun klasörünü seç.";
 
 struct Uygulama {
@@ -285,6 +286,37 @@ async fn haberler(u: State<'_, Arc<Uygulama>>) -> Sonuc<Vec<haber::Haber>> {
     .map_err(metin)?
 }
 
+/// Kurulu olandan yeni bir sürüm varsa numarası
+#[tauri::command]
+async fn guncelleme_bak(app: AppHandle, u: State<'_, Arc<Uygulama>>) -> Sonuc<Option<String>> {
+    let (u, kurulu) = (u.inner().clone(), app.package_info().version.to_string());
+    tauri::async_runtime::spawn_blocking(move || {
+        guncelle::bak(&sources::Web::default(), &kurulu).map(|y| y.map(|y| y.surum)).map_err(|e| {
+            u.yaz(&format!("Yeni sürüme bakılamadı: {e}"));
+            e.to_string()
+        })
+    })
+    .await
+    .map_err(metin)?
+}
+
+/// Yeni sürümü indirir, doğrular ve kurar. Kurulum bitince araç yeniden açılır.
+#[tauri::command]
+async fn guncelle_kur(app: AppHandle, u: State<'_, Arc<Uygulama>>) -> Sonuc<()> {
+    let kurulu = app.package_info().version.to_string();
+    tek_is(u.inner().clone(), move |u| {
+        let web = sources::Web::default();
+        let Some(yeni) = guncelle::bak(&web, &kurulu).map_err(metin)? else { return Ok(()) };
+        let dosya = guncelle::indir(&web, &yeni, &u.kok.join(GUNCELLEME)).map_err(metin)?;
+        // /P: yalnız ilerleme penceresi, /R: bitince aracı aç, /UPDATE: üzerine kur
+        std::process::Command::new(dosya).args(["/P", "/R", "/UPDATE"]).spawn().map_err(metin)?;
+        u.yaz(&format!("Araç {} sürümüne güncelleniyor", yeni.surum));
+        app.exit(0);
+        Ok(())
+    })
+    .await
+}
+
 #[tauri::command]
 fn haber_ac(adres: String, app: AppHandle) -> Sonuc<()> {
     if !haber::adres_gecerli(&adres) {
@@ -343,7 +375,10 @@ pub fn run() {
             fs::create_dir_all(&kok)?;
             let u = Arc::new(Uygulama { kok, mesgul: AtomicBool::new(false), sira: Mutex::new(()) });
             app.manage(u.clone());
-            std::thread::spawn(move || acilista_onar(&u));
+            std::thread::spawn(move || {
+                let _ = fs::remove_dir_all(u.kok.join(GUNCELLEME));
+                acilista_onar(&u)
+            });
             Ok(())
         })
         .on_window_event(|pencere, olay| {
@@ -354,7 +389,7 @@ pub fn run() {
                 }
             }
         })
-        .invoke_handler(tauri::generate_handler![oyna, orijinale_don, ayar_oku, ayar_yaz, bilgi, haberler, haber_ac, gunlugu_ac])
+        .invoke_handler(tauri::generate_handler![oyna, orijinale_don, ayar_oku, ayar_yaz, bilgi, haberler, haber_ac, guncelleme_bak, guncelle_kur, gunlugu_ac])
         .run(tauri::generate_context!())
         .expect("uygulama başlatılamadı");
 }

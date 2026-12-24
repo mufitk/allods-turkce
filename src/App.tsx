@@ -19,6 +19,8 @@ export default function App() {
   const [suruyor, setSuruyor] = useState(false);
   const [hata, setHata] = useState<string | null>(null);
   const [not, setNot] = useState<string | null>(null);
+  const [yeniSurum, setYeniSurum] = useState<string | null>(null);
+  const [guncelleniyor, setGuncelleniyor] = useState(false);
   const [ayarAcik, setAyarAcik] = useState(false);
   const [ayarHata, setAyarHata] = useState<string | null>(null);
 
@@ -27,6 +29,7 @@ export default function App() {
   useEffect(() => {
     const dinleme = listen<Durum>("durum", (e) => setAdimlar((o) => indirge(o, e.payload)));
     invoke<Ayar>("ayar_oku").then(setAyar).catch((e) => setHata(String(e)));
+    invoke<string | null>("guncelleme_bak").then(setYeniSurum).catch(() => {});
     bilgiAl();
     return () => void dinleme.then((birak) => birak());
   }, [bilgiAl]);
@@ -69,6 +72,19 @@ export default function App() {
     bilgiAl();
   };
 
+  const guncelle = async () => {
+    setHata(null);
+    setGuncelleniyor(true);
+    setSuruyor(true);
+    try {
+      await invoke("guncelle_kur"); // başarılıysa araç kapanır, kurulum yenisini açar
+    } catch (e) {
+      setHata(`Güncellenemedi: ${e}`);
+    }
+    setSuruyor(false);
+    setGuncelleniyor(false);
+  };
+
   const klasorSec = async () => {
     const yol = await open({ directory: true, title: "Oyun klasörünü seç" });
     if (typeof yol === "string") degistir({ oyun_klasoru: yol });
@@ -85,7 +101,7 @@ export default function App() {
   const sondan = [...adimlar].reverse();
   const simdiki = sondan.find((a) => a.hal === "suruyor") ?? sondan.find((a) => a.hal === "tamam");
   const adim = simdiki ? `${ADIM_ADI[simdiki.adim]}${simdiki.mesaj ? `: ${simdiki.mesaj}` : ""}` : "Hazırlanıyor";
-  const cubuk = hata ? "İşlem tamamlanamadı" : oynaniyor ? "Türkçe uygulandı. Oyun kapanınca orijinal dosya geri konacak." : suruyor ? adim : not ?? "Oyun başlatılmaya hazır";
+  const cubuk = hata ? "İşlem tamamlanamadı" : guncelleniyor ? `Yeni sürüm ${yeniSurum} indiriliyor, araç birazdan yeniden açılacak` : oynaniyor ? "Türkçe uygulandı. Oyun kapanınca orijinal dosya geri konacak." : suruyor ? adim : not ?? (yeniSurum ? `Yeni sürüm ${yeniSurum} hazır, sağ üstten güncelle` : "Oyun başlatılmaya hazır");
 
   return (
     <main data-hal={hal} data-oyunda={oynaniyor || undefined} data-duragan={ayar?.hareket === false || undefined}>
@@ -98,7 +114,9 @@ export default function App() {
           <button aria-label="Seçenekler" onClick={() => setAyarAcik(true)} disabled={suruyor} />
           <button aria-label="Kapat" onClick={() => pencere.close()} />
         </nav>
-        <span className="surum"><b>TR</b> v{bilgi?.surum ?? "…"}</span>
+        {yeniSurum
+          ? <button className="surum yeni" aria-label={`Güncelle: ${yeniSurum}`} title={`${yeniSurum} sürümüne güncelle`} onClick={guncelle} disabled={suruyor}>Güncelle</button>
+          : <span className="surum"><b>TR</b> v{bilgi?.surum ?? "…"}</span>}
         <Haberler />
         {hata && <p role="alert" className="hata bildirim">{hata}</p>}
         <div className="cubuk"><i style={{ transform: `scaleX(${oran})` }} /><span role="status">{cubuk}</span></div>

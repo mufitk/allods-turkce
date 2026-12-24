@@ -28,6 +28,9 @@ nav button { top: 89px; width: 26px; height: 26px; border-radius: 4px; }
 nav button:nth-child(1) { left: 1119px; } nav button:nth-child(2) { left: 1152px; } nav button:nth-child(3) { left: 1186px; }
 .surum { left: 1123px; top: 137px; width: 99px; height: 27px; display: grid; grid-auto-flow: column; place-content: center; gap: 6px; font-size: 15px; line-height: 25px; border: 1px solid #55708f; border-radius: 5px; background: #131d35; }
 
+.icerik .surum.yeni { font-weight: 600; border: 1px solid #ee9db0; background: linear-gradient(var(--bordo-acik), var(--bordo)); }
+.icerik .surum.yeni:hover:enabled { background: var(--bordo-acik); }
+
 .haberler { left: 262px; top: 262px; width: 822px; height: 248px; }
 .haberler h2 { padding: 0 0 5px 44px; font: 700 19px/26px "Palatino Linotype", Palatino, Georgia, serif; color: var(--pirinc-acik); }
 .haberler ul { height: 217px; margin: 0; padding: 0 6px 0 10px; overflow-y: auto; list-style: none; scrollbar-width: thin; scrollbar-color: #4c7898 transparent; }

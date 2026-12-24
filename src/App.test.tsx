@@ -11,6 +11,7 @@ const s = vi.hoisted(() => ({
   cagri: [] as [string, unknown][],
   haber: null as Haber[] | null,
   kapat: vi.fn(),
+  yeni: null as string | null,
 }));
 vi.mock("@tauri-apps/api/event", () => ({
   listen: async (_: string, f: (e: { payload: unknown }) => void) => {
@@ -26,6 +27,8 @@ vi.mock("@tauri-apps/api/core", () => ({
     if (ad === "ayar_oku") return Promise.resolve(s.ayar);
     if (ad === "ayar_yaz") { s.ayar = a.ayar; return Promise.resolve(); }
     if (ad === "bilgi") return Promise.resolve({ surum: "0.1.0", sha256_kisa: "ab12cd34", oyun_klasoru: "C:\\Oyun", baslaticilar: ["vk", "astrum"] });
+    if (ad === "guncelleme_bak") return Promise.resolve(s.yeni);
+    if (ad === "guncelle_kur") return Promise.reject("bağlantı kurulamadı");
     if (ad === "haberler") return s.haber ? Promise.resolve(s.haber) : Promise.reject("ağ yok");
     if (ad === "oyna") return new Promise<void>((ok, no) => { s.oyna = { bitir: ok, dus: no }; });
     return Promise.resolve();
@@ -154,4 +157,17 @@ test("oyun kapanıp dosya geri konunca başlatıcı kapanır, hatada açık kal�
   expect(s.kapat).not.toHaveBeenCalled();
   await act(async () => s.oyna.bitir());
   expect(s.kapat).toHaveBeenCalledOnce();
+});
+
+test("yeni sürüm varsa Güncelle düğmesi çıkar, olmazsa hata görünür", async () => {
+  await ac();
+  expect(screen.queryByRole("button", { name: /Güncelle/ })).toBeNull();
+  document.body.innerHTML = "";
+  s.yeni = "0.4.0";
+  render(<App />);
+  const g = await screen.findByRole("button", { name: "Güncelle: 0.4.0" });
+  await userEvent.click(g);
+  expect(cagrildi("guncelle_kur")).toBe(true);
+  expect(await screen.findByRole("alert")).toHaveTextContent("bağlantı kurulamadı");
+  s.yeni = null;
 });
