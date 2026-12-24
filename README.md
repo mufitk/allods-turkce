@@ -1,0 +1,40 @@
+# TR Dil Yaması Aracı
+
+Allods Online'ın Rus istemcisini (VK Play ya da Astrum Play) Türkçe metinle oynatan topluluk aracı.
+
+> Topluluk projesidir, resmî bağı yoktur, ticari değildir.
+> Bu araç oyunun bir metin dosyasını değiştirir. Oyunda hile koruması vardır; buna izin verildiğine dair güvence yoktur. Kullanma sorumluluğu sana aittir.
+
+## Kullanım
+1. Kurulum dosyasını çalıştır (yönetici izni gerekmez) ve aracı aç.
+2. **TÜRKÇE OYNA**'ya bas. İlk hazırlıkta yaklaşık 50 MB iner.
+3. Araç oyunu açar, giriş ekranı yüklenirken Türkçe metni koyar.
+4. Oyun kapanınca orijinal dosya geri konur. Araç o sırada kapanmışsa bunu bir sonraki açılışında yapar.
+
+**"Uygun yedek yok" hatası:** Oyunun metin dosyası başka bir yamayla değiştirilmiş demektir. VK Play / Astrum Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
+
+Ayarlar, yedek ve günlük: `%LOCALAPPDATA%\TR Dil Yamasi Araci`.
+
+## Kaynaklar
+- Resmî Türkçe metin: MY.GAMES dağıtım sunucusundan iner, burada paylaşılmaz.
+- İngilizce metin: [HerasX/Allods-English](https://github.com/HerasX/Allods-English), burada paylaşılmaz.
+- Topluluk çevirisi: [mufitk/allods-turkce](https://github.com/mufitk/allods-turkce).
+
+## Geliştirme
+Node.js, Rust (msvc) ve Visual Studio C++ derleme araçları gerekir.
+
+```
+npm install
+npm run tauri dev
+npm test
+cd src-tauri && cargo test
+npm run tauri build
+```
+
+Çevrilmemiş satırları listelemek için (çıktı oyun metni içerir, projeye konmaz):
+
+```
+cd src-tauri
+cargo run --example indir -- KLASOR
+cargo run --example tara -- RESMI_Texts.pak KLASOR/ingilizce_kaynak.pak KLASOR/turkce_kaynak.pak CIKTI.jsonl
+```
