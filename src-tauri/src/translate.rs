@@ -254,13 +254,16 @@ pub fn lines(i: &Inputs) -> Result<Vec<Line>, PakError> {
     };
 
     let mut lines = Vec::with_capacity(ru.len());
-    for ((e, r), t) in en.iter().zip(&ru).zip(official) {
+    for (n, ((e, r), t)) in en.iter().zip(&ru).zip(official).enumerate() {
         let kept = stays_english(e, &names);
         let mut turkish = t.filter(|_| !kept);
         let mut used = None;
         if !e.is_empty() && e.chars().count() <= 1500 {
             let wrong = game_letters(turkish.as_deref().unwrap_or(""));
-            if let Some((s, keys)) = find("!", &[e, r, &wrong]) {
+            // Aynı metin başka yerde başka anlama gelebilir: önce komşu satırlarıyla birlikte aranır.
+            let near = |at: Option<usize>| at.and_then(|at| ru.get(at)).map_or("", |s| s.as_str());
+            let placed = find("!", &[e, r, &wrong, near(n.checked_sub(1)), near(Some(n + 1))]);
+            if let Some((s, keys)) = placed.or_else(|| find("!", &[e, r, &wrong])) {
                 if let Some(fixed) = fill(s, e, i.keep_letters) {
                     turkish = Some(fixed);
                     used = Some(keys);
@@ -378,6 +381,24 @@ mod tests {
     }
 
     #[test]
+    fn duzeltme_komsu_satirlara_gore_secilir() {
+        let d = tempfile::tempdir().unwrap();
+        let y = |a: &str| d.path().join(a);
+        let ru = ["Отряды", "Нет", "Да", "Нет"];
+        paket(&y("r"), &[(RU, &ru), (EN, &["", "", "", ""])]);
+        paket(&y("i"), &[(RU, &ru), (EN, &["Raids", "None", "Yes", "None"])]);
+        paket(&y("t"), &[(TR, &["Baskınlar", "Yok", "Evet"]), (EN, &["Raids", "None", "Yes"])]);
+        let sonuc = |own: String| -> Vec<String> {
+            let g = Inputs { official: &y("r"), english: &y("i"), turkish: &y("t"), own: &own, protected: "", keep_letters: true };
+            lines(&g).unwrap().into_iter().map(|l| l.text).collect()
+        };
+        let yer = format!("!{}|İptal", fingerprint("None\nНет\nYok\nОтряды\nДа"));
+        assert_eq!(sonuc(yer.clone()), ["Baskınlar", "İptal", "Evet", "Yok"]);
+        let genel = format!("!{}|Hiçbiri", fingerprint("None\nНет\nYok"));
+        assert_eq!(sonuc(format!("{genel}\n{yer}")), ["Baskınlar", "İptal", "Evet", "Hiçbiri"]);
+    }
+
+    #[test]
     fn parmak_izi_satir_sonundan_etkilenmez() {
         assert_eq!(fingerprint("a\r\nb"), fingerprint("a\nb"));
         assert_eq!(fingerprint("abc"), "BA7816BF8F01CFEA");
@@ -482,6 +503,18 @@ mod tests {
         }
         let bozuk = lines(&g).unwrap().into_iter().filter_map(|l| l.turkish).find(|t| t.contains(['ğ', 'Ğ', 'ı', 'İ', 'ş', 'Ş']));
         assert_eq!(bozuk, None);
+        // Başvuru penceresinin düğmeleri; aynı metnin öbür yerleri değişmez
+        let ruslar = read_lines(&pak, RU).unwrap();
+        let yer = (1..ruslar.len()).find(|&n| ruslar[n - 1] == "Отряды" && ruslar[n] == "Нет" && ruslar[n + 1] == "Да").unwrap();
+        assert_eq!((satirlar[yer].as_str(), satirlar[yer + 1].as_str()), ("Iptal", "OK"));
+        let kac = |ru: &str, tr: &str| ruslar.iter().zip(&satirlar).filter(|(r, s)| *r == ru && *s == tr).count();
+        assert_eq!((kac("Да", "OK"), kac("Нет", "Iptal")), (1, 1));
+        assert!(kac("Да", "Evet") > 5 && kac("Нет", "Yok") >= 2 && kac("Отмена", "Iptal") > 15);
+        let eski = ["Evet, istiyorum", "Gidiyoruz...", "Siginaga gir", "Satiyorum"];
+        for ru in ["Да", "Отмена", "Уйти", "Вход", "Войти", "Продажа", "Прочее"] {
+            assert!(eski.iter().chain(&["Geri Dön", "Kusursuz"]).all(|t| kac(ru, t) == 0), "{ru}");
+        }
+        assert_eq!((kac("Покинуть", "Ayril"), kac("Покинуть", "Gidiyoruz...")), (4, 0));
         let acik = satirlar.iter().filter(|s| s.contains('\u{2009}')).count();
         println!("aralığı açılan satır: {acik}");
         assert!(acik > 10_000);
