@@ -37,7 +37,7 @@ const QUESTIONS: [&str; 3] = [
     "are you ready to queue up",
 ];
 
-/// Yanlış satır düzeltmelerinin (`!iz|`) anahtarı bu harflerle üretildi; değişirse kayıtlı düzeltmeler bulunamaz.
+/// Oyunun yazı tipinde ğ, ş, İ yok. Yanlış satır düzeltmelerinin (`!iz|`) anahtarı bu harflerle üretildi; değişirse kayıtlı düzeltmeler bulunamaz.
 pub fn game_letters(s: &str) -> String {
     s.chars()
         .map(|c| match c {
@@ -51,21 +51,34 @@ pub fn game_letters(s: &str) -> String {
         .collect()
 }
 
-/// Oyuna yazılan harfler: yazı tipinde ğ, ş, İ yok; ç, ı, ö, ü de oyunda bozuk görünüyor.
+/// Oyuna yazılan harfler: yazı tipindeki ı öbür küçük harflerden kısa çizilmiş, göze batıyor.
 pub fn screen_letters(s: &str) -> String {
-    game_letters(s)
-        .chars()
-        .map(|c| match c {
-            'ç' => 'c',
-            'Ç' => 'C',
-            'ı' => 'i',
-            'ö' => 'o',
-            'Ö' => 'O',
-            'ü' => 'u',
-            'Ü' => 'U',
-            c => c,
-        })
-        .collect()
+    game_letters(s).replace('ı', "i")
+}
+
+/// Oyunun yazı tipinde ç, ö, ü dar tanımlı, sonraki harfe yapışır. Aradaki farkı yazı tipinin
+/// ince (U+2009) ve kıl (U+200A) boşlukları kapatır. Kısa metinler ad olabilir: eklentiler
+/// onları adıyla aradığı için değişmez.
+fn spaced(s: &str) -> String {
+    if tag_re().replace_all(s, "").chars().count() < 60 {
+        return s.into();
+    }
+    let mut out = String::with_capacity(s.len() + 32);
+    let mut in_tag = false;
+    let mut chars = s.chars().peekable();
+    while let Some(c) = chars.next() {
+        out.push(c);
+        in_tag = if in_tag { c != '>' } else { c == '<' };
+        if in_tag || !chars.peek().is_some_and(|n| n.is_alphabetic()) {
+            continue;
+        }
+        match c {
+            'ç' | 'ö' => out.push('\u{2009}'),
+            'ü' => out.push('\u{200A}'),
+            _ => {}
+        }
+    }
+    out
 }
 
 pub fn fingerprint(s: &str) -> String {
@@ -277,7 +290,7 @@ pub fn lines(i: &Inputs) -> Result<Vec<Line>, PakError> {
 
 pub fn build(i: &Inputs, out: &Path) -> Result<Report, PakError> {
     let lines = lines(i)?;
-    let texts: Vec<String> = lines.iter().map(|l| l.text.clone()).collect();
+    let texts: Vec<String> = lines.iter().map(|l| if l.turkish.is_some() { spaced(&l.text) } else { l.text.clone() }).collect();
 
     let mut entries = read_entries(i.official)?;
     let position = |name: &str| entries.iter().position(|(n, _)| n == name).ok_or_else(|| PakError::Missing(name.into()));
@@ -334,11 +347,22 @@ mod tests {
     #[test]
     fn oyunda_olmayan_harfler() {
         assert_eq!(game_letters("ğĞşŞİıç"), "gGsSIıç");
-        assert_eq!(screen_letters("ğĞşŞİı çÇöÖüÜ Привет"), "gGsSIi cCoOuU Привет");
+        assert_eq!(screen_letters("ğĞşŞİı çÇöÖüÜ Привет"), "gGsSIi çÇöÖüÜ Привет");
     }
 
     #[test]
-    fn metin_sade_harfle_yazilir_ama_duzeltme_anahtari_degismez() {
+    fn uzun_metinde_dar_harflerin_yani_acilir() {
+        let uzun = "Büyücü <a t=\"çö\">gölü</a> geçerken üç köyü ve ormandan çıkmasını gösterir; aç, öç.";
+        assert_eq!(
+            spaced(uzun),
+            "Bü\u{200A}yü\u{200A}cü <a t=\"çö\">gö\u{2009}lü</a> geç\u{2009}erken ü\u{200A}ç kö\u{2009}yü ve ormandan ç\u{2009}ıkmasını gö\u{2009}sterir; aç, ö\u{2009}ç."
+        );
+        // Adlar değişmez: eklentiler onları adıyla arar
+        assert_eq!(spaced("Gölge Büyücüsü"), "Gölge Büyücüsü");
+    }
+
+    #[test]
+    fn yalniz_yazi_tipinde_olmayan_harfler_degisir() {
         let iz = fingerprint("Yes\nДа\nYanlıs çözüm");
         let sonuc = |own: String, tr: &str| {
             let d = tempfile::tempdir().unwrap();
@@ -349,7 +373,7 @@ mod tests {
             let g = Inputs { official: &y("r"), english: &y("i"), turkish: &y("t"), own: &own, protected: "", keep_letters: false };
             lines(&g).unwrap().remove(0).text
         };
-        assert_eq!(sonuc(String::new(), "Kılıcı çöz, büyüğü seç"), "Kilici coz, buyugu sec");
+        assert_eq!(sonuc(String::new(), "Kılıcı çöz, büyüğü seç"), "Kilici çöz, büyügü seç");
         assert_eq!(sonuc(format!("!{iz}|Doğru ışık"), "Yanlış çözüm"), "Dogru isik");
     }
 
@@ -456,8 +480,12 @@ mod tests {
         for z in ["Kumaş Zırh", "Deri Zırh", "Plaka Zırh"] {
             assert!(satirlar.iter().any(|s| *s == screen_letters(z)), "{z}");
         }
-        let bozuk = lines(&g).unwrap().into_iter().filter_map(|l| l.turkish).find(|t| t.contains(['ç', 'Ç', 'ğ', 'Ğ', 'ı', 'İ', 'ö', 'Ö', 'ş', 'Ş', 'ü', 'Ü']));
+        let bozuk = lines(&g).unwrap().into_iter().filter_map(|l| l.turkish).find(|t| t.contains(['ğ', 'Ğ', 'ı', 'İ', 'ş', 'Ş']));
         assert_eq!(bozuk, None);
+        let acik = satirlar.iter().filter(|s| s.contains('\u{2009}')).count();
+        println!("aralığı açılan satır: {acik}");
+        assert!(acik > 10_000);
+        assert!(!satirlar.iter().any(|s| s.contains('\u{2009}') && tag_re().replace_all(s, "").chars().count() < 60));
     }
 
     #[test]

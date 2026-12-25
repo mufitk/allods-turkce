@@ -15,7 +15,7 @@ Allods Online'ın Rus istemcisini (VK Play ya da Astrum Play) Türkçe metinle o
 3. Araç oyunu açar, giriş ekranı yüklenirken Türkçe metni koyar.
 4. Oyun kapanınca orijinal dosya geri konur ve araç kendiliğinden kapanır. Araç o sırada kapanmışsa bunu bir sonraki açılışında yapar.
 
-0.3.1 ve sonrasında yeni sürüm çıkınca sağ üstte **Güncelle** düğmesi belirir; tek tıkla iner, doğrulanır ve üzerine kurulur. Daha eski sürümlerin bir kez elle güncellenmesi gerekir.
+0.3.4 ve sonrasında yeni sürüm çıkınca sağ üstte **Güncelle** düğmesi belirir; tek tıkla iner, doğrulanır ve üzerine kurulur. Daha eski sürümlerin bir kez elle güncellenmesi gerekir.
 
 **"Uygun yedek yok" hatası:** Oyunun metin dosyası başka bir yamayla değiştirilmiş demektir. VK Play / Astrum Play'de oyunun dosyalarını denetlet, sonra yeniden dene.
 

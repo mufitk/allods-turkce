@@ -35,7 +35,7 @@ export default function Ayarlar({ ayar, bilgi, hata, degistir, klasorSec, gunlug
         </div>
         <label className="satir secenek">
           <input type="checkbox" checked={ayar.harfleri_koru} onChange={(e) => degistir({ harfleri_koru: e.target.checked })} />
-          Türkçe harfleri koru: ç, ğ, ı, İ, ö, ş, ü (oyunda bozuk görünebilir)
+          Türkçe harfleri koru: ğ, ı, İ, ş (oyunda bozuk görünür)
         </label>
         <label className="satir secenek">
           <input type="checkbox" checked={ayar.hareket} onChange={(e) => degistir({ hareket: e.target.checked })} />
