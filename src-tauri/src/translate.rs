@@ -515,6 +515,9 @@ mod tests {
             assert!(eski.iter().chain(&["Geri Dön", "Kusursuz"]).all(|t| kac(ru, t) == 0), "{ru}");
         }
         assert_eq!((kac("Покинуть", "Ayril"), kac("Покинуть", "Gidiyoruz...")), (4, 0));
+        assert_eq!((kac("Наружу", "Disari çik"), kac("Наружу", "Yabanci")), (1, 0));
+        assert_eq!(kac("Вы хотите покинуть игру?", "Dikkat!"), 0);
+        assert_eq!((kac("Выйти в меню", "Menüye çik"), kac("Выйти в меню", "Dikkat!")), (1, 0));
         let acik = satirlar.iter().filter(|s| s.contains('\u{2009}')).count();
         println!("aralığı açılan satır: {acik}");
         assert!(acik > 10_000);

@@ -15998,6 +15998,9 @@ RB7BDF1A055199D4B|{1}1 tomar {2} x50 ile takas edilebilir.{3}
 !AE30C18C056B58F5|Sat
 !C3990123164A6578|Sat
 !3A860CE743DA64DE|Sohbet Penceresini Sil
+!93BDBA97D7DB19B6|Dışarı çık
+!17CB9E72FE64792D|Menüye çık
+!A74C96D78254131A|Oyundan çıkmak istiyor musunuz?
 R000DC2BFA4CA52E8|{1}Valirlerin geçmişteki yüceliği üstüne tozlu tomarlardan derlenmiş bilgileri saklar.{2}\n{3}{4}
 R00416B24A23AAAAE|{1}Mistik Kabuk {2} için temel renk düzeni.{3}
 R006501C57D3A8806|{1}Bu deri, meşe kabuğundan elde edilen özel maddelerle tabaklanmıştır.{2}\n{3}{4}.{5}\n{6}{7} {8}{9} {10}29-38{11}{12} {13}«{14}»{15} {16}{17}\n{18} {19}.{20}{21}
