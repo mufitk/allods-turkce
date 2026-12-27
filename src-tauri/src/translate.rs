@@ -187,6 +187,18 @@ fn stays_english(e: &str, names: &HashSet<&str>) -> bool {
 }
 
 /// Topluluk çevirileri. Anahtar: `!iz` yanlış resmî satır, `iz` İngilizce satır, `Riz` Rusça satır.
+/// `~yanlış|doğru` satırları: her metinde düzeltilen yer adları, uzun olan önce.
+fn place_names(own: &str, keep: bool) -> Vec<(String, String)> {
+    let letters = |s: &str| if keep { s.to_owned() } else { screen_letters(s) };
+    let mut out: Vec<_> = own
+        .lines()
+        .filter_map(|l| l.strip_prefix('~')?.split_once('|'))
+        .map(|(wrong, right)| (letters(wrong), letters(right)))
+        .collect();
+    out.sort_by_key(|(wrong, _)| std::cmp::Reverse(wrong.len()));
+    out
+}
+
 fn own_map(own: &str) -> HashMap<&str, &str> {
     own.trim_start_matches('\u{feff}')
         .lines()
@@ -253,6 +265,8 @@ pub fn lines(i: &Inputs) -> Result<Vec<Line>, PakError> {
         Some((*text, (key.to_string(), steady)))
     };
 
+    let places = place_names(i.own, i.keep_letters);
+
     let mut lines = Vec::with_capacity(ru.len());
     for (n, ((e, r), t)) in en.iter().zip(&ru).zip(official).enumerate() {
         let kept = stays_english(e, &names);
@@ -283,6 +297,13 @@ pub fn lines(i: &Inputs) -> Result<Vec<Line>, PakError> {
             if let Some((s, keys)) = find(prefix, &[line]) {
                 text = fill(s, line, i.keep_letters).map(|t| if prefix == "R" { t } else { current(t) });
                 used = text.is_some().then_some(keys);
+            }
+        }
+        if let Some(t) = &mut text {
+            for (wrong, right) in &places {
+                if t.contains(wrong.as_str()) {
+                    *t = t.replace(wrong.as_str(), right);
+                }
             }
         }
         let shown = text.clone().unwrap_or_else(|| if e.is_empty() { r.clone() } else { current(e.clone()) });
@@ -439,6 +460,12 @@ mod tests {
     }
 
     #[test]
+    fn yanlis_yer_adi_her_metinde_duzelir() {
+        let own = "~Beyaz Vaha|Beyaz Ova\n~Beyaz Vaha'ya|Beyaz Ova'ya dogru".to_string();
+        assert_eq!(tek("В пустошь", "To the desert", "Beyaz Vaha'ya git, Beyaz Vaha güzel", "To the desert", own, ""), "Beyaz Ova'ya dogru git, Beyaz Ova güzel");
+    }
+
+    #[test]
     fn korunan_ad_ve_sorular_ingilizce_kalir() {
         assert_eq!(tek("Удар", "<b>Agony</b>", "<b>Izdırap</b>", "<b>Agony</b>", String::new(), "agony\r\n"), "<b>Agony</b>");
         let soru = "Are you ready to queue up?";
@@ -517,6 +544,13 @@ mod tests {
         assert_eq!((kac("Покинуть", "Ayril"), kac("Покинуть", "Gidiyoruz...")), (4, 0));
         assert_eq!((kac("Наружу", "Disari çik"), kac("Наружу", "Yabanci")), (1, 0));
         assert_eq!(kac("Вы хотите покинуть игру?", "Dikkat!"), 0);
+        // Harita adları: hem haritada hem görev metinlerinde
+        for (ru, tr) in [("Фирезовка", "Firezovka"), ("Лагерь Лиги", "Ittifak Kampi"), ("Белая пустошь", "Beyaz Ova"), ("Астральная топь", "Astral Bataklik"), ("Шахта", "Maden")] {
+            assert!(kac(ru, tr) > 0, "{ru}");
+        }
+        for yanlis in ["Firezköy", "Beyaz Vaha", "Içme Suyu Adasi", "Ornitolog Çaliligi", "Valuras kaderi", "Zagadan"] {
+            assert!(!satirlar.iter().any(|s| s.replace(['\u{2009}', '\u{200A}'], "").contains(yanlis)), "{yanlis}");
+        }
         assert_eq!((kac("Выйти в меню", "Menüye çik"), kac("Выйти в меню", "Dikkat!")), (1, 0));
         let acik = satirlar.iter().filter(|s| s.contains('\u{2009}')).count();
         println!("aralığı açılan satır: {acik}");

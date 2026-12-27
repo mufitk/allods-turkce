@@ -15997,6 +15997,83 @@ RB7BDF1A055199D4B|{1}1 tomar {2} x50 ile takas edilebilir.{3}
 !4489FF99F6427F46|Sat
 !AE30C18C056B58F5|Sat
 !C3990123164A6578|Sat
+~Ornitolog Çalılığı|Yaşlı Ağaçlar Çalılığı
+~Deli Kütük|Öfkeli Orman
+~Şarkı Söyleyen Pagan Sunakları|Şarkı Söyleyen Pınarlar
+~Miyop Dağ|Gören Dağ
+~İçme Suyu Adası|Şarkı Söyleyen Su Adası
+~Sert Burnu|Kale Burnu
+~Beyaz Vaha|Beyaz Ova
+~Buz Vaha|Buz Ovası
+~Karmaşık Tepe|Varan Tepe
+~Yedinci Katman Konseyi'nden|Yedinci Katman Kaplıcası'ndan
+~Yedinci Katman Konseyi'nde|Yedinci Katman Kaplıcası'nda
+~Yedinci Katman Konseyi’nde|Yedinci Katman Kaplıcası’nda
+~Yedinci Katman Konseyi'ne|Yedinci Katman Kaplıcası'na
+~Yedinci Katman Konseyi|Yedinci Katman Kaplıcası
+~Göl Milli Sınırı|Göl Koruluğu
+~Av ekonomisi|Avcı Çiftliği
+~Kor Tarafından Görülen|Dişbudağın Gördüğü
+~Zagadan|Zadagan
+!9F088A0563C0ADF2|İttifak Kampı
+!B729331327415DCB|Çıngıraklı Vadi
+!2B42D743CACE9D01|Uzak Astral
+!54B94338FF706AD8|Ada
+!F3461E3B9CC10932|Yıkık Kule
+!177C5EC52B0D503C|Karanlık Gölet
+!02EF71BC4D95960F|Köy Kenarı
+!6E6B7764067C9FDB|Göl Konağı
+!13DF8441416CE1F0|Yanık Köprü
+!79CEEE58E63CA56D|İttifak Yerleşkesi
+!987B111ED9E56A72|Şefler Burnu
+!672047E72C7341E6|Maden
+!1C58B5372BD1FAF4|İblisler Şehri
+!F5E7DDA79C3A05FD|Kahramanlar Arenası
+!5A79FD86433A914F|Savaş Alanı
+!8507737DEDE00C60|Ana Meydan
+!78290185FD375B03|Astral Kıyısı
+!646B7CF01CCE5368|Taverna
+!FDF5FC7147C1BF5B|Ejderha Mağarası
+!C23CD3B48F4F1E13|Karakol
+!D16A20450BB4FA10|Valuras Yolu
+!B10B456F90725795|Valuras Beyliği
+!1E6DCC62650C19E7|Dişli Orman
+!83035DAEDA05088E|Geyik Yosunları
+!9F4EACC0EE6D78D5|Geyik Yosunları
+!067AF9C02FB1BD0D|Kuzey Köprübaşı'na
+!3A39EBB1CA75FBD4|İşkence Odaları'na
+!E59533D8AEE484FD|Uğuldayan Orman
+!8FD4FB115502FE56|Malinovka
+!FC57EBD4583BDD10|Malinovka Nehri
+!8F5CB2A26B5FE6A3|Vertaş Nehri
+!73399A0417997550|Vertaş Nehri
+!897441B5D8EB7E1A|İttifak Amiral Gemisi
+!1A16DBA6C8E4A001|İmparatorluk Amiral Gemisi
+!95BB6C0EC103F721|Maden Bölgesi "Kristal"
+!296662299596C70F|Yetiştirme Alanı
+!E92750894D2C2DBA|Kemik Çalılığı
+!07643727091B0C96|Dipsiz Uçurum
+!267D6DDB9BEB89E2|Huş Korusu
+!2D23E0358983D5C7|Huş Korusu
+!E69CB634F8541A97|Aydınlık Orman, Oreshek Kalesi
+!265EB22EB57EA8CA|Nezebgrad Zafer Kapısı
+!6D50A0C313EACB54|Nezebgrad Limanı
+R64D89D8A01425235|Astral Bataklık
+RAAE12CF8EF67CEAC|Quator Şehri
+R2F51D04FC47534F1|Bogatır Karakolu
+R42C0F3D148020C23|Süzülen Madenler
+RF91B703B7FC4B3B1|Schlegerlogt Şatosu
+R803B676F9E85F1A4|Manaray
+REB2F6D0196CB4DCA|Tuzlu Bataklıklar
+RDC332C02C5A51480|Bozkırlar
+RF5BA8188AC5E509A|Vahşi Bozkır
+R1516D86AB5EA9CE0|Kanunsuz Topraklar
+R86628810C86EF403|Öfke Karargahı
+R2FA153BD2ECEB1BA|13. Laboratuvar, Taşlık
+RFE7D96A3F4C2F772|İzunkent. Cun Harabeleri
+R74E73C36EB36C904|Urun Vadisi
+REB0855429EEA197D|Urun Toprakları
+RCAC0114A93F6361C|Fiyort
 !3A860CE743DA64DE|Sohbet Penceresini Sil
 !93BDBA97D7DB19B6|Dışarı çık
 !17CB9E72FE64792D|Menüye çık

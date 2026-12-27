@@ -4,8 +4,8 @@ title TR Dil Yamasi Araci - Kurulum
 rem Kurulum dosyasini projenin GitHub surum sayfasindan indirir, SHA-256 ozetini denetler ve acar.
 rem Kaynak: https://github.com/mufitk/allods-turkce
 
-set "SURUM=0.3.6"
-set "OZET=f96ea7fb7041c258dbf006fe9b7dbac0f7ceabd7508a2b6dd2ffd9b23d42b31c"
+set "SURUM=0.3.7"
+set "OZET=c5597d70ea9edc117442824f19daa1bacb42e3756f1fbfc43fd7527aa27a7a26"
 set "DOSYA=TR-Dil-Yamasi-Araci_%SURUM%_x64-setup.exe"
 set "ADRES=https://github.com/mufitk/allods-turkce/releases/download/tr-dil-yamasi-v%SURUM%/%DOSYA%"
 set "HEDEF=%TEMP%\%DOSYA%"
