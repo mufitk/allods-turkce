@@ -16074,6 +16074,69 @@ RFE7D96A3F4C2F772|İzunkent. Cun Harabeleri
 R74E73C36EB36C904|Urun Vadisi
 REB0855429EEA197D|Urun Toprakları
 RCAC0114A93F6361C|Fiyort
+R2321A74FEC9DF83C|Aloe Vera
+R765C0549BF085195|Kraliyet Kutsal Koruma İksiri
+R5A532D9C3F8AE2A5|Barbar Kutsal Koruma İksiri
+R63743FBCC285F574|Barbar Element Koruması İksiri
+RD821C7BE72BDE763|Barbar Saflık Toniği
+R517B8E90315F1C68|Kraliyet Sihirli Zırh Toniği
+RB42D167CE5FD7662|Barbar Sihirli Zırh Toniği
+R65B873DA94ABA6B3|Kraliyet Emilim İksiri
+RC619AD4A55F254E3|Barbar Emilim İksiri
+R9BFA12AD77B00E81|Kraliyet Maratoncu İksiri
+R81A9D6EB6CBABE99|Barbar Maratoncu İksiri
+RAE2A6DD3090E065A|Şeytani Vahşet İksiri
+R187C560D92BE496C|Kraliyet Vahşet İksiri
+R126AF983BBFC3B16|Barbar Vahşet İksiri
+R32B51EC9F15F1ACC|Kraliyet Şifa İksiri
+R22FB2B3EE74E16A8|Barbar Şifa İksiri
+RA4AFEBBBF32F99DA|Şeytani Meleke İksiri
+RF4ADBE9224EAAA06|Kraliyet Meleke İksiri
+R7E3ED48622DA23EE|Barbar Meleke İksiri
+R0010933F60C18739|Barbar Güç Toniği
+RDA16B173B0D512DA|Kraliyet Konsantrasyon Toniği
+R7C738784D994061B|Barbar Konsantrasyon Toniği
+R98283EEA880B360A|Kraliyet Düellocu İksiri
+R40A23A50369AEDE8|Barbar Düellocu İksiri
+RE0383FA08828C94E|Şeytani Metanet İksiri
+RAD9F1803C7725201|Kraliyet Metanet İksiri
+R0ECE41AB96ECF5DE|Barbar Metanet İksiri
+RDA1F4F1F907F72F5|Kraliyet Öfke Toniği
+R6FEC5647F5CFF0FB|Barbar Öfke Toniği
+R014CF50E89ED50DD|Kraliyet Yenileme İksiri
+RF61F89DEC2BAA0D9|Barbar Yenileme İksiri
+R7C39DBD401EBFF85|Quator Çeliği Külçesi
+R4148E126AC1B4452|Pirinç Külçesi
+R0B1025705BFC84E0|Quator Madeni
+R0DD394E50E2D6814|Kovan Pirinci
+R13398F278E48E1A3|Süet Tarifi
+R5B8D7024DC5627AF|Yargak Kesimi
+R2ADF0DB955D77C0A|Yırtık Yargak
+RF0A6AA330961DEDD|Astral Lapis
+R63C22248B35C4475|Astral Zebercet
+RA628640BB7AD9446|Astral Değerli Taş Parçaları
+R8C7CA9612B4AB292|Kenevir Kumaş
+R4953A52D7AB7A6C7|Al Basma Parçası
+R6EA4C8E45FF3F9EC|Kenevir Kumaş Rulosu
+R09CD6363557081DA|Yıpranmış Al Basma
+RACA8C7725DAF2B18|Cephe İçkisi
+R2EFD9DA785298719|"Astralın Fısıltısı" Likörü
+RA09C15A4B9CBE93F|"Düzenin Sırrı" Brendisi
+R7A114EF06D5461F7|"Vardiya" Et Konservesi
+R13333CE4901CCC6E|Skalgard Brennivini
+R15431DB51DBB3F6E|Kımız
+R89F909920CB42C9E|Sert Kök Şerbeti
+R67AAFEC6191F9CF1|Ork Usulü Şaşlık
+RECDA6D70DAAA1F85|Goblin Romu
+R7B7AF48483C6B6CD|Kanlı Jöle
+R94F02248B12C77E8|Meyveli Turta
+R0C9DE88B3CDF5B57|Konsantre Komposto
+R44CA17CB1442BE6A|Isıtan Meyve Şerbeti
+R77617E9947488D54|Hapishane Borşu
+R77EE82766019B16A|Hapishane Kumanyası
+R316870ADF8E00B59|Kraliyet Gulaşı
+RB54A7CA113981073|Zalesye Usulü Lahana Çorbası
+R4ACC9D3F1A155024|Meyve Peltesi
 !3A860CE743DA64DE|Sohbet Penceresini Sil
 !93BDBA97D7DB19B6|Dışarı çık
 !17CB9E72FE64792D|Menüye çık

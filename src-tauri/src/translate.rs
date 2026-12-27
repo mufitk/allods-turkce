@@ -545,7 +545,7 @@ mod tests {
         assert_eq!((kac("Наружу", "Disari çik"), kac("Наружу", "Yabanci")), (1, 0));
         assert_eq!(kac("Вы хотите покинуть игру?", "Dikkat!"), 0);
         // Harita adları: hem haritada hem görev metinlerinde
-        for (ru, tr) in [("Фирезовка", "Firezovka"), ("Лагерь Лиги", "Ittifak Kampi"), ("Белая пустошь", "Beyaz Ova"), ("Астральная топь", "Astral Bataklik"), ("Шахта", "Maden")] {
+        for (ru, tr) in [("Фирезовка", "Firezovka"), ("Лагерь Лиги", "Ittifak Kampi"), ("Белая пустошь", "Beyaz Ova"), ("Астральная топь", "Astral Bataklik"), ("Шахта", "Maden"), ("Варварское снадобье беспощадности", "Barbar Vahset Iksiri"), ("Королевский тоник ярости", "Kraliyet Öfke Tonigi"), ("Астральный топаз", "Astral Topaz"), ("Осколки астрального драгоценного камня", "Astral Degerli Tas Parçalari")] {
             assert!(kac(ru, tr) > 0, "{ru}");
         }
         for yanlis in ["Firezköy", "Beyaz Vaha", "Içme Suyu Adasi", "Ornitolog Çaliligi", "Valuras kaderi", "Zagadan"] {
