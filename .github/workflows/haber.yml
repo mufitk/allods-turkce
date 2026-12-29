@@ -1,0 +1,52 @@
+# Allods EU ve RU haberlerini Turkce olarak Discord'a gonderir.
+# Gereken: Settings > Secrets and variables > Actions > secret HABER_WEBHOOK
+# Gonderilmis haberlerin listesi "haber-durum" dalinda tutulur.
+name: Haber botu
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      gonder:
+        description: "Discord'a gercekten gonderilsin mi? (hayir = yalnizca onizleme)"
+        type: choice
+        options: [hayir, evet]
+        default: hayir
+
+permissions:
+  contents: write
+
+concurrency:
+  group: haber-botu
+  cancel-in-progress: false
+
+jobs:
+  haber:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Durum dalini al
+        run: |
+          if git ls-remote --exit-code --heads origin haber-durum >/dev/null; then
+            git fetch -q --depth 1 origin haber-durum
+            git worktree add -q -B haber-durum ../durum FETCH_HEAD
+          else
+            git worktree add -q --detach ../durum
+            git -C ../durum switch -q --orphan haber-durum
+          fi
+      - name: Haberleri gonder
+        env:
+          HABER_WEBHOOK: ${{ secrets.HABER_WEBHOOK }}
+          DENEME: ${{ (github.event_name == 'workflow_dispatch' && inputs.gonder != 'evet') && '1' || '0' }}
+        run: python3 .github/haber/haber_botu.py ../durum/gonderilen.json
+      - name: Durumu kaydet
+        if: always()
+        working-directory: ../durum
+        run: |
+          [ -f gonderilen.json ] || exit 0
+          git add gonderilen.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="haber-botu" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "haber durumu [skip ci]"
+          git push -q origin haber-durum
