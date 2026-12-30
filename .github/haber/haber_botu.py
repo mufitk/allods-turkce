@@ -15,6 +15,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -32,8 +33,16 @@ ILK_CALISMA = 1      # ilk calismada kaynak basina gonderilecek haber
 
 def indir(url: str, veri: bytes = None, basliklar: dict = None) -> str:
     istek = urllib.request.Request(url, data=veri, headers={"User-Agent": "allods-haber-botu", **(basliklar or {})})
-    with urllib.request.urlopen(istek, timeout=30) as yanit:
-        return yanit.read().decode("utf-8", "replace")
+    for bekle in (10, 30, None):
+        try:
+            with urllib.request.urlopen(istek, timeout=30) as yanit:
+                return yanit.read().decode("utf-8", "replace")
+        except OSError as e:
+            kalici = isinstance(e, urllib.error.HTTPError) and e.code != 429 and e.code < 500
+            # Gonderim (veri) tekrarlanmaz; ayni haber Discord'a iki kez dusebilir.
+            if veri or kalici or bekle is None:
+                raise
+            time.sleep(bekle)
 
 
 def duz_metin(s: str) -> str:
@@ -136,7 +145,7 @@ def main() -> int:
     except FileNotFoundError:
         gonderilen = []
 
-    haberler, hata = [], 0
+    haberler, hata, eksik = [], 0, False
     for ad, url, oku in (("EU", EU_LISTE, eu_haberleri), ("RU", RU_AKIS, ru_haberleri)):
         try:
             liste = oku(indir(url))
@@ -144,12 +153,15 @@ def main() -> int:
                 raise RuntimeError("hic haber bulunamadi, sayfa yapisi degismis olabilir")
             print(f"{ad}: {len(liste)} haber")
             haberler += liste
+        except OSError as e:
+            print(f"::warning::{ad} su an okunamadi, sonra denenecek: {e}")
+            eksik = True
         except Exception as e:
             print(f"::error::{ad} okunamadi: {e}")
-            hata = 1
+            hata, eksik = 1, True
     # Ilk calisma iki kaynak da okunmadan yapilmaz; yoksa eksik kaynak toptan gonderilir.
-    if not gonderilen and hata:
-        return 1
+    if not gonderilen and eksik:
+        return hata
 
     deneme = os.environ.get("DENEME") == "1"
     webhook = os.environ.get("HABER_WEBHOOK", "").strip()
