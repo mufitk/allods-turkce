@@ -6,8 +6,7 @@
 name: Yayin duyuru
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
+  # Zamanlama kapali: duyurulari Streamcord yapiyor (GitHub zamanlanmis isleri cok geciktiriyordu).
   workflow_dispatch:
     inputs:
       link:
