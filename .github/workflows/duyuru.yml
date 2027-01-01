@@ -47,8 +47,8 @@ jobs:
       - name: Duyur
         env:
           TWITCH_KULLANICI: parthenious
-          KICK_KULLANICI: ""       # Kick kullanici adi
-          YOUTUBE_KANAL_ID: ""     # UC... ile baslar
+          KICK_KULLANICI: parthenious
+          YOUTUBE_KANAL_ID: UCOf3svrARPuIWvFxLVXq7WQ  # @parthenious
           DUYURU_WEBHOOK: ${{ secrets.DUYURU_WEBHOOK }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
