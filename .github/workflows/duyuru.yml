@@ -1,0 +1,69 @@
+# Twitch/Kick yayinlarini ve yeni YouTube videolarini Discord'a duyurur.
+# Gereken secret'lar (Settings > Secrets and variables > Actions):
+#   DUYURU_WEBHOOK, TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, KICK_CLIENT_ID, KICK_CLIENT_SECRET
+# TikTok: Actions > Yayin duyuru > Run workflow, "link" alanina adresi yapistir.
+# Duyurulanlarin listesi "duyuru-durum" dalinda tutulur.
+name: Yayin duyuru
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "TikTok (ya da baska) linki; doluysa hemen duyurulur"
+        required: false
+      baslik:
+        description: "Linkin yanina yazilacak kisa metin"
+        required: false
+      gonder:
+        description: "Link bossa: Discord'a gercekten gonderilsin mi? (hayir = onizleme)"
+        type: choice
+        options: [hayir, evet]
+        default: hayir
+
+permissions:
+  contents: write
+
+concurrency:
+  group: duyuru-botu
+  cancel-in-progress: false
+
+jobs:
+  duyuru:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Durum dalini al
+        run: |
+          if git ls-remote --exit-code --heads origin duyuru-durum >/dev/null; then
+            git fetch -q --depth 1 origin duyuru-durum
+            git worktree add -q -B duyuru-durum ../durum FETCH_HEAD
+          else
+            git worktree add -q --detach ../durum
+            git -C ../durum switch -q --orphan duyuru-durum
+          fi
+      - name: Duyur
+        env:
+          TWITCH_KULLANICI: parthenious
+          KICK_KULLANICI: ""       # Kick kullanici adi
+          YOUTUBE_KANAL_ID: ""     # UC... ile baslar
+          DUYURU_WEBHOOK: ${{ secrets.DUYURU_WEBHOOK }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          KICK_CLIENT_ID: ${{ secrets.KICK_CLIENT_ID }}
+          KICK_CLIENT_SECRET: ${{ secrets.KICK_CLIENT_SECRET }}
+          ELLE_LINK: ${{ inputs.link }}
+          ELLE_BASLIK: ${{ inputs.baslik }}
+          DENEME: ${{ (github.event_name == 'workflow_dispatch' && inputs.gonder != 'evet' && inputs.link == '') && '1' || '0' }}
+        run: python3 .github/duyuru/duyuru_botu.py ../durum/gonderilen.json
+      - name: Durumu kaydet
+        if: always()
+        working-directory: ../durum
+        run: |
+          [ -f gonderilen.json ] || exit 0
+          git add gonderilen.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="duyuru-botu" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "duyuru durumu [skip ci]"
+          git push -q origin duyuru-durum
